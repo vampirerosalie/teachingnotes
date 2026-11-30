@@ -10,16 +10,16 @@ from pathlib import Path
 import gdown
 
 ASSETS = (
-    (1, "1pBSxjuMaPfpBt98ymglETcUzdAF8beR8", "year6-english-2027-welcome-unit1.pdf", 17_062_928),
-    (2, "1ppXYWG1r3PmyIVg9f321IgMnjVvmcldU", "year6-english-2027-unit2.pdf", 11_245_207),
-    (3, "1gKIRY7ity0ECXpYboNj1GGT3yZ0nSW7Y", "year6-english-2027-unit3.pdf", 20_798_596),
-    (4, "1_UqJUC-gKZhfA74bdsNftpPFz94nKNui", "year6-english-2027-unit4.pdf", 12_405_362),
-    (5, "1si23nzpivN5GOY1DfwmhM1wwzQawprAy", "year6-english-2027-unit5.pdf", 9_501_651),
-    (6, "1uHjazKjuSAMlQSYhFLHkqYBWr2wJEFfh", "year6-english-2027-unit6.pdf", 11_466_915),
-    (7, "15y4YCAng6qY6ofw-bqXiWT1FVYvwNRu_", "year6-english-2027-unit7.pdf", 8_586_199),
-    (8, "1sJEata_XW3Fd5nS46k9T4FzVUM0D8Dq8", "year6-english-2027-unit8.pdf", 10_579_735),
-    (9, "1VIVE571k7_ex7nrH5SNctgnlzXlAp5_w", "year6-english-2027-unit9.pdf", 7_229_329),
-    (10,"1JEiXLD9SYVn04O4DKR21wmng9LWw4ymz", "year6-english-2027-unit10.pdf", 10_306_421),
+    (1, "1pBSxjuMaPfpBt98ymglETcUzdAF8beR8", "year6-english-2027-welcome-unit1.pdf", 15_584_249),
+    (2, "1ppXYWG1r3PmyIVg9f321IgMnjVvmcldU", "year6-english-2027-unit2.pdf", 11_943_134),
+    (3, "1gKIRY7ity0ECXpYboNj1GGT3yZ0nSW7Y", "year6-english-2027-unit3.pdf", 20_731_970),
+    (4, "1_UqJUC-gKZhfA74bdsNftpPFz94nKNui", "year6-english-2027-unit4.pdf", 12_294_918),
+    (5, "1si23nzpivN5GOY1DfwmhM1wwzQawprAy", "year6-english-2027-unit5.pdf", 9_551_354),
+    (6, "1uHjazKjuSAMlQSYhFLHkqYBWr2wJEFfh", "year6-english-2027-unit6.pdf", 11_551_811),
+    (7, "15y4YCAng6qY6ofw-bqXiWT1FVYvwNRu_", "year6-english-2027-unit7.pdf", 9_043_672),
+    (8, "1sJEata_XW3Fd5nS46k9T4FzVUM0D8Dq8", "year6-english-2027-unit8.pdf", 10_867_552),
+    (9, "1VIVE571k7_ex7nrH5SNctgnlzXlAp5_w", "year6-english-2027-unit9.pdf", 7_622_496),
+    (10,"1JEiXLD9SYVn04O4DKR21wmng9LWw4ymz", "year6-english-2027-unit10.pdf", 11_404_314),
 )
 
 output_dir=Path("dist/assets/materials")
