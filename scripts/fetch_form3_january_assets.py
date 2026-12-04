@@ -35,6 +35,12 @@ ASSETS = (
         55_446_969,
         b"%PDF-",
     ),
+    (
+        "11yaZRcf4ByWZkb0RhCAqlvbdpBbTKKEB",
+        Path("dist/assets/materials/f1-science-december-2026-chapter8-light-optics.pdf"),
+        19_783_398,
+        b"%PDF-",
+    ),
 )
 
 for drive_id, destination, expected_size, signature in ASSETS:
@@ -50,7 +56,10 @@ for drive_id, destination, expected_size, signature in ASSETS:
             # six additional trailing bytes compared with its files.get metadata.
             # Accept that exact provider discrepancy, never arbitrary truncation.
             known_pdf_trailer = (
-                drive_id == "18cKJJsgJUFnoe0XPSVEKZfn4jhR5gZ7B"
+                drive_id in {
+                    "18cKJJsgJUFnoe0XPSVEKZfn4jhR5gZ7B",
+                    "11yaZRcf4ByWZkb0RhCAqlvbdpBbTKKEB",
+                }
                 and actual == expected_size + 6
             )
             if actual != expected_size and not known_pdf_trailer:
