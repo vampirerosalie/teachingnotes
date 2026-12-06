@@ -60,9 +60,24 @@
     {
       "n": 10,
       "focus": "Cloud delivery and exact-byte verification",
-      "status": "in_progress",
-      "evidence": "Drive PDF and MP3 sizes and SHA256 checked. Library deployment and live asset checks pending."
+      "status": "passed",
+      "evidence": "Google Drive and the deployed GitHub Library both match the exact final PDF and MP3 sizes and SHA-256 hashes. Library catalog contains one March PDF and one March audio entry. GitHub Pages run 47620720169 passed, including JavaScript checks and iPad annotation tests. Live assets were streamed and hashed without retaining download copies."
     }
   ],
-  "scope_note": "Visual inspection and source comparisons are distinguished from automated geometry and audio checks. This report does not claim that a human listened to the audio. Pending checks remain pending."
+  "scope_note": "Ten distinct verification passes are recorded above. Visual inspection and source comparisons are distinguished from automated geometry and audio checks. Audio checks do not claim human audition.",
+  "checked_at_utc": "2026-12-06T07:17:00.674Z",
+  "delivery": {
+    "library_commit": "f717dc25983d3ae62fe6df72162cbfe35b3a6dca",
+    "workflow_run": 47620720169,
+    "pdf": {
+      "drive_id": "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq",
+      "size": 42073057,
+      "sha256": "ec7f9cb4db5543a16e8a661261a27b737387b7e1689bac4e151c8a620b3adbfa"
+    },
+    "audio": {
+      "drive_id": "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt",
+      "size": 21905120,
+      "sha256": "9f0953c0f245339798feeae619fc3b8aebaacac4a49f425cde2168ea80c31e61"
+    }
+  }
 }

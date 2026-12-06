@@ -1,0 +1,17 @@
+{
+  "catalog": "passed",
+  "assets": [
+    {
+      "url": "https://vampirerosalie.github.io/teachingnotes/assets/materials/f3-bi-units5-6-march-2027.pdf",
+      "bytes": 42073057,
+      "sha256": "ec7f9cb4db5543a16e8a661261a27b737387b7e1689bac4e151c8a620b3adbfa",
+      "status": "passed"
+    },
+    {
+      "url": "https://vampirerosalie.github.io/teachingnotes/assets/materials/f3-bi-units5-6-march-2027-listening.mp3",
+      "bytes": 21905120,
+      "sha256": "9f0953c0f245339798feeae619fc3b8aebaacac4a49f425cde2168ea80c31e61",
+      "status": "passed"
+    }
+  ]
+}
