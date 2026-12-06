@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "pdf_sha256": "d1963935d5c073cb2b635524af8a28d04428c2d211549538361e584f7226b5e9",
+  "pages_reviewed_individually": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "render_files": [
+    "feb_candidate_10.png",
+    "feb_candidate_11.png",
+    "feb_candidate_12.png",
+    "feb_candidate_13.png",
+    "feb_candidate_14.png",
+    "feb_candidate_15.png",
+    "feb_candidate_16.png",
+    "feb_candidate_17.png",
+    "feb_candidate_18.png",
+    "feb_candidate_19.png",
+    "feb_candidate_20.png",
+    "feb_candidate_21.png",
+    "feb_candidate_22.png"
+  ],
+  "checks": [
+    "Readable Times New Roman body, bold headings and punctuation",
+    "No displaced lines, missing symbols, clipped body text or new overlaps",
+    "Original answer lines, tables, boxes, illustrations and page spacing retained",
+    "Grammar artwork and Chinese preserved",
+    "Footer11/12 initial small-scale concern resolved by original/candidate3x crop: both contain full two-digit page numbers"
+  ],
+  "reference_artifact": "feb_footer_compare_11_12.png",
+  "notes": "This is a visual layout/font review only; no question content or educational scope edits were requested."
+}

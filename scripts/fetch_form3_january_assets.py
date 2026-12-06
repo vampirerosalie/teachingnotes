@@ -38,8 +38,8 @@ ASSETS = (
     ),
     (
         "1gq6eoYIDuKM3QpnUxm2bCageRGdLpNls",
-        Path("dist/assets/materials/f3-bi-units3-4-february-2027.pdf"),
-        17_579_394,
+        Path("dist/assets/materials/f3-bi-units3-4-february-2027-tnr.pdf"),
+        20832567,
         b"%PDF-",
     ),
     (
@@ -101,7 +101,7 @@ for drive_id, destination, expected_size, signature in ASSETS:
                 raise RuntimeError("PDF ending marker not found")
             if drive_id == "1gq6eoYIDuKM3QpnUxm2bCageRGdLpNls":
                 digest = hashlib.sha256(destination.read_bytes()).hexdigest()
-                if digest != "9a11e05da5ecafe50f13f835f5e4c8c209203c9fd4ee8f193ed0731fd5dded2a":
+                if digest != "d1963935d5c073cb2b635524af8a28d04428c2d211549538361e584f7226b5e9":
                     raise RuntimeError("February PDF does not match the approved revision")
             verified_hashes = {
                 "12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1": "eb614bd80e337e5ee082b9030365f9a6c5846f03ed161d3afc86555e74bde859",

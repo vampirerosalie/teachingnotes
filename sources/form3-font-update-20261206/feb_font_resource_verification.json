@@ -1,0 +1,249 @@
+{
+  "pdf_sha256": "d1963935d5c073cb2b635524af8a28d04428c2d211549538361e584f7226b5e9",
+  "pdf_bytes": 20832567,
+  "actual_latin_font_names": [
+    "TimesNewRomanPS-BoldItal",
+    "TimesNewRomanPS-BoldMT",
+    "TimesNewRomanPSMT"
+  ],
+  "visible_nonspace_latin_glyph_count": 31698,
+  "visible_missing_glyphs": [],
+  "visible_latin_glyphs_all_nonzero": true,
+  "preserved_width_checks": [
+    {
+      "xref": 15,
+      "Widths_identical": true
+    },
+    {
+      "xref": 19,
+      "Widths_identical": true
+    },
+    {
+      "xref": 24,
+      "W_identical": true,
+      "DW_identical": true
+    },
+    {
+      "xref": 302,
+      "Widths_identical": true
+    },
+    {
+      "xref": 312,
+      "Widths_identical": true
+    },
+    {
+      "xref": 94,
+      "Widths_identical": true
+    },
+    {
+      "xref": 98,
+      "Widths_identical": true
+    },
+    {
+      "xref": 102,
+      "W_identical": true,
+      "DW_identical": true
+    },
+    {
+      "xref": 112,
+      "Widths_identical": true
+    },
+    {
+      "xref": 115,
+      "Widths_identical": true
+    },
+    {
+      "xref": 321,
+      "Widths_identical": true
+    },
+    {
+      "xref": 322,
+      "Widths_identical": true
+    },
+    {
+      "xref": 136,
+      "W_identical": true,
+      "DW_identical": true
+    },
+    {
+      "xref": 181,
+      "W_identical": true,
+      "DW_identical": true
+    },
+    {
+      "xref": 342,
+      "Widths_identical": true
+    },
+    {
+      "xref": 352,
+      "Widths_identical": true
+    },
+    {
+      "xref": 362,
+      "Widths_identical": true
+    },
+    {
+      "xref": 246,
+      "Widths_identical": true
+    },
+    {
+      "xref": 372,
+      "Widths_identical": true
+    },
+    {
+      "xref": 240,
+      "Widths_identical": true
+    }
+  ],
+  "embedded_font_authenticity_checks": [
+    {
+      "xref": 15,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 19,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 23,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 24,
+      "full_binary_exact_Windows_TNR": true
+    },
+    {
+      "xref": 302,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 312,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 94,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 98,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 102,
+      "full_binary_exact_Windows_TNR": true
+    },
+    {
+      "xref": 112,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 115,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 321,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 322,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 136,
+      "full_binary_exact_Windows_TNR": true
+    },
+    {
+      "xref": 181,
+      "full_binary_exact_Windows_TNR": true
+    },
+    {
+      "xref": 342,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 352,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 362,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 246,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 372,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    },
+    {
+      "xref": 240,
+      "glyph_outline_and_metrics_exact": true,
+      "mismatches": []
+    }
+  ],
+  "compared_subset_glyphs": 1750,
+  "all_original_metadata_preserved": true,
+  "second_renderer_visual_review": {
+    "renderer": "Poppler pdftoppm",
+    "pages": [
+      7,
+      17,
+      19,
+      29,
+      35
+    ],
+    "passed": true,
+    "notes": "All selected pages readable with correct glyphs, preserved spacing and boxes. Existing unembedded STSong Chinese uses Poppler SimSun fallback, same source font."
+  },
+  "visual_review_this_agent": {
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "passed": true
+  },
+  "footer_zoom_comparisons": {
+    "pages": [
+      11,
+      12,
+      14,
+      15,
+      17
+    ],
+    "scale": 3,
+    "passed": true,
+    "notes": "Source and candidate both show full two-digit footer. Apparent missing first digit at low display scale was a preview artefact."
+  },
+  "vocabulary": {
+    "page": 29,
+    "entries": 40,
+    "visible_classifier_labels": 0,
+    "unchanged": true
+  },
+  "limitations": "Raster illustration text is intentionally unchanged; only editable English PDF font resources converted. Chinese font resources preserved.",
+  "passed": true
+}

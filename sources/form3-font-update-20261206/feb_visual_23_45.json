@@ -1,0 +1,244 @@
+{
+  "reviewer": "research_march; independent visual inspection of candidate pages23-45",
+  "candidate_pdf": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\february_times_trial.pdf",
+  "candidate_sha256": "d1963935d5c073cb2b635524af8a28d04428c2d211549538361e584f7226b5e9",
+  "candidate_bytes": 20832567,
+  "viewed_pages": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "viewed_page_count": 23,
+  "page_checks": [
+    {
+      "page": 23,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_23.png",
+      "render_sha256": "14d83bcf4f9f382e37b05f83c32f7c57a2055ef0ccd2bc033691011d6484d0ad",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening Part1: example and two pictured questions; captions, option labels, bold instructions and all illustrations clear."
+    },
+    {
+      "page": 24,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_24.png",
+      "render_sha256": "399efc53645fd7520ec913db1d21a0902e37bfa8dfb085454989e9c4a1105bb9",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening Part1: three picture-choice rows; labels within boxes, stems clear and no collisions."
+    },
+    {
+      "page": 25,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_25.png",
+      "render_sha256": "2f22dab4907cad38a80703334c1a72c73804e0a03218a5a7219f09b850398dc1",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening Part2: example, day blanks and A-H choices legible; option H is low on the page but does not overlap the centred footer."
+    },
+    {
+      "page": 26,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_26.png",
+      "render_sha256": "856b304f718c0e9ddcf1ee08f93dffaf9032bb2a566f956c73a8712e7c53d4d1",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening Part3: example and five MCQs legible; all wrapped question/option lines remain separated."
+    },
+    {
+      "page": 27,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_27.png",
+      "render_sha256": "e5c59570bb54426c55767f7470db72695e3fdd697927a15316bebccaeae2eb41",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening Part4: merged table heading, labels, numbers and answer rules clear and within cells."
+    },
+    {
+      "page": 28,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_28.png",
+      "render_sha256": "34ffa2a49204494ad9a6bc71ab93aa8c6c180ed7db6a192bc34250d67d8f8e17",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening Part5: exhibition form heading and all five rows clear; punctuation and possessive apostrophe render correctly."
+    },
+    {
+      "page": 29,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_29.png",
+      "render_sha256": "4b0aff5766be7a14823c8ab413fa4ee24359fe6b05071ec84e20adc68d697808",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Four weekly vocabulary tables: all 40 English items and Chinese meanings legible; no clipped Chinese or missing glyphs."
+    },
+    {
+      "page": 30,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_30.png",
+      "render_sha256": "ce67caae48c309d41d6bf4e00534df3cb588c3523eb891414f89c3a8fc42fd5b",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Reading Part1 answers1-6: bold answers, apostrophes and explanatory paragraphs clean."
+    },
+    {
+      "page": 31,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_31.png",
+      "render_sha256": "946ff8fec99b9a2d74b3e7b31a5572e30e09c70abb0d1d6ac1953055070e60ff",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Reading Part1 answers7-12: long bold answers and supporting text fit without overlap."
+    },
+    {
+      "page": 32,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_32.png",
+      "render_sha256": "0d896fff2c5e814b604123f62e79afda14a0afecc9db555e1d0dccc406206584",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Reading Part2 correction/reason table: all ten rows and replacement symbols readable within cells."
+    },
+    {
+      "page": 33,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_33.png",
+      "render_sha256": "f85fe32aff25e1464ae4b26d3b6b82b5c4484669d3e98beeb71f7967f33f0507",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Concise Parts3-5 answer lists: all question numbers, slashes and key letters visible; final key is near the footer level but horizontally separate, matching existing placement."
+    },
+    {
+      "page": 34,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_34.png",
+      "render_sha256": "635c0c010f48734463d5f9ca474f96adc4733c8e29a8571305100e4003d2c3b0",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Grammar answers1-10: bold forms and indented explanations separated, no lost punctuation."
+    },
+    {
+      "page": 35,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_35.png",
+      "render_sha256": "430ef96d94d844287ab982bdae76a5a779a74380fff961c4640432af317f3772",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Grammar answers11-20: long relative-clause and time-clause answers remain legible without clipping."
+    },
+    {
+      "page": 36,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_36.png",
+      "render_sha256": "b67aa32caa9bf4b677908b3a1f906b44877792bbd41e5bd3797b3250160195de",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Three email models: salutation, body, curly apostrophes, sign-offs and paragraph separation clean."
+    },
+    {
+      "page": 37,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_37.png",
+      "render_sha256": "18492153ddc587405d17f675da9e5e2c89f06730b858e226acef4bfbf68c1308",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening answers1-9: answer letters, bold labels and explanation paragraphs readable with no overlap."
+    },
+    {
+      "page": 38,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_38.png",
+      "render_sha256": "c420fbd4c65f406b678b91d9a00c4bacafe12c8645a2d62bb0f13f92a56fee1e",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening answers10-18: numeric alternatives, colons, times and explanations readable."
+    },
+    {
+      "page": 39,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_39.png",
+      "render_sha256": "9c513e44038e624d7214d654acecb0ad641f8f8e3cf85e1f3838c517430248e9",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening answers19-25: slash-separated alternatives and explanations fit; all words visible."
+    },
+    {
+      "page": 40,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_40.png",
+      "render_sha256": "aa875adb8c1a72f6fd5e5376ea3f65219c2151e3fcf9549c7605abb06562400c",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening Part1 transcript: speaker names, apostrophes and dialogue blocks readable."
+    },
+    {
+      "page": 41,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_41.png",
+      "render_sha256": "685454a1dff6b58dcd43b29195df78af2a3bbc6dcc334703521461062156dda2",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening Part1 continuation: three dialogue groups clean with clear question headings."
+    },
+    {
+      "page": 42,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_42.png",
+      "render_sha256": "ab6282d9b2f463d2f635cfff3a4cd636e7a1746a7889cd7c19e76d66824b9050",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening Part2 transcript: speaker-labelled turns fit without clipping or horizontal stretch."
+    },
+    {
+      "page": 43,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_43.png",
+      "render_sha256": "23e07674a93ab7d6f2461700a5aedb1fad24a4f4ab495d593156663381bf5ea6",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening Part3 transcript: dialogue text and punctuation clean across all turns."
+    },
+    {
+      "page": 44,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_44.png",
+      "render_sha256": "5717e860a4121649b4a9a103dcd69d41a6689d63fa5b442c4e7571d402c6a643",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening Part4 transcript: long booking dialogue lines are complete and spaced clearly."
+    },
+    {
+      "page": 45,
+      "render_file": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_candidate_45.png",
+      "render_sha256": "2f464cb097121e8b2f88d0cf24e3fabc1d5a400b7ddf6cf4946f447817ef0763",
+      "actually_viewed_full_page": true,
+      "result": "pass",
+      "finding": "Listening Part5 transcript: all teacher statements and punctuation complete; no clipping."
+    }
+  ],
+  "checks": [
+    "Missing or substituted glyphs",
+    "Overlaps and text crossing table borders",
+    "Clipping at margins or cell edges",
+    "Visibly distorted/stretched text",
+    "Chinese text preservation and legibility",
+    "Footer digit integrity"
+  ],
+  "must_fix_findings": [],
+  "visual_result": "pass",
+  "chinese_page29": {
+    "original_and_candidate_CJK_characters_origins_fonts_identical": true,
+    "glyph_count": 126,
+    "visually_legible": true
+  },
+  "resolved_observations": [
+    {
+      "observation": "Some two-digit footers looked like one digit in the reduced normal-scale PNG display.",
+      "resolution": "Viewed original/candidate footer crops at 5x for pages24,25,27,33; both digits are present in all examples and match the original placement. This is reduced-display antialiasing, not missing PDF glyphs.",
+      "evidence": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\feb_footer_23_45_zoom.png"
+    }
+  ],
+  "unchanged_layout_observations": [
+    "Page25 optionH and page33 final key are near the footer level but do not overlap it; these are existing fixed placements, not conversion regressions."
+  ],
+  "scope_limit": "Visual font/layout review only; no new content/answer audit or audio assessment. No PDF modification, upload or publication performed."
+}

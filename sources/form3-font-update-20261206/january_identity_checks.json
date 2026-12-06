@@ -1,0 +1,191 @@
+{
+  "status": "PASS",
+  "pdf_sha256": "32017826d3456cc42f288ca66744a89260bb3fce9d50b579d5ff31a02f25f5fd",
+  "pages": 45,
+  "scope": "All 25 embedded Latin font resources are Times New Roman version 2.82, including renamed aliases; every printable ASCII glyph contour and horizontal metric matches the explicitly named Times New Roman reference font of the same weight. No conversion needed. Chinese STSong remains separate. Raster prompt/grammar artwork unchanged.",
+  "reference_regular_xref": 106,
+  "reference_bold_xref": 110,
+  "fonts": [
+    {
+      "xref": 8,
+      "font": "AAAAAA+RenTNRB",
+      "weight": "bold",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 12,
+      "font": "AAAAAA+RenTNR",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 22,
+      "font": "AAAAAA+AuditNR",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 29,
+      "font": "AAAAAA+AuditNR",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 48,
+      "font": "AAAAAA+RenTNR",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 88,
+      "font": "AAAAAA+ReadTNRB",
+      "weight": "bold",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 92,
+      "font": "AAAAAA+ReadTNR",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 106,
+      "font": "AAAAAA+TimesNewRomanPSMT",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 110,
+      "font": "AAAAAA+TimesNewRomanPS-BoldMT",
+      "weight": "bold",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 114,
+      "font": "Times New Roman Bold",
+      "weight": "bold",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 120,
+      "font": "ReadTNR Regular",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 128,
+      "font": "AAAAAA+ReadTNR",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 156,
+      "font": "Times New Roman Regular",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 151,
+      "font": "AAAAAA+TimesNewRomanPSMT",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 174,
+      "font": "AAAAAA+RenTNRB",
+      "weight": "bold",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 178,
+      "font": "AAAAAA+ReadTNRB",
+      "weight": "bold",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 199,
+      "font": "AAAAAA+TimesNewRomanPS-BoldMT",
+      "weight": "bold",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 202,
+      "font": "AAAAAA+TimesNewRomanPSMT",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 217,
+      "font": "AuditNR Regular",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 221,
+      "font": "AuditNB Bold",
+      "weight": "bold",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 232,
+      "font": "AAAAAA+AuditNB",
+      "weight": "bold",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 236,
+      "font": "AAAAAA+AuditNR",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 245,
+      "font": "AAAAAA+TimesNewRomanPS-BoldMT",
+      "weight": "bold",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 266,
+      "font": "AAAAAA+AuditNB",
+      "weight": "bold",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    },
+    {
+      "xref": 269,
+      "font": "AAAAAA+AuditNR",
+      "weight": "regular",
+      "compared_ascii_glyphs": 94,
+      "contour_and_hmetric_mismatches": []
+    }
+  ],
+  "vocabulary": {
+    "page": 29,
+    "entry_count": 40,
+    "visible_ID_PV_tags": false
+  },
+  "file_modified": false
+}

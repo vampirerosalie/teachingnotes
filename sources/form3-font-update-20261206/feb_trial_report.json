@@ -1,0 +1,226 @@
+{
+  "source_sha256": "9a11e05da5ecafe50f13f835f5e4c8c209203c9fd4ee8f193ed0731fd5dded2a",
+  "candidate_sha256": "d1963935d5c073cb2b635524af8a28d04428c2d211549538361e584f7226b5e9",
+  "candidate_bytes": 20832567,
+  "converted_resources": [
+    {
+      "xref": 15,
+      "old": "AAAAAA+LiberationSerif-Bold",
+      "new": "FEBTNR+TimesNewRomanPS-BoldMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 19,
+      "old": "AAAAAA+LiberationSerif",
+      "new": "FEBTNR+TimesNewRomanPSMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 23,
+      "old": "Times-Roman",
+      "new": "FEBTNR+TimesNewRomanPSMT",
+      "type": "Type1",
+      "mapped_codes": 256
+    },
+    {
+      "xref": 24,
+      "old": "Liberation Serif Regular",
+      "new": "FEBTNR+TimesNewRomanPSMT",
+      "type": "Type0",
+      "mapped_codes": 2321,
+      "unavailable_unicode_in_unused_font_cmap": [
+        8660,
+        61444,
+        8802,
+        9680,
+        9681,
+        9682,
+        9683,
+        9684,
+        9685,
+        9686,
+        9687,
+        9833,
+        9836
+      ]
+    },
+    {
+      "xref": 302,
+      "old": "AAAAAA+LiberationSerif",
+      "new": "FEBTNR+TimesNewRomanPSMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 312,
+      "old": "AAAAAA+LiberationSerif",
+      "new": "FEBTNR+TimesNewRomanPSMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 94,
+      "old": "AAAAAA+LiberationSerif-Bold",
+      "new": "FEBTNR+TimesNewRomanPS-BoldMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 98,
+      "old": "AAAAAA+LiberationSerif",
+      "new": "FEBTNR+TimesNewRomanPSMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 102,
+      "old": "Liberation Serif Regular",
+      "new": "FEBTNR+TimesNewRomanPSMT",
+      "type": "Type0",
+      "mapped_codes": 2321,
+      "unavailable_unicode_in_unused_font_cmap": [
+        8660,
+        61444,
+        8802,
+        9680,
+        9681,
+        9682,
+        9683,
+        9684,
+        9685,
+        9686,
+        9687,
+        9833,
+        9836
+      ]
+    },
+    {
+      "xref": 112,
+      "old": "AAAAAA+LiberationSerif-Bold",
+      "new": "FEBTNR+TimesNewRomanPS-BoldMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 115,
+      "old": "AAAAAA+LiberationSerif",
+      "new": "FEBTNR+TimesNewRomanPSMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 321,
+      "old": "AAAAAA+LiberationSerif-Bold",
+      "new": "FEBTNR+TimesNewRomanPS-BoldMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 322,
+      "old": "AAAAAA+LiberationSerif",
+      "new": "FEBTNR+TimesNewRomanPSMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 136,
+      "old": "Liberation Serif Bold",
+      "new": "FEBTNR+TimesNewRomanPS-BoldMT",
+      "type": "Type0",
+      "mapped_codes": 2321,
+      "unavailable_unicode_in_unused_font_cmap": [
+        8660,
+        61444,
+        8802,
+        9680,
+        9681,
+        9682,
+        9683,
+        9684,
+        9685,
+        9686,
+        9687,
+        9833,
+        9836
+      ]
+    },
+    {
+      "xref": 181,
+      "old": "Liberation Serif Bold Italic",
+      "new": "FEBTNR+TimesNewRomanPS-BoldItalicMT",
+      "type": "Type0",
+      "mapped_codes": 2322,
+      "unavailable_unicode_in_unused_font_cmap": [
+        8660,
+        8802,
+        9680,
+        9681,
+        9682,
+        9683,
+        9684,
+        9685,
+        9686,
+        9687,
+        9833,
+        9836,
+        61444,
+        61445
+      ]
+    },
+    {
+      "xref": 342,
+      "old": "AAAAAA+LiberationSerif-Bold",
+      "new": "FEBTNR+TimesNewRomanPS-BoldMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 352,
+      "old": "AAAAAA+LiberationSerif-Bold",
+      "new": "FEBTNR+TimesNewRomanPS-BoldMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 362,
+      "old": "AAAAAA+LiberationSerif-Bold",
+      "new": "FEBTNR+TimesNewRomanPS-BoldMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 246,
+      "old": "AAAAAA+LiberationSerif-Bold",
+      "new": "FEBTNR+TimesNewRomanPS-BoldMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 372,
+      "old": "AAAAAA+LiberationSerif",
+      "new": "FEBTNR+TimesNewRomanPSMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    },
+    {
+      "xref": 240,
+      "old": "AAAAAA+LiberationSerif",
+      "new": "FEBTNR+TimesNewRomanPSMT",
+      "type": "TrueType",
+      "mapped_codes": 128
+    }
+  ],
+  "invariants": {
+    "page_count": true,
+    "page_sizes": true,
+    "page_content_streams_identical": true,
+    "image_streams_identical": true,
+    "form_streams_identical": true,
+    "text_identical_per_page": true,
+    "drawing_objects_identical_per_page": true,
+    "character_origins_and_sizes_identical_0_001pt": true,
+    "character_origin_differences": []
+  }
+}

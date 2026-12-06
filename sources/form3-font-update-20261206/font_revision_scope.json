@@ -1,0 +1,37 @@
+{
+  "scope": "January and February Form3 English PDFs: Times New Roman conversion, visible vocabulary classifier audit only. No content changes, no remote upload by this agent.",
+  "source_availability": {
+    "github_head_inspected": "1aa6eef95607dec7f82bf5c040d5bb5fde2b62b9",
+    "original_printable_builders_found": false,
+    "january_html": "Interactive Teaching Deck - iPad V4; not the45-page printable PDFsource",
+    "method": "Preserve canonical PDFs. Resource-level replacement for non-TNR English only; keep content streams and original text metrics. No redaction or reflow."
+  },
+  "january": {
+    "pages": 45,
+    "bytes": 37522640,
+    "sha256": "32017826d3456cc42f288ca66744a89260bb3fce9d50b579d5ff31a02f25f5fd",
+    "status": "Already genuine Times New Roman; retain exact original bytes",
+    "evidence": "january_identity_checks.json",
+    "font_resources_verified": 25,
+    "glyph_shape_metric_comparisons": 2350,
+    "classifier_labels_on_vocabulary_page29": false
+  },
+  "february": {
+    "original_sha256": "9a11e05da5ecafe50f13f835f5e4c8c209203c9fd4ee8f193ed0731fd5dded2a",
+    "candidate": "february_times_trial.pdf",
+    "candidate_sha256": "d1963935d5c073cb2b635524af8a28d04428c2d211549538361e584f7226b5e9",
+    "candidate_bytes": 20832567,
+    "pages": 45,
+    "classifier_labels_on_vocabulary_page29": false,
+    "vocabulary_entries": 40,
+    "evidence": "feb_trial_report.json",
+    "visual_review": "PASS: all45pages individually reviewed:1-9 feb_font_probe,10-22 format_audit,23-45 research_march. Independent Poppler checks7/17/19/29/35 passed.",
+    "resource_proof": "feb_font_resource_verification.json",
+    "status": "Ready for parent publication; no remote upload by this agent"
+  },
+  "intentional_scope_exclusions": [
+    "Chinese fonts remain Chinese-capable",
+    "Text baked into illustrations and promptimages remains original artwork",
+    "No questionwording, answerlines, images, tables, spacing or audio changed"
+  ]
+}
