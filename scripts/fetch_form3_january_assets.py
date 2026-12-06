@@ -6,11 +6,24 @@ confirmation pages never get published as PDF or audio.
 """
 from pathlib import Path
 import os
+import hashlib
 import time
 
 import gdown
 
 ASSETS = (
+    (
+        "1ZeB3c6Nmb_lGjPr3N5yjY1xfOFB-TshU",
+        Path("dist/assets/materials/f3-bi-units3-4-february-2027-listening.mp3"),
+        8_578_700,
+        None,
+    ),
+    (
+        "1gq6eoYIDuKM3QpnUxm2bCageRGdLpNls",
+        Path("dist/assets/materials/f3-bi-units3-4-february-2027.pdf"),
+        17_579_394,
+        b"%PDF-",
+    ),
     (
         "1N10lvS3abuebqILCs6ufVS_61hQh16ym",
         Path("dist/assets/materials/f3-bi-units1-2-complete.pdf"),
@@ -68,6 +81,14 @@ for drive_id, destination, expected_size, signature in ASSETS:
                 raise RuntimeError("PDF header mismatch")
             if signature == b"%PDF-" and b"%%EOF" not in destination.read_bytes()[-4096:]:
                 raise RuntimeError("PDF ending marker not found")
+            if drive_id == "1gq6eoYIDuKM3QpnUxm2bCageRGdLpNls":
+                digest = hashlib.sha256(destination.read_bytes()).hexdigest()
+                if digest != "9a11e05da5ecafe50f13f835f5e4c8c209203c9fd4ee8f193ed0731fd5dded2a":
+                    raise RuntimeError("February PDF does not match the approved revision")
+            if drive_id == "1ZeB3c6Nmb_lGjPr3N5yjY1xfOFB-TshU":
+                digest = hashlib.sha256(destination.read_bytes()).hexdigest()
+                if digest != "c2c3dfe1f4e4ccb92a3c6bc36873fdfd0d3848fd5251a9a6ca1a43fbe8548403":
+                    raise RuntimeError("February audio does not match the selected Drive file")
             print(f"Verified {destination}: {actual:,} bytes", flush=True)
             break
         except Exception as exc:
