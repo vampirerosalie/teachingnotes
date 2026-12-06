@@ -14,13 +14,19 @@ Restore workflow:
 6. Preserve the integrated text in all prompt and grammar images. If their words change, regenerate/edit the complete corresponding image and proofread it.
 
 Font files: the builder uses Windows Times New Roman and SimSun from C:/Windows/Fonts. Supply locally licensed equivalents and update font paths on other systems.
-Audio: build_audio.py uses Kokoro ONNX locally. See audio_requirements.txt, model provenance and voice configuration. Download models with download_kokoro.py. No lesson text needs to be sent to a speech service.
-Audio rebuild commands, run from this source folder:
+Current delivered audio: the user-selected Drive file, 21:40 (1299.568167 seconds), 15,595,927 bytes.
+Drive: https://drive.google.com/file/d/10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt/view
+SHA-256: fead872ea93b2602c190de9c64611810160907be848e31f811dafbc5b2ed3ba2
+This file was published without regeneration. Its generator and voice identities are not asserted.
+
+Historical audio source: build_audio.py and audio_requirements.txt describe the earlier local Kokoro production, not the current user-selected recording. Rebuilding that script will not recreate the delivered 21:40 MP3.
+The earlier model provenance, voice settings and timings are retained only in audio_delivery.json under historical_generation_record.
+Historical rebuild commands:
     python -m pip install -r audio_requirements.txt
     python download_kokoro.py
     python build_audio.py
     python check_audio.py
-The model download needs internet access. Synthesis itself is local, with network access disabled in the builder. audio_delivery.json records the model provenance, selected voices, speaking rates, chapter timings and verification scope.
+The model download needs internet access. Historical synthesis is local.
 
 Do not commit model binaries, dependencies, generated audio caches, intermediate PDFs or PNG renders.
 

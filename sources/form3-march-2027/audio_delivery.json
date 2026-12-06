@@ -1,117 +1,140 @@
 {
+  "status": "user_selected_and_published",
+  "source": "User-selected Drive file; no regeneration; generator and voices not asserted.",
+  "drive_id": "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt",
+  "file_name": "Form_3_English_March_2027_Units_5_6_Listening.mp3",
+  "public_url": "https://vampirerosalie.github.io/teachingnotes/assets/materials/f3-bi-units5-6-march-2027-listening.mp3",
   "checks": {
-    "source_sha256": "61d83737bd3142cd94233180b8695c30213d4ad6bd231e32b5aeed0b26e8fffb",
-    "audio_sha256": "9f0953c0f245339798feeae619fc3b8aebaacac4a49f425cde2168ea80c31e61",
-    "audio_bytes": 21905120,
-    "duration_seconds": 1825.33,
-    "duration_minutes": 30.42,
-    "exam_questions": 25,
-    "examples": 5,
-    "speech_chunks": 103,
-    "repeat_count": 2,
-    "sample_rate": 24000,
-    "channels": 1,
-    "voices": {
-      "Narrator": "bf_emma",
-      "Ben": "bm_george",
-      "Maya": "bf_isabella",
-      "Assistant": "bm_fable",
-      "Teacher": "bf_emma"
+    "audio_sha256": "fead872ea93b2602c190de9c64611810160907be848e31f811dafbc5b2ed3ba2",
+    "audio_bytes": 15595927,
+    "duration_seconds": 1299.568167,
+    "display_duration": "21:40",
+    "decoder_check": "passed",
+    "verification_scope": "Exact selected bytes, duration and full-file decodability; generator, voice identities and old chapter timings are not inferred."
+  },
+  "historical_generation_record": {
+    "status": "superseded_not_the_current_delivered_audio",
+    "checks": {
+      "source_sha256": "61d83737bd3142cd94233180b8695c30213d4ad6bd231e32b5aeed0b26e8fffb",
+      "audio_sha256": "9f0953c0f245339798feeae619fc3b8aebaacac4a49f425cde2168ea80c31e61",
+      "audio_bytes": 21905120,
+      "duration_seconds": 1825.33,
+      "duration_minutes": 30.42,
+      "exam_questions": 25,
+      "examples": 5,
+      "speech_chunks": 103,
+      "repeat_count": 2,
+      "sample_rate": 24000,
+      "channels": 1,
+      "voices": {
+        "Narrator": "bf_emma",
+        "Ben": "bm_george",
+        "Maya": "bf_isabella",
+        "Assistant": "bm_fable",
+        "Teacher": "bf_emma"
+      },
+      "voice_speeds": {
+        "Narrator": 0.9,
+        "Ben": 0.8,
+        "Maya": 0.72,
+        "Assistant": 0.93,
+        "Teacher": 0.78
+      },
+      "engine": "Kokoro-82M v1.0 via kokoro-onnx 0.6.1",
+      "inference": "local CPU, network socket connections disabled",
+      "model_sha256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+      "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+      "model_assets": [
+        {
+          "name": "kokoro-v1.0.onnx",
+          "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx",
+          "bytes": 325505369,
+          "sha256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a"
+        },
+        {
+          "name": "voices-v1.0.bin",
+          "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin",
+          "bytes": 28214398,
+          "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+        }
+      ],
+      "voice_selection_note": "Kokoro method matches the user's earlier record. Prior exact voice IDs were not recoverable; these British voices are documented for future reuse.",
+      "decoder_check": "passed"
     },
-    "voice_speeds": {
-      "Narrator": 0.9,
-      "Ben": 0.8,
-      "Maya": 0.72,
-      "Assistant": 0.93,
-      "Teacher": 0.78
-    },
-    "engine": "Kokoro-82M v1.0 via kokoro-onnx 0.6.1",
-    "inference": "local CPU, network socket connections disabled",
-    "model_sha256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
-    "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
-    "model_assets": [
+    "chapters": [
       {
-        "name": "kokoro-v1.0.onnx",
-        "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx",
-        "bytes": 325505369,
-        "sha256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a"
+        "title": "Introduction",
+        "start_seconds": 0,
+        "end_seconds": 15.686,
+        "timestamp": "00:00"
       },
       {
-        "name": "voices-v1.0.bin",
-        "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin",
-        "bytes": 28214398,
-        "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+        "title": "Part 1 - Short conversations",
+        "start_seconds": 15.686,
+        "end_seconds": 97.885,
+        "timestamp": "00:15"
+      },
+      {
+        "title": "Part 1 - Question 1",
+        "start_seconds": 97.885,
+        "end_seconds": 180.142,
+        "timestamp": "01:37"
+      },
+      {
+        "title": "Part 1 - Question 2",
+        "start_seconds": 180.142,
+        "end_seconds": 267.728,
+        "timestamp": "03:00"
+      },
+      {
+        "title": "Part 1 - Question 3",
+        "start_seconds": 267.728,
+        "end_seconds": 348.502,
+        "timestamp": "04:27"
+      },
+      {
+        "title": "Part 1 - Question 4",
+        "start_seconds": 348.502,
+        "end_seconds": 429.039,
+        "timestamp": "05:48"
+      },
+      {
+        "title": "Part 1 - Question 5",
+        "start_seconds": 429.039,
+        "end_seconds": 513.18,
+        "timestamp": "07:09"
+      },
+      {
+        "title": "Part 2 - Matching",
+        "start_seconds": 513.18,
+        "end_seconds": 814.088,
+        "timestamp": "08:33"
+      },
+      {
+        "title": "Part 3 - Longer conversation",
+        "start_seconds": 814.088,
+        "end_seconds": 1207.141,
+        "timestamp": "13:34"
+      },
+      {
+        "title": "Part 4 - Booking information",
+        "start_seconds": 1207.141,
+        "end_seconds": 1515.301,
+        "timestamp": "20:07"
+      },
+      {
+        "title": "Part 5 - Announcement",
+        "start_seconds": 1515.301,
+        "end_seconds": 1825.33,
+        "timestamp": "25:15"
       }
-    ],
-    "voice_selection_note": "Kokoro method matches the user's earlier record. Prior exact voice IDs were not recoverable; these British voices are documented for future reuse.",
-    "decoder_check": "passed"
+    ]
   },
-  "chapters": [
-    {
-      "title": "Introduction",
-      "start_seconds": 0.0,
-      "end_seconds": 15.686,
-      "timestamp": "00:00"
-    },
-    {
-      "title": "Part 1 - Short conversations",
-      "start_seconds": 15.686,
-      "end_seconds": 97.885,
-      "timestamp": "00:15"
-    },
-    {
-      "title": "Part 1 - Question 1",
-      "start_seconds": 97.885,
-      "end_seconds": 180.142,
-      "timestamp": "01:37"
-    },
-    {
-      "title": "Part 1 - Question 2",
-      "start_seconds": 180.142,
-      "end_seconds": 267.728,
-      "timestamp": "03:00"
-    },
-    {
-      "title": "Part 1 - Question 3",
-      "start_seconds": 267.728,
-      "end_seconds": 348.502,
-      "timestamp": "04:27"
-    },
-    {
-      "title": "Part 1 - Question 4",
-      "start_seconds": 348.502,
-      "end_seconds": 429.039,
-      "timestamp": "05:48"
-    },
-    {
-      "title": "Part 1 - Question 5",
-      "start_seconds": 429.039,
-      "end_seconds": 513.18,
-      "timestamp": "07:09"
-    },
-    {
-      "title": "Part 2 - Matching",
-      "start_seconds": 513.18,
-      "end_seconds": 814.088,
-      "timestamp": "08:33"
-    },
-    {
-      "title": "Part 3 - Longer conversation",
-      "start_seconds": 814.088,
-      "end_seconds": 1207.141,
-      "timestamp": "13:34"
-    },
-    {
-      "title": "Part 4 - Booking information",
-      "start_seconds": 1207.141,
-      "end_seconds": 1515.301,
-      "timestamp": "20:07"
-    },
-    {
-      "title": "Part 5 - Announcement",
-      "start_seconds": 1515.301,
-      "end_seconds": 1825.33,
-      "timestamp": "25:15"
-    }
-  ]
+  "publication": {
+    "library_commit": "63afe79533dd606f8df575701580fe01374c828a",
+    "workflow_run": 47627930651,
+    "cache_version": "3.37",
+    "verified_at_utc": "2026-12-06 08:30:30 UTC",
+    "public_exact_bytes_verified": true
+  }
 }

@@ -1,16 +1,46 @@
 {
   "catalog": "passed",
   "pdf_pages": 47,
-  "cache_version": "3.35",
-  "audio_voice_status": "under_revision",
-  "audio_byte_check": "not_repeated_unchanged_asset",
+  "cache_version": "3.37",
+  "checked_at_utc": "2026-12-06 08:30:30 UTC",
+  "audio_voice_status": "user_selected_for_publication",
+  "audio_byte_check": "passed",
+  "workflow_run": 47627930651,
+  "library_commit": "63afe79533dd606f8df575701580fe01374c828a",
   "assets": [
     {
-      "url": "https://vampirerosalie.github.io/teachingnotes/assets/materials/f3-bi-units5-6-march-2027.pdf",
-      "bytes": 42075695,
-      "sha256": "b95322d19d5ef3d2f90800cb92ad0a7e3c7352dae5afdd664a250d6b51115854",
+      "url": "https://vampirerosalie.github.io/teachingnotes/assets/materials/f3-bi-units5-6-march-2027-listening.mp3",
+      "bytes": 15595927,
+      "sha256": "fead872ea93b2602c190de9c64611810160907be848e31f811dafbc5b2ed3ba2",
       "status": "passed",
-      "pages": 47
+      "duration_seconds": 1299.568167,
+      "display_duration": "21:40",
+      "duration_evidence": "Published bytes match the independently decoded and measured selected Drive file."
     }
-  ]
+  ],
+  "retained_assets": [
+    {
+      "file": "f3-bi-units3-4-february-2027.pdf",
+      "status": 200,
+      "bytes": 17579394
+    },
+    {
+      "file": "f3-bi-units5-6-march-2027.pdf",
+      "status": 200,
+      "bytes": 42075695
+    },
+    {
+      "file": "f3-bi-units1-2-listening.mp3",
+      "status": 200,
+      "bytes": 19446380
+    }
+  ],
+  "previous_pdf_exact_byte_verification": {
+    "checked_at_utc": "2026-12-06T08:00:48.617859+00:00",
+    "url": "https://vampirerosalie.github.io/teachingnotes/assets/materials/f3-bi-units5-6-march-2027.pdf",
+    "bytes": 42075695,
+    "sha256": "b95322d19d5ef3d2f90800cb92ad0a7e3c7352dae5afdd664a250d6b51115854",
+    "status": "passed",
+    "pages": 47
+  }
 }
