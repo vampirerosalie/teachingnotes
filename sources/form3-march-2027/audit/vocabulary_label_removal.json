@@ -1,0 +1,240 @@
+{
+  "scope": "Remove displayed vocabulary classification abbreviations and legend only; preserve all words, meanings and kind metadata",
+  "canonical_url": "https://vampirerosalie.github.io/teachingnotes/assets/materials/f3-bi-units5-6-march-2027.pdf",
+  "canonical_drive_id": "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq",
+  "before": {
+    "path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\march\\canonical_before.pdf",
+    "sha256": "b95322d19d5ef3d2f90800cb92ad0a7e3c7352dae5afdd664a250d6b51115854",
+    "bytes": 42075695,
+    "pages": 47
+  },
+  "after": {
+    "path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\march_revision\\Form_3_English_March_2027_Units_5_6.pdf",
+    "sha256": "a6bdadf84705a646a2ffd80eb0d8aa3b38a348962e5d867763b62007492d6457",
+    "bytes": 42075615,
+    "pages": 47
+  },
+  "removed": {
+    "PV_suffixes": 8,
+    "ID_suffixes": 4,
+    "legend_lines": 1
+  },
+  "text_changed_pages": [
+    31
+  ],
+  "expected_only_text_diff": true,
+  "render_changed_pages_at_96dpi": [
+    31
+  ],
+  "unchanged_pages_pixel_identical": 46,
+  "vocabulary_grid_vectors_identical": true,
+  "all_15_illustrations_pixel_identical": true,
+  "vocabulary_items": 40,
+  "kind_metadata_counts": {
+    "word": 22,
+    "phrase": 6,
+    "phrasal verb": 8,
+    "idiom": 4
+  },
+  "grammar_writing_json_byte_identical": true,
+  "grammar_writing_json_sha256": "6988f2648fcef3d4706a125f01682a567097c52f75f533a4887e85bf2c4c4686",
+  "builder_only_two_targeted_changes": true,
+  "builder_path": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\march_revision\\format_tail.py",
+  "no_upload_or_git_changes": true,
+  "render_page_checks": [
+    {
+      "page": 1,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 2,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 3,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 4,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 5,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 6,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 7,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 8,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 9,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 10,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 11,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 12,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 13,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 14,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 15,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 16,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 17,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 18,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 19,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 20,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 21,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 22,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 23,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 24,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 25,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 26,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 27,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 28,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 29,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 30,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 31,
+      "identical_at_96dpi": false
+    },
+    {
+      "page": 32,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 33,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 34,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 35,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 36,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 37,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 38,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 39,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 40,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 41,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 42,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 43,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 44,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 45,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 46,
+      "identical_at_96dpi": true
+    },
+    {
+      "page": 47,
+      "identical_at_96dpi": true
+    }
+  ],
+  "visual_review": "Passed: opened and inspected both Poppler 140dpi before/after page31 images; all four tables, 40 terms and Chinese meanings remain legible, no clipping or reflow, suffixes and legend removed.",
+  "previews": {
+    "before": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\march\\vocabulary_before.png",
+    "after": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\font_revision\\march\\vocabulary_after.png"
+  },
+  "master_verifier": "tmp/march_revision/verify_master.py passed: 47 pages, 0 text overlaps, 15 recoverable images, all content counts unchanged."
+}

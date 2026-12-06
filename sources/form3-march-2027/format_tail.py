@@ -230,7 +230,6 @@ def vocab_meaning_wrap(text,width):
 
 tail_page('Vocabulary and spelling','Vocabulary')
 paragraph('40 words and expressions - 10 each week',43,66,509,12,16,'TNR-B')
-paragraph('PV = phrasal verb; ID = idiom',43,87,509,10.5,14,'TNR-I')
 ww=248.64
 for week in range(1,5):
     x=43+((week-1)%2)*260.64;top=115+((week-1)//2)*333
@@ -244,7 +243,7 @@ for week in range(1,5):
         xx+=widths[j]
     y+=26;tail_line(x,y,ww)
     for v in [v for v in G['vocabulary'] if v['week']==week]:
-        label=v['word']+(' (PV)' if v['kind']=='phrasal verb' else ' (ID)' if v['kind']=='idiom' else '')
+        label=v['word']
         xx=x
         for j,tx in enumerate([str(v['number']),label,v['meaning']]):
             if j==2:tx=vocab_meaning_wrap(tx,widths[j]-12)

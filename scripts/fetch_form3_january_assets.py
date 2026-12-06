@@ -14,14 +14,14 @@ import gdown
 ASSETS = (
     (
         "12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1",
-        Path("dist/assets/materials/f3-bi-units7-8-april-2027-r2.pdf"),
-        50326366,
+        Path("dist/assets/materials/f3-bi-units7-8-april-2027-r3.pdf"),
+        50326275,
         b"%PDF-",
     ),
     (
         "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq",
-        Path("dist/assets/materials/f3-bi-units5-6-march-2027.pdf"),
-        42_075_695,
+        Path("dist/assets/materials/f3-bi-units5-6-march-2027-r2.pdf"),
+        42075615,
         b"%PDF-",
     ),
     (
@@ -104,8 +104,8 @@ for drive_id, destination, expected_size, signature in ASSETS:
                 if digest != "9a11e05da5ecafe50f13f835f5e4c8c209203c9fd4ee8f193ed0731fd5dded2a":
                     raise RuntimeError("February PDF does not match the approved revision")
             verified_hashes = {
-                "12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1": "954cd71f8ff1990119e32fdc634cd1e76f499d113f7ae2fd3deddcc2ec0d69bb",
-                "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq": "b95322d19d5ef3d2f90800cb92ad0a7e3c7352dae5afdd664a250d6b51115854",
+                "12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1": "eb614bd80e337e5ee082b9030365f9a6c5846f03ed161d3afc86555e74bde859",
+                "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq": "a6bdadf84705a646a2ffd80eb0d8aa3b38a348962e5d867763b62007492d6457",
                 "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt": "d889594c54db5efbbcbbb8286f5ad180171b1a77255840a79ea45ae13f55b3e0",
                 "1ZeB3c6Nmb_lGjPr3N5yjY1xfOFB-TshU": "e074d8f01af9f59e043063a955f8b4e337e96d59926b60e162304eb7ee092e90",
             }
@@ -121,5 +121,3 @@ for drive_id, destination, expected_size, signature in ASSETS:
             if attempt == 3:
                 raise
             time.sleep(attempt * 2)
-
-

@@ -1,4 +1,4 @@
-import {materials} from './materials.js?v=3.40';
+import {materials} from './materials.js?v=3.41';
 import {InkLayer} from './ink.js?v=3.4';
 import {annotationTargets, nearestVisibleTarget} from './deck-annotations.js?v=1.0';
 import {PDFReader} from './pdf-reader.js?v=3.2';
@@ -114,5 +114,3 @@ function closeMaterial(show=true){
 }
 $('#closeViewer').onclick=()=>closeMaterial();
 window.addEventListener('pagehide',()=>closeMaterial(false));
-
-
