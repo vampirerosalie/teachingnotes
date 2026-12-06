@@ -21,13 +21,13 @@ ASSETS = (
     (
         "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt",
         Path("dist/assets/materials/f3-bi-units5-6-march-2027-listening.mp3"),
-        15_595_927,
+        15_514_999,
         None,
     ),
     (
         "1ZeB3c6Nmb_lGjPr3N5yjY1xfOFB-TshU",
         Path("dist/assets/materials/f3-bi-units3-4-february-2027-listening.mp3"),
-        12_989_475,
+        12_899_619,
         None,
     ),
     (
@@ -99,8 +99,8 @@ for drive_id, destination, expected_size, signature in ASSETS:
                     raise RuntimeError("February PDF does not match the approved revision")
             verified_hashes = {
                 "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq": "b95322d19d5ef3d2f90800cb92ad0a7e3c7352dae5afdd664a250d6b51115854",
-                "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt": "fead872ea93b2602c190de9c64611810160907be848e31f811dafbc5b2ed3ba2",
-                "1ZeB3c6Nmb_lGjPr3N5yjY1xfOFB-TshU": "dc0cd96555ef180a589e4614f0ea308ac0dee21d68c310f3fec30b0ef579ece7",
+                "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt": "d889594c54db5efbbcbbb8286f5ad180171b1a77255840a79ea45ae13f55b3e0",
+                "1ZeB3c6Nmb_lGjPr3N5yjY1xfOFB-TshU": "e074d8f01af9f59e043063a955f8b4e337e96d59926b60e162304eb7ee092e90",
             }
             if drive_id in verified_hashes:
                 digest = hashlib.sha256(destination.read_bytes()).hexdigest()
