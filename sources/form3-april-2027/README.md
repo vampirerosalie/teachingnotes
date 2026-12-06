@@ -23,3 +23,9 @@ The original verified PDF hash can change on a rebuild because PDF creation meta
 ## Listening audio status
 
 The complete April listening exercises, answers and scripts are included. **No April MP3 has been generated or verified yet.** The user-approved February/March recordings were recently replaced from another chat; their actual synthesis settings could not be verified from the repository, and a filename or revision label is not evidence of the complete voice configuration. This April delivery does not alter those approved recordings or claim their voices were reproduced.
+
+## R2 content revision — 2026-12-06
+
+The supplied review has been implemented in Reading Parts 1, 2 and 5 and Listening Parts 1–5. See `REVISION_R2.md` for the page-level changes. The 49-page mother layout and image pixels are preserved; gap labels stay with their answer lines.
+
+Current evidence: `audit/revision_independent_review.json`, `audit/revision_render_manifest.json`, `audit/revision_visual_reading.json`, `audit/revision_visual_listening.json`, and `audit/revision_drive_verified.json`. Twenty-one changed pages were inspected at readable scale; the other 28 have exactly the same pixels as the previously inspected revision. Historical audit files retain their original hashes and must not be presented as new R2 inspections. At commit preparation, Drive is verified and GitHub deployment is pending.

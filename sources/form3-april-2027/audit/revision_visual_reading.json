@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "reviewer": "format_audit",
+  "checked_at_utc": "2026-12-06T14:37:59.627161+00:00",
+  "pdf_sha256": "954cd71f8ff1990119e32fdc634cd1e76f499d113f7ae2fd3deddcc2ec0d69bb",
+  "pages_reviewed": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    12,
+    13,
+    15,
+    34,
+    35,
+    36
+  ],
+  "page_reviews": [
+    {
+      "page": 2,
+      "status": "passed",
+      "review_method": "Previously opened individually at full readable scale; final pixels confirmed identical",
+      "preview_pixel_sha256": "08a36f8283847f005c869273d11bdf0a2a0a102d7aba0910b60d1f126580c309",
+      "preview_file_sha256": "b9f7aa22cacb2d6d5a18b31c936597946613d0b7034e7bd53208f4f9e3146d6e",
+      "observations": "Revised Q4 stem and all three options match the supplied replacement. Both integrated prompts and all options are complete; email sign-off remains left-aligned."
+    },
+    {
+      "page": 3,
+      "status": "passed",
+      "review_method": "Previously opened individually at full readable scale; final pixels confirmed identical",
+      "preview_pixel_sha256": "006dbcd479991d8551e265fd8e38d76e919b3ebbe74d19be2eee0d8c4d833a28",
+      "preview_file_sha256": "1a7d8c077c18840464d9e066986a4e2f0aab3d55f5d55b71fa4c3d65bb3ee9cc",
+      "observations": "Q6 includes the Saturday/Tuesday distinction and complete refund conditions. No clipped line or crowded spacing."
+    },
+    {
+      "page": 5,
+      "status": "passed",
+      "review_method": "Previously opened individually at full readable scale; final pixels confirmed identical",
+      "preview_pixel_sha256": "8c422bffeb7e62012571b1f511e675439c6fc1301a58dbd06ca3de7baaa94e03",
+      "preview_file_sha256": "dcc8367bbae90e12cd06b6612744ae7a7723bf7b4f3f9909acd9583ba152ffc8",
+      "observations": "Q10 parent-to-leader alternatives are complete and readable. Existing Q9 content and spacing remain clear."
+    },
+    {
+      "page": 6,
+      "status": "passed",
+      "review_method": "Previously opened individually at full readable scale; final pixels confirmed identical",
+      "preview_pixel_sha256": "b5206cdba8a6166cc0e0714414a8620594ee12a934f9e0aed739160453d40494",
+      "preview_file_sha256": "185e6fe029561b96401eae8a4fb6ae12760e57984619effbada3a36139bf01ff",
+      "observations": "All three long Q11 sequence options fit at the original font size without overlap or clipping. Q12 training alternatives are complete. The two question blocks retain clear separation."
+    },
+    {
+      "page": 7,
+      "status": "passed",
+      "review_method": "Previously opened individually at full readable scale; final pixels confirmed identical",
+      "preview_pixel_sha256": "f21def8d78e1bc15288d6d54bafd337613bde349dbf83b9731973057e6dd0358",
+      "preview_file_sha256": "0162e47a49fa39b5a81734c5e66b0f86ae049b037ff16a9b71ae204762ff489e",
+      "observations": "New board-game title and four paragraphs fit the original passage box with generous leading. All ten underlined errors 13–22 and both five-row answer tables are visible."
+    },
+    {
+      "page": 12,
+      "status": "passed",
+      "review_method": "Final page reopened individually at full readable scale",
+      "preview_pixel_sha256": "5ac9b6a3a1377cf9176430863be6123165bb9763e513db62afd6357307dfa7f9",
+      "preview_file_sha256": "5fa938a498da1d31819427ea00251e8bd7a9cba441377c989e1dab03a2303008",
+      "observations": "Final page reopened in both renderers. Label (46) and its blank now stay on the same line. All six gaps, complete jacket story and generous leading remain clear; no added overflow or missing wording."
+    },
+    {
+      "page": 13,
+      "status": "passed",
+      "review_method": "Previously opened individually at full readable scale; final pixels confirmed identical",
+      "preview_pixel_sha256": "d0e425f6f53f8b8ce70ae3af8145f1f1d846f7452c45455b80aeb32f70d42c46",
+      "preview_file_sha256": "5fb8896056ebf89e85d64141e424dea862f1a33eaf7d2b9dcb384088b7cb7f39",
+      "observations": "All eight jacket options are complete inside the original outer box. Letters align; wrapped options do not collide with following rows."
+    },
+    {
+      "page": 15,
+      "status": "passed",
+      "review_method": "Previously opened individually at full readable scale; final pixels confirmed identical",
+      "preview_pixel_sha256": "141c7f005b1d7a12b9cde5340329969a6b98acb966ba0304c4bfcf318686fec5",
+      "preview_file_sha256": "e08290dfc9595ea2968bdc6a27bb72886c281d1be72e3ed0a0b080a38d43f199",
+      "observations": "New B/F distractors are complete and correctly positioned. All eight option rows retain their original spacing and outer box."
+    },
+    {
+      "page": 34,
+      "status": "passed",
+      "review_method": "Previously opened individually at full readable scale; final pixels confirmed identical",
+      "preview_pixel_sha256": "1d4ec8c35b46edeb04d19d32e8668d0af726dd2507b81a46d41f507c220d7a64",
+      "preview_file_sha256": "0a1fbf82ff7bf9b0a53cf3d7ed92c4c937e5c9205b2b0ab8f9d2e41f32f02a39",
+      "observations": "New Q4 and Q6 correct options and explanations are complete and separated from adjacent answers."
+    },
+    {
+      "page": 35,
+      "status": "passed",
+      "review_method": "Previously opened individually at full readable scale; final pixels confirmed identical",
+      "preview_pixel_sha256": "41ec9f5dd6f391da2e1841368c2b5eccb884a3365ebd89e6474ce7a736ccd044",
+      "preview_file_sha256": "895c595ddc8902a9f7b08b39e8664589f6318d807c07dc22fd4a6fce48376462",
+      "observations": "New Q10–12 correct options and explanations match the replacement. Q11 wraps to two lines cleanly; no footer or adjacent-answer collision."
+    },
+    {
+      "page": 36,
+      "status": "passed",
+      "review_method": "Previously opened individually at full readable scale; final pixels confirmed identical",
+      "preview_pixel_sha256": "908218ae105740aa9ee348b8d8410e0e5272e26b5a069db42cc015ac0fa312e1",
+      "preview_file_sha256": "9fe8fae6a242d00b8b0a6dfcb7e9ec2ed127151e85d7d624323f0a761ca7402b",
+      "observations": "New board-game title, all ten corrections and reasons are complete. Q14 reads arrange > arranging. The longer Q14 reason fits its taller row; Q16 and Q22 reasons use instruction cards and designs."
+    }
+  ],
+  "second_renderer_reviews": [
+    {
+      "page": 6,
+      "reviewed": true,
+      "file_sha256": "28b7b10d8c643e342daa900e03cff37a867458dc2a9764978ea67f18c9ced492",
+      "result": "Same readable wording, line flow and complete content; no additional renderer-specific defect observed."
+    },
+    {
+      "page": 7,
+      "reviewed": true,
+      "file_sha256": "39382b4b6d77a1b5171e0ab0dd8f5b515145cc2926649376d659d55d09963735",
+      "result": "Same readable wording, line flow and complete content; no additional renderer-specific defect observed."
+    },
+    {
+      "page": 12,
+      "reviewed": true,
+      "file_sha256": "28ad827be37f0e73d83b88375affc39bd34daa222f1e6a46d2413b61766e9e12",
+      "result": "Same readable wording, line flow and complete content; no additional renderer-specific defect observed."
+    },
+    {
+      "page": 15,
+      "reviewed": true,
+      "file_sha256": "c359c1bf454295fb2f6a41e87d71358942c61a138c0742daa2d68645373743f3",
+      "result": "Same readable wording, line flow and complete content; no additional renderer-specific defect observed."
+    }
+  ],
+  "content_review": "revision_independent_review.json",
+  "findings": [],
+  "closed_findings": [
+    {
+      "page": 12,
+      "severity": "minor",
+      "description": "Gap label (46) previously wrapped separately from its blank.",
+      "resolution": "Nonbreaking binding applied by root. Final page reopened in both renderers; label and blank stay together, with wording and spacing preserved."
+    }
+  ],
+  "blocking_clipping_overflow_missing_text_or_miskey": [],
+  "scope": "Visual review of eleven changed reading/answer pages and four independent-renderer pages only. No revised listening-page or audio approval is claimed here."
+}

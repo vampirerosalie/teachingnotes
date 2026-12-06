@@ -1,8 +1,14 @@
 {
-  "scope": "Ten distinct PDF review passes; not a claim that MP3 audio has been generated.",
-  "status": "PDF checks passed; MP3 pending verified voice settings",
-  "pdf_sha256": "bb0bc14b725cb79e46d432dade1d4813dd785e85597bcd0a2138d740631b95da",
-  "checked_at_utc": "2026-12-06T13:41:10.740838+00:00",
+  "revision": "R2",
+  "scope": "Ten distinct review gates for the revised PDF; local checks and remote publication are separate. No MP3-generation claim.",
+  "status": "local_pdf_checks_and_drive_verified_github_deployment_pending_at_commit_preparation",
+  "pdf_sha256": "954cd71f8ff1990119e32fdc634cd1e76f499d113f7ae2fd3deddcc2ec0d69bb",
+  "checked_at_utc": "2026-12-06T14:39:30.680602+00:00",
+  "source_sha256": {
+    "reading.json": "5827336399ed39fc480e93641851175e60483810e5b4e4ec35d21aa4593c4b67",
+    "grammar_writing.json": "a12c02d369f78fd83a10fdf7f140cf6d02395cf57f6a2e389bcf487f85d70f1c",
+    "listening.json": "746c77324ca26754710007e9822a0e6c24cc2a77dd746a894813889852deee40"
+  },
   "gates": [
     {
       "number": 1,
@@ -11,9 +17,9 @@
       "evidence": [
         "source_notes.json",
         "audit/independent_grammar.json",
-        "audit/independent_listening.json"
+        "audit/revision_independent_review.json"
       ],
-      "result": "Units7–8，语法核心与拓展分开；原创练习对应学习目标。"
+      "result": "保留Units 7–8教学范围；新增桌游、旧衣修补、市场摄影情境对应活动与沟通目标。语法、词汇、作文内容未在本次重写，沿用已审查来源。"
     },
     {
       "number": 2,
@@ -22,9 +28,10 @@
       "evidence": [
         "format_requirements.json",
         "audit/mother_format_contract.json",
-        "format_checks.json"
+        "format_checks.json",
+        "audit/revision_render_manifest.json"
       ],
-      "result": "49页，四页语法图解；其余保留母版框线、题型与页序。"
+      "result": "49页页序和原字号保留；510项实际PDF结构检查通过。阅读第12页(46)编号与空格绑定换行，未缩字或改写用户内容。"
     },
     {
       "number": 3,
@@ -34,17 +41,17 @@
         "master_checks.json",
         "page_index.json"
       ],
-      "result": "Reading54题、Grammar20题、Vocabulary40项、两篇作文、Listening25题与五例齐全。"
+      "result": "1368项自动检查通过：Reading54题、Grammar20题、Vocabulary40项、两篇作文、Listening25题及五例齐全；17个素材可恢复。"
     },
     {
       "number": 4,
       "name": "阅读难度与改写",
       "status": "passed",
       "evidence": [
-        "audit/reading_independent_review.json",
-        "audit/reading_part1_2_final.json"
+        "audit/revision_reading_author.json",
+        "audit/revision_independent_review.json"
       ],
-      "result": "Part1改进四个干扰项，Part3/4改写提问，Part5检验衔接而非只找相同单词。"
+      "result": "按贴文替换Part1 Q4/6/10/11/12、Part2桌游篇、Part5旧衣修补篇，并加强Behind the Curtain的B/F干扰项；Parts3/4保留。作者与独立审查均无未解决内容问题。"
     },
     {
       "number": 5,
@@ -52,10 +59,10 @@
       "status": "passed",
       "evidence": [
         "audit/printed_answer_checks.json",
-        "audit/independent_grammar.json",
-        "audit/independent_listening.json"
+        "audit/revision_independent_review.json",
+        "audit/revision_listening_author.json"
       ],
-      "result": "219项实际印刷答案、解释、范文对照；Q7旧解释、GrammarQ14多余to、ListeningQ24单位已修正。"
+      "result": "219项印刷答案、可接受答案、解释及范文与当前源匹配；所有改题同步解释。Reading Part2 Q14变为arranging；Listening Q24保留4 minutes/four minutes。"
     },
     {
       "number": 6,
@@ -64,9 +71,11 @@
       "evidence": [
         "audit/part1_image_review.json",
         "audit/grammar_listening_art_review.json",
-        "asset_manifest.json"
+        "asset_manifest.json",
+        "audit/revision_visual_reading.json",
+        "audit/revision_visual_listening.json"
       ],
-      "result": "12张图文一体提示、4张语法图、18幅听力图逐一校对；17个素材可从PDF恢复。"
+      "result": "原12张提示图、4张语法图和18格听力图保留，沿用已完成的素材审查。新阅读选项仍对应原提示；听力Q5新题与shelter/bridge/river图片对应。当前17素材清单绑定R2 PDF。"
     },
     {
       "number": 7,
@@ -74,49 +83,131 @@
       "status": "passed",
       "evidence": [
         "format_checks.json",
-        "audit/visual_pages01_15.json",
+        "audit/revision_visual_reading.json",
+        "audit/revision_visual_listening.json",
         "audit/visual_pages16_33.json"
       ],
-      "result": "Times New Roman；Part4保留句中空格；作文五问气泡图及每篇独立整页书写线。"
+      "result": "原Times New Roman字号与母版作答空间保留。长选项、新篇章、听力表格提示及解释页已实际查看，无截断或挤压；28张未变页以像素一致性承接前版审查。"
     },
     {
       "number": 8,
-      "name": "最终文件逐页与双渲染器检查",
+      "name": "变化页实际查看与跨渲染器检查",
       "status": "passed",
       "evidence": [
-        "audit/final_render_manifest.json",
+        "audit/revision_render_manifest.json",
+        "audit/revision_visual_reading.json",
+        "audit/revision_visual_listening.json",
         "audit/visual_pages01_15.json",
         "audit/visual_pages16_33.json",
         "audit/visual_pages34_49.json"
       ],
-      "result": "49页逐页阅读检查；最终重渲染全部49页，6页变化重看；第二渲染器抽查语法、气泡、裁图与中文。"
+      "result": "本轮重渲染49页；21张变化页逐页实际查看（阅读/答案11页，听力/答案/稿10页），28页与已审查前版像素完全相同。第二渲染器另查7页。本项不声称28页全部又重新人工阅读。"
     },
     {
       "number": 9,
-      "name": "听力纸本与听力稿核对",
+      "name": "听力题目、答案与新稿核对",
       "status": "passed",
       "evidence": [
-        "audit/independent_listening.json",
+        "audit/revision_listening_author.json",
+        "audit/revision_independent_review.json",
+        "audit/revision_visual_listening.json",
         "master_checks.json"
       ],
-      "result": "五部分题目、例题、字数限制、答案、64段台词核对；本项不宣称MP3已制作或试听。"
+      "result": "51项听力作者检查通过；整组市场摄影Part3、Q1/Q5新稿、Part2三段删减、Q16/Q22/Q25新提示已同步。66段台词与纸本源核对；新版listening.json是未来录音唯一依据，本项不包含MP3验证。"
     },
     {
       "number": 10,
       "name": "云端交付与可恢复来源",
-      "status": "passed",
+      "status": "partially_passed_pending_github_deployment",
       "evidence": [
         "delivery.json",
+        "audit/revision_drive_verified.json",
         "asset_manifest.json",
         "restore_assets.py"
       ],
-      "result": "Drive文件大小、SHA256、MD5及权限与最终PDF一致；源码及17幅素材的恢复清单一并保存。"
+      "result": "Drive原文件已原位更新，字节数、SHA256、MD5、文件夹和分享权限已核对；GitHub部署及公开下载核对在提交后进行。"
     }
   ],
+  "visual_coverage": {
+    "changed_pages_actually_reviewed": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      12,
+      13,
+      15,
+      28,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      41,
+      42,
+      44,
+      45,
+      46,
+      47
+    ],
+    "changed_page_count": 21,
+    "unchanged_pages_pixel_identical_to_previously_reviewed_version": [
+      1,
+      4,
+      8,
+      9,
+      10,
+      11,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      33,
+      37,
+      38,
+      39,
+      40,
+      43,
+      48,
+      49
+    ],
+    "unchanged_page_count": 28,
+    "revision_second_renderer_pages": [
+      6,
+      7,
+      12,
+      15,
+      30,
+      42,
+      47
+    ],
+    "previous_review_pdf_sha256": "bb0bc14b725cb79e46d432dade1d4813dd785e85597bcd0a2138d740631b95da"
+  },
+  "automated_checks": {
+    "master": 1368,
+    "format": 510,
+    "printed_answer_source_matches": 219,
+    "listening_author": 51
+  },
   "audio_status": {
     "status": "not_generated_not_verified",
-    "included": "25 questions, five examples, keys and complete scripts",
-    "pending": "Actual voice configuration of latest approved February/March recordings has not been verified; user clarification pending."
+    "included": "25 questions, five examples, keys and revised complete scripts",
+    "canonical_future_audio_source": "listening.json",
+    "canonical_future_audio_source_sha256": "746c77324ca26754710007e9822a0e6c24cc2a77dd746a894813889852deee40",
+    "pending": "No April MP3 has been generated or verified. Future audio must use the revised script and separately confirmed voice settings; no voice or recording equivalence is claimed."
   },
-  "limitations": "Automated counts alone do not establish semantic or visual quality; actual visual/content reviews are separately recorded. No claim of absolute error impossibility."
+  "historical_audits": "Previous author, visual and public-delivery reports are retained as history. Their recorded hashes define their scope; current revision reports supersede changed content.",
+  "limitations": "Counts and extracted text do not replace semantic or visual review. This record does not claim every unchanged page was manually reread in R2, that R2 is already published, that April audio exists, or that mistakes are impossible."
 }

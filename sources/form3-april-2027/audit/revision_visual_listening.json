@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "reviewer": "root",
+  "pdf_sha256": "954cd71f8ff1990119e32fdc634cd1e76f499d113f7ae2fd3deddcc2ec0d69bb",
+  "pages_opened_individually": [28,30,31,32,41,42,44,45,46,47],
+  "render_engine": "Poppler 100 dpi",
+  "second_renderer_pages_opened": [30,42,47],
+  "second_renderer": "PyMuPDF 100 dpi",
+  "findings": [
+    "Revised final-photograph stem is associated with the original shelter, bridge and river images and labels.",
+    "Market-photography example and five question groups are readable without clipping or overlap; original font size retained.",
+    "Rephrased form labels fit their cells, with answer lines preserved.",
+    "Answers 1,5,7,8 and 11-15 show the revised explanations; answer headings and explanation text are consistently separated.",
+    "Revised transcripts are fully visible and align with the new question and explanation content.",
+    "Second renderer agrees on the market questions, explanation page and full market dialogue."
+  ],
+  "issues": [],
+  "scope": "Actual rendered-page visual inspection and targeted content reading only. No MP3 was generated or heard. Unchanged pages are covered by the exact pixel comparison and historical visual records, not by an invented new inspection."
+}

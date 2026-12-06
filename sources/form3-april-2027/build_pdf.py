@@ -38,7 +38,7 @@ def rich(text):
     text=str(text).replace('\u2011','-').replace('\u2013','-').replace('\u2014',' - ')
     text=html.escape(text).replace('\n','<br/>')
     text=re.sub(r'\[\[(\d+)\|([^\]]+)\]\]',lambda m:'('+m[1]+') <u>'+m[2]+'</u>',text)
-    text=re.sub(r'\[\[(\d+)\]\]',lambda m:'('+m[1]+') ____________________',text)
+    text=re.sub(r'\[\[(\d+)\]\]',lambda m:'('+m[1]+')&nbsp;____________________',text)
     text=re.sub(r'([\u3000-\u303f\u3400-\u9fff\uff00-\uffef]+)',r'<font name="CN">\1</font>',text)
     return text
 

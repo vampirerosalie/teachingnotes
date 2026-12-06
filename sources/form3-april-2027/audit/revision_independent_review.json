@@ -1,0 +1,161 @@
+{
+  "status": "passed",
+  "scope": "Independent source-content review of the supplied replacements and their implemented keys/explanations; not a claim that the revised PDF or audio has been reviewed.",
+  "reviewer": "format_audit",
+  "checked_at_utc": "2026-12-06T14:31:54.195705+00:00",
+  "proposal_path": "C:\\Users\\HUAWEI\\.codex\\attachments\\3c51d099-3a76-425e-a272-82becf697f00\\Pasted text.txt",
+  "proposal_sha256": "28fd22ab81006c64e643f4cf4fcbb1e6b634b6b0c4728be5442b28a6c9de61da",
+  "source_sha256": {
+    "reading.json": "5827336399ed39fc480e93641851175e60483810e5b4e4ec35d21aa4593c4b67",
+    "listening.json": "746c77324ca26754710007e9822a0e6c24cc2a77dd746a894813889852deee40"
+  },
+  "sections": [
+    {
+      "section": "Reading Part 1",
+      "questions": [
+        4,
+        6,
+        10,
+        11,
+        12
+      ],
+      "status": "passed",
+      "evidence": [
+        "Q4 B uses the already verified list. A reuses an explicitly rejected old programme; C treats the completed checking as a future task.",
+        "Q6 C actively requests a refund on Saturday, before Monday noon. A assumes an automatic refund; B misses the deadline.",
+        "Q10 C satisfies both direct contact by the parent and contact with the trip leader. A substitutes a pupil messenger; B substitutes visitor-centre staff.",
+        "Q11 A preserves painting during the workshop, drying there and attaching the ribbon at home after collection. B postpones painting; C attaches the ribbon too early.",
+        "Q12 B meets Wednesday training. Neither previous acting experience nor training during Saturday's show replaces that requirement."
+      ]
+    },
+    {
+      "section": "Reading Part 2",
+      "questions": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "status": "passed",
+      "evidence": [
+        "Exactly ten marked errors remain; all ten corrections create grammatical sentences in the board-game context.",
+        "Q14 is arranging, not the previous walking. Q16 plural instruction cards and Q22 possessive their designs now have context-specific explanations.",
+        "The errors test participle, continuous -ing form, object pronoun, agreement, modal base form, uncountable-noun agreement, adverb, article, infinitive and possessive determiner. No additional unmarked grammatical error identified."
+      ]
+    },
+    {
+      "section": "Reading Part 5 — The Jacket I Almost Changed",
+      "questions": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "status": "passed",
+      "evidence": [
+        "43 D contrasts the writer's redesign with the aunt's wish to retain a meaningful jacket. B incorrectly attributes hesitation to whether repair is worthwhile.",
+        "44 A refers to photographs taken before disassembly. H incorrectly makes them a record of successive repair stages.",
+        "45 C links a failed practice test to correcting the method before using it on the jacket.",
+        "46 E explains undoing the section that closed the pocket and redoing it while keeping the inner layer clear.",
+        "47 F interprets trying on, moving and using the pockets as a test in normal use.",
+        "48 G is the completed-repair lesson and leads into checking the next owner's needs.",
+        "No competing complete six-gap assignment or second equally supported answer identified. Correct options rely on purpose, sequence and consequence, with no requirement to match unique pocket/wearing/practice-piece nouns."
+      ]
+    },
+    {
+      "section": "Reading Part 5 — Behind the Curtain",
+      "questions": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "status": "passed",
+      "evidence": [
+        "Keys remain G/A/C/D/E/H. New B is a plausible but incorrect diagnosis of the sound problem: the later action keeps the rain recording and changes timing/volume.",
+        "New F incorrectly attributes variable scene length to the first measurement. The passage explicitly describes changes in speaking speed and replaces fixed timing with spoken/movement cues.",
+        "Q50 and Q52 reasons now address these new distractors; the remaining four gap links remain coherent."
+      ]
+    },
+    {
+      "section": "Listening Part 1",
+      "questions": [
+        1,
+        5
+      ],
+      "status": "passed",
+      "evidence": [
+        "Q1 C: mine/yours and a new one refer to the faulty whistle in the offer/refusal exchange. The jacket is borrowed and the school supplies torches, so the later torch mention does not create a second purchase answer.",
+        "Q5 A: the final agreed covered lunch area with a table is the shelter. River is an abandoned proposal; bridge is rejected because the group would obstruct the path. The bridge pronoun is resolved by the standing/group context.",
+        "Both revised explanations reflect the final decision rather than merely naming the last-mentioned object/place."
+      ]
+    },
+    {
+      "section": "Listening Part 2",
+      "questions": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "status": "passed",
+      "evidence": [
+        "Keys E/B/A/D/F remain supported after the three deletions: missed back-page steps, four brushes for nine pupils, unfinished detailed designs, damaged completed work and neighbouring-band noise.",
+        "Q7/Q8 explanations were updated and do not assert the removed claims that brushes worked or that all equipment was available."
+      ]
+    },
+    {
+      "section": "Listening Part 3",
+      "questions": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "passed",
+      "evidence": [
+        "11 B: background attracts attention before the intended people. Natural-looking friends are already achieved; unfamiliar controls are not the stated problem.",
+        "12 A: delivery and counter space cause the change. Window light and still objects describe the replacement activity, not the trigger.",
+        "13 C: nervous comparison stops during the narrowly defined orange task. Demonstration precedes continued anxiety; praise comes later.",
+        "14 B: the accepted plan is to phone and agree a quiet time. Smaller group is an initial rejected solution; a quieter place misreads quiet period.",
+        "15 A: one ordinary orange becomes interesting after a viewpoint change. Neither a series nor a busy background explains that favourite image.",
+        "The five explanations distinguish cause, sequence and final decision without retaining old adventure-walk claims."
+      ]
+    },
+    {
+      "section": "Listening form labels",
+      "questions": [
+        16,
+        22,
+        25
+      ],
+      "status": "passed",
+      "evidence": [
+        "Q16 film-making technique accommodates the live-action/stop-motion choice without giving away the category.",
+        "Q22 setting paraphrases location/where the action happens, supporting opening scene.",
+        "Q25 give a reason for paraphrases explaining a character decision and why it helped. Existing decision alternatives remain within the stated limit.",
+        "Q24 still requires 4 minutes / four minutes; unsupported bare-number alternatives have not returned."
+      ]
+    }
+  ],
+  "genuine_ambiguities_or_inaccuracies": [],
+  "unresolved_findings": [],
+  "outside_this_pass": [
+    "Final revised-page layout and image rendering",
+    "Audio generation, voice quality and final transcript-to-audio match",
+    "Fresh review of unchanged grammar, vocabulary and essay models"
+  ],
+  "method": "The reviewer read the supplied proposal, then independently read every implemented changed question, option, passage, dialogue and corresponding reason. Assertions in this recording script protect the reviewed keys and hashes; they do not perform semantic review."
+}

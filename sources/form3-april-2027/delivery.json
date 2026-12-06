@@ -6,24 +6,41 @@
     8
   ],
   "pages": 49,
-  "bytes": 50325973,
-  "sha256": "bb0bc14b725cb79e46d432dade1d4813dd785e85597bcd0a2138d740631b95da",
-  "md5": "e151d159e937cd2853997d82bea5765c",
+  "bytes": 50326366,
+  "sha256": "954cd71f8ff1990119e32fdc634cd1e76f499d113f7ae2fd3deddcc2ec0d69bb",
+  "md5": "e1a54d524be3c7cf5ab1840d97686623",
   "source_sha256": {
-    "reading.json": "65595540873b54dfd3ebdb4db8f72cfc970046da78d67cac6c816da19635688b",
+    "reading.json": "5827336399ed39fc480e93641851175e60483810e5b4e4ec35d21aa4593c4b67",
     "grammar_writing.json": "a12c02d369f78fd83a10fdf7f140cf6d02395cf57f6a2e389bcf487f85d70f1c",
-    "listening.json": "07fefccc3434311548db97a85151dae21618862a93deabf606327f88e3de396d"
+    "listening.json": "746c77324ca26754710007e9822a0e6c24cc2a77dd746a894813889852deee40"
   },
   "drive_id": "12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1",
   "drive_url": "https://drive.google.com/file/d/12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1/view",
-  "drive_verification": "files.get reported exact matching SHA256, MD5, byte size and anyone-reader permission; expected BI folder parent confirmed.",
+  "drive_verification": "Verified in place: exact SHA256, MD5, bytes, parent folder and anyone-reader permission; same file ID preserved.",
   "library_url": "https://vampirerosalie.github.io/teachingnotes/",
   "library_path": "Form 3 / BI / April",
-  "public_pdf_url": "https://vampirerosalie.github.io/teachingnotes/assets/materials/f3-bi-units7-8-april-2027.pdf",
-  "github_publication_status": "prepared; verify the publication commit Actions and deployed bytes after branch update",
+  "public_pdf_url": "https://vampirerosalie.github.io/teachingnotes/assets/materials/f3-bi-units7-8-april-2027-r2.pdf",
+  "github_publication_status": "prepared_pending_deployment_and_public_hash_verification",
   "audio": {
     "status": "not_generated_not_verified",
-    "included": "25 questions, five examples, keys and complete scripts",
-    "pending": "Actual voice configuration of latest approved February/March recordings has not been verified; user clarification pending."
-  }
+    "included": "25 questions, five examples, keys and revised complete scripts",
+    "canonical_future_audio_source": "listening.json",
+    "canonical_future_audio_source_sha256": "746c77324ca26754710007e9822a0e6c24cc2a77dd746a894813889852deee40",
+    "pending": "No April MP3 has been generated or verified. Future audio must use the revised script and separately confirmed voice settings; no voice or recording equivalence is claimed."
+  },
+  "revision": "R2",
+  "status": "drive_verified_github_deployment_pending_at_commit_preparation",
+  "cache_version": "3.40",
+  "local_check_status": "passed",
+  "local_check_reports": [
+    "master_checks.json",
+    "format_checks.json",
+    "audit/printed_answer_checks.json",
+    "audit/revision_independent_review.json",
+    "audit/revision_render_manifest.json",
+    "audit/revision_visual_reading.json",
+    "audit/revision_visual_listening.json"
+  ],
+  "historical_publication_evidence": "audit/public_delivery_checks.json concerns the earlier revision only; it does not verify R2.",
+  "revision_changelog": "REVISION_R2.md"
 }

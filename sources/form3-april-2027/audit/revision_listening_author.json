@@ -1,0 +1,587 @@
+{
+  "status": "passed",
+  "scope": "Listening source changes only; no builder/art edits and no MP3 generation. Future audio must use this source.",
+  "canonical_future_audio_source": "listening.json",
+  "source_before_sha256": "07fefccc3434311548db97a85151dae21618862a93deabf606327f88e3de396d",
+  "source_after_sha256": "746c77324ca26754710007e9822a0e6c24cc2a77dd746a894813889852deee40",
+  "user_proposal_sha256": "28fd22ab81006c64e643f4cf4fcbb1e6b634b6b0c4728be5442b28a6c9de61da",
+  "proposal_comparison_note": "ASCII apostrophes and whitespace normalized; all requested dialogue words, Part 3 stems/options and labels match the supplied proposal. Explanation prose translates the supplied rationale and preserves evidence.",
+  "checks": [
+    {
+      "check": "Part 3 example dialogue exact proposal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 3 ten-turn main dialogue exact proposal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 3 six proposal question blocks",
+      "passed": true,
+      "detail": 6
+    },
+    {
+      "check": "Part 3 question 0 exact stem and option order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 3 question 11 exact stem and option order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 3 question 12 exact stem and option order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 3 question 13 exact stem and option order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 3 question 14 exact stem and option order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 3 question 15 exact stem and option order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 1 Q1 exact proposed dialogue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 1 Q5 exact proposed dialogue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 1 Q5 proposed stem",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 1 Q1/Q5 picture choices preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 2 revised turn 5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 2 revised turn 7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 2 revised turn 11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 2 removed evidence absent from reasons",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 4 Q16 label",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 5 Q22 label",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 5 Q25 label",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Q24 retains units",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "25 numbered answers, 1 through 25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "part1 MCQ valid key example",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "part1 MCQ valid key 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "part1 MCQ valid key 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "part1 MCQ valid key 3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "part1 MCQ valid key 4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "part1 MCQ valid key 5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "part3 MCQ valid key example",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "part3 MCQ valid key 11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "part3 MCQ valid key 12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "part3 MCQ valid key 13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "part3 MCQ valid key 14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "part3 MCQ valid key 15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 3 answer order retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 2 answer order retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 2 six unique letters with example",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Short answer limit Q16",
+      "passed": true,
+      "detail": [
+        "stop motion",
+        "stop-motion"
+      ]
+    },
+    {
+      "check": "Short answer limit Q17",
+      "passed": true,
+      "detail": [
+        "11.30",
+        "11:30",
+        "11.30 a.m.",
+        "11:30 a.m."
+      ]
+    },
+    {
+      "check": "Short answer limit Q18",
+      "passed": true,
+      "detail": [
+        "small toy",
+        "a small toy"
+      ]
+    },
+    {
+      "check": "Short answer limit Q19",
+      "passed": true,
+      "detail": [
+        "studio two",
+        "Studio 2"
+      ]
+    },
+    {
+      "check": "Short answer limit Q20",
+      "passed": true,
+      "detail": [
+        "email",
+        "by email"
+      ]
+    },
+    {
+      "check": "Short answer limit Q21",
+      "passed": true,
+      "detail": [
+        "3",
+        "three"
+      ]
+    },
+    {
+      "check": "Short answer limit Q22",
+      "passed": true,
+      "detail": [
+        "opening scene",
+        "the opening scene"
+      ]
+    },
+    {
+      "check": "Short answer limit Q23",
+      "passed": true,
+      "detail": [
+        "paper map",
+        "a paper map"
+      ]
+    },
+    {
+      "check": "Short answer limit Q24",
+      "passed": true,
+      "detail": [
+        "4 minutes",
+        "four minutes"
+      ]
+    },
+    {
+      "check": "Short answer limit Q25",
+      "passed": true,
+      "detail": [
+        "decision",
+        "a decision",
+        "one decision"
+      ]
+    },
+    {
+      "check": "No obsolete Part 3 outing content",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part 3 question page keeps minimum 12pt question spacing",
+      "passed": true,
+      "detail": 15.75
+    },
+    {
+      "check": "Transcript source measured below 805pt",
+      "passed": true,
+      "detail": [
+        {
+          "page": 44,
+          "end_pt": 573
+        },
+        {
+          "page": 45,
+          "end_pt": 623
+        },
+        {
+          "page": 46,
+          "end_pt": 468
+        },
+        {
+          "page": 47,
+          "end_pt": 638
+        },
+        {
+          "page": 48,
+          "end_pt": 443
+        },
+        {
+          "page": 49,
+          "end_pt": 365
+        }
+      ]
+    },
+    {
+      "check": "Answer page source measured below 805pt",
+      "passed": true,
+      "detail": [
+        742,
+        742,
+        575
+      ]
+    }
+  ],
+  "script_word_counts": {
+    "part1_each": [
+      54,
+      62,
+      56,
+      54,
+      53,
+      81
+    ],
+    "part2": 164,
+    "part3_example": 23,
+    "part3_main": 262,
+    "part4": 184,
+    "part5": 194
+  },
+  "short_answers": [
+    {
+      "number": 16,
+      "answer": "stop motion",
+      "accepted": [
+        "stop motion",
+        "stop-motion"
+      ],
+      "max_space_delimited_words": 2
+    },
+    {
+      "number": 17,
+      "answer": "11.30",
+      "accepted": [
+        "11.30",
+        "11:30",
+        "11.30 a.m.",
+        "11:30 a.m."
+      ],
+      "max_space_delimited_words": 2
+    },
+    {
+      "number": 18,
+      "answer": "small toy",
+      "accepted": [
+        "small toy",
+        "a small toy"
+      ],
+      "max_space_delimited_words": 3
+    },
+    {
+      "number": 19,
+      "answer": "studio two",
+      "accepted": [
+        "studio two",
+        "Studio 2"
+      ],
+      "max_space_delimited_words": 2
+    },
+    {
+      "number": 20,
+      "answer": "email",
+      "accepted": [
+        "email",
+        "by email"
+      ],
+      "max_space_delimited_words": 2
+    },
+    {
+      "number": 21,
+      "answer": "3",
+      "accepted": [
+        "3",
+        "three"
+      ],
+      "max_space_delimited_words": 1
+    },
+    {
+      "number": 22,
+      "answer": "opening scene",
+      "accepted": [
+        "opening scene",
+        "the opening scene"
+      ],
+      "max_space_delimited_words": 3
+    },
+    {
+      "number": 23,
+      "answer": "paper map",
+      "accepted": [
+        "paper map",
+        "a paper map"
+      ],
+      "max_space_delimited_words": 3
+    },
+    {
+      "number": 24,
+      "answer": "4 minutes",
+      "accepted": [
+        "4 minutes",
+        "four minutes"
+      ],
+      "max_space_delimited_words": 2
+    },
+    {
+      "number": 25,
+      "answer": "decision",
+      "accepted": [
+        "decision",
+        "a decision",
+        "one decision"
+      ],
+      "max_space_delimited_words": 2
+    }
+  ],
+  "layout_measurement": {
+    "method": "ReportLab Times New Roman at current source dimensions; no PDF built by this agent. Final rendered layout still requires parent review.",
+    "part3_question_gap_pt": 15.75,
+    "transcript_end_pt": [
+      {
+        "page": 44,
+        "end_pt": 573
+      },
+      {
+        "page": 45,
+        "end_pt": 623
+      },
+      {
+        "page": 46,
+        "end_pt": 468
+      },
+      {
+        "page": 47,
+        "end_pt": 638
+      },
+      {
+        "page": 48,
+        "end_pt": 443
+      },
+      {
+        "page": 49,
+        "end_pt": 365
+      }
+    ],
+    "answer_page_end_pt": [
+      742,
+      742,
+      575
+    ]
+  },
+  "evidence": {
+    "Q1": "Jacket borrowed; school torch supplied; broken whistle replaced after declining loan.",
+    "Q5": "Covered lunch area has table for camera/timer, after river and bridge suggestions.",
+    "Q11": "People notice background first; subject needs prominence.",
+    "Q12": "Delivery needs clear counter: cause, versus benefits of replacement activity.",
+    "Q13": "Demonstration before continued worry; focused task calms; praise comes later.",
+    "Q14": "Initial smaller-group idea superseded by agreeing a quiet time with seller.",
+    "Q15": "Table-level viewpoint makes ordinary orange details visible.",
+    "Q7": "Four brushes for nine pupils means sharing; no deleted broken-brush assertion.",
+    "Q8": "Detailed designs unfinished at class end; no deleted equipment assertion."
+  },
+  "unchanged_answer_keys": [
+    {
+      "number": 1,
+      "answer": "C"
+    },
+    {
+      "number": 2,
+      "answer": "A"
+    },
+    {
+      "number": 3,
+      "answer": "B"
+    },
+    {
+      "number": 4,
+      "answer": "C"
+    },
+    {
+      "number": 5,
+      "answer": "A"
+    },
+    {
+      "number": 6,
+      "answer": "E"
+    },
+    {
+      "number": 7,
+      "answer": "B"
+    },
+    {
+      "number": 8,
+      "answer": "A"
+    },
+    {
+      "number": 9,
+      "answer": "D"
+    },
+    {
+      "number": 10,
+      "answer": "F"
+    },
+    {
+      "number": 11,
+      "answer": "B"
+    },
+    {
+      "number": 12,
+      "answer": "A"
+    },
+    {
+      "number": 13,
+      "answer": "C"
+    },
+    {
+      "number": 14,
+      "answer": "B"
+    },
+    {
+      "number": 15,
+      "answer": "A"
+    },
+    {
+      "number": 16,
+      "answer": "stop motion"
+    },
+    {
+      "number": 17,
+      "answer": "11.30"
+    },
+    {
+      "number": 18,
+      "answer": "small toy"
+    },
+    {
+      "number": 19,
+      "answer": "studio two"
+    },
+    {
+      "number": 20,
+      "answer": "email"
+    },
+    {
+      "number": 21,
+      "answer": "3"
+    },
+    {
+      "number": 22,
+      "answer": "opening scene"
+    },
+    {
+      "number": 23,
+      "answer": "paper map"
+    },
+    {
+      "number": 24,
+      "answer": "4 minutes"
+    },
+    {
+      "number": 25,
+      "answer": "decision"
+    }
+  ],
+  "remaining_source_issues": []
+}

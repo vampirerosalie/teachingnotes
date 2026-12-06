@@ -93,14 +93,14 @@
           "Hana"
         ]
       },
-      "question": "Why does Hana need Daniel's help?",
+      "question": "Which task should Daniel carry out?",
       "options": [
-        "To persuade the two groups to return to the hall now that it has reopened.",
-        "To make sure visitors receive current information about the available activities.",
-        "To tell visitors that all the groups have returned to the reopened hall."
+        "Revise last week's programme by adding an announcement that the hall has reopened.",
+        "Prepare a replacement notice using the arrangements that have already been confirmed.",
+        "Gather current activity details and send them to Mrs Tan for checking."
       ],
       "answer": "B",
-      "reason": "Visitors need reliable current information. Mrs Tan's checked list replaces the outdated poster because two groups now meet elsewhere."
+      "reason": "Daniel should update the entrance board using Mrs Tan's verified list. The information has already been checked, and last week's poster should not be used."
     },
     {
       "number": 5,
@@ -133,14 +133,14 @@
           "Booking reference: F482"
         ]
       },
-      "question": "What must a customer who cannot attend on Sunday do to get their money back?",
+      "question": "A customer cannot attend on Sunday. Which action meets the conditions for a refund?",
       "options": [
-        "Wait until Monday noon, when unused tickets will be refunded automatically.",
-        "Exchange the ticket for another screening before asking for the refund.",
-        "Contact the organiser before the stated deadline to request the refund."
+        "Leave the ticket unused and wait for the organiser to return the payment.",
+        "Keep the ticket unused and send the refund request on Tuesday morning.",
+        "Send the organiser a refund request on Saturday and leave the ticket unused."
       ],
       "answer": "C",
-      "reason": "A customer must request the refund by Monday noon. Simply leaving the ticket unused does not trigger a refund."
+      "reason": "The customer must actively request a refund by Monday noon. A request made on Saturday meets the deadline; leaving the ticket unused does not produce an automatic refund."
     },
     {
       "number": 7,
@@ -230,12 +230,12 @@
       },
       "question": "When may a pupil leave with a parent?",
       "options": [
-        "After telling another pupil where the parent is waiting.",
-        "As soon as the parent reaches the visitor centre entrance.",
-        "After the parent has confirmed the arrangement with the trip leader."
+        "After the pupil has passed the parent's message to the trip leader.",
+        "After the parent has informed a member of staff at the visitor centre.",
+        "After the parent has spoken directly to the trip leader about the change."
       ],
       "answer": "C",
-      "reason": "The parent must speak directly to the trip leader before collection. Arrival alone or an indirect message does not satisfy the instruction."
+      "reason": "The parent must speak directly to the trip leader before the pupil leaves. A message passed by the pupil or contact with visitor-centre staff does not meet that instruction."
     },
     {
       "number": 11,
@@ -247,14 +247,14 @@
           "Collect it on Tuesday or Wednesday, then tie on the ribbon at home. We will provide the ribbon at collection. Please do not attach it today, as moving the soft clay could damage your work."
         ]
       },
-      "question": "Which part of the project should participants complete after collecting their work?",
+      "question": "Which sequence follows the workshop instructions?",
       "options": [
-        "Adding the ribbon once the decoration is dry enough to handle.",
-        "Painting the decoration after leaving it untouched for two days.",
-        "Leaving the decoration on its labelled shelf at home for two days."
+        "Paint it during the workshop, leave it there to dry, then attach the ribbon at home after collection.",
+        "Shape it during the workshop, leave it there to dry, then paint it and attach the ribbon at home.",
+        "Paint it and attach the ribbon during the workshop, then leave it there to dry before collection."
       ],
       "answer": "A",
-      "reason": "Shaping and painting take place at the workshop. Attaching the supplied ribbon is deliberately delayed until the dried work has been collected."
+      "reason": "Participants shape and paint the decoration during the workshop, leave it there to dry, and attach the ribbon at home after collecting it."
     },
     {
       "number": 12,
@@ -270,50 +270,50 @@
       "options": [
         "A new volunteer who has acted before but cannot attend Wednesday's session.",
         "A new volunteer who has never acted but completes Wednesday's training.",
-        "A new volunteer who registers for next month and arrives early on Saturday."
+        "A new volunteer who registers now and plans to receive all their training at Saturday's show."
       ],
       "answer": "B",
-      "reason": "Acting experience is unnecessary, but attending the training is compulsory. Registering for a later group does not qualify someone for this Saturday."
+      "reason": "Wednesday's training must be completed before Saturday's show. Acting experience is unnecessary, and training during the show would be too late."
     }
   ],
   "part2": {
-    "title": "The Delayed Photography Trip",
+    "title": "A Game Worth Changing",
     "paragraphs": [
-      "Our photography club had [[13|went]] to a nature centre to practise taking pictures. We had been [[14|walk]] along the marked path for nearly an hour when the guide received a weather warning. She asked [[15|we]] to return to the main building. Nobody argued, although we had not reached the lake that we wanted to photograph.",
-      "Inside, Amir discovered that his camera batteries [[16|was]] almost empty. He was disappointed, but our teacher suggested sketching the view through the window instead. We could [[17|heard]] the rain against the roof while we worked. The guide's advice [[18|were]] to wait for the trip leader to confirm our new arrangements.",
-      "I listened [[19|careful]] as the leader explained that our coach would collect us at the main entrance. She had already spoken to [[20|a]] experienced driver who knew the area. We agreed to [[21|waiting]] indoors rather than leave separately. Meanwhile, two members helped organise a small display of the photographs we had taken earlier.",
-      "Before the coach arrived, the students checked [[22|they]] bags and returned the centre's pencils. The outing had been shorter than expected, yet I had learned something useful. Good photographs mattered, but changing our plans calmly mattered more. On the journey home, we discussed how our sketches might help us choose better angles during our next visit."
+      "Our board-game club had [[13|went]] to a local library to test a game we had designed. We had been [[14|arrange]] the tables for twenty minutes when the first families arrived. The librarian asked [[15|we]] to play one short round before explaining all the rules.",
+      "At first, the younger children seemed confused. Some of our instruction cards [[16|was]] covered in writing, and players spent more time reading than making choices. We could [[17|heard]] other groups finishing their turns while the players at our table were still discussing what to do. The librarian's advice [[18|were]] to reduce the amount of reading without making the game less interesting.",
+      "I listened [[19|careful]] as [[20|a]] experienced player suggested using small drawings to show each action. We agreed to [[21|waiting]] until after the round before changing the cards, so nobody would have to work from two versions of the instructions.",
+      "During the break, club members checked [[22|they]] designs and replaced the longest instructions with simple pictures. We tried the game again with a new family. This time, the children started more quickly, but they still had to decide which moves were best. We had discovered that clear instructions could make a challenging game more enjoyable."
     ],
     "answers": [
       {
         "number": 13,
         "correction": "gone",
-        "reason": "Had takes the past participle gone, not the past-simple form went."
+        "reason": "The past perfect uses had followed by the past participle gone, not went."
       },
       {
         "number": 14,
-        "correction": "walking",
-        "reason": "The past perfect continuous uses had been followed by the -ing form."
+        "correction": "arranging",
+        "reason": "The past perfect continuous uses had been followed by the -ing form arranging."
       },
       {
         "number": 15,
         "correction": "us",
-        "reason": "The object of asked must be the object pronoun us."
+        "reason": "The verb asked needs the object pronoun us, not the subject pronoun we."
       },
       {
         "number": 16,
         "correction": "were",
-        "reason": "The plural subject batteries takes were."
+        "reason": "Instruction cards is plural, so the past-tense verb must be were."
       },
       {
         "number": 17,
         "correction": "hear",
-        "reason": "The modal could is followed by the base form hear."
+        "reason": "The modal verb could is followed by the base form hear."
       },
       {
         "number": 18,
         "correction": "was",
-        "reason": "Advice is an uncountable singular noun and takes was."
+        "reason": "Advice is an uncountable singular noun, so the past-tense verb must be was."
       },
       {
         "number": 19,
@@ -323,17 +323,17 @@
       {
         "number": 20,
         "correction": "an",
-        "reason": "Experienced begins with a vowel sound, so it takes an."
+        "reason": "Experienced begins with a vowel sound, so it takes the article an."
       },
       {
         "number": 21,
         "correction": "wait",
-        "reason": "Agree to is followed by the base form wait."
+        "reason": "Agreed to is followed by the base form wait."
       },
       {
         "number": 22,
         "correction": "their",
-        "reason": "A possessive determiner is needed before bags."
+        "reason": "The possessive determiner their is needed before the noun designs."
       }
     ]
   },
@@ -527,79 +527,79 @@
   },
   "part5": [
     {
-      "title": "Before We Pressed Send",
+      "title": "The Jacket I Almost Changed",
       "paragraphs": [
-        "Our school outing had been delayed by heavy rain when a dramatic photograph appeared in our group chat. It showed water covering the road beside the visitor centre. I was about to forward it to Mum, but a friend found the original post. It had been published two years earlier. [[43]] The scene was familiar, but it did not show what was happening that afternoon.",
-        "Our teacher asked three of us to help prepare an update for families. I wrote that everyone was safe and removed the explanation about our delayed coach. I thought this would prevent unnecessary worry. [[44]] A parent might otherwise leave home to collect a child at the usual time and find nobody there.",
-        "We knew where the group was waiting, but the driver had not yet confirmed when he could reach us. [[45]] Instead, we said that another update would follow as soon as the new collection time was known.",
-        "The teacher checked our message and asked the school office to send it to every family on the trip list. [[46]] If pupils had forwarded separate versions, some parents might have missed the change. Using one contact list made the next message easier to manage.",
-        "The first reply thanked us and asked which entrance parents should use later. [[47]] We added that detail to the next update after checking it with the teacher. Nobody asked for a more dramatic photograph.",
-        "At our next media-club meeting, I showed both my original draft and the version we had sent. [[48]] A message could be calm without being vague, and interesting without spreading an unsupported claim. Now I wanted our club's work to be useful before it was impressive."
+        "When I joined the sewing club, my aunt asked whether I could repair a loose cuff and a tear near one pocket on her old jacket. I imagined a bright patch and shiny new buttons. When I showed her my sketch, she hesitated. [[43]] She explained that her father had bought the jacket when she started her first job. She wanted to wear it again without making it look like a different coat.",
+        "Before I removed any thread, the club leader asked me to photograph the jacket from several angles. I wondered why we needed pictures for such a small job. [[44]] A week later, I was glad not to have to rely on memory when putting the cuff back into place.",
+        "First, I practised on some spare fabric. My first line of stitches looked neat, but the thread pulled loose when I gently stretched the material. [[45]] I adjusted the machine and tried again. This time, the stitches held as the cloth moved.",
+        "Only after several successful attempts did I begin the actual repair. When I checked my work, I discovered that my new stitches had partly closed the pocket opening. [[46]] It was disappointing to undo something I had just finished, but the pocket still needed to be useful.",
+        "When my aunt came to collect the jacket, she put it on, moved her arms and tried both pockets. Until then, I had only examined it lying flat on a table. [[47]] Nothing pulled out of shape, and she said she would wear it when she visited her father the following week.",
+        "She was pleased that the jacket felt familiar again. I began to understand why she had refused my first design. [[48]] At the next club meeting, I brought an old schoolbag to repair. Before choosing any materials, I made a list of what its owner still needed it to do."
       ],
       "options": [
         {
           "letter": "A",
-          "text": "My first draft had hidden the very change that families needed to plan for."
+          "text": "Those images would show how the parts fitted together before I took them apart."
         },
         {
           "letter": "B",
-          "text": "We compared several recent photographs before choosing the clearest one to attach."
+          "text": "Her hesitation came from doubt about whether such an old garment was worth repairing."
         },
         {
           "letter": "C",
-          "text": "An exact arrival time would sound like a guarantee that we could not yet make."
+          "text": "There was a fault to correct before I trusted the same method on something valuable."
         },
         {
           "letter": "D",
-          "text": "I had treated an image as proof without asking when it was made."
+          "text": "I had been planning the changes I wanted without finding out what she hoped to keep."
         },
         {
           "letter": "E",
-          "text": "A later correction could then reach exactly the same people as the earlier version."
+          "text": "I removed that section and tried again, keeping the loose inner layer clear of the needle."
         },
         {
           "letter": "F",
-          "text": "What they needed next was a practical instruction, not another description of the weather."
+          "text": "The real test was whether it still felt right when used in the usual way."
         },
         {
           "letter": "G",
-          "text": "The difference showed me that checking information must come before choosing how to present it."
+          "text": "The completed repair had helped her keep something important, which mattered more than adding my own design."
         },
         {
           "letter": "H",
-          "text": "We decided that an update could wait until the driver gave us a definite arrival time."
+          "text": "The different photographs showed how the jacket had changed at each stage of the repair."
         }
       ],
       "answers": [
         {
           "number": 43,
           "letter": "D",
-          "reason": "The discovered publication date shows that the writer mistook an old image for current evidence. The following sentence contrasts the familiar scene with the actual afternoon."
+          "reason": "The writer plans a new design, but the aunt wants to preserve the familiar jacket. Her explanation about her father and first job shows why her priorities differ from the writer's; she does not doubt whether the jacket is worth repairing."
         },
         {
           "number": 44,
           "letter": "A",
-          "reason": "Removing the coach delay hides information families need. The next sentence explains the practical consequence: a parent could arrive at the usual time unnecessarily."
+          "reason": "The photographs are taken before any thread is removed. They record how the original parts fit together and later help the writer put the cuff back. They are not photographs of each stage of the repair."
         },
         {
           "number": 45,
           "letter": "C",
-          "reason": "The collection time is not confirmed. The next sentence begins Instead and explains their choice to promise an update rather than an unreliable arrival time."
+          "reason": "The practice stitches fail when the spare fabric is stretched. The writer needs to correct that fault before using the method on the valuable jacket; adjusting the machine and testing again follow logically."
         },
         {
           "number": 46,
           "letter": "E",
-          "reason": "The school office uses one complete trip list. This makes later corrections reach the original recipients, unlike separate pupil forwards described immediately afterwards."
+          "reason": "The new stitches have partly closed the pocket. Removing and remaking that section explains the following reference to undoing finished work so that the pocket can still be used."
         },
         {
           "number": 47,
           "letter": "F",
-          "reason": "The parent's question is about an entrance, a practical next step. They therefore check and add that detail instead of supplying a dramatic image."
+          "reason": "The aunt tests the jacket by wearing it, moving her arms and using its pockets. This checks how it works in normal use rather than how it looks lying flat; the next sentence confirms that nothing pulls out of shape."
         },
         {
           "number": 48,
           "letter": "G",
-          "reason": "Comparing the original draft with the sent message supports the writer's general lesson about checking facts before presentation. The remaining sentences explain that new priority."
+          "reason": "The aunt values keeping her familiar jacket more than the writer's new design. That lesson explains why the writer next checks what the schoolbag's owner needs before choosing repair materials."
         }
       ]
     },
@@ -620,7 +620,7 @@
         },
         {
           "letter": "B",
-          "text": "We agreed to stop the actors after each effect so that I could check the equipment."
+          "text": "The scene required a different sound effect from the one I had chosen."
         },
         {
           "letter": "C",
@@ -636,7 +636,7 @@
         },
         {
           "letter": "F",
-          "text": "I asked the cast to speak at exactly the same speed so that my original plan would work."
+          "text": "The variation showed that I had not measured the first rehearsal carefully enough."
         },
         {
           "letter": "G",
@@ -656,7 +656,7 @@
         {
           "number": 50,
           "letter": "A",
-          "reason": "An effect has covered dialogue. The writer learns to judge the right moment and demonstrates that change by waiting for a pause on the next attempt."
+          "reason": "An effect has covered dialogue. The writer learns to judge the right moment and volume, then waits for a pause before playing the same rain recording quietly. The problem is not the choice of sound effect."
         },
         {
           "number": 51,
@@ -666,7 +666,7 @@
         {
           "number": 52,
           "letter": "D",
-          "reason": "Different speaking speeds make exact timings unreliable. The writer therefore begins following words and movement instead of the clock."
+          "reason": "The actor's changing speaking speed makes fixed timings unreliable, so the writer follows words and movements instead of the clock. Measuring the first rehearsal more carefully would not account for later variation."
         },
         {
           "number": 53,

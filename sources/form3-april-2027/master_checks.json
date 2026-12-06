@@ -1,11 +1,11 @@
 {
   "status": "passed",
-  "checked_at_utc": "2026-12-06T12:09:34.952376+00:00",
+  "checked_at_utc": "2026-12-06T14:37:10.990566+00:00",
   "pdf": "Form_3_English_April_2027_Units_7_8.pdf",
-  "bytes": 50325973,
-  "sha256": "bb0bc14b725cb79e46d432dade1d4813dd785e85597bcd0a2138d740631b95da",
+  "bytes": 50326366,
+  "sha256": "954cd71f8ff1990119e32fdc634cd1e76f499d113f7ae2fd3deddcc2ec0d69bb",
   "pages": 49,
-  "check_count": 1364,
+  "check_count": 1368,
   "errors": [],
   "fonts": [
     "SimSun-0",
@@ -31,6 +31,6 @@
     121
   ],
   "listening_items": 25,
-  "transcript_utterances_checked": 64,
+  "transcript_utterances_checked": 66,
   "scope": "Automated source/extracted-text/log-geometry/font/image-integrity checks only. No image-text proofreading, semantic uniqueness, paraphrase quality, audio matching or human visual-inspection claim."
 }
