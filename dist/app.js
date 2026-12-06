@@ -1,4 +1,4 @@
-import {materials} from './materials.js?v=3.35';
+import {materials} from './materials.js?v=3.36';
 import {InkLayer} from './ink.js?v=3.4';
 import {annotationTargets, nearestVisibleTarget} from './deck-annotations.js?v=1.0';
 import {PDFReader} from './pdf-reader.js?v=3.2';

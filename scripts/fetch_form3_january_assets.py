@@ -25,12 +25,6 @@ ASSETS = (
         None,
     ),
     (
-        "1ZeB3c6Nmb_lGjPr3N5yjY1xfOFB-TshU",
-        Path("dist/assets/materials/f3-bi-units3-4-february-2027-listening.mp3"),
-        8_578_700,
-        None,
-    ),
-    (
         "1gq6eoYIDuKM3QpnUxm2bCageRGdLpNls",
         Path("dist/assets/materials/f3-bi-units3-4-february-2027.pdf"),
         17_579_394,
@@ -97,10 +91,6 @@ for drive_id, destination, expected_size, signature in ASSETS:
                 digest = hashlib.sha256(destination.read_bytes()).hexdigest()
                 if digest != "9a11e05da5ecafe50f13f835f5e4c8c209203c9fd4ee8f193ed0731fd5dded2a":
                     raise RuntimeError("February PDF does not match the approved revision")
-            if drive_id == "1ZeB3c6Nmb_lGjPr3N5yjY1xfOFB-TshU":
-                digest = hashlib.sha256(destination.read_bytes()).hexdigest()
-                if digest != "c2c3dfe1f4e4ccb92a3c6bc36873fdfd0d3848fd5251a9a6ca1a43fbe8548403":
-                    raise RuntimeError("February audio does not match the selected Drive file")
             march_hashes = {
                 "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq": "b95322d19d5ef3d2f90800cb92ad0a7e3c7352dae5afdd664a250d6b51115854",
                 "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt": "9f0953c0f245339798feeae619fc3b8aebaacac4a49f425cde2168ea80c31e61",
