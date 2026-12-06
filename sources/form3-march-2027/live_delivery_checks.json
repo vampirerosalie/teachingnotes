@@ -1,7 +1,16 @@
 {
-  "catalog": "pending_current_deployment",
+  "catalog": "passed",
   "pdf_pages": 47,
   "cache_version": "3.35",
-  "audio_voice_status": "male_voice_selection_pending_female_accepted",
-  "assets": []
+  "audio_voice_status": "under_revision",
+  "audio_byte_check": "not_repeated_unchanged_asset",
+  "assets": [
+    {
+      "url": "https://vampirerosalie.github.io/teachingnotes/assets/materials/f3-bi-units5-6-march-2027.pdf",
+      "bytes": 42075695,
+      "sha256": "b95322d19d5ef3d2f90800cb92ad0a7e3c7352dae5afdd664a250d6b51115854",
+      "status": "passed",
+      "pages": 47
+    }
+  ]
 }

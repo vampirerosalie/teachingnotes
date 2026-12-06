@@ -55,31 +55,32 @@
       "n": 9,
       "focus": "Kokoro audio source, repetitions, pauses and decodability",
       "status": "automated_checks_passed_voice_under_revision",
-      "evidence": "The existing published Kokoro MP3 has passed automated checks and remains unchanged. The female voice has been accepted; male-voice selection is still pending. This PDF-only release does not claim the current MP3 is the accepted final recording or matches January."
+      "evidence": "The existing published Kokoro MP3 has passed automated checks and remains unchanged. The female voice is accepted; the preferred male voice and spoken delivery are still being revised. This PDF-only release does not present that MP3 as the accepted final recording or claim a match to January."
     },
     {
       "n": 10,
       "focus": "Cloud delivery and exact-byte verification",
-      "status": "pending_current_deployment",
-      "evidence": "The five-question 47-page PDF has passed local verification and been uploaded in place to the same Drive ID. GitHub Pages deployment and the live exact-byte check are pending."
+      "status": "passed",
+      "evidence": "The same Drive file ID and the deployed GitHub Library both match the final five-question PDF: 47 pages, 42,075,695 bytes and SHA-256 b95322d19d5ef3d2f90800cb92ad0a7e3c7352dae5afdd664a250d6b51115854. Drive MD5 also matches locally. Pages run 47625303940 succeeded, including JavaScript checks and iPad annotation tests. The public PDF was streamed and hashed without retaining a download copy; catalog and cache version 3.35 passed. Existing audio was not replaced or rehashed in this final PDF-only check."
     }
   ],
   "scope_note": "Historical checks of unchanged content are distinguished from the current PDF revision checks. Current detailed geometry and page comparisons are in master_checks.json and revision_checks.json. Audio voice selection remains under revision; byte checks do not imply human approval or a match to earlier recordings.",
-  "checked_at_utc": "2026-12-06T07:55:28.245667+00:00",
+  "checked_at_utc": "2026-12-06T08:00:48.617859+00:00",
   "delivery": {
-    "library_commit": null,
-    "workflow_run": null,
+    "library_commit": "acbd6694a5faac6bc63eb303f46b0b643d9e548a",
+    "workflow_run": 47625303940,
     "pdf": {
       "drive_id": "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq",
       "size": 42075695,
       "sha256": "b95322d19d5ef3d2f90800cb92ad0a7e3c7352dae5afdd664a250d6b51115854",
-      "pages": 47
+      "pages": 47,
+      "md5": "bce2e13fdc8f029a8fb1af87c5b4b82f"
     },
     "audio": {
       "drive_id": "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt",
       "size": 21905120,
       "sha256": "9f0953c0f245339798feeae619fc3b8aebaacac4a49f425cde2168ea80c31e61",
-      "voice_status": "male_voice_selection_pending_female_accepted",
+      "voice_status": "under_revision_female_accepted_male_delivery_being_refined",
       "acceptance": "Not accepted as final voice; existing audio bytes retained."
     }
   }

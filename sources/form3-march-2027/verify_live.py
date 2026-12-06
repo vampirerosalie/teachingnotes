@@ -1,5 +1,6 @@
 import hashlib
 import json
+import sys
 from pathlib import Path
 from urllib.request import urlopen, Request
 
@@ -22,6 +23,8 @@ expected = [
     ('f3-bi-units5-6-march-2027-listening.mp3', 21905120, '9f0953c0f245339798feeae619fc3b8aebaacac4a49f425cde2168ea80c31e61'),
 ]
 results = []
+if '--pdf-only' in sys.argv:
+    expected = expected[:1]
 for name, size, digest in expected:
     sha = hashlib.sha256()
     length = 0
@@ -40,5 +43,5 @@ for name, size, digest in expected:
         item['acceptance'] = 'Not accepted as the final voice; this check verifies only the unchanged published MP3 bytes.'
     results.append(item)
     print(json.dumps(item), flush=True)
-Path(__file__).with_name('live_delivery_checks.json').write_text(json.dumps({'catalog': 'passed', 'pdf_pages': 47, 'cache_version': '3.35', 'audio_voice_status': 'under_revision', 'assets': results}, indent=2), encoding='utf-8')
+Path(__file__).with_name('live_delivery_checks.json').write_text(json.dumps({'catalog': 'passed', 'pdf_pages': 47, 'cache_version': '3.35', 'audio_voice_status': 'under_revision', 'audio_byte_check': 'not_repeated_unchanged_asset' if '--pdf-only' in sys.argv else 'passed', 'assets': results}, indent=2), encoding='utf-8')
 
