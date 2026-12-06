@@ -1,0 +1,230 @@
+{
+  "part1": {
+    "instruction": "You will hear six short conversations, including an example. For Questions 1-5, circle the correct answer, A, B or C. You will hear each conversation twice.",
+    "example": {
+      "question": "What will Maya do at the youth centre this Saturday?",
+      "options": ["Painting", "Cookery", "Drama"],
+      "answer": "B",
+      "dialogue": [
+        {"speaker": "Ben", "text": "Did you get a place in Saturday's painting class?"},
+        {"speaker": "Maya", "text": "It was full, but there was space in the bread-making workshop. I've signed up for that instead."},
+        {"speaker": "Ben", "text": "What about the drama group you mentioned?"},
+        {"speaker": "Maya", "text": "Their rehearsal is on Sunday. I can still join them, but on Saturday I'll be mixing ingredients rather than learning lines."}
+      ]
+    },
+    "items": [
+      {
+        "number": 1,
+        "question": "What does Ben still need to buy for the guided walk?",
+        "options": ["A waterproof jacket", "A torch", "A whistle"],
+        "answer": "C",
+        "reason": "Ben has borrowed a jacket, and the school will lend him a torch. He still needs the whistle that the leader asked each walker to carry.",
+        "dialogue": [
+          {"speaker": "Maya", "text": "Have you bought your jacket for the guided walk?"},
+          {"speaker": "Ben", "text": "My cousin has lent me one, and the school is lending us torches. There's just one thing left on my shopping list."},
+          {"speaker": "Maya", "text": "The whistle that the leader asked everyone to carry?"},
+          {"speaker": "Ben", "text": "Exactly. I thought I had one at home, but it was broken. I'll get a replacement today."}
+        ]
+      },
+      {
+        "number": 2,
+        "question": "Where will the photography group meet on Sunday?",
+        "options": ["At the visitor centre", "At the cafe", "In the car park"],
+        "answer": "A",
+        "reason": "The car park is the old meeting point. The leader's message moves the meeting to the visitor centre; the cafe visit comes after the walk.",
+        "dialogue": [
+          {"speaker": "Ben", "text": "Shall I meet you in the car park before Sunday's photography walk?"},
+          {"speaker": "Maya", "text": "Didn't you see the leader's message? Some parking spaces are closed. We're meeting inside the visitor centre now."},
+          {"speaker": "Ben", "text": "I thought someone had mentioned the cafe."},
+          {"speaker": "Maya", "text": "That's where we'll eat after the walk. Go to the information counter first; the leader will be waiting there."}
+        ]
+      },
+      {
+        "number": 3,
+        "question": "Which hobby has Maya chosen to learn this term?",
+        "options": ["Playing the guitar", "Photography", "Pottery"],
+        "answer": "B",
+        "reason": "Guitar lessons clash with another activity, and pottery is her friend's choice. Maya has enrolled in the class that will help her use a camera.",
+        "dialogue": [
+          {"speaker": "Ben", "text": "Are you taking guitar lessons this term?"},
+          {"speaker": "Maya", "text": "They're on Mondays, when I already have swimming. My friend suggested pottery, but she's doing that without me."},
+          {"speaker": "Ben", "text": "So have you chosen anything?"},
+          {"speaker": "Maya", "text": "Yes, a Sunday class on taking better pictures. Mum will lend me her camera. I've already enrolled, so I needn't buy any equipment yet."}
+        ]
+      },
+      {
+        "number": 4,
+        "question": "What will Ben do during the school performance?",
+        "options": ["Act on stage", "Play the keyboard", "Control the stage lights"],
+        "answer": "C",
+        "reason": "Ben tried acting but chose a backstage role. His sister will play the keyboard; he will operate the lights from the control desk.",
+        "dialogue": [
+          {"speaker": "Maya", "text": "Did you get an acting part in the school performance?"},
+          {"speaker": "Ben", "text": "I tried, but I realised I'd rather work behind the scenes. I'll be at the control desk, making sure each part of the stage is lit at the right moment."},
+          {"speaker": "Maya", "text": "Who's playing the keyboard, then?"},
+          {"speaker": "Ben", "text": "My sister. We can practise our cues together."}
+        ]
+      },
+      {
+        "number": 5,
+        "question": "Where did the group wait while their leader checked the route?",
+        "options": ["At a shelter", "On a bridge", "Beside the river"],
+        "answer": "A",
+        "reason": "The group had left the river and had not reached the bridge. They waited under the shelter's roof while the leader examined the route map.",
+        "dialogue": [
+          {"speaker": "Maya", "text": "Were you on the bridge when the leader stopped yesterday's walk?"},
+          {"speaker": "Ben", "text": "We hadn't reached it. We'd just left the river, where we'd been taking photographs."},
+          {"speaker": "Maya", "text": "Where did everyone wait?"},
+          {"speaker": "Ben", "text": "Under the shelter's roof. The leader stayed with us and checked the route map there. We didn't return to the river until she had chosen a different path."}
+        ]
+      }
+    ]
+  },
+  "part2": {
+    "instruction": "Listen to Maya telling Ben about a creative activities week. What problem did the group have on each day? For Questions 6-10, write a letter A-H beside each day. Use each letter only once. There are two extra letters. You will hear the conversation twice.",
+    "example": {"label": "Monday", "answer": "C"},
+    "labels": [
+      {"number": 6, "label": "Tuesday"},
+      {"number": 7, "label": "Wednesday"},
+      {"number": 8, "label": "Thursday"},
+      {"number": 9, "label": "Friday"},
+      {"number": 10, "label": "Saturday"}
+    ],
+    "options": [
+      {"letter": "A", "text": "There was too little time to finish."},
+      {"letter": "B", "text": "There were too few tools to use."},
+      {"letter": "C", "text": "The materials were unsuitable."},
+      {"letter": "D", "text": "Some finished work was damaged."},
+      {"letter": "E", "text": "An important instruction was missed."},
+      {"letter": "F", "text": "Background noise caused difficulty."},
+      {"letter": "G", "text": "The activity cost too much."},
+      {"letter": "H", "text": "The group could not find the room."}
+    ],
+    "dialogue": [
+      {"speaker": "Ben", "text": "Did everything go smoothly during creative activities week?"},
+      {"speaker": "Maya", "text": "Not quite. On Monday, the card we'd brought kept bending. It was too thin for our models, although our tools were fine. The teacher found us some thicker card."},
+      {"speaker": "Ben", "text": "What happened on Tuesday?"},
+      {"speaker": "Maya", "text": "We decorated the boxes before joining them. We'd followed the front of the worksheet but hadn't noticed the steps on the back. The teacher pointed out what we'd skipped."},
+      {"speaker": "Ben", "text": "And Wednesday?"},
+      {"speaker": "Maya", "text": "Nine pupils wanted to paint, but there were only four brushes. They weren't broken; we simply had to share them."},
+      {"speaker": "Ben", "text": "Was Thursday better organised?"},
+      {"speaker": "Maya", "text": "Everyone had the equipment they needed. However, our designs were so detailed that we were still working when the class ended. We needed another session."},
+      {"speaker": "Ben", "text": "Did Friday's display go well?"},
+      {"speaker": "Maya", "text": "Most pieces looked lovely, but two clay animals fell while we were carrying them. They'd been complete, and now their tails needed repairing."},
+      {"speaker": "Ben", "text": "What about Saturday's drama activity?"},
+      {"speaker": "Maya", "text": "We found the room easily, but a band was practising next door. Even with the door shut, we couldn't make out what our partners were saying."}
+    ],
+    "answers": [
+      {"number": 6, "answer": "E", "reason": "The pupils missed the instructions on the back of the worksheet and decorated the boxes in the wrong order."},
+      {"number": 7, "answer": "B", "reason": "Nine pupils had only four brushes. The brushes worked, but there were not enough for everyone."},
+      {"number": 8, "answer": "A", "reason": "The pupils had all the equipment but could not complete their detailed designs before the lesson ended."},
+      {"number": 9, "answer": "D", "reason": "Two completed clay animals fell while being carried, damaging their tails."},
+      {"number": 10, "answer": "F", "reason": "The band next door made it difficult for the drama partners to hear one another."}
+    ]
+  },
+  "part3": {
+    "instruction": "Listen to Ben telling Maya about a guided photography walk. For Questions 11-15, circle the correct answer, A, B or C. You will hear the conversation twice.",
+    "example": {
+      "question": "Who organised the walk?",
+      "options": ["A local nature club", "Ben's school", "A camera shop"],
+      "answer": "A",
+      "dialogue": [
+        {"speaker": "Maya", "text": "Was yesterday's walk a school trip?"},
+        {"speaker": "Ben", "text": "No. The nature club near my home arranged it. A camera shop advertised it, but didn't organise it."}
+      ]
+    },
+    "items": [
+      {
+        "number": 11,
+        "question": "Why did Ben join the walk?",
+        "options": ["To test his ability on a challenging route", "To find out how to improve his photographs", "To spend more time with his cousin"],
+        "answer": "B",
+        "reason": "Ben wanted to understand why his pictures were unclear. He did not join for a harder route, and his cousin was unable to attend."
+      },
+      {
+        "number": 12,
+        "question": "Why did the leader change the route?",
+        "options": ["The earlier rain had made part of it unsafe.", "The group was moving too slowly.", "There was too little daylight left."],
+        "answer": "A",
+        "reason": "Water from the previous night's rain had loosened the ground beside the steep path. Time and the group's walking speed were not the cause."
+      },
+      {
+        "number": 13,
+        "question": "What helped Ben feel calmer while waiting?",
+        "options": ["Having time alone to think", "Hearing that his family was on the way", "Being given a useful task"],
+        "answer": "C",
+        "reason": "The leader asked Ben to check that nobody had left anything behind. Concentrating on that job helped him stop worrying."
+      },
+      {
+        "number": 14,
+        "question": "What will Ben do before his next outing?",
+        "options": ["Ask his father to join the group", "Give his family more precise information", "Choose a route he already knows"],
+        "answer": "B",
+        "reason": "His father knew the park's name but not the meeting point. Ben plans to share that exact information before leaving next time."
+      },
+      {
+        "number": 15,
+        "question": "What did Ben learn about taking good photographs?",
+        "options": ["Careful observation matters more than an unusual location.", "Visiting distant places provides the best subjects.", "Taking many pictures quickly gives the best results."],
+        "answer": "A",
+        "reason": "Ben's favourite picture was an ordinary wet leaf near the shelter. He learnt to look carefully instead of rushing towards dramatic scenery."
+      }
+    ],
+    "dialogue": [
+      {"speaker": "Maya", "text": "Why did you join the photography walk, Ben? Was it for a challenging route?"},
+      {"speaker": "Ben", "text": "Not really. My cousin couldn't come, and I wasn't looking for an adventure. My pictures often looked blurred, even when I stood still. I wanted someone to explain what I was doing wrong."},
+      {"speaker": "Maya", "text": "But you didn't follow the planned route, did you?"},
+      {"speaker": "Ben", "text": "No. It wasn't raining then, but water from the previous night had loosened the ground beside the steep path. The leader checked it and turned us back. We weren't behind schedule, and there was plenty of daylight."},
+      {"speaker": "Maya", "text": "Were you worried while she decided what to do?"},
+      {"speaker": "Ben", "text": "At first. We stayed together in a shelter. She asked me to check that nobody had left a bag or camera behind. Concentrating on a small job helped. I stopped imagining everything that might go wrong."},
+      {"speaker": "Maya", "text": "Did your family know where you were?"},
+      {"speaker": "Ben", "text": "Dad knew the park's name. When I called, I realised he didn't know which entrance we'd used. Before another outing, I'll send him the exact meeting point. He doesn't need to come with us, but he should have clearer information."},
+      {"speaker": "Maya", "text": "Did you manage to take any photographs?"},
+      {"speaker": "Ben", "text": "Yes. While we waited, the leader showed us how to notice light and tiny details. My favourite picture was a wet leaf beside the shelter. I'd thought exciting scenery was essential. Now I know I should look carefully, wherever I am, instead of rushing to the next place."}
+    ]
+  },
+  "part4": {
+    "instruction": "You will hear a student booking a film-making workshop. Complete Questions 16-20. Write no more than three words and/or a number for each answer. You will hear the conversation twice.",
+    "title": "Youth Film-making Workshop",
+    "example": {"prompt": "Day of the workshop", "answer": "Saturday"},
+    "items": [
+      {"number": 16, "prompt": "Type of animation chosen", "answer": "stop motion", "alternatives": ["stop-motion"], "reason": "Ben chooses stop motion, which uses photographs of objects moved a little at a time. He does not book the live-action course."},
+      {"number": 17, "prompt": "Starting time of the booked session", "answer": "11.30", "alternatives": ["11:30", "11.30 a.m.", "11:30 a.m."], "reason": "The nine-thirty session is full. Ben accepts the session beginning at half past eleven."},
+      {"number": 18, "prompt": "Item Ben must bring", "answer": "small toy", "alternatives": ["a small toy"], "reason": "The centre provides tablets. Ben must bring a small toy to use as the character in his film."},
+      {"number": 19, "prompt": "Room where the workshop takes place", "answer": "studio two", "alternatives": ["Studio 2"], "reason": "The workshop is in Studio Two. The main hall is only a landmark on the way to that room."},
+      {"number": 20, "prompt": "How booking details will arrive", "answer": "email", "alternatives": ["by email"], "reason": "The full booking details will be sent by email. A text message is only a reminder the day before."}
+    ],
+    "dialogue": [
+      {"speaker": "Ben", "text": "Hello. I'd like to book a place on Saturday's film-making workshop."},
+      {"speaker": "Assistant", "text": "Would you prefer live action, with people acting, or stop motion? For stop motion, you move objects a little between photographs, so they appear to move in the finished film."},
+      {"speaker": "Ben", "text": "Stop motion, please. I'd like to make a toy character move. Could I join the session at nine thirty?"},
+      {"speaker": "Assistant", "text": "That one is full. I can offer you half past eleven instead. It finishes at one thirty."},
+      {"speaker": "Ben", "text": "Half past eleven is fine. Do I need to bring my own tablet?"},
+      {"speaker": "Assistant", "text": "No, we provide those. Please bring a small toy to be your character. Choose something that can stand up on its own."},
+      {"speaker": "Ben", "text": "Where should I go when I arrive?"},
+      {"speaker": "Assistant", "text": "The workshop is in Studio Two. Walk past the main hall, and you'll see it on your left. Staff at reception can direct you."},
+      {"speaker": "Ben", "text": "Will you text me the booking details?"},
+      {"speaker": "Assistant", "text": "We'll send the full details by email. You'll also receive a short text reminder the day before, so please give us both contact details."},
+      {"speaker": "Ben", "text": "Certainly. I'll check the email with my parent this evening."}
+    ]
+  },
+  "part5": {
+    "instruction": "You will hear a teacher explaining an adventure-story activity. Complete Questions 21-25. Write no more than three words and/or a number for each answer. You will hear the announcement twice.",
+    "title": "Adventure Story Afternoon",
+    "example": {"prompt": "Month of the event", "answer": "May"},
+    "items": [
+      {"number": 21, "prompt": "Number of pupils in each group", "answer": "3", "alternatives": ["three"], "reason": "The teacher specifies groups of three. One pupil narrates while the other two act; a fourth pupil is not needed."},
+      {"number": 22, "prompt": "Part that must show where the story happens", "answer": "opening scene", "alternatives": ["the opening scene"], "reason": "The opening scene must make the location clear. The story's title alone is not enough to show where the action happens."},
+      {"number": 23, "prompt": "Object used to show the characters' route", "answer": "paper map", "alternatives": ["a paper map"], "reason": "Every group needs a paper map to show the route. A real compass is optional."},
+      {"number": 24, "prompt": "Maximum length of each performance", "answer": "4 minutes", "alternatives": ["four minutes"], "reason": "Performances must be no longer than four minutes. Rehearsals may take longer because pupils can stop and try again."},
+      {"number": 25, "prompt": "One thing the group must explain afterwards", "answer": "decision", "alternatives": ["a decision", "one decision"], "reason": "After acting, the group explains one decision made by its characters and why it helped. Listing costumes or props is not the task."}
+    ],
+    "dialogue": [
+      {"speaker": "Teacher", "text": "Our Adventure Story Afternoon will be in May. You will create a short story about a group facing an unexpected problem outdoors. The story can be invented; you do not have to describe something that really happened to you."},
+      {"speaker": "Teacher", "text": "Work in groups of three. One pupil will narrate, and the other two will act. You needn't find a fourth person to move the scenery; keep the stage simple."},
+      {"speaker": "Teacher", "text": "Your opening scene must make the location clear. Are your characters in a forest or near a village? The title may give a clue, but the opening scene should show the audience where the action happens."},
+      {"speaker": "Teacher", "text": "Include a paper map to show the route your characters follow. You may add a real compass if you have one, but the paper map is the only required prop. Draw it yourselves."},
+      {"speaker": "Teacher", "text": "Each performance must last no more than four minutes. Rehearsals can take longer because you may stop and try again. Afterwards, explain one decision your characters made, and why it helped them. For example, why did they turn back? We want to understand their thinking, not just hear a list of the costumes and props you used."}
+    ]
+  }
+}

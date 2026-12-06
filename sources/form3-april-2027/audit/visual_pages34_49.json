@@ -1,0 +1,160 @@
+{
+  "status": "passed",
+  "reviewer": "format_audit",
+  "checked_at_utc": "2026-12-06T12:10:27.580905+00:00",
+  "pdf_sha256": "bb0bc14b725cb79e46d432dade1d4813dd785e85597bcd0a2138d740631b95da",
+  "initial_review_pdf_sha256": "d2de82c2056464de0182031037b7a90844aea4fc07b5abdd7625a5f32a126f28",
+  "pages_reviewed": [
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "renderer": "Poppler 100 dpi, 827 x 1170 pixels; one full page per visual tool call",
+  "pages": [
+    {
+      "page": 34,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "8c113310efd4c750032ef0b26aee8ec7a81bc887d7062dcfd9a152459708deeb",
+      "observations": "Six Reading Part 1 keys, correct options and explanations have clear separation; all fit within the page."
+    },
+    {
+      "page": 35,
+      "status": "passed",
+      "review_method": "Final Poppler preview individually reopened at readable scale",
+      "final_pixel_sha256": "1ff33f1a6996b24dfcf6e4d294b5bb848aec27fec7e963c1fba5907b71e6e45a",
+      "observations": "Six Reading Part 1 keys remain readable. Reopened final version: Q7 explanation now addresses the actual display-before-replacement option; the revised Q9 explanation also matches the current options. No wrapping or margin defect."
+    },
+    {
+      "page": 36,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "e077d6bf1e0258cf91e966eeef0feb26aec7d8e4a1a72259e9bdb4958dec26ef",
+      "observations": "All ten Part 2 correction rows and reasons fit in the three-column table without clipped cells."
+    },
+    {
+      "page": 37,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "b32fb799f9b1d20fd2484d0f258abba8c8adc6dec74bf98e938af061791559bb",
+      "observations": "All twenty Part 3/4 keys and twelve Part 5 letters are complete; separate headings and the two Part 5 columns are clear."
+    },
+    {
+      "page": 38,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "b440f618b0f5c24d3d03f7426d88173d8c9b379f65a487128df00a1c04b2ceb2",
+      "observations": "Grammar answers 1–10 and their reasons are legible and separated. The subject/object and extra-to correction explanations are complete."
+    },
+    {
+      "page": 39,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "73d58bbc1e7252b3de472874e5b1dc563aaa2071c9a19377fe7ead9e7fbd282e",
+      "observations": "Grammar answers 11–20 are complete. Long alternatives for 19 and 20 wrap cleanly; the final acceptance note clears the footer. No shortening, overlap or missing line was observed."
+    },
+    {
+      "page": 40,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "75016c2fa77fba45caf36c6603917d6730dd3e525be87c30378c0cba894fc466",
+      "observations": "Both complete models, paragraph breaks, 120/121 word-count labels and sample-response note are readable. Each model addresses its five WH prompts."
+    },
+    {
+      "page": 41,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "aa390f7ef89ea7c5af89e3f7351e31a3dc22524c744f75d6665c7f3c1b65d6ef",
+      "observations": "Listening answers 1–9 and reasons are complete and readable; the ninth answer remains above the footer."
+    },
+    {
+      "page": 42,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "695447172b83d7325e2d641c358ae8697150c0b8f92f0742f00337e56863532d",
+      "observations": "Listening answers 10–18, time alternatives and supporting explanations fit without clipping."
+    },
+    {
+      "page": 43,
+      "status": "passed",
+      "review_method": "Final Poppler preview individually reopened at readable scale",
+      "final_pixel_sha256": "797e684ca401cc8966d06d9409c4f12baaf8eb10dcf4a5464123e36915acd7c5",
+      "observations": "Reopened final version: Q24 now accepts only 4 minutes / four minutes. All answers 19–25 and explanations are cleanly separated."
+    },
+    {
+      "page": 44,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "39fbbf813c28b6a3b35e56b618986b98e1aa2c882eafc04e8f4d0d2f1e4f2d7c",
+      "observations": "Part 1 example and Questions 1–2 dialogue are complete with clear speaker names; no split or clipped utterance."
+    },
+    {
+      "page": 45,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "f094d1c7023b06c982c11e347131553b1e53f73fdd5684833f49a22cc7988305",
+      "observations": "Part 1 Questions 3–5 dialogue is complete; headings, speaker names and paragraph spacing are clear."
+    },
+    {
+      "page": 46,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "1c6fdd500ec81421563ee9e9ebc1b2ea9d6063d880bf132568b77ab44a5f8a8b",
+      "observations": "Part 2 full six-day conversation is complete, legible and consistent with the five keys plus example."
+    },
+    {
+      "page": 47,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "9c1f203de80d21e3fd3f3c2d9332e6c41e8868b325153e75493a4aa907986973",
+      "observations": "Part 3 example and full Questions 11–15 conversation are complete and legible; all five answer explanations are supported."
+    },
+    {
+      "page": 48,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "e23f5bec7a9e0871bd3aa37c61fc27ee3aa09ac92caae56bd30faf4d5f4807f1",
+      "observations": "Part 4 complete workshop booking conversation supports stop motion, 11:30, small toy, Studio Two and email; all speaker labels and lines fit."
+    },
+    {
+      "page": 49,
+      "status": "passed",
+      "review_method": "Initial Poppler preview individually opened at readable scale; final pixels identical",
+      "final_pixel_sha256": "d7341bec5344ce3cd83c06ac7ca2c0119f9e2880f47874048c237351155ade61",
+      "observations": "Part 5 teacher script is complete and readable; three pupils, opening scene, paper map, four-minute maximum and final decision explanation align with the key."
+    }
+  ],
+  "closed_findings": [
+    {
+      "page": 35,
+      "finding": "Reading Q7 explanation referred to an obsolete distractor idea.",
+      "resolution": "Explanation updated and final page visually rechecked."
+    },
+    {
+      "page": 43,
+      "finding": "Initial Q24 key retained bare 4 / four despite no time unit in the label.",
+      "resolution": "Bare alternatives removed; final page visually rechecked."
+    }
+  ],
+  "supporting_reports": [
+    "printed_answer_checks.json",
+    "../master_checks.json",
+    "../format_checks.json",
+    "final_render_manifest.json"
+  ],
+  "unresolved_findings": [],
+  "scope": "Readable-scale page layout and printed answer/model/transcript review. 219 source-to-PDF answer-material checks and 64 utterance checks support completeness. Audio generation, voice quality and audio-to-transcript alignment were not performed in this review."
+}

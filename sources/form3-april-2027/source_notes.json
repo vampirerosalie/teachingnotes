@@ -1,0 +1,138 @@
+{
+  "scope": {
+    "recommendation": "April 2027: Units 7 and 8",
+    "reason": "Continue the approved two-unit monthly sequence after January 1-2, February 3-4 and March 5-6. This is this resource's sequence, not an official national monthly pacing claim.",
+    "textbook": "Close-Up B1 Student's Book, Malaysian Form 3 edition",
+    "page_note": "Printed textbook page numbers below; the AnyFlip digital page number is one higher."
+  },
+  "units": [
+    {
+      "unit": 7,
+      "title": "Extreme Situations",
+      "printed_pages": "83-94",
+      "theme_in_sow": "Health and Environment",
+      "primary_grammar": ["Past perfect simple", "Past perfect continuous", "Contrast with past simple and past continuous in a narrative"],
+      "book_extension_grammar": ["Question tags", "Subject and object questions", "Negative questions"],
+      "grammar_pages": [87, 91],
+      "sow_note": "Lesson 64 explicitly targets past perfect simple versus continuous (SoW p.89). Book pp.90-91 are available as extension in Writing Lesson 69 (SoW p.94).",
+      "reading": "Printed pp.84-85: survival narrative, general understanding, main ideas and reasons; infer meanings from context. Use new original passage rather than reproducing Flight 571 text.",
+      "listening": "Printed p.88: gap fill, predict required information, spelling accuracy.",
+      "speaking": "Printed p.89: describing photos of extreme situations and paraphrasing.",
+      "writing": "Printed pp.92-93: story, narrative tenses, suspense, coherent beginning/middle/ending, rereading/checking.",
+      "writing_adaptation": "Use an original approximately 120-word UASA-style guided narrative, not the book's 100-word supplied-opening task.",
+      "sources": {
+        "contents": "https://online.anyflip.com/kdisn/llop/files/basic-html/page4.html",
+        "second_contents": "https://online.anyflip.com/kdisn/llop/files/basic-html/page5.html",
+        "vocabulary": "https://online.anyflip.com/kdisn/llop/files/basic-html/page87.html",
+        "grammar_primary": "https://online.anyflip.com/kdisn/llop/files/basic-html/page88.html",
+        "collocations": "https://online.anyflip.com/kdisn/llop/files/basic-html/page91.html",
+        "grammar_extension": "https://online.anyflip.com/kdisn/llop/files/basic-html/page92.html",
+        "writing_1": "https://online.anyflip.com/kdisn/llop/files/basic-html/page93.html",
+        "writing_2": "https://online.anyflip.com/kdisn/llop/files/basic-html/page94.html"
+      }
+    },
+    {
+      "unit": 8,
+      "title": "Time to Spare",
+      "printed_pages": "95-106",
+      "theme_in_sow": "People and Culture",
+      "primary_grammar": ["Modals/semi-modals for ability", "Possibility and certainty", "Advice and suggestions"],
+      "primary_forms": ["can", "could", "be able to", "may", "might", "must", "can't", "should", "ought to"],
+      "book_extension_grammar": ["Permission and requests", "Necessity and obligation", "Prohibition", "Lack of obligation or necessity"],
+      "extension_forms": ["can", "could", "may", "must", "have to", "mustn't", "needn't", "don't have to"],
+      "grammar_pages": [99, 103],
+      "sow_note": "Lesson 74 targets book p.99 and offers pp.102-103 as extension (SoW p.99). Do not present mustn't and don't have to as synonyms.",
+      "reading": "Printed pp.96-97: unusual free-time activities, context around lexical gaps; explain own response to reading.",
+      "listening": "Printed p.100: picture multiple choice, predict from pictures, main ideas and details.",
+      "speaking": "Printed p.101: discuss free-time activities/options and possibility; make reasoned decisions.",
+      "writing": "Printed pp.104-105: linking words for adding information, reasons and examples; organise ideas, punctuation, check length. Original textbook task is a 35-45-word postcard.",
+      "writing_adaptation": "Carry forward the approved two-composition format: an original approximately 120-word guided essay about a worthwhile leisure activity. Retain the book's linking/cohesion learning aims, but do not claim it reproduces the textbook postcard format.",
+      "sources": {
+        "vocabulary": "https://online.anyflip.com/kdisn/llop/files/basic-html/page99.html",
+        "grammar_primary": "https://online.anyflip.com/kdisn/llop/files/basic-html/page100.html",
+        "phrasal_verbs": "https://online.anyflip.com/kdisn/llop/files/basic-html/page103.html",
+        "grammar_extension": "https://online.anyflip.com/kdisn/llop/files/basic-html/page104.html",
+        "writing_1": "https://online.anyflip.com/kdisn/llop/files/basic-html/page105.html",
+        "writing_2": "https://online.anyflip.com/kdisn/llop/files/basic-html/page106.html"
+      }
+    }
+  ],
+  "vocabulary_candidates": {
+    "unit7_core_14": ["destination", "strength", "conditions", "companion", "expedition", "limit", "explorer", "journey", "survive", "injure", "panic", "rescue", "exhausted", "ordeal"],
+    "unit7_multiword_verbs_4": ["cope with", "deal with", "give up", "carry on"],
+    "unit7_idiomatic_expressions_2": ["scared to death", "as quick as lightning"],
+    "unit8_core_12": ["photography", "cookery", "martial arts", "drama", "sculpture", "painting", "ballet", "gaming", "audition", "stamina", "talented", "audience"],
+    "unit8_book_phrasal_verbs_8": ["call for", "be cut out for", "find out", "show off", "take to", "take up", "call out", "try out for"],
+    "total_entries": 40,
+    "usage_notes": ["Four Unit 7 multiword verbs are present in the vocabulary tasks; cope with/deal with are often classified more precisely as prepositional verbs.", "be cut out for means suited to something; retain be in the lemma/examples.", "call for means require here; call out means announce/call a name here.", "scared to death and as quick as lightning occur in the Unit 7 writing pages. Treat as idiomatic expressions rather than claiming every collocation is an idiom."]
+  },
+  "vocabulary_chinese_glosses": {
+    "destination": "目的地",
+    "strength": "力量；体力",
+    "conditions": "环境状况；条件",
+    "companion": "同伴",
+    "expedition": "探险；远征",
+    "limit": "极限；限度",
+    "explorer": "探险家",
+    "journey": "旅程",
+    "survive": "幸存；生存下来",
+    "injure": "使受伤",
+    "panic": "惊慌；恐慌",
+    "rescue": "营救；救援",
+    "exhausted": "筋疲力尽的",
+    "ordeal": "痛苦或艰难的经历",
+    "cope with": "应付；处理困难",
+    "deal with": "处理；应对",
+    "give up": "放弃",
+    "carry on": "继续",
+    "scared to death": "吓坏了；怕得要命",
+    "as quick as lightning": "快如闪电",
+    "photography": "摄影",
+    "cookery": "烹饪",
+    "martial arts": "武术",
+    "drama": "戏剧；戏剧表演",
+    "sculpture": "雕塑",
+    "painting": "绘画；画作",
+    "ballet": "芭蕾舞",
+    "gaming": "玩电子游戏",
+    "audition": "试演；试镜",
+    "stamina": "耐力",
+    "talented": "有才华的",
+    "audience": "观众",
+    "call for": "需要；要求",
+    "be cut out for": "适合做；具备所需才能",
+    "find out": "查明；弄清楚",
+    "show off": "炫耀",
+    "take to": "开始喜欢",
+    "take up": "开始从事（爱好等）",
+    "call out": "喊出；叫出（名字）",
+    "try out for": "参加选拔；参加试演"
+  },
+  "essay_blueprints": [
+    {
+      "unit": 7,
+      "working_title": "A Frightening Experience",
+      "genre": "Guided narrative essay",
+      "target_words": 120,
+      "five_full_questions": ["Where were you when the incident happened?", "Who was with you at the time?", "What unexpected problem did you face?", "How did you get help and reach safety?", "What did you learn from the experience?"],
+      "notes": "Students may imagine the event; do not require real trauma disclosure. Make the narrative age-appropriate and plausible. Teach background, earlier event, action, outcome and reflection; do not force every past tense into 120 words."
+    },
+    {
+      "unit": 8,
+      "working_title": "A Hobby Worth Trying",
+      "genre": "Guided descriptive/recommendation essay",
+      "target_words": 120,
+      "five_full_questions": ["What hobby would you recommend to a friend?", "When and where can your friend do this hobby?", "What equipment or materials will your friend need?", "How can your friend begin safely and improve?", "Why is this hobby a worthwhile way to spend free time?"],
+      "notes": "Use a familiar non-sport option such as photography, painting, cookery or drama to distinguish this from March's sports essay. Naturally use can/should/needn't and linking words; require a reason/example rather than merely listing benefits."
+    }
+  ],
+  "syllabus_crosscheck": {
+    "document": "Kementerian Pendidikan Malaysia: Secondary Form 3 Scheme of Work",
+    "host_note": "KPM-authored document accessed through a public mirror, not an official KPM hostname.",
+    "url": "https://alia.samsulzamzuri.com/wp-content/uploads/2024/08/SOW-Form-3.pdf",
+    "unit7_sow_pages": "87-95 (Lessons 62-70)",
+    "unit8_sow_pages": "97-105 (Lessons 72-80)",
+    "alignment_summary": "Unit 7: main ideas/context, paraphrasing and narrative language. Unit 8: personal reading response, reasoning about options, modals and organised linked writing. Writing 4.1.5 appears explicitly in Unit 8 Lessons 79-80."
+  },
+  "exam_format_note": "Both essays are original UASA-style Part 2 note-expansion practice following the approved March mother format. About 120 words, five complete WH questions and clear writing space. Do not call the whole custom packet an exact official UASA paper or verified 2027 MPTg3 paper."
+}

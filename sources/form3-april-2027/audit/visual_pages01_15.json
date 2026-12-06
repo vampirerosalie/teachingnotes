@@ -1,0 +1,77 @@
+{
+  "reviewer": "root",
+  "status": "passed",
+  "method": "Opened every Poppler 100 dpi PNG individually, not contact sheets. Final SHA will be attached after comparing final renders and rechecking changed pages.",
+  "pages": [
+    {
+      "page": 1,
+      "finding": "Two integrated stimuli clear; notice/chat full copy; response choices separate and comfortably spaced."
+    },
+    {
+      "page": 2,
+      "finding": "Timetable readable; email content and closing left-aligned; question options fit."
+    },
+    {
+      "page": 3,
+      "finding": "Poster/ticket lettering readable; both question sets fit with clear spacing."
+    },
+    {
+      "page": 4,
+      "finding": "Diary and course table legible; no broken rows; updated plausible options fit."
+    },
+    {
+      "page": 5,
+      "finding": "Cookery review and trip message integrated in images; two complete sets present."
+    },
+    {
+      "page": 6,
+      "finding": "Clay instructions and backstage announcement complete; no image/options overlap."
+    },
+    {
+      "page": 7,
+      "finding": "Error passage inside one box, underlined targets13–22, two five-row answer tables below; roomy."
+    },
+    {
+      "page": 8,
+      "finding": "Article title and paragraphs inside one box;13pt readable body; no clipping."
+    },
+    {
+      "page": 9,
+      "finding": "10-row factfile; prompts left, answer numbers right; ample writing area."
+    },
+    {
+      "page": 10,
+      "finding": "Part4 article occupies full-size box with clear paragraph spaces; footer separate."
+    },
+    {
+      "page": 11,
+      "finding": "Q33–40 separated, real inline blanks36/38/40, bottom Meaning/Word table41/42 gives no paragraph clues."
+    },
+    {
+      "page": 12,
+      "finding": "Part5 first text full-sized with generous line spacing; six numbered blanks readable, no overlap."
+    },
+    {
+      "page": 13,
+      "finding": "Eight A–H options inside one box; aligned letters; long options wrap at most two lines."
+    },
+    {
+      "page": 14,
+      "finding": "Part5 second text fills page comfortably; gaps49–54 present; bottom text remains above footer."
+    },
+    {
+      "page": 15,
+      "finding": "Second A–H option box consistent with first; no clipping or crowding."
+    }
+  ],
+  "unresolved_visual_must_fix": [],
+  "pdf_sha256": "bb0bc14b725cb79e46d432dade1d4813dd785e85597bcd0a2138d740631b95da",
+  "final_changed_pages_reopened": [
+    1,
+    2,
+    5,
+    6
+  ],
+  "final_changed_pages_findings": "All four revised options match source and fit existing spacing; no new wrap, overlap or clipped words.",
+  "final_comparison_evidence": "final_render_manifest.json: other eleven pages identical to individually reviewed previews."
+}

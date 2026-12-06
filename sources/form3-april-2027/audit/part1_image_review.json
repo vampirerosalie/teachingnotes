@@ -1,0 +1,94 @@
+{
+  "reviewer": "Independent listening/content agent",
+  "status": "12 of 12 actual image assets visually inspected; no must-fix errors found",
+  "method": "Opened every original prompt PNG and compared its visible wording with reading.json. Also inspected every image at the intended maximum 500 pt width / 208 pt height represented at 96 dpi on three review-only proof sheets. Source assets and builders were not edited.",
+  "scale_proofs": ["part1_dense_at_96dpi.png", "part1_scale_group_2.png", "part1_scale_group_3.png"],
+  "images": [
+    {
+      "number": 1,
+      "file": "assets/prompt_01.png",
+      "result": "pass",
+      "text": "All three notice paragraphs match. Town route, visitor centre, 8.30 a.m., closed riverside car park, parking behind the centre and next-month transfer at no charge are present and correct.",
+      "visual": "Large notice board separates text from rainy scenery. Parking arrow and closed path support the context without contradicting it. The smallest body text of the set remains readable at the tested scale."
+    },
+    {
+      "number": 2,
+      "file": "assets/prompt_02.png",
+      "result": "pass",
+      "text": "Four messages match exactly in substance and sequence. Aina leaves at four; her scene is 3.15 to 3.45; discussion is recorded afterwards; suggestions follow listening and are due Thursday.",
+      "visual": "Aina and Mr Lee alternate clearly. Speech tails point to the correct portrait. All dialogue is legible and stays within its bubble at the tested scale."
+    },
+    {
+      "number": 3,
+      "file": "assets/prompt_03.png",
+      "result": "pass",
+      "text": "One-hour sessions, ten-minute room transfer and 9.30 a.m.-noon availability match. Table: Photography 9.30 / 11.00 Studio; Pottery 10.00 / 11.00 Workshop; Drama 9.00 / 10.30 Hall.",
+      "visual": "Three columns and three activity rows are aligned, with no missing border or number. Times remain large and readable at the tested scale."
+    },
+    {
+      "number": 4,
+      "file": "assets/prompt_04.png",
+      "result": "pass",
+      "text": "FROM HANA / TO DANIEL, greeting, all body text and closing match. The checked list from Mrs Tan and the two groups meeting elsewhere are intact.",
+      "visual": "Hi Daniel, Thanks and Hana are left-aligned, including the closing/name required by the user's format. Hall illustration is outside the text area; no clipping or overlap."
+    },
+    {
+      "number": 5,
+      "file": "assets/prompt_05.png",
+      "result": "pass",
+      "text": "Own photograph taken this week; cropping/brightness allowed; digital addition/removal prohibited; equipment price irrelevant; Friday 6 p.m. deadline all match.",
+      "visual": "The ordinary mug and camera support the photographic context. Deadline is clear in a separate banner; no visual cue reverses the editing rules."
+    },
+    {
+      "number": 6,
+      "file": "assets/prompt_06.png",
+      "result": "pass",
+      "text": "Friday cancellation, Sunday indoor validity, refund request by Monday noon, no automatic refund and no further exchange after Sunday use all match. Booking reference F482 is correct.",
+      "visual": "Ticket layout is clean; perforation and cinema image stay outside the text. All conditions remain readable at the tested scale."
+    },
+    {
+      "number": 7,
+      "file": "assets/prompt_07.png",
+      "result": "pass",
+      "text": "Full diary paragraph matches, including Zara's three unsuccessful attempts beside the finished one and the writer's short improvement note.",
+      "visual": "A cracked bowl accurately supports the text. Notebook decoration does not cover any words; body text is generously sized."
+    },
+    {
+      "number": 8,
+      "file": "assets/prompt_08.png",
+      "result": "pass",
+      "text": "Irfan's beginner status, RM40 limit and lack of materials are correct. Colour Start RM35/includes materials; Paint Outdoors RM30/bring materials; Develop Your Style RM40/experienced painters/includes materials all match.",
+      "visual": "Three-column table has clear row separation. The final materials entry wraps within its own cell. All prices and qualifying conditions are readable."
+    },
+    {
+      "number": 9,
+      "file": "assets/prompt_09.png",
+      "result": "pass",
+      "text": "Full review matches: comparing work with instructions takes longer but helps diagnose wet dough; the recommendation is for learning, not having a meal prepared.",
+      "visual": "Apron and mixing-bowl decoration stay outside the wording. No omitted or obscured word at the intended scale."
+    },
+    {
+      "number": 10,
+      "file": "assets/prompt_10.png",
+      "result": "pass",
+      "text": "Both leader messages match: wait inside, staff announce coach arrival, parent must speak directly to leader, another pupil's message is insufficient, others return together.",
+      "visual": "Coach, visitor centre and leader badge clarify the context without replacing text. The collection condition remains easy to read."
+    },
+    {
+      "number": 11,
+      "file": "assets/prompt_11.png",
+      "result": "pass",
+      "text": "Shape/paint today, two days to dry, collect Tuesday or Wednesday, receive ribbon at collection and attach it at home all match. The warning not to attach ribbon today is intact.",
+      "visual": "Drying shelf and completed decoration illustrate different stages. They do not obscure the distinction between today's work and work after collection."
+    },
+    {
+      "number": 12,
+      "file": "assets/prompt_12.png",
+      "result": "pass",
+      "text": "Acting experience unnecessary; experienced helper trains beginners; Wednesday 4 p.m. training required for Saturday; absence means next month's group. All wording and timing match.",
+      "visual": "Theatre curtains and props box fit backstage work. Body text and timing remain legible; no clipped line or malformed lettering."
+    }
+  ],
+  "must_fix": [],
+  "limitations": "This review checks the standalone prompt assets at the planned size. The parent's final PDF review still needs to confirm their position relative to questions/options and page margins."
+}

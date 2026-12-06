@@ -1,0 +1,122 @@
+{
+  "scope": "Ten distinct PDF review passes; not a claim that MP3 audio has been generated.",
+  "status": "PDF checks passed; MP3 pending verified voice settings",
+  "pdf_sha256": "bb0bc14b725cb79e46d432dade1d4813dd785e85597bcd0a2138d740631b95da",
+  "checked_at_utc": "2026-12-06T13:41:10.740838+00:00",
+  "gates": [
+    {
+      "number": 1,
+      "name": "课本范围与教学目标",
+      "status": "passed",
+      "evidence": [
+        "source_notes.json",
+        "audit/independent_grammar.json",
+        "audit/independent_listening.json"
+      ],
+      "result": "Units7–8，语法核心与拓展分开；原创练习对应学习目标。"
+    },
+    {
+      "number": 2,
+      "name": "母版结构与页序",
+      "status": "passed",
+      "evidence": [
+        "format_requirements.json",
+        "audit/mother_format_contract.json",
+        "format_checks.json"
+      ],
+      "result": "49页，四页语法图解；其余保留母版框线、题型与页序。"
+    },
+    {
+      "number": 3,
+      "name": "题号与内容完整性",
+      "status": "passed",
+      "evidence": [
+        "master_checks.json",
+        "page_index.json"
+      ],
+      "result": "Reading54题、Grammar20题、Vocabulary40项、两篇作文、Listening25题与五例齐全。"
+    },
+    {
+      "number": 4,
+      "name": "阅读难度与改写",
+      "status": "passed",
+      "evidence": [
+        "audit/reading_independent_review.json",
+        "audit/reading_part1_2_final.json"
+      ],
+      "result": "Part1改进四个干扰项，Part3/4改写提问，Part5检验衔接而非只找相同单词。"
+    },
+    {
+      "number": 5,
+      "name": "题目与答案一致",
+      "status": "passed",
+      "evidence": [
+        "audit/printed_answer_checks.json",
+        "audit/independent_grammar.json",
+        "audit/independent_listening.json"
+      ],
+      "result": "219项实际印刷答案、解释、范文对照；Q7旧解释、GrammarQ14多余to、ListeningQ24单位已修正。"
+    },
+    {
+      "number": 6,
+      "name": "插图文字与选项对应",
+      "status": "passed",
+      "evidence": [
+        "audit/part1_image_review.json",
+        "audit/grammar_listening_art_review.json",
+        "asset_manifest.json"
+      ],
+      "result": "12张图文一体提示、4张语法图、18幅听力图逐一校对；17个素材可从PDF恢复。"
+    },
+    {
+      "number": 7,
+      "name": "字号、行距与作答空间",
+      "status": "passed",
+      "evidence": [
+        "format_checks.json",
+        "audit/visual_pages01_15.json",
+        "audit/visual_pages16_33.json"
+      ],
+      "result": "Times New Roman；Part4保留句中空格；作文五问气泡图及每篇独立整页书写线。"
+    },
+    {
+      "number": 8,
+      "name": "最终文件逐页与双渲染器检查",
+      "status": "passed",
+      "evidence": [
+        "audit/final_render_manifest.json",
+        "audit/visual_pages01_15.json",
+        "audit/visual_pages16_33.json",
+        "audit/visual_pages34_49.json"
+      ],
+      "result": "49页逐页阅读检查；最终重渲染全部49页，6页变化重看；第二渲染器抽查语法、气泡、裁图与中文。"
+    },
+    {
+      "number": 9,
+      "name": "听力纸本与听力稿核对",
+      "status": "passed",
+      "evidence": [
+        "audit/independent_listening.json",
+        "master_checks.json"
+      ],
+      "result": "五部分题目、例题、字数限制、答案、64段台词核对；本项不宣称MP3已制作或试听。"
+    },
+    {
+      "number": 10,
+      "name": "云端交付与可恢复来源",
+      "status": "passed",
+      "evidence": [
+        "delivery.json",
+        "asset_manifest.json",
+        "restore_assets.py"
+      ],
+      "result": "Drive文件大小、SHA256、MD5及权限与最终PDF一致；源码及17幅素材的恢复清单一并保存。"
+    }
+  ],
+  "audio_status": {
+    "status": "not_generated_not_verified",
+    "included": "25 questions, five examples, keys and complete scripts",
+    "pending": "Actual voice configuration of latest approved February/March recordings has not been verified; user clarification pending."
+  },
+  "limitations": "Automated counts alone do not establish semantic or visual quality; actual visual/content reviews are separately recorded. No claim of absolute error impossibility."
+}

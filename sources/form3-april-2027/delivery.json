@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "name": "Form_3_English_April_2027_Units_7_8.pdf",
+  "units": [
+    7,
+    8
+  ],
+  "pages": 49,
+  "bytes": 50325973,
+  "sha256": "bb0bc14b725cb79e46d432dade1d4813dd785e85597bcd0a2138d740631b95da",
+  "md5": "e151d159e937cd2853997d82bea5765c",
+  "source_sha256": {
+    "reading.json": "65595540873b54dfd3ebdb4db8f72cfc970046da78d67cac6c816da19635688b",
+    "grammar_writing.json": "a12c02d369f78fd83a10fdf7f140cf6d02395cf57f6a2e389bcf487f85d70f1c",
+    "listening.json": "07fefccc3434311548db97a85151dae21618862a93deabf606327f88e3de396d"
+  },
+  "drive_id": "12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1",
+  "drive_url": "https://drive.google.com/file/d/12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1/view",
+  "drive_verification": "files.get reported exact matching SHA256, MD5, byte size and anyone-reader permission; expected BI folder parent confirmed.",
+  "library_url": "https://vampirerosalie.github.io/teachingnotes/",
+  "library_path": "Form 3 / BI / April",
+  "public_pdf_url": "https://vampirerosalie.github.io/teachingnotes/assets/materials/f3-bi-units7-8-april-2027.pdf",
+  "github_publication_status": "prepared; verify the publication commit Actions and deployed bytes after branch update",
+  "audio": {
+    "status": "not_generated_not_verified",
+    "included": "25 questions, five examples, keys and complete scripts",
+    "pending": "Actual voice configuration of latest approved February/March recordings has not been verified; user clarification pending."
+  }
+}

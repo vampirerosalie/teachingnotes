@@ -1,0 +1,174 @@
+{
+  "reviewer": "march_listening",
+  "status": "passed",
+  "pdf": "Form_3_English_April_2027_Units_7_8.pdf",
+  "pdf_sha256": "bb0bc14b725cb79e46d432dade1d4813dd785e85597bcd0a2138d740631b95da",
+  "earlier_pdf_sha256_with_stale_state": "d2de82c2056464de0182031037b7a90844aea4fc07b5abdd7625a5f32a126f28",
+  "method": "Each page-16.png through page-33.png was opened individually at readable full-page size. This is not a contact-sheet-only review. Actual source artwork was separately viewed and proofread.",
+  "scope": "Only pages 16–33. No claim about pages 1–15 or 34–49 in this record. No audio generated or auditioned. Earlier stale PDF/preview misalignment was resolved by the final rebuild. The final page 21 was reopened and proofread; all 18 final preview hashes match the synchronized previews. Cross-renderer pages 16, 21, 23, 27 and 33 were also individually opened and visually checked.",
+  "pages": [
+    {
+      "page": 16,
+      "status": "passed",
+      "findings": "All four past-tense panels and examples clear; both form summaries and Chinese strips fit. No clipped words or footer collision."
+    },
+    {
+      "page": 17,
+      "status": "passed",
+      "findings": "Question tags, subject/object questions and negative-question guidance readable and accurate. Chinese and bottom Yes/No examples remain inside borders."
+    },
+    {
+      "page": 18,
+      "status": "passed",
+      "findings": "Ability/possibility/deduction/advice panels clear. Red-painting/only-blue-paint example matches the picture; ought to and future be able to forms intact."
+    },
+    {
+      "page": 19,
+      "status": "passed",
+      "findings": "Permission, obligation, prohibition and lack of necessity clearly separated. Mustn't versus don't have to/needn't and their Chinese meanings are correct."
+    },
+    {
+      "page": 20,
+      "status": "passed",
+      "findings": "Questions 1–10 have generous separation. Inline blanks and final short-answer lines fit. No clipped instructions or bottom text."
+    },
+    {
+      "page": 21,
+      "status": "passed",
+      "findings": "Final page visibly retains Use might to show uncertainty in Q12 and Give advice using ought in Q13. Q14 correctly says (mustn't / don't have to) go inside, without an extra to. The remaining items and generous transformation-answer lines fit. The second renderer independently displays the same corrected text and layout."
+    },
+    {
+      "page": 22,
+      "status": "passed",
+      "findings": "Planning advice and paragraph-development example readable. Both large instructional boxes contain all text with ample margins."
+    },
+    {
+      "page": 23,
+      "status": "passed",
+      "findings": "Story task has five complete prompts within ovals. Connector lines do not cross text. Ruled answer area and page number clear."
+    },
+    {
+      "page": 24,
+      "status": "passed",
+      "findings": "Full-page ruled story continuation has consistent line spacing and complete borders; footer is outside the writing area."
+    },
+    {
+      "page": 25,
+      "status": "passed",
+      "findings": "Hobby essay has five complete prompts. The equipment/materials question uses three lines, all fully within its oval; no border collision. Main title and answer lines fit."
+    },
+    {
+      "page": 26,
+      "status": "passed",
+      "findings": "Full-page ruled second-essay continuation has consistent line spacing and complete borders."
+    },
+    {
+      "page": 27,
+      "status": "passed",
+      "findings": "Listening example and Q1–2 have all nine correct crops, captions and A/B/C labels. Example B is marked. Objects/people not obscured by neighbouring atlas cells."
+    },
+    {
+      "page": 28,
+      "status": "passed",
+      "findings": "Listening Q3–5 have all nine correct crops, captions and A/B/C labels; guitar/camera/pottery, stage/keyboard/lights, shelter/bridge/river distinct."
+    },
+    {
+      "page": 29,
+      "status": "passed",
+      "findings": "Part 2 instructions, Monday example C, five day blanks and all eight A–H options are readable with adequate separation."
+    },
+    {
+      "page": 30,
+      "status": "passed",
+      "findings": "Part 3 example and all five questions with three choices each fit within page. Last option remains above footer, no collision or cropped line."
+    },
+    {
+      "page": 31,
+      "status": "passed",
+      "findings": "Film-making workshop form contains clear word limit, Saturday example and complete Q16–20 prompts and answer lines. Table text stays inside cells."
+    },
+    {
+      "page": 32,
+      "status": "passed",
+      "findings": "Adventure-story form contains clear word limit, May example and complete Q21–25 prompts and answer lines. Wrapped prompt text remains inside cells."
+    },
+    {
+      "page": 33,
+      "status": "passed",
+      "findings": "All four weekly tables and 40 entries visible. English phrases and Chinese meanings legible; long items and two-line be cut out for meaning fit, no missing CJK glyphs observed."
+    }
+  ],
+  "issues": [
+    {
+      "id": "grammar-q14-extra-to",
+      "page": 21,
+      "severity": "must_fix",
+      "text_seen": "Students ______ (mustn't / don't have to) to go inside.",
+      "correction": "Students ______ (mustn't / don't have to) go inside.",
+      "state": "Resolved and visually verified in previews_final/page-21.png and audit/second_renderer/page-21.png."
+    },
+    {
+      "id": "grammar-source-preview-pdf-sync",
+      "page": 21,
+      "severity": "must_fix",
+      "finding": "Earlier PDF omitted the Q12 might and Q13 ought instructions retained in JSON. Without these hints the primary answer was not unique.",
+      "resolution": "Final rebuild preserves Use might / Give advice using ought and synchronized final previews.",
+      "state": "Resolved; both hints visually present in the final and second-renderer page 21."
+    }
+  ],
+  "unresolved_issues": [],
+  "cross_renderer_review": [
+    {
+      "page": 16,
+      "result": "passed",
+      "finding": "Illustrated grammar, English and Chinese remain complete and readable."
+    },
+    {
+      "page": 21,
+      "result": "passed",
+      "finding": "Q12 and Q13 hints retained; Q14 extra to removed; answer lines and text intact."
+    },
+    {
+      "page": 23,
+      "result": "passed",
+      "finding": "Five bubble prompts, connectors and ruled writing area are complete, without border collisions."
+    },
+    {
+      "page": 27,
+      "result": "passed",
+      "finding": "All nine first-page listening choices remain correctly cropped and labelled."
+    },
+    {
+      "page": 33,
+      "result": "passed",
+      "finding": "All 40 vocabulary entries and Chinese meanings render correctly; long phrases remain inside table cells."
+    }
+  ],
+  "final_preview_sha256": {
+    "16": "58d68eec162ae923a9c131eccf250fce90416f2528e6a5ae951c6aed247b244e",
+    "17": "2c6e6e392584c0dd026f777db3d32d330b1abb6b28cee7b6b58e70ddda64755b",
+    "18": "675fb9712630c696e65bf5e2a10db1cb017f670125d4c6542aa655466109f286",
+    "19": "ead8aacfcbf4eac2c3fde8fa635284f1240a1d289eac6046404ecbf4b096fdea",
+    "20": "5d13b8505e344789658dbb137b0f8d472062f9d87b54870c18448e08e0c6831d",
+    "21": "05bc32bfb14b8f4a500402116356e0e0c2f87c18905dbe4967d9600cc18f3adf",
+    "22": "d41de13724f190594160ae6d29064d48b24ae86ee90c7fd9f4488bd6964a7a1e",
+    "23": "4f7688788f08b0e8e20e8fcc06aaf3aacd8a55f58ae2befd5f3f79618cebb649",
+    "24": "e72ea622e86c5684324dc87fbcfae3be7744a5cbc821f83154f80f4851ac4c1e",
+    "25": "59ebc08398a0d959edc44289f820204e500ee09cc3dfe93a3c827055ea8b79b5",
+    "26": "bc7e6dfd3d65455c8ddc455a6a9bac1e9cd1edd3d20e871f961e21f116d18fa4",
+    "27": "36d632549a8910c88fa4f5bc8557537f85cdc7d25bc30f8ff491e50dd6f059fd",
+    "28": "60ab3cf91956d83729754d304127fd9a2de62c9df7645b83ae8067cd593c4302",
+    "29": "dd70f8f5e882d10714061381723274c1ec53b163fe405aadf48df388aa541a01",
+    "30": "fc2af504d5572f96de5266cab5587f1832c524149ecfc7182b4944a1a6ef56d0",
+    "31": "de9662b0f23da883ee52939af7079f1969d668c97230ed49bba62608373b3830",
+    "32": "7cb70b426681bfe34bb505d2973a1e9578e63fa2e5965948275a8d9bde11854d",
+    "33": "55132baa7b0e215ceede64a14d6624f79e50f9cf06e03aa8759338e9f13649f0"
+  },
+  "second_renderer_sha256": {
+    "16": "996a8bd67461d4da948c06bfac119dc738a95b63012e54b14c756a3fd0209b04",
+    "21": "e39fe5edd4fab24a32bcd733323338c80bb975b1128775ead41e96a62eb8c57e",
+    "23": "58fa964f80a4f661703fdb57784f124463e2f839656833167b88738cb95f6ab9",
+    "27": "25c01dcdb7802b83679e98f0f1f172570d68fe2695ee8d880915d55807f20af6",
+    "33": "ccbf061ac83452279115be5672fb8e655fb2476bae31b176d3910b462b4ada91"
+  }
+}

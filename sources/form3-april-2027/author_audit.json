@@ -1,0 +1,304 @@
+{
+  "role": "Reading author check; independent review still required",
+  "source_file": "tmp/april2027/reading.json",
+  "question_count": 54,
+  "exact_sequence_1_to_54": true,
+  "passage_word_counts": {
+    "part2": 214,
+    "part3": 324,
+    "part4": 362
+  },
+  "part1_structure": [
+    {
+      "number": 1,
+      "answer": "B",
+      "maximum_option_characters": 89.0
+    },
+    {
+      "number": 2,
+      "answer": "C",
+      "maximum_option_characters": 86.0
+    },
+    {
+      "number": 3,
+      "answer": "A",
+      "maximum_option_characters": 44.0
+    },
+    {
+      "number": 4,
+      "answer": "B",
+      "maximum_option_characters": 81.0
+    },
+    {
+      "number": 5,
+      "answer": "A",
+      "maximum_option_characters": 96.0
+    },
+    {
+      "number": 6,
+      "answer": "C",
+      "maximum_option_characters": 75.0
+    },
+    {
+      "number": 7,
+      "answer": "C",
+      "maximum_option_characters": 87.0
+    },
+    {
+      "number": 8,
+      "answer": "A",
+      "maximum_option_characters": 84.0
+    },
+    {
+      "number": 9,
+      "answer": "B",
+      "maximum_option_characters": 94.0
+    },
+    {
+      "number": 10,
+      "answer": "C",
+      "maximum_option_characters": 68.0
+    },
+    {
+      "number": 11,
+      "answer": "A",
+      "maximum_option_characters": 66.0
+    },
+    {
+      "number": 12,
+      "answer": "B",
+      "maximum_option_characters": 75.0
+    }
+  ],
+  "part1_key_distribution": [
+    {
+      "letter": "A",
+      "count": 4
+    },
+    {
+      "letter": "B",
+      "count": 4
+    },
+    {
+      "letter": "C",
+      "count": 4
+    }
+  ],
+  "part2_single_word_error_count": 10,
+  "extractive_answers": [
+    {
+      "number": 23,
+      "answer": "passing traffic",
+      "word_count": 2,
+      "source_phrase_found": true
+    },
+    {
+      "number": 24,
+      "answer": "public library",
+      "word_count": 2,
+      "source_phrase_found": true
+    },
+    {
+      "number": 25,
+      "answer": "six neighbours",
+      "word_count": 2,
+      "source_phrase_found": true
+    },
+    {
+      "number": 26,
+      "answer": "four minutes",
+      "word_count": 2,
+      "source_phrase_found": true
+    },
+    {
+      "number": 27,
+      "answer": "green cards",
+      "word_count": 2,
+      "source_phrase_found": true
+    },
+    {
+      "number": 28,
+      "answer": "printed summaries",
+      "word_count": 2,
+      "source_phrase_found": true
+    },
+    {
+      "number": 29,
+      "answer": "each speaker",
+      "word_count": 2,
+      "source_phrase_found": true
+    },
+    {
+      "number": 30,
+      "answer": "school server",
+      "word_count": 2,
+      "source_phrase_found": true
+    },
+    {
+      "number": 31,
+      "answer": "English teacher",
+      "word_count": 2,
+      "source_phrase_found": true
+    },
+    {
+      "number": 32,
+      "answer": "comment box",
+      "word_count": 2,
+      "source_phrase_found": true
+    },
+    {
+      "number": 33,
+      "answer": "a damaged footbridge",
+      "word_count": 3,
+      "source_phrase_found": true
+    },
+    {
+      "number": 34,
+      "answer": "a village hall",
+      "word_count": 3,
+      "source_phrase_found": true
+    },
+    {
+      "number": 35,
+      "answer": "The centre manager",
+      "word_count": 3,
+      "source_phrase_found": true
+    },
+    {
+      "number": 36,
+      "answer": "a printed route card",
+      "word_count": 4,
+      "source_phrase_found": true
+    },
+    {
+      "number": 37,
+      "answer": "a storytelling game",
+      "word_count": 3,
+      "source_phrase_found": true
+    },
+    {
+      "number": 38,
+      "answer": "the school office",
+      "word_count": 3,
+      "source_phrase_found": true
+    },
+    {
+      "number": 39,
+      "answer": "her notebook",
+      "word_count": 2,
+      "source_phrase_found": true
+    },
+    {
+      "number": 40,
+      "answer": "staying together",
+      "word_count": 2,
+      "source_phrase_found": true
+    },
+    {
+      "number": 41,
+      "answer": "reluctant",
+      "word_count": 1,
+      "source_phrase_found": true
+    },
+    {
+      "number": 42,
+      "answer": "reassured",
+      "word_count": 1,
+      "source_phrase_found": true
+    }
+  ],
+  "part4_sentence_completions": [
+    36,
+    38,
+    40
+  ],
+  "part4_vocabulary_numbers": [
+    41,
+    42
+  ],
+  "part5_structure": [
+    {
+      "title": "Before We Pressed Send",
+      "gaps": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "correct_letters": [
+        "D",
+        "A",
+        "C",
+        "E",
+        "F",
+        "G"
+      ],
+      "unused_letters": [
+        "B",
+        "H"
+      ],
+      "visible_body_words": 281,
+      "completed_text_words": 360
+    },
+    {
+      "title": "Behind the Curtain",
+      "gaps": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "correct_letters": [
+        "G",
+        "A",
+        "C",
+        "D",
+        "E",
+        "H"
+      ],
+      "unused_letters": [
+        "B",
+        "F"
+      ],
+      "visible_body_words": 292,
+      "completed_text_words": 374
+    }
+  ],
+  "issues": [],
+  "manual_author_checks": {
+    "original_content": "All passages, stimuli and questions are newly authored; textbook topics/grammar only were used as alignment sources.",
+    "part1": "All twelve items have one best answer. Wrong options describe plausible partial compliance, a changed time/condition, or an unsupported inference. Q8 distractors were revised to satisfy only some stated needs; Q7 B now incorrectly delays displaying an imperfect work until a successful replacement exists. Stimulus text remains unchanged after image delivery.",
+    "part2": "Each marked error needs one word replacement. No intended correction requires changing adjacent words. All ten answers were read back in the completed narrative.",
+    "part3": "Ten prompts recast the source relationships using purpose/function, not identical sentence openings. Examples: longest permitted running time -> set a limit; backup protects against device failure -> copies on server; authorised online release -> only teacher can upload. All answer phrases are at most three words.",
+    "part4": "Direct questions alternate with three inline sentence completions. The prompts paraphrase unavailable route, revised pickup, reliable update and changing priorities. Vocabulary questions provide meaning only, with no location hints. All answer phrases are at most five words.",
+    "part5": "Each gap was checked against preceding and following sentences and all eight options. Correct answers link cause/result, contrast, anaphora or a revised judgement. Distractors are related to the topic but break chronology or conflict with the subsequent action; no answer depends only on a repeated object name.",
+    "age_and_safety": "School/community hobby contexts, familiar A2/B1 language with selected challenge vocabulary. Unexpected situations are handled by guides/teachers and verified transport arrangements. No detailed survival manoeuvres or invitation to enter unsafe areas.",
+    "layout_pending": "Final two-line option fit and page spacing require root render inspection; author check does not claim these have passed."
+  },
+  "part5_unused_option_review": [
+    {
+      "text": "Before We Pressed Send",
+      "letter": "B",
+      "reason": "Selecting a new photograph does not bridge the old-date discovery and the statement about that familiar but outdated scene. Elsewhere no adjacent sentences establish a photo-selection task."
+    },
+    {
+      "text": "Before We Pressed Send",
+      "letter": "H",
+      "reason": "Waiting for a definite arrival time conflicts with sending the current checked update and promising a later update when timing is known."
+    },
+    {
+      "text": "Behind the Curtain",
+      "letter": "B",
+      "reason": "Stopping actors after every effect is not the timing solution shown and would oppose keeping the final scene moving."
+    },
+    {
+      "text": "Behind the Curtain",
+      "letter": "F",
+      "reason": "Demanding identical speaking speeds conflicts with the next sentence, where the operator changes to following cues rather than the clock."
+    }
+  ]
+}

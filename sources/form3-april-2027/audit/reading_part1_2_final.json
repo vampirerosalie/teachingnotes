@@ -1,0 +1,277 @@
+{
+  "reviewer": "research_march",
+  "reviewer_disclosure": "Fresh final review by the original Part1/2 author, not independent of initial authorship. Parent separately reviews the same options and applies any accepted changes.",
+  "review_date": "2026-12-06",
+  "source": "tmp/april2027/reading.json",
+  "content_sha256_at_review": "746B74D56BB3D80FE6768142F4A9D1573D92CEDCEEA92FEB05F05FCEA79D18A6",
+  "pdf": "tmp/april2027/Form_3_English_April_2027_Units_7_8.pdf",
+  "pdf_sha256_at_review": "D2DE82C2056464DE0182031037B7A90844AEA4FC07B5ABDD7625A5F32A126F28",
+  "viewed_images": [
+    "previews/page-01.png",
+    "previews/page-02.png",
+    "previews/page-03.png",
+    "previews/page-04.png",
+    "previews/page-05.png",
+    "previews/page-06.png",
+    "previews/page-07.png"
+  ],
+  "method": "Read all source stimulus text, questions, options, keys and reasons, independently solved each item afresh, then opened and visually read all seven actual rendered pages. No source, PDF or image modified by this review.",
+  "status": "SOURCE PASS after parent-applied refinements. All five findings closed in source; original seven rendered pages visually passed before these text-only refinements. Post-change PDF sync remains with parent final render check.",
+  "part1": [
+    {
+      "q": 1,
+      "page": 1,
+      "key": "B",
+      "key_check": "Town route replaces riverside route, visitor-centre time/place unchanged.",
+      "distractors": "A mistakes changed parking for a changed meeting building. C invents a connection between parking and a new booking, making it weaker than a genuine condition misread; strengthen as proposed below.",
+      "result": "pass_after_source_refinement"
+    },
+    {
+      "q": 2,
+      "page": 1,
+      "key": "C",
+      "key_check": "Scene finishes 3.45 before four; later recorded discussion informs Thursday suggestions.",
+      "distractors": "A unnecessarily skips the scene and uses the superseded tonight timing; B reverses listen-before-suggest sequence. Both plausible reading errors.",
+      "result": "pass"
+    },
+    {
+      "q": 3,
+      "page": 2,
+      "key": "A",
+      "key_check": "9.30 photography ends10.30; 11.00 pottery finishes noon, leaving the required ten-minute transfer.",
+      "distractors": "B and C each appear possible if the transfer time is ignored; neither satisfies all constraints.",
+      "result": "pass"
+    },
+    {
+      "q": 4,
+      "page": 2,
+      "key": "B",
+      "key_check": "Daniel should update current activity information using the checked list; two groups remain elsewhere.",
+      "distractors": "A wrongly turns updating information into persuading groups to move. C keeping the old poster is explicitly contradicted and somewhat artificial; strengthen as proposed.",
+      "result": "pass_after_source_refinement"
+    },
+    {
+      "q": 5,
+      "page": 3,
+      "key": "A",
+      "key_check": "A combines current-week image with permitted cropping.",
+      "distractors": "B meets date rule but violates digital-object rule. C meets ownership/brightness/deadline conditions but fails current-week condition. Strong partial-condition distractors.",
+      "result": "pass"
+    },
+    {
+      "q": 6,
+      "page": 3,
+      "key": "C",
+      "key_check": "Refund requires a request by Monday noon.",
+      "distractors": "A misreads deadline as automatic refund; B confuses exchange and refund routes, both present in the ticket conditions.",
+      "result": "pass"
+    },
+    {
+      "q": 7,
+      "page": 4,
+      "key": "C",
+      "key_check": "Writer learns that showing difficulties enables discussion of improvement.",
+      "distractors": "A overgeneralises visitors' interest into a popularity claim; B wrongly makes a successful replacement a prerequisite for showing the flawed attempt.",
+      "result": "pass_after_source_refinement"
+    },
+    {
+      "q": 8,
+      "page": 4,
+      "key": "A",
+      "key_check": "Colour Start satisfies budget, beginner level and lack of materials.",
+      "distractors": "B has genuine advantages but requires own materials; C meets money/equipment conditions but requires experience. Both need multi-condition reading.",
+      "result": "pass"
+    },
+    {
+      "q": 9,
+      "page": 5,
+      "key": "B",
+      "key_check": "Reviewer values guidance that helps diagnose mistakes.",
+      "distractors": "A confuses initial expectation with actual method. C abandoning instructions whenever slow is too weak; substitute plausible but unsupported demonstration-based teaching method.",
+      "result": "pass_after_source_refinement"
+    },
+    {
+      "q": 10,
+      "page": 5,
+      "key": "C",
+      "key_check": "Parent must speak directly to leader before collection.",
+      "distractors": "A uses explicitly insufficient indirect communication; B omits direct confirmation. Both are plausible incomplete fulfilment of the same collection instruction.",
+      "result": "pass"
+    },
+    {
+      "q": 11,
+      "page": 6,
+      "key": "A",
+      "key_check": "Ribbon supplied at collection and attached at home after drying.",
+      "distractors": "B delays painting incorrectly; C reshaping again has little basis. Move the stated two-day drying stage to the wrong location/time for a stronger C.",
+      "result": "pass_after_source_refinement"
+    },
+    {
+      "q": 12,
+      "page": 6,
+      "key": "B",
+      "key_check": "Acting experience unnecessary, Wednesday training compulsory before Saturday.",
+      "distractors": "A substitutes experience for training; C substitutes early arrival/later registration for current training. Both plausible qualifications misunderstandings.",
+      "result": "pass"
+    }
+  ],
+  "part2": {
+    "page": 7,
+    "instruction": "One correct word replaces each numbered underlined error; no sentence rewrite or multiword insertion needed.",
+    "markers": "Exactly ten consecutive targets13-22. Each is visible and underlined once in the rendered passage; answer tables split13-17 and18-22 without omissions.",
+    "items": [
+      {
+        "q": 13,
+        "wrong": "went",
+        "answer": "gone",
+        "check": "Had requires participle, not past-simple went. Earlier trip fits the later narrative."
+      },
+      {
+        "q": 14,
+        "wrong": "walk",
+        "answer": "walking",
+        "check": "Had been walking expresses the ongoing duration before warning."
+      },
+      {
+        "q": 15,
+        "wrong": "we",
+        "answer": "us",
+        "check": "Asked takes object pronoun; us preserves first-person plural narrator/group reference."
+      },
+      {
+        "q": 16,
+        "wrong": "was",
+        "answer": "were",
+        "check": "Plural camera batteries requires were in the past narrative."
+      },
+      {
+        "q": 17,
+        "wrong": "heard",
+        "answer": "hear",
+        "check": "Could is followed by bare infinitive."
+      },
+      {
+        "q": 18,
+        "wrong": "were",
+        "answer": "was",
+        "check": "Uncountable singular advice takes was; to wait clause expresses advice content."
+      },
+      {
+        "q": 19,
+        "wrong": "careful",
+        "answer": "carefully",
+        "check": "Adverb modifies listened; adjective careful cannot perform this role in standard examination English."
+      },
+      {
+        "q": 20,
+        "wrong": "a",
+        "answer": "an",
+        "check": "Experienced begins with a vowel sound; indefinite article an."
+      },
+      {
+        "q": 21,
+        "wrong": "waiting",
+        "answer": "wait",
+        "check": "Agreed to requires infinitive wait here; rather than leave coordination grammatical."
+      },
+      {
+        "q": 22,
+        "wrong": "they",
+        "answer": "their",
+        "check": "Possessive determiner before bags; their preserves the third-person plural reference of they."
+      }
+    ],
+    "unmarked_text": "Read in full after mentally applying all ten corrections. No additional unmarked grammar error found. Past perfect/past simple transitions are coherent, sketches as an indoor alternative fit the hobby context, and the concluding comparison is natural.",
+    "answer_uniqueness_scope": "Each key is the intended grammatical form preserving the marked word's lexical/person reference. As with ordinary correction tasks, arbitrary replacements that change the intended wording are not the target; no competing correction of the same original form was found.",
+    "result": "pass"
+  },
+  "factual_scope_review": "Notices, rules, schedules and collection arrangements are fictional stimuli whose facts are explicitly supplied. No item asks learners to assume external school policy, law, national regulation or factual knowledge absent from its text. Q10 is the fictional leader's stated collection instruction, not an asserted universal school policy. No unsupported official KP/UASA claim appears on these pages.",
+  "render_review": [
+    {
+      "page": 1,
+      "result": "pass",
+      "observed": "Full notice and chat readable, both questions and all options below their correct stimuli, adequate separation."
+    },
+    {
+      "page": 2,
+      "result": "pass",
+      "observed": "Timetable values and room columns aligned. Email greeting, Thanks and Hana left-aligned. All options inside margins."
+    },
+    {
+      "page": 3,
+      "result": "pass",
+      "observed": "Photo rules and ticket conditions readable; no missing text. Two questions have consistent spacing."
+    },
+    {
+      "page": 4,
+      "result": "pass",
+      "observed": "Diary and course table readable. RM values and qualifying conditions intact; no clipping in long final table row."
+    },
+    {
+      "page": 5,
+      "result": "pass",
+      "observed": "Cookery review and leader message readable. Q9/10 options fit and stay separated from the following stimulus/footer."
+    },
+    {
+      "page": 6,
+      "result": "pass",
+      "observed": "Clay instructions and backstage notice intact, ribbon/training chronology visible. Options do not collide."
+    },
+    {
+      "page": 7,
+      "result": "pass",
+      "observed": "Passage fills its single box with clear paragraphs; all numbered underlined targets legible. Both five-row answer tables have usable writing space and no duplicated/missing number."
+    }
+  ],
+  "findings": [
+    {
+      "id": "R12-01",
+      "severity": "must_fix_reason",
+      "q": 7,
+      "issue": "Explanation still mentions improvement being unnecessary, responding to a superseded distractor rather than the current successful-replacement prerequisite.",
+      "suggested_reason": "Showing an unsuccessful attempt can lead to useful discussion about learning. The writer displays the cracked bowl without waiting for a successful replacement; the text does not compare which pieces are more popular.",
+      "status": "closed_source_verified"
+    },
+    {
+      "id": "R12-02",
+      "severity": "distractor_strengthening",
+      "q": 1,
+      "option": "C",
+      "suggested": "They must transfer their booking to next month because the riverside path is unavailable.",
+      "rationale": "Misreads optional postponement as mandatory; replaces invented booking/parking condition.",
+      "status": "closed_source_verified"
+    },
+    {
+      "id": "R12-03",
+      "severity": "distractor_strengthening",
+      "q": 4,
+      "option": "C",
+      "suggested": "To tell visitors that all the groups have returned to the reopened hall.",
+      "rationale": "Plausible overgeneralisation of reopening, contradicted by two groups still elsewhere.",
+      "status": "closed_source_verified"
+    },
+    {
+      "id": "R12-04",
+      "severity": "distractor_strengthening",
+      "q": 9,
+      "option": "C",
+      "suggested": "Members improve by copying the leader's demonstrations rather than checking their own methods.",
+      "rationale": "Plausible alternative teaching method, while the text specifically values self-comparison with instructions.",
+      "status": "closed_source_verified"
+    },
+    {
+      "id": "R12-05",
+      "severity": "distractor_strengthening",
+      "q": 11,
+      "option": "C",
+      "suggested": "Leaving the decoration on its labelled shelf at home for two days.",
+      "rationale": "Uses a genuine task step but shifts it incorrectly to after collection/at home, preserving the keyA.",
+      "status": "closed_source_verified"
+    }
+  ],
+  "pending": [
+    "Parent final rebuild/render sync for changed options on pages1/2/5/6 and explanations on answer pages34/35; initial viewed PDF hash remains explicitly recorded as the pre-refinement snapshot."
+  ],
+  "closure_content_sha256": "65595540873B54DFD3EBDB4DB8F72CFC970046DA78D67CAC6C816DA19635688B",
+  "independent_parent_review": "Parent independently reviewed and accepted all five refinements; reviewer re-read actual updated JSON on 2026-12-06. Keys unchanged."
+}

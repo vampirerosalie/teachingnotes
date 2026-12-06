@@ -1,0 +1,37 @@
+{
+  "purpose": "April 2027 Listening Part 1: six rows, three picture choices in A/B/C order",
+  "layout": "6 rows x 3 columns; clean separate illustrations, equal visual size, white background, no baked-in letters, words, borders or answer marks. Root adds exact labels and A/B/C in the PDF.",
+  "style": "Clear age-appropriate textbook illustrations for Malaysian Form 3, same readable visual family as March; complete anatomy and objects; avoid decorative clutter.",
+  "rows": [
+    {"row": 0, "question_number": "Example", "question": "What will Maya do at the youth centre this Saturday?", "options": [
+      {"letter": "A", "label": "Painting", "illustration": "Teenage girl painting a landscape at an easel, brush and palette visible."},
+      {"letter": "B", "label": "Cookery", "illustration": "Teenage girl wearing an apron and kneading bread dough on a clean worktop, mixing bowl beside her; no stove or sharp knife."},
+      {"letter": "C", "label": "Drama", "illustration": "Teenage girl acting on a small stage, holding a script, simple theatre curtains; no musical instrument."}
+    ]},
+    {"row": 1, "question_number": 1, "question": "What does Ben still need to buy for the guided walk?", "options": [
+      {"letter": "A", "label": "A waterproof jacket", "illustration": "One complete hooded waterproof hiking jacket, clearly visible sleeves and zip."},
+      {"letter": "B", "label": "A torch", "illustration": "One complete handheld electric torch, side view with handle and lens visible."},
+      {"letter": "C", "label": "A whistle", "illustration": "One recognisable small safety whistle with a short loop cord; clearly show mouthpiece and sound opening."}
+    ]},
+    {"row": 2, "question_number": 2, "question": "Where will the photography group meet on Sunday?", "options": [
+      {"letter": "A", "label": "At the visitor centre", "illustration": "Small park visitor centre with a roof, open entrance and prominent information counter/map display; no letters or words."},
+      {"letter": "B", "label": "At the cafe", "illustration": "Cafe with outdoor round tables, chairs and cups, recognisably a place to eat and drink; no text."},
+      {"letter": "C", "label": "In the car park", "illustration": "Clearly marked parking bays with two parked cars and open meeting space; no people crossing traffic."}
+    ]},
+    {"row": 3, "question_number": 3, "question": "Which hobby has Maya chosen to learn this term?", "options": [
+      {"letter": "A", "label": "Playing the guitar", "illustration": "Teenage girl seated playing a complete acoustic guitar; anatomically correct hands, guitar body and neck visible."},
+      {"letter": "B", "label": "Photography", "illustration": "Teenage girl holding a digital camera and photographing a flower; camera, flower and pose clearly readable."},
+      {"letter": "C", "label": "Pottery", "illustration": "Teenage girl carefully shaping a clay bowl on a pottery wheel; clay bowl and wheel visible, correct hands."}
+    ]},
+    {"row": 4, "question_number": 4, "question": "What will Ben do during the school performance?", "options": [
+      {"letter": "A", "label": "Act on stage", "illustration": "Teenage boy acting on stage with a script and theatre curtain, audience silhouettes minimal."},
+      {"letter": "B", "label": "Play the keyboard", "illustration": "Teenage boy seated at an electronic musical keyboard, both hands correctly placed on keys."},
+      {"letter": "C", "label": "Control the stage lights", "illustration": "Teenage boy behind a lighting control desk, a visible stage spotlight connected visually to a lit empty stage; no cables being handled."}
+    ]},
+    {"row": 5, "question_number": 5, "question": "Where did the group wait while their leader checked the route?", "options": [
+      {"letter": "A", "label": "At a shelter", "illustration": "Small group of teenagers waiting calmly beneath a sturdy roofed park shelter, away from water, daylight after rain."},
+      {"letter": "B", "label": "On a bridge", "illustration": "Small group of teenagers standing on a sturdy wooden footbridge with handrails over a small stream; no danger or collapse."},
+      {"letter": "C", "label": "Beside the river", "illustration": "Small group of teenagers standing on a dry bank beside a calm river, no shelter or bridge in frame."}
+    ]}
+  ]
+}

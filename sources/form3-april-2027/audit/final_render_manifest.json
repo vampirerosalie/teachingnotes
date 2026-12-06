@@ -1,0 +1,458 @@
+{
+  "pdf_sha256": "bb0bc14b725cb79e46d432dade1d4813dd785e85597bcd0a2138d740631b95da",
+  "pages": 49,
+  "renderer": "Poppler pdftoppm 100dpi PNG",
+  "checked_at_utc": "2026-12-06T12:09:12.393900+00:00",
+  "changed_pages": [
+    1,
+    2,
+    5,
+    6,
+    35,
+    43
+  ],
+  "page_records": [
+    {
+      "page": 1,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "9cee35076c4246061d7717326e2a15def0698058e58a76db4143acb31dc3cfb7",
+      "unchanged_from_initial_review": false
+    },
+    {
+      "page": 2,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "ecfc29b9933a92dde47b40dd4461a6c19ca365e1ae24885c5fd1b719c7ad4394",
+      "unchanged_from_initial_review": false
+    },
+    {
+      "page": 3,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "60e127e7c5d14d554fc28ec635bafaec0b8232e80e85456ff5299c6b521a6897",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 4,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "d692fd00b6098ef30ae18f92019462c38b0d34360ff2847e13bddbd6a246b10e",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 5,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "04bc57c761daf82558355f12fe6b41554033d72bc343512ddc252a35768b04d2",
+      "unchanged_from_initial_review": false
+    },
+    {
+      "page": 6,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "a392ba8d3012907069dcd0cf7176454c99e4a2d2ccbf72cb2b162ab6558d0b47",
+      "unchanged_from_initial_review": false
+    },
+    {
+      "page": 7,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "ad5540a7811225ee2d0a5ff3b8fa393b58752b1cad27702b849eed67ea2da788",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 8,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "1a7fb36ea2e050f277047de5acddc566aee01278dc211b2b73d31c7f3084dba5",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 9,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "dd2e08eca035f1be7240a68e4f8897c229b72d7695f5afcd56bf857aa428e6d7",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 10,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "9e6b82ecbde30a068f211969f9f6fb99b34b0b1305c57801374304a625ed7ecd",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 11,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "33a31c0e7177921c35c26f4986e364d8ca83b2f473f10d95bc903dcfbf178fef",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 12,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "294e902e2e7c6693eeb0887556faf4ebf9113afad5bdb009ae31d34f263db48f",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 13,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "9a968521d2d5a4847ec569d6906f599f02b7f44d33cbdb08821312c0144f646a",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 14,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "2e30387d796b334642515c252f1ba8ddd9ee0ecafdb8ff1b6919360654d7dbbd",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 15,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "da7f3e8bdef99e6b4ae8a80aed5081ce16c70203c9abedc7567f8868a6051364",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 16,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "ada8f5e0cd1d3f3ae5beea72651f225613729a8c26d3d0a911d2c16ac808be91",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 17,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "63d0d91c659c7a4aafb2b38aeb34601502054c05b6da8c33fb35dfee62c526a5",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 18,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "4532da1926fe0744bb6ff4f504e29d39cac33f685e626aed9493d6ed36884a1b",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 19,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "28881f6a680d35dc435bb21ff8775d4e3a116c7ef010add30f31fbc33b86cbea",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 20,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "def44b9d3829d19eecb1eb947228dea3aa45793534c90b6ee837cbe582e84cc9",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 21,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "80759db9aaa40cb15c473a72fb2fd6d18ddbd5f07e189de2b1db4a6289d217bf",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 22,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "e473a82da2e8c21f94cf571ec87f1d6dba65e5efcd38713f5ffc07364959bf99",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 23,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "6f3e1e3269aa7715791dbb4fa75a44e808a196c94df1d1f8393cd70eacea0d58",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 24,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "958da9399d29440f30901eebe958638df3ce35394813ea89c1df535e0a91f4fe",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 25,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "c4318f182570e3b57675a3942c2c45e2b01076ed5f1fefbf852bd09da14b5fd6",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 26,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "39c9f4648ece510e163f6d274fb245542f61c69e6a3cc0054c892aafa74fe21d",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 27,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "b9ce55c9cf2330fac66018afd05137fdf8628893985877ea1366393c44b7b11f",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 28,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "56eaff9a7318bfbc9d72c776fab1ea46b41a7fd7dfd2304ba6dc4e59f47a30db",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 29,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "3f44d733f46c4ef6c7d92f83b389d312d1954367b1f5689db6759ffe0f591c50",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 30,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "43dceff2e37d48cee8cbe305f9091a164f4b468b175608d864b8e3e1793a38be",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 31,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "57e0a5b02f02407f600cb22e41ba68dafcd78f89e83d38d131e5b1b9c6b2f0cb",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 32,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "4408ab32a9c15fc716a8a025969eaf581bbbcde1b14e0b4a088247324917bf0d",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 33,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "56facf2f1d62eeda3ed11850acfd2719c4ab23b0568ba8c737e5707db1c07d9a",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 34,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "8c113310efd4c750032ef0b26aee8ec7a81bc887d7062dcfd9a152459708deeb",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 35,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "1ff33f1a6996b24dfcf6e4d294b5bb848aec27fec7e963c1fba5907b71e6e45a",
+      "unchanged_from_initial_review": false
+    },
+    {
+      "page": 36,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "e077d6bf1e0258cf91e966eeef0feb26aec7d8e4a1a72259e9bdb4958dec26ef",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 37,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "b32fb799f9b1d20fd2484d0f258abba8c8adc6dec74bf98e938af061791559bb",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 38,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "b440f618b0f5c24d3d03f7426d88173d8c9b379f65a487128df00a1c04b2ceb2",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 39,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "73d58bbc1e7252b3de472874e5b1dc563aaa2071c9a19377fe7ead9e7fbd282e",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 40,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "75016c2fa77fba45caf36c6603917d6730dd3e525be87c30378c0cba894fc466",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 41,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "aa390f7ef89ea7c5af89e3f7351e31a3dc22524c744f75d6665c7f3c1b65d6ef",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 42,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "695447172b83d7325e2d641c358ae8697150c0b8f92f0742f00337e56863532d",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 43,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "797e684ca401cc8966d06d9409c4f12baaf8eb10dcf4a5464123e36915acd7c5",
+      "unchanged_from_initial_review": false
+    },
+    {
+      "page": 44,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "39fbbf813c28b6a3b35e56b618986b98e1aa2c882eafc04e8f4d0d2f1e4f2d7c",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 45,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "f094d1c7023b06c982c11e347131553b1e53f73fdd5684833f49a22cc7988305",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 46,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "1c6fdd500ec81421563ee9e9ebc1b2ea9d6063d880bf132568b77ab44a5f8a8b",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 47,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "9c1f203de80d21e3fd3f3c2d9332e6c41e8868b325153e75493a4aa907986973",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 48,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "e23f5bec7a9e0871bd3aa37c61fc27ee3aa09ac92caae56bd30faf4d5f4807f1",
+      "unchanged_from_initial_review": true
+    },
+    {
+      "page": 49,
+      "size": [
+        827,
+        1170
+      ],
+      "final_pixel_sha256": "d7341bec5344ce3cd83c06ac7ca2c0119f9e2880f47874048c237351155ade61",
+      "unchanged_from_initial_review": true
+    }
+  ],
+  "rule": "Unchanged pages carry forward actual readable-scale inspection; each changed page must be reopened and reviewed before final approval."
+}

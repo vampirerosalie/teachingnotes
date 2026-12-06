@@ -1,0 +1,855 @@
+{
+  "grammar_notes": [
+    {
+      "unit": 7,
+      "asset_key": "u7_core",
+      "title": "Past tenses: before and during an event",
+      "form": "Past perfect: had + past participle | Past perfect continuous: had been + verb-ing",
+      "reminder": "Use the past perfect to look back from a past point. State verbs usually use the simple form: had known, not had been knowing.",
+      "reminder_chinese": "从过去某时回看更早的事。状态动词一般不用进行式。",
+      "sections": [
+        {
+          "heading": "An earlier completed action",
+          "rule": "Use the past perfect simple for an action completed before another past event.",
+          "chinese": "比另一个过去动作更早完成，用过去完成时。",
+          "examples": [
+            {
+              "text": "When the guide arrived, we had packed our bags.",
+              "note": "Packing happened before the guide arrived."
+            }
+          ]
+        },
+        {
+          "heading": "An activity continuing until then",
+          "rule": "Use the past perfect continuous to emphasise an activity lasting up to a past point.",
+          "chinese": "强调持续到过去某时的活动，用过去完成进行时。",
+          "examples": [
+            {
+              "text": "They had been walking for two hours when the rain began.",
+              "note": "The walking continued for a period before the rain."
+            }
+          ]
+        },
+        {
+          "heading": "Background and a main event",
+          "rule": "Use past continuous for an action in progress; past simple can introduce the next event.",
+          "chinese": "过去进行时写当时正在做的事；一般过去时写事件。",
+          "examples": [
+            {
+              "text": "We were crossing the field when it started to rain.",
+              "note": "Crossing was in progress when the rain started."
+            }
+          ]
+        },
+        {
+          "heading": "Completion or duration?",
+          "rule": "The simple form stresses a completed result; the continuous form stresses the activity or duration.",
+          "chinese": "简单式强调完成结果；进行式强调活动或持续时间。",
+          "examples": [
+            {
+              "text": "At noon, Mia had filled three bottles.",
+              "note": "A completed result."
+            },
+            {
+              "text": "She had been collecting water all morning.",
+              "note": "The activity and its duration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 7,
+      "asset_key": "u7_questions",
+      "title": "Questions: check, ask and react",
+      "form": "Question tag: statement + short question | Object question: question word + auxiliary + subject + verb",
+      "reminder": "Answer negative questions according to the facts: 'Didn't you bring a torch?' 'Yes, I did.' / 'No, I didn't.'",
+      "reminder_chinese": "回答否定问句要根据事实：带了用 Yes, I did；没带用 No, I didn't。",
+      "sections": [
+        {
+          "heading": "A positive statement: negative tag",
+          "rule": "Repeat the auxiliary and use a subject pronoun. Add do, does or did when needed.",
+          "chinese": "肯定陈述常接否定附加问句；助动词和人称要对应。",
+          "examples": [
+            {
+              "text": "You checked the map, didn't you?",
+              "note": "Past simple checked takes did in the tag."
+            }
+          ]
+        },
+        {
+          "heading": "A negative statement: positive tag",
+          "rule": "A negative statement normally takes a positive tag.",
+          "chinese": "否定陈述常接肯定附加问句。",
+          "examples": [
+            {
+              "text": "They weren't lost, were they?",
+              "note": "Use were and the pronoun they."
+            }
+          ]
+        },
+        {
+          "heading": "Subject or object?",
+          "rule": "When who is the subject of a normal positive question, do not add do or did.",
+          "chinese": "问动作执行者通常不用 do/did；问宾语时要注意语序。",
+          "examples": [
+            {
+              "text": "Who called Sara?",
+              "note": "Ask who made the call."
+            },
+            {
+              "text": "Who did Sara call?",
+              "note": "Ask who received Sara's call."
+            }
+          ]
+        },
+        {
+          "heading": "Negative questions",
+          "rule": "Use a negative question to express surprise or check something you expected to be true.",
+          "chinese": "否定问句可表达惊讶，或确认原先的想法。",
+          "examples": [
+            {
+              "text": "Didn't you bring a torch?",
+              "note": "The speaker expected the listener to bring one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "asset_key": "u8_ability",
+      "title": "Modals: ability, possibility and advice",
+      "form": "can / could / may / might / must / can't / should + base verb | ought to + base verb",
+      "reminder": "Use be able to after will: She will be able to join us. Do not write will can.",
+      "reminder_chinese": "will 后可接 be able to，不能写 will can。",
+      "sections": [
+        {
+          "heading": "Ability",
+          "rule": "Use can for present ability, could for general past ability, and be able to with other forms.",
+          "chinese": "can 表现在能力；could 表过去的一般能力。",
+          "examples": [
+            {
+              "text": "At ten, Jo could play the piano.",
+              "note": "A general past ability."
+            },
+            {
+              "text": "Next year, she will be able to join the band.",
+              "note": "A future ability."
+            }
+          ]
+        },
+        {
+          "heading": "A possibility",
+          "rule": "Use may or might when something is possible but not certain.",
+          "chinese": "may 或 might 表示可能，不表示确定。",
+          "examples": [
+            {
+              "text": "The hall might be busy, so check first.",
+              "note": "The speaker is not certain."
+            }
+          ]
+        },
+        {
+          "heading": "A logical conclusion",
+          "rule": "Use must for a strong positive conclusion and can't when something seems impossible.",
+          "chinese": "must 可表示很有把握的推测；can't 表示不可能。",
+          "examples": [
+            {
+              "text": "This must be Jo's painting; her name is on it.",
+              "note": "The name is evidence."
+            },
+            {
+              "text": "That red painting can't be mine; I used only blue paint.",
+              "note": "The evidence rules out this possibility."
+            }
+          ]
+        },
+        {
+          "heading": "Advice",
+          "rule": "Use should or ought to to recommend a sensible action.",
+          "chinese": "should 或 ought to 表示建议。",
+          "examples": [
+            {
+              "text": "You should warm up before dancing.",
+              "note": "A sensible suggestion."
+            },
+            {
+              "text": "You ought to practise slowly first.",
+              "note": "Ought is followed by to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "asset_key": "u8_obligation",
+      "title": "Modals: rules, permission and choice",
+      "form": "must / mustn't / needn't + base verb | have / has to + base verb | don't / doesn't have to + base verb",
+      "reminder": "Mustn't means not allowed. Needn't and don't have to mean not necessary; the action is still allowed.",
+      "reminder_chinese": "mustn't 是不准；needn't / don't have to 是不必，仍然可以做。",
+      "sections": [
+        {
+          "heading": "Permission and polite requests",
+          "rule": "Use can, could or may to ask permission. Could is a polite form here, not a past action.",
+          "chinese": "can、could、may 可问许可；这里的 could 表礼貌。",
+          "examples": [
+            {
+              "text": "Could I borrow this camera, please?",
+              "note": "Ask permission politely."
+            }
+          ]
+        },
+        {
+          "heading": "Something necessary",
+          "rule": "Use must or have to for an obligation. Change have to to match the subject and tense.",
+          "chinese": "must 或 have to 表必要或义务；have to 要配合人称时态。",
+          "examples": [
+            {
+              "text": "Visitors must sign in.",
+              "note": "A rule."
+            },
+            {
+              "text": "Ella has to bring her own apron.",
+              "note": "Ella is singular, so use has to."
+            }
+          ]
+        },
+        {
+          "heading": "Not allowed",
+          "rule": "Use mustn't for something that is prohibited.",
+          "chinese": "mustn't 表禁止做某事。",
+          "examples": [
+            {
+              "text": "You mustn't touch the stage lights.",
+              "note": "This action is not allowed."
+            }
+          ]
+        },
+        {
+          "heading": "Not necessary",
+          "rule": "Use needn't or don't have to when an action is optional or unnecessary.",
+          "chinese": "needn't 或 don't have to 表不必做，不是禁止。",
+          "examples": [
+            {
+              "text": "You needn't buy paints; the club provides them.",
+              "note": "Buying paints is unnecessary."
+            },
+            {
+              "text": "You don't have to buy paints.",
+              "note": "The same lack of necessity."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "grammar_practice": [
+    {
+      "number": 1,
+      "prompt": "By the time the rescue boat arrived, the family ____________________ (move) to higher ground. Use the past perfect simple.",
+      "answer": "had moved",
+      "reason": "The move was complete before the boat arrived, so use had + past participle.",
+      "cluster": "u7_core"
+    },
+    {
+      "number": 2,
+      "prompt": "The walkers were exhausted. They ____________________ (climb) for three hours before reaching the shelter. Use the past perfect continuous.",
+      "answer": "had been climbing",
+      "reason": "The focus is the duration of an activity before a past point: had been + verb-ing.",
+      "cluster": "u7_core"
+    },
+    {
+      "number": 3,
+      "prompt": "We ____________________ (pitch) our tent when the storm began, so we had to stop. Use the past continuous.",
+      "answer": "were pitching",
+      "reason": "The tent-pitching was in progress when the storm began. We takes were.",
+      "cluster": "u7_core"
+    },
+    {
+      "number": 4,
+      "prompt": "Sam could not unlock the gate because he ____________________ (not bring) the correct key. Use the past perfect simple.",
+      "answer": "had not brought",
+      "alternatives": [
+        "hadn't brought"
+      ],
+      "reason": "The earlier failure to bring the key explains the later problem. Bring has the past participle brought.",
+      "cluster": "u7_core"
+    },
+    {
+      "number": 5,
+      "prompt": "Complete the question tag: Nora had checked the route before leaving, ____________________?",
+      "answer": "hadn't she",
+      "reason": "A positive statement with had takes a negative tag. Nora becomes she.",
+      "cluster": "u7_questions"
+    },
+    {
+      "number": 6,
+      "prompt": "Complete the question tag: These boots aren't waterproof, ____________________?",
+      "answer": "are they",
+      "reason": "A negative statement with are takes a positive tag. These boots becomes they.",
+      "cluster": "u7_questions"
+    },
+    {
+      "number": 7,
+      "prompt": "Who ____________________ (you / call) after you reached the campsite yesterday? Complete the object question in the past simple.",
+      "answer": "did you call",
+      "reason": "Who is the object; use did + subject + base verb in a past simple object question.",
+      "cluster": "u7_questions"
+    },
+    {
+      "number": 8,
+      "prompt": "At the age of eight, Amir ____________________ (can) swim across the small school pool. Write the form for general past ability.",
+      "answer": "could",
+      "reason": "Could describes a general ability someone had in the past.",
+      "cluster": "u8_ability"
+    },
+    {
+      "number": 9,
+      "prompt": "In the question 'Who found the missing map?', is who the subject or the object?",
+      "answer": "the subject",
+      "alternatives": [
+        "subject"
+      ],
+      "reason": "Who asks about the person who performed the action found. No did is needed here.",
+      "cluster": "u7_questions"
+    },
+    {
+      "number": 10,
+      "prompt": "Remove ONE unnecessary word: Visitors must to sign in before the club session.",
+      "answer": "to",
+      "reason": "Must is followed by the base verb without to: Visitors must sign in.",
+      "cluster": "u8_obligation"
+    },
+    {
+      "number": 11,
+      "prompt": "After her course next month, Hana ____________________ (be able to) edit her own videos. Use will for the future.",
+      "answer": "will be able to",
+      "reason": "Use will be able to for future ability. Will can is not grammatical.",
+      "cluster": "u8_ability"
+    },
+    {
+      "number": 12,
+      "prompt": "Use might to show uncertainty: The drama group ____________________ (perform) outdoors, but the venue has not been decided.",
+      "answer": "might perform",
+      "reason": "Might + base verb expresses a possibility, not a confirmed plan.",
+      "cluster": "u8_ability"
+    },
+    {
+      "number": 13,
+      "prompt": "Give advice using ought: You ____________________ ask permission before photographing someone.",
+      "answer": "ought to",
+      "reason": "Ought is followed by to + base verb when giving advice.",
+      "cluster": "u8_ability"
+    },
+    {
+      "number": 14,
+      "prompt": "Only trained staff may enter the lighting room. Students ____________________ (mustn't / don't have to) go inside.",
+      "answer": "mustn't",
+      "alternatives": [
+        "must not"
+      ],
+      "reason": "The rule prohibits students from entering. Mustn't means not allowed.",
+      "cluster": "u8_obligation"
+    },
+    {
+      "number": 15,
+      "prompt": "Entry to the craft exhibition is free. Visitors ____________________ (mustn't / don't have to) pay for tickets.",
+      "answer": "don't have to",
+      "alternatives": [
+        "do not have to"
+      ],
+      "reason": "Free entry removes the need to pay. Don't have to expresses lack of obligation, not prohibition.",
+      "cluster": "u8_obligation"
+    },
+    {
+      "number": 16,
+      "prompt": "The cookery club has one rule for everyone: each member ____________________ (have to) bring a clean apron.",
+      "answer": "has to",
+      "reason": "Each member is singular, so use has to. The rule makes bringing an apron necessary.",
+      "cluster": "u8_obligation"
+    },
+    {
+      "number": 17,
+      "prompt": "Join the sentences using by the time and the past perfect. Begin with By the time.\nWe put away all the equipment. The guide returned later.",
+      "answer": "By the time the guide returned, we had put away all the equipment.",
+      "reason": "Putting away the equipment was completed before the guide returned. Put has the past participle put.",
+      "cluster": "u7_core"
+    },
+    {
+      "number": 18,
+      "prompt": "You expected your friend to bring a torch, but cannot see it. Write a negative question beginning with Didn't to check.",
+      "answer": "Didn't you bring a torch?",
+      "alternatives": [
+        "Didn't you bring your torch?"
+      ],
+      "reason": "Didn't + subject + base verb makes a negative past simple question expressing the speaker's expectation.",
+      "cluster": "u7_questions"
+    },
+    {
+      "number": 19,
+      "prompt": "Join the ideas using can't to express a logical conclusion.\nRavi is in school now. It is impossible that he is the person at our front door.",
+      "answer": "Ravi can't be the person at our front door because he is in school now.",
+      "alternatives": [
+        "Ravi cannot be the person at our front door because he is in school now.",
+        "Ravi is in school now, so he can't be the person at our front door.",
+        "Ravi is in school now, so he cannot be the person at our front door."
+      ],
+      "reason": "Can't be expresses a negative logical conclusion based on evidence. Keep the reason and both linked ideas.",
+      "cluster": "u8_ability"
+    },
+    {
+      "number": 20,
+      "prompt": "Rewrite using needn't. Keep the same meaning.\nThe club provides brushes, so you do not have to bring your own.",
+      "answer": "The club provides brushes, so you needn't bring your own.",
+      "alternatives": [
+        "You needn't bring your own brushes because the club provides them.",
+        "The club provides brushes, so you need not bring your own."
+      ],
+      "reason": "Needn't means not necessary, like don't have to. It does not mean that bringing brushes is forbidden.",
+      "cluster": "u8_obligation"
+    }
+  ],
+  "vocabulary": [
+    {
+      "number": 1,
+      "week": 1,
+      "word": "destination",
+      "meaning": "目的地",
+      "kind": "word",
+      "example": "The waterfall was our destination, but we stopped when the path became unsafe."
+    },
+    {
+      "number": 2,
+      "week": 1,
+      "word": "strength",
+      "meaning": "力量；体力",
+      "kind": "word",
+      "example": "We saved our strength by resting before the final climb."
+    },
+    {
+      "number": 3,
+      "week": 1,
+      "word": "conditions",
+      "meaning": "环境状况；条件",
+      "kind": "word",
+      "example": "The guide cancelled the walk because the weather conditions had changed."
+    },
+    {
+      "number": 4,
+      "week": 1,
+      "word": "companion",
+      "meaning": "同伴",
+      "kind": "word",
+      "example": "My companion checked that nobody had been left behind."
+    },
+    {
+      "number": 5,
+      "week": 1,
+      "word": "expedition",
+      "meaning": "探险；远征",
+      "kind": "word",
+      "example": "The expedition carried enough supplies for several days."
+    },
+    {
+      "number": 6,
+      "week": 1,
+      "word": "limit",
+      "meaning": "极限；限度",
+      "kind": "word",
+      "example": "A sensible explorer knows the limit of their strength."
+    },
+    {
+      "number": 7,
+      "week": 1,
+      "word": "explorer",
+      "meaning": "探险家",
+      "kind": "word",
+      "example": "The explorer recorded each unfamiliar plant in a notebook."
+    },
+    {
+      "number": 8,
+      "week": 1,
+      "word": "cope with",
+      "meaning": "应付；处理困难",
+      "kind": "phrase",
+      "example": "A short rest helped us cope with the heat.",
+      "grammar_category": "prepositional verb",
+      "classification_note": "Precisely a prepositional verb; often included under multiword/phrasal verbs in learner dictionaries."
+    },
+    {
+      "number": 9,
+      "week": 1,
+      "word": "give up",
+      "meaning": "放弃",
+      "kind": "phrasal verb",
+      "example": "We did not give up when our first shelter design failed."
+    },
+    {
+      "number": 10,
+      "week": 1,
+      "word": "scared to death",
+      "meaning": "吓坏了；怕得要命",
+      "kind": "idiom",
+      "example": "I was scared to death when a branch snapped in the dark."
+    },
+    {
+      "number": 11,
+      "week": 2,
+      "word": "journey",
+      "meaning": "旅程",
+      "kind": "word",
+      "example": "Our journey ended at a small village beside the lake."
+    },
+    {
+      "number": 12,
+      "week": 2,
+      "word": "survive",
+      "meaning": "幸存；生存下来",
+      "kind": "word",
+      "example": "The missing climber survived the cold night in a sheltered cave."
+    },
+    {
+      "number": 13,
+      "week": 2,
+      "word": "injure",
+      "meaning": "使受伤",
+      "kind": "word",
+      "example": "You could injure your ankle if you run over loose stones."
+    },
+    {
+      "number": 14,
+      "week": 2,
+      "word": "panic",
+      "meaning": "惊慌；恐慌",
+      "kind": "word",
+      "example": "The teacher spoke calmly so that the group would not panic."
+    },
+    {
+      "number": 15,
+      "week": 2,
+      "word": "rescue",
+      "meaning": "营救；救援",
+      "kind": "word",
+      "example": "A boat arrived to rescue the stranded visitors."
+    },
+    {
+      "number": 16,
+      "week": 2,
+      "word": "exhausted",
+      "meaning": "筋疲力尽的",
+      "kind": "word",
+      "example": "After the long walk, the exhausted hikers rested at the campsite."
+    },
+    {
+      "number": 17,
+      "week": 2,
+      "word": "ordeal",
+      "meaning": "痛苦或艰难的经历",
+      "kind": "word",
+      "example": "Being lost in the storm was an ordeal they would never forget."
+    },
+    {
+      "number": 18,
+      "week": 2,
+      "word": "deal with",
+      "meaning": "处理；应对",
+      "kind": "phrase",
+      "example": "The guide knew how to deal with a sudden change of route.",
+      "grammar_category": "prepositional verb",
+      "classification_note": "Precisely a prepositional verb; often included under multiword/phrasal verbs in learner dictionaries."
+    },
+    {
+      "number": 19,
+      "week": 2,
+      "word": "carry on",
+      "meaning": "继续",
+      "kind": "phrasal verb",
+      "example": "We waited for the rain to stop before carrying on with the walk."
+    },
+    {
+      "number": 20,
+      "week": 2,
+      "word": "as quick as lightning",
+      "meaning": "快如闪电",
+      "kind": "idiom",
+      "example": "The squirrel was as quick as lightning when it crossed the path."
+    },
+    {
+      "number": 21,
+      "week": 3,
+      "word": "photography",
+      "meaning": "摄影",
+      "kind": "word",
+      "example": "Photography helps me notice shapes and colours in familiar places."
+    },
+    {
+      "number": 22,
+      "week": 3,
+      "word": "cookery",
+      "meaning": "烹饪",
+      "kind": "word",
+      "example": "Our cookery club teaches beginners to prepare simple meals."
+    },
+    {
+      "number": 23,
+      "week": 3,
+      "word": "martial arts",
+      "meaning": "武术",
+      "kind": "phrase",
+      "example": "The instructor explained the rules before our martial arts lesson."
+    },
+    {
+      "number": 24,
+      "week": 3,
+      "word": "drama",
+      "meaning": "戏剧；戏剧表演",
+      "kind": "word",
+      "example": "Drama gives shy pupils a chance to express different feelings."
+    },
+    {
+      "number": 25,
+      "week": 3,
+      "word": "sculpture",
+      "meaning": "雕塑",
+      "kind": "word",
+      "example": "Jia made a small sculpture from clay and displayed it at school."
+    },
+    {
+      "number": 26,
+      "week": 3,
+      "word": "painting",
+      "meaning": "绘画；画作",
+      "kind": "word",
+      "example": "Painting is a relaxing hobby that I can practise at home."
+    },
+    {
+      "number": 27,
+      "week": 3,
+      "word": "call for",
+      "meaning": "需要；要求",
+      "kind": "phrasal verb",
+      "example": "Making a delicate clay sculpture calls for patience."
+    },
+    {
+      "number": 28,
+      "week": 3,
+      "word": "find out",
+      "meaning": "查明；弄清楚",
+      "kind": "phrasal verb",
+      "example": "We need to find out when the photography workshop begins."
+    },
+    {
+      "number": 29,
+      "week": 3,
+      "word": "show off",
+      "meaning": "炫耀",
+      "kind": "phrasal verb",
+      "example": "He tried to show off his new dance moves during rehearsal."
+    },
+    {
+      "number": 30,
+      "week": 3,
+      "word": "take up",
+      "meaning": "开始从事（爱好等）",
+      "kind": "phrasal verb",
+      "example": "Aisha decided to take up painting during the holidays."
+    },
+    {
+      "number": 31,
+      "week": 4,
+      "word": "ballet",
+      "meaning": "芭蕾舞",
+      "kind": "word",
+      "example": "The ballet class begins with gentle movements at the barre."
+    },
+    {
+      "number": 32,
+      "week": 4,
+      "word": "gaming",
+      "meaning": "玩电子游戏",
+      "kind": "word",
+      "example": "I enjoy gaming with friends after I have finished my homework."
+    },
+    {
+      "number": 33,
+      "week": 4,
+      "word": "audition",
+      "meaning": "试演；试镜",
+      "kind": "word",
+      "example": "Mei practised a short scene before her audition."
+    },
+    {
+      "number": 34,
+      "week": 4,
+      "word": "stamina",
+      "meaning": "耐力",
+      "kind": "word",
+      "example": "The dancers need stamina to complete a long rehearsal."
+    },
+    {
+      "number": 35,
+      "week": 4,
+      "word": "talented",
+      "meaning": "有才华的",
+      "kind": "word",
+      "example": "The talented guitarist also works hard to improve."
+    },
+    {
+      "number": 36,
+      "week": 4,
+      "word": "audience",
+      "meaning": "观众",
+      "kind": "word",
+      "example": "The audience waited quietly for the play to begin."
+    },
+    {
+      "number": 37,
+      "week": 4,
+      "word": "be cut out for",
+      "meaning": "适合做；具备所需才能",
+      "kind": "idiom",
+      "example": "Mira seems to be cut out for acting because she enjoys performing."
+    },
+    {
+      "number": 38,
+      "week": 4,
+      "word": "take to",
+      "meaning": "开始喜欢",
+      "kind": "phrasal verb",
+      "example": "I did not expect to enjoy ballet, but I took to it quickly."
+    },
+    {
+      "number": 39,
+      "week": 4,
+      "word": "call out",
+      "meaning": "喊出；叫出（名字）",
+      "kind": "phrasal verb",
+      "example": "The organiser called out each performer's name."
+    },
+    {
+      "number": 40,
+      "week": 4,
+      "word": "try out for",
+      "meaning": "参加选拔；参加试演",
+      "kind": "phrasal verb",
+      "example": "Arun plans to try out for the lead role in the school play."
+    }
+  ],
+  "essays": [
+    {
+      "number": 1,
+      "title": "A Frightening Experience",
+      "prompt": "Your class is sharing stories about unexpected situations. In about 120 words, write a story about a frightening experience, real or imagined. You must use the notes below.",
+      "notes": [
+        "Where were you when it happened?",
+        "Who was with you?",
+        "What unexpected problem did you face?",
+        "How did you get help and reach safety?",
+        "What did you learn from the experience?"
+      ],
+      "planning": [
+        "Set the scene: place, time and companion.",
+        "Describe the unexpected problem and your reaction.",
+        "Explain clearly how help arrived and how you reached safety.",
+        "End with a relevant lesson; the event may be imagined."
+      ],
+      "model": "Last Saturday, I was walking with my cousin along a forest trail near our campsite. We had checked the weather before leaving, but dark clouds soon appeared.\n\nSuddenly, heavy rain hid the path, and we could no longer see the next sign. I felt frightened because we had been walking for almost an hour.\n\nInstead of wandering further, we stayed together inside a small shelter. My cousin called the campsite office and described the sign we had last passed. A guide found us and led us back along a safer path.\n\nAlthough we were wet and tired, we were relieved. I learnt to tell someone our route, carry useful supplies and ask for help before a small problem becomes worse.",
+      "model_word_count": 120,
+      "teaching_points": [
+        "A fictional incident is acceptable; students do not need to disclose a personal frightening experience.",
+        "Use past simple for main events, past continuous for background and past perfect when an earlier event needs to be made clear. Do not force every narrative tense into every story.",
+        "The story needs a coherent beginning, problem, resolution and reflection. Accept other plausible events and responses."
+      ],
+      "checklist": [
+        "I have answered all five guiding questions.",
+        "I have made the order of events clear.",
+        "I have explained how the problem ended and what I learnt.",
+        "I have checked narrative tenses, paragraphs and punctuation."
+      ],
+      "unit": 7,
+      "genre": "guided narrative",
+      "curriculum_adaptation": "Original about120-word guided composition; retains narrative learning aims, not a copy of the textbook supplied-opening story task."
+    },
+    {
+      "number": 2,
+      "title": "A Hobby Worth Trying",
+      "prompt": "Your friend would like a worthwhile new hobby. In about 120 words, write an essay recommending a hobby and explaining how to get started. You must use the notes below.",
+      "notes": [
+        "What hobby would you recommend?",
+        "When and where could your friend do it?",
+        "What equipment or materials would your friend need?",
+        "How could a beginner start safely and improve?",
+        "Why is this hobby worth trying?"
+      ],
+      "planning": [
+        "Name one hobby and give a clear recommendation.",
+        "Suggest a realistic time, place and basic equipment.",
+        "Explain a sensible first step and a way to improve.",
+        "Develop the benefits with a reason or example."
+      ],
+      "model": "I would recommend nature photography to my friend because it makes an ordinary walk more interesting. We could practise in the neighbourhood park on Saturday mornings.\n\nA simple phone camera is enough, so beginners needn't buy expensive equipment. A small notebook is useful for recording where each picture was taken.\n\nTo begin safely, we should stay on marked paths and avoid disturbing wildlife. An adult could join us when we explore an unfamiliar place. We can improve by trying different angles and comparing our pictures afterwards.\n\nThis hobby encourages patience and careful observation. For example, I once noticed tiny insects on a leaf while preparing a photograph. It also gives us a reason to spend time outdoors and share our discoveries.",
+      "model_word_count": 121,
+      "teaching_points": [
+        "Recommend one familiar hobby. Photography is only a model; painting, drama, cookery and other suitable choices are acceptable.",
+        "Use can for practical possibilities, should for advice and needn't for unnecessary expense when appropriate. These forms should support meaning, not be forced into a checklist.",
+        "Use linking words to add ideas and explain reasons/examples. This is a guided essay, not an email or the textbook's short postcard task."
+      ],
+      "checklist": [
+        "I have answered all five guiding questions.",
+        "I have given practical steps, not only a list of benefits.",
+        "I have linked ideas with reasons or examples.",
+        "I have checked my modal verbs, paragraphs and word count."
+      ],
+      "unit": 8,
+      "genre": "guided recommendation",
+      "curriculum_adaptation": "Original about120-word guided essay following the user's approved composition format; carries forward the textbook's cohesion and checking aims."
+    }
+  ],
+  "metadata": {
+    "month": "April",
+    "year": 2027,
+    "units": [
+      7,
+      8
+    ],
+    "expected_pdf_pages": 49,
+    "grammar_art_keys": [
+      "u7_core",
+      "u7_questions",
+      "u8_ability",
+      "u8_obligation"
+    ],
+    "source_notes": "source_notes.json",
+    "provenance": "Original teaching explanations, questions, examples and models aligned to researched textbook topics."
+  },
+  "writing_planning": {
+    "title": "Essay Writing - Planning your answer",
+    "instruction": "Use the notes to develop an essay of about 120 words.",
+    "point_reason_detail": [
+      "Point: describe an event or recommend an activity.",
+      "Reason: explain why something happened or is worthwhile.",
+      "Detail: add a clear action, result or example."
+    ],
+    "short_point": "I recommend photography.",
+    "developed_point": "I recommend photography because it helps us notice small details. For example, we can record the different shapes of leaves during a walk.",
+    "checklist": [
+      "Read all five questions and choose relevant details.",
+      "Plan a clear order: events for a story, grouped ideas for a recommendation.",
+      "Use suitable links such as when, because, so and for example.",
+      "Check pronouns, verb forms, punctuation and the ending."
+    ],
+    "footer_note": "These are compositions. They do not need an email greeting or sign-off."
+  },
+  "teacher_aid": {
+    "grammar_transformations_acceptance": "For Questions 17-20, also accept grammatically correct rewrites that use the required form and preserve the original meaning.",
+    "grammar_coverage": "Five practice questions per grammar cluster. Unit7 question forms and Unit8 obligation/permission are textbook extensions, not presented as separate official monthly requirements.",
+    "vocabulary_classification": "The set uses all40 researched candidates. Cope with and deal with are marked as phrases with a precise prepositional-verb note; be cut out for is an idiomatic expression. There are9 phrasal verbs and3 idioms, plus3 phrases and25 single-word entries.",
+    "source_links": [
+      "https://dictionary.cambridge.org/grammar/british-grammar/phrasal-verbs",
+      "https://dictionary.cambridge.org/dictionary/english/not-be-cut-out-for"
+    ],
+    "word_count_method": "Whitespace-separated words; contractions count as one word."
+  }
+}

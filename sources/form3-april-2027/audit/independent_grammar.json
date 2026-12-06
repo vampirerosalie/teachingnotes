@@ -1,0 +1,195 @@
+{
+  "reviewer": "research_march (independent of grammar/writing author)",
+  "source": "tmp/april2027/grammar_writing.json",
+  "source_sha256_at_review": "A0189FD389EBCD31E867A1BD77E5D3F1B6411D60459FCF229AAF3C1DE7537113",
+  "review_date": "2026-12-06",
+  "scope": [
+    "four grammar notes and all examples",
+    "20 grammar prompts/answers/reasons and alternatives",
+    "40 vocabulary entries/glosses/classifications/examples",
+    "two essay prompts, five WH bubbles per essay, models and teacher guidance"
+  ],
+  "overall_result": "PASS after author corrections. Both findings are closed in the source JSON. Generated artwork/final PDF verification remains with the build reviewer.",
+  "checks": {
+    "grammar_counts": {
+      "total": 20,
+      "u7_core": 5,
+      "u7_questions": 5,
+      "u8_ability": 5,
+      "u8_obligation": 5
+    },
+    "grammar_numbering": "1-20 continuous",
+    "vocabulary_counts": {
+      "total": 40,
+      "per_week": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "word": 25,
+      "phrase": 3,
+      "phrasal_verb": 9,
+      "idiom": 3
+    },
+    "vocabulary_review": "All Chinese glosses match the illustrated contextual senses. Cope with/deal with are appropriately marked as prepositional-verb phrases. Be cut out for retains be and is appropriately treated as idiomatic. Martial arts is a multiword noun phrase. Phrasal-verb meanings match the textbook theme.",
+    "source_alignment": "Unit 7 past perfect simple/continuous and narrative sequence; question tags and question forms as extension. Unit 8 ability/possibility/advice/deduction; obligation/prohibition/permission as extension. Four pages distinguish core and extension in teacher guidance.",
+    "essay_one": {
+      "title": "A Frightening Experience",
+      "model_words": 120,
+      "full_WH_prompts": 5,
+      "coverage": [
+        "forest trail near campsite",
+        "cousin",
+        "heavy rain and hidden path",
+        "campsite call, guide, safer path",
+        "route disclosure, supplies, timely help"
+      ],
+      "cohesion": "Clear setting/problem/resolution/reflection; narrative tenses correctly used. Real or imagined explicitly allowed."
+    },
+    "essay_two": {
+      "title": "A Hobby Worth Trying",
+      "model_words": 121,
+      "full_WH_prompts": 5,
+      "coverage": [
+        "nature photography",
+        "neighbourhood park, Saturday mornings",
+        "phone camera and notebook",
+        "marked paths, wildlife care, adult accompaniment, varying angles",
+        "patience, observation and outdoor discovery"
+      ],
+      "cohesion": "Clear recommendation, practical first steps and developed benefits. Modal forms accurate; no email greeting/sign-off."
+    },
+    "word_count_method": "Whitespace-separated words; contractions one word.",
+    "format_claim": "Two original guided compositions of about 120 words follow the approved monthly practice format. They are not claimed to reproduce the textbook writing task or a complete official UASA paper."
+  },
+  "grammar_item_review": [
+    {
+      "q": 1,
+      "result": "pass",
+      "basis": "Explicit past-perfect-simple instruction makes had moved the target."
+    },
+    {
+      "q": 2,
+      "result": "pass",
+      "basis": "Explicit continuous instruction and duration select had been climbing."
+    },
+    {
+      "q": 3,
+      "result": "pass",
+      "basis": "In-progress action, plural subject and explicit tense select were pitching."
+    },
+    {
+      "q": 4,
+      "result": "pass",
+      "basis": "Earlier negative event; irregular brought correct; contraction accepted."
+    },
+    {
+      "q": 5,
+      "result": "pass",
+      "basis": "Positive past perfect uses hadn't she."
+    },
+    {
+      "q": 6,
+      "result": "pass",
+      "basis": "Negative plural be statement uses are they."
+    },
+    {
+      "q": 7,
+      "result": "pass",
+      "basis": "Object question in past simple requires did you call."
+    },
+    {
+      "q": 8,
+      "result": "pass",
+      "basis": "General past ability explicitly requested; could."
+    },
+    {
+      "q": 9,
+      "result": "pass",
+      "basis": "Who is performer/subject in Who found the missing map?"
+    },
+    {
+      "q": 10,
+      "result": "pass",
+      "basis": "Single extraneous to after modal must."
+    },
+    {
+      "q": 11,
+      "result": "pass",
+      "basis": "Explicit will plus be able to produces will be able to."
+    },
+    {
+      "q": 12,
+      "result": "pass",
+      "basis": "Explicit might plus base perform."
+    },
+    {
+      "q": 13,
+      "result": "pass",
+      "basis": "Ought requires to; answer ought to."
+    },
+    {
+      "q": 14,
+      "result": "pass",
+      "basis": "Rule prohibits entry, so mustn't not don't have to."
+    },
+    {
+      "q": 15,
+      "result": "pass",
+      "basis": "Free entry removes obligation, not permission to pay."
+    },
+    {
+      "q": 16,
+      "result": "pass",
+      "basis": "Each member singular requires has to."
+    },
+    {
+      "q": 17,
+      "result": "pass",
+      "basis": "Model preserves event order and requested initial By the time; legitimate synonymous phrasing should remain acceptable."
+    },
+    {
+      "q": 18,
+      "result": "pass",
+      "basis": "Negative Didn't question fits stated expectation. Alternative possessive accepted; other meaning-equivalent noun phrasing possible."
+    },
+    {
+      "q": 19,
+      "result": "pass",
+      "basis": "Can't be is correct negative deduction. Several valid clause orders already supplied; list should not be exhaustive."
+    },
+    {
+      "q": 20,
+      "result": "pass_with_marking_recommendation",
+      "basis": "Needn't preserves no-obligation meaning. Need not and equivalent clause order also valid."
+    }
+  ],
+  "findings": [
+    {
+      "id": "GW-01",
+      "severity": "minor_pedagogical",
+      "location": "grammar_notes u8_ability / A logical conclusion / second example",
+      "observed": "It can't be mine; I used blue paint.",
+      "issue": "The page does not state the colour of the observed painting, so using blue paint alone does not rule out ownership.",
+      "suggested": "That red painting can't be mine; I used only blue paint.",
+      "action": "Closed: verified explicit red-versus-blue example in grammar_writing.json and grammar_notes_draft.json. Parent handles updated illustration rendering.",
+      "status": "closed_source_verified"
+    },
+    {
+      "id": "GW-02",
+      "severity": "marking_clarification",
+      "location": "grammar practice answer guidance Q17-20",
+      "issue": "These are productive transformations; one model answer cannot be treated as the sole valid wording.",
+      "suggested": "Accept other grammatically correct answers that preserve the original meaning and use the required structure. Accept need not for needn't.",
+      "action": "Closed: verified teacher_aid.grammar_transformations_acceptance for Q17-20 and explicit need not alternative for Q20.",
+      "status": "closed_source_verified"
+    }
+  ],
+  "not_reviewed_here": [
+    "Final PDF typography and page spacing",
+    "Generated grammar artwork OCR and visual accuracy",
+    "Reading questions (authored separately by this reviewer; parent independently reviews them)"
+  ],
+  "closure_source_sha256": "A12C02D369F78FD83A10FDF7F140CF6D02395CF57F6A2E389BCF487F85D70F1C"
+}

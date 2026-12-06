@@ -1,0 +1,259 @@
+{
+  "grammar_notes": [
+    {
+      "unit": 7,
+      "asset_key": "u7_core",
+      "title": "Past tenses: before and during an event",
+      "form": "Past perfect: had + past participle | Past perfect continuous: had been + verb-ing",
+      "reminder": "Use the past perfect to look back from a past point. State verbs usually use the simple form: had known, not had been knowing.",
+      "reminder_chinese": "从过去某时回看更早的事。状态动词一般不用进行式。",
+      "sections": [
+        {
+          "heading": "An earlier completed action",
+          "rule": "Use the past perfect simple for an action completed before another past event.",
+          "chinese": "比另一个过去动作更早完成，用过去完成时。",
+          "examples": [
+            {
+              "text": "When the guide arrived, we had packed our bags.",
+              "note": "Packing happened before the guide arrived."
+            }
+          ]
+        },
+        {
+          "heading": "An activity continuing until then",
+          "rule": "Use the past perfect continuous to emphasise an activity lasting up to a past point.",
+          "chinese": "强调持续到过去某时的活动，用过去完成进行时。",
+          "examples": [
+            {
+              "text": "They had been walking for two hours when the rain began.",
+              "note": "The walking continued for a period before the rain."
+            }
+          ]
+        },
+        {
+          "heading": "Background and a main event",
+          "rule": "Use past continuous for an action in progress; past simple can introduce the next event.",
+          "chinese": "过去进行时写当时正在做的事；一般过去时写事件。",
+          "examples": [
+            {
+              "text": "We were crossing the field when it started to rain.",
+              "note": "Crossing was in progress when the rain started."
+            }
+          ]
+        },
+        {
+          "heading": "Completion or duration?",
+          "rule": "The simple form stresses a completed result; the continuous form stresses the activity or duration.",
+          "chinese": "简单式强调完成结果；进行式强调活动或持续时间。",
+          "examples": [
+            {
+              "text": "At noon, Mia had filled three bottles.",
+              "note": "A completed result."
+            },
+            {
+              "text": "She had been collecting water all morning.",
+              "note": "The activity and its duration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 7,
+      "asset_key": "u7_questions",
+      "title": "Questions: check, ask and react",
+      "form": "Question tag: statement + short question | Object question: question word + auxiliary + subject + verb",
+      "reminder": "Answer negative questions according to the facts: 'Didn't you bring a torch?' 'Yes, I did.' / 'No, I didn't.'",
+      "reminder_chinese": "回答否定问句要根据事实：带了用 Yes, I did；没带用 No, I didn't。",
+      "sections": [
+        {
+          "heading": "A positive statement: negative tag",
+          "rule": "Repeat the auxiliary and use a subject pronoun. Add do, does or did when needed.",
+          "chinese": "肯定陈述常接否定附加问句；助动词和人称要对应。",
+          "examples": [
+            {
+              "text": "You checked the map, didn't you?",
+              "note": "Past simple checked takes did in the tag."
+            }
+          ]
+        },
+        {
+          "heading": "A negative statement: positive tag",
+          "rule": "A negative statement normally takes a positive tag.",
+          "chinese": "否定陈述常接肯定附加问句。",
+          "examples": [
+            {
+              "text": "They weren't lost, were they?",
+              "note": "Use were and the pronoun they."
+            }
+          ]
+        },
+        {
+          "heading": "Subject or object?",
+          "rule": "When who is the subject of a normal positive question, do not add do or did.",
+          "chinese": "问动作执行者通常不用 do/did；问宾语时要注意语序。",
+          "examples": [
+            {
+              "text": "Who called Sara?",
+              "note": "Ask who made the call."
+            },
+            {
+              "text": "Who did Sara call?",
+              "note": "Ask who received Sara's call."
+            }
+          ]
+        },
+        {
+          "heading": "Negative questions",
+          "rule": "Use a negative question to express surprise or check something you expected to be true.",
+          "chinese": "否定问句可表达惊讶，或确认原先的想法。",
+          "examples": [
+            {
+              "text": "Didn't you bring a torch?",
+              "note": "The speaker expected the listener to bring one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "asset_key": "u8_ability",
+      "title": "Modals: ability, possibility and advice",
+      "form": "can / could / may / might / must / can't / should + base verb | ought to + base verb",
+      "reminder": "Use be able to after will: She will be able to join us. Do not write will can.",
+      "reminder_chinese": "will 后可接 be able to，不能写 will can。",
+      "sections": [
+        {
+          "heading": "Ability",
+          "rule": "Use can for present ability, could for general past ability, and be able to with other forms.",
+          "chinese": "can 表现在能力；could 表过去的一般能力。",
+          "examples": [
+            {
+              "text": "At ten, Jo could play the piano.",
+              "note": "A general past ability."
+            },
+            {
+              "text": "Next year, she will be able to join the band.",
+              "note": "A future ability."
+            }
+          ]
+        },
+        {
+          "heading": "A possibility",
+          "rule": "Use may or might when something is possible but not certain.",
+          "chinese": "may 或 might 表示可能，不表示确定。",
+          "examples": [
+            {
+              "text": "The hall might be busy, so check first.",
+              "note": "The speaker is not certain."
+            }
+          ]
+        },
+        {
+          "heading": "A logical conclusion",
+          "rule": "Use must for a strong positive conclusion and can't when something seems impossible.",
+          "chinese": "must 可表示很有把握的推测；can't 表示不可能。",
+          "examples": [
+            {
+              "text": "This must be Jo's painting; her name is on it.",
+              "note": "The name is evidence."
+            },
+            {
+              "text": "That red painting can't be mine; I used only blue paint.",
+              "note": "The evidence rules out this possibility."
+            }
+          ]
+        },
+        {
+          "heading": "Advice",
+          "rule": "Use should or ought to to recommend a sensible action.",
+          "chinese": "should 或 ought to 表示建议。",
+          "examples": [
+            {
+              "text": "You should warm up before dancing.",
+              "note": "A sensible suggestion."
+            },
+            {
+              "text": "You ought to practise slowly first.",
+              "note": "Ought is followed by to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "asset_key": "u8_obligation",
+      "title": "Modals: rules, permission and choice",
+      "form": "must / mustn't / needn't + base verb | have / has to + base verb | don't / doesn't have to + base verb",
+      "reminder": "Mustn't means not allowed. Needn't and don't have to mean not necessary; the action is still allowed.",
+      "reminder_chinese": "mustn't 是不准；needn't / don't have to 是不必，仍然可以做。",
+      "sections": [
+        {
+          "heading": "Permission and polite requests",
+          "rule": "Use can, could or may to ask permission. Could is a polite form here, not a past action.",
+          "chinese": "can、could、may 可问许可；这里的 could 表礼貌。",
+          "examples": [
+            {
+              "text": "Could I borrow this camera, please?",
+              "note": "Ask permission politely."
+            }
+          ]
+        },
+        {
+          "heading": "Something necessary",
+          "rule": "Use must or have to for an obligation. Change have to to match the subject and tense.",
+          "chinese": "must 或 have to 表必要或义务；have to 要配合人称时态。",
+          "examples": [
+            {
+              "text": "Visitors must sign in.",
+              "note": "A rule."
+            },
+            {
+              "text": "Ella has to bring her own apron.",
+              "note": "Ella is singular, so use has to."
+            }
+          ]
+        },
+        {
+          "heading": "Not allowed",
+          "rule": "Use mustn't for something that is prohibited.",
+          "chinese": "mustn't 表禁止做某事。",
+          "examples": [
+            {
+              "text": "You mustn't touch the stage lights.",
+              "note": "This action is not allowed."
+            }
+          ]
+        },
+        {
+          "heading": "Not necessary",
+          "rule": "Use needn't or don't have to when an action is optional or unnecessary.",
+          "chinese": "needn't 或 don't have to 表不必做，不是禁止。",
+          "examples": [
+            {
+              "text": "You needn't buy paints; the club provides them.",
+              "note": "Buying paints is unnecessary."
+            },
+            {
+              "text": "You don't have to buy paints.",
+              "note": "The same lack of necessity."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "illustration_contract": {
+    "pages": 4,
+    "layout": "Match March/February whole-page banner plus four illustrated panels; integrated English text, short Chinese explanation beneath each panel. No extra typeset page header.",
+    "asset_keys": [
+      "u7_core",
+      "u7_questions",
+      "u8_ability",
+      "u8_obligation"
+    ],
+    "priority": "Use heading, rule, main example and Chinese text. Example note is author/teacher context; omit from art if needed to retain legible text. Never silently omit a main grammar distinction."
+  }
+}

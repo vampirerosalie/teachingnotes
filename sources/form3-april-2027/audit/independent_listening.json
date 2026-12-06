@@ -1,0 +1,238 @@
+{
+  "reviewer": "research_march (not the listening author)",
+  "review_date": "2026-12-06",
+  "source": "tmp/april2027/listening.json",
+  "source_sha256_at_review": "ED43CC3F2C4F9BEA93458C8707FEEB5EF3BC8A1D17CE52A8513DB9BC9CA7E7AC",
+  "scope": "Independently read every question, option, example, script line, key, alternative and explanation; compare with source_notes.json and March mother listening structure. No audio engine or recording inspection claimed.",
+  "status": "PASS after narrow Q24 marking correction. Every source-content check is complete; final PDF/illustrations/audio are separate pending checks.",
+  "source_alignment": {
+    "unit7": "Changed outdoor conditions, earlier events and decisions reflect Extreme Situations. Short-answer listening for precise information supports the Unit 7 gap-fill skill.",
+    "unit8": "Photography, cookery, drama, model-making and animation reflect Time to Spare. Picture-choice and option comparison support Unit 8 listening aims.",
+    "adaptation": "Original monthly exercises following the approved five-part mother structure. Not a copied textbook listening script, not a claim of the exact official April 2027 syllabus or a complete official examination."
+  },
+  "mother_structure": {
+    "part1": "Six short conversations including one worked example, with five assessed A/B/C picture-choice questions. Each twice as announced.",
+    "part2": "Monday example and Tuesday-Saturday assessed days; A-H matching. Example C consumes one option, E/B/A/D/F used for five questions, G/H unused. Two extras and once-only use agree.",
+    "part3": "One separate example exchange plus five A/B/C questions on one longer conversation. Each twice as announced.",
+    "part4": "One worked form example plus five numbered form entries. No more than three words and/or a number.",
+    "part5": "One worked form example plus five numbered form entries. No more than three words and/or a number.",
+    "counts": "25 continuous unique question numbers and five examples; all ten assessed MCQs have three options. All listed form answers/alternatives fit the stated length limit."
+  },
+  "example_review": [
+    {
+      "part": 1,
+      "answer": "B",
+      "evidence": "Saturday bread-making is cookery; painting full, drama Sunday.",
+      "result": "pass"
+    },
+    {
+      "part": 2,
+      "answer": "C",
+      "evidence": "Monday's thin bending card unsuitable for models; tools fine.",
+      "result": "pass"
+    },
+    {
+      "part": 3,
+      "answer": "A",
+      "evidence": "Local nature club arranged outing; shop advertised it, not school trip.",
+      "result": "pass"
+    },
+    {
+      "part": 4,
+      "answer": "Saturday",
+      "evidence": "Student's opening booking request specifies Saturday.",
+      "result": "pass"
+    },
+    {
+      "part": 5,
+      "answer": "May",
+      "evidence": "Teacher explicitly announces event in May. A future event in an April packet is coherent.",
+      "result": "pass"
+    }
+  ],
+  "item_review": [
+    {
+      "q": 1,
+      "key": "C",
+      "result": "pass",
+      "evidence": "Borrowed jacket and school-loan torch; broken whistle requires replacement purchase.",
+      "distractors": "All three are needed equipment; purchase status distinguishes the key."
+    },
+    {
+      "q": 2,
+      "key": "A",
+      "result": "pass",
+      "evidence": "Leader changed meeting to visitor centre; car park is previous plan, cafe is later meal.",
+      "distractors": "Plausible places distinguished by timing and plan change."
+    },
+    {
+      "q": 3,
+      "key": "B",
+      "result": "pass",
+      "evidence": "Enrolled in picture-taking class; guitar clashes with swimming, pottery chosen by friend.",
+      "distractors": "Activity and person distinctions prevent a second answer; photography is paraphrased."
+    },
+    {
+      "q": 4,
+      "key": "C",
+      "result": "pass",
+      "evidence": "Control desk and stage lighting are Ben's job; sister plays keyboard, acting rejected.",
+      "distractors": "All are performance roles, allocated to different decisions or people."
+    },
+    {
+      "q": 5,
+      "key": "A",
+      "result": "pass",
+      "evidence": "Whole group waited under shelter roof; river already left, bridge not reached.",
+      "distractors": "Chronology must be followed."
+    },
+    {
+      "q": 6,
+      "key": "E",
+      "result": "pass",
+      "evidence": "Missed steps on back of worksheet; wrong work sequence.",
+      "paraphrase": "Missed instruction inferred from not noticing reverse-page steps."
+    },
+    {
+      "q": 7,
+      "key": "B",
+      "result": "pass",
+      "evidence": "Nine pupils, four usable brushes.",
+      "paraphrase": "Insufficient tools inferred from numbers and sharing."
+    },
+    {
+      "q": 8,
+      "key": "A",
+      "result": "pass",
+      "evidence": "Equipment sufficient; still working at lesson end, need another session.",
+      "paraphrase": "Insufficient time distinguished from equipment."
+    },
+    {
+      "q": 9,
+      "key": "D",
+      "result": "pass",
+      "evidence": "Completed clay animals fell, tails need repair.",
+      "paraphrase": "Finished work damage inferred rather than exact option repeated."
+    },
+    {
+      "q": 10,
+      "key": "F",
+      "result": "pass",
+      "evidence": "Band next door prevents partners hearing each other; room found easily.",
+      "paraphrase": "Noise difficulty supported; location distractor explicitly excluded."
+    },
+    {
+      "q": 11,
+      "key": "B",
+      "result": "pass",
+      "evidence": "Wanted explanation for blurred pictures; not adventure motive, cousin unable to attend.",
+      "paraphrase": "Diagnosing photographic mistakes becomes improving photographs."
+    },
+    {
+      "q": 12,
+      "key": "A",
+      "result": "pass",
+      "evidence": "Previous rain loosened ground; not behind schedule, ample daylight.",
+      "paraphrase": "Physical ground change becomes unsafe route. Time distractors plausible but excluded."
+    },
+    {
+      "q": 13,
+      "key": "C",
+      "result": "pass",
+      "evidence": "Checking belongings reduced imagined problems while group stayed together.",
+      "paraphrase": "Concrete duty becomes useful task; cause of calm, not just shared noun."
+    },
+    {
+      "q": 14,
+      "key": "B",
+      "result": "pass",
+      "evidence": "Father knew park but not entrance; exact meeting point will be sent next time.",
+      "paraphrase": "Specific information becomes more precise information; accompaniment not required."
+    },
+    {
+      "q": 15,
+      "key": "A",
+      "result": "pass",
+      "evidence": "Ordinary wet leaf favourite; careful looking replaces rush towards exciting scenery.",
+      "paraphrase": "General lesson synthesises contrast across several script sentences."
+    },
+    {
+      "q": 16,
+      "key": "stop motion",
+      "result": "pass",
+      "evidence": "Ben explicitly chooses stop motion; live action only offered alternative."
+    },
+    {
+      "q": 17,
+      "key": "11.30",
+      "result": "pass",
+      "evidence": "9.30 full, half past eleven accepted; 1.30 is finish time. Punctuated time variants accepted."
+    },
+    {
+      "q": 18,
+      "key": "small toy",
+      "result": "pass",
+      "evidence": "Tablet supplied; small self-standing toy requested. Article alternative within limit."
+    },
+    {
+      "q": 19,
+      "key": "studio two",
+      "result": "pass",
+      "evidence": "Studio Two location, main hall only route landmark. Numeral variant valid."
+    },
+    {
+      "q": 20,
+      "key": "email",
+      "result": "pass",
+      "evidence": "Full booking details by email; text only advance reminder."
+    },
+    {
+      "q": 21,
+      "key": "3",
+      "result": "pass",
+      "evidence": "One narrator plus two actors; fourth person unnecessary. Number/numeral variants valid."
+    },
+    {
+      "q": 22,
+      "key": "opening scene",
+      "result": "pass",
+      "evidence": "Opening scene must show place; title clue insufficient."
+    },
+    {
+      "q": 23,
+      "key": "paper map",
+      "result": "pass",
+      "evidence": "Paper map required to show route; real compass optional."
+    },
+    {
+      "q": 24,
+      "key": "4 minutes",
+      "result": "pass_after_correction",
+      "evidence": "Maximum performance four minutes; rehearsals can last longer. Bare numbers removed: the main answer 4 minutes and alternative four minutes both retain the required time unit."
+    },
+    {
+      "q": 25,
+      "key": "decision",
+      "result": "pass",
+      "evidence": "Explain a character decision and why it helped; not list costumes/props. Singular count-noun alternatives valid."
+    }
+  ],
+  "must_fix": [
+    {
+      "id": "L-01",
+      "q": 24,
+      "location": "part5.items[3].alternatives",
+      "issue": "The row label does not supply a time unit, but 4 and four are accepted without minutes.",
+      "requested_change": "Remove bare 4/four and retain four minutes as an alternative to 4 minutes, or explicitly supply (minutes) in the row label.",
+      "status": "closed_source_verified",
+      "closure": "Parent approved narrow fix; removed only bare 4/four alternatives. Re-read confirmed four minutes is the sole alternative."
+    }
+  ],
+  "no_other_must_fix": true,
+  "limitations": [
+    "No final PDF renders examined in this review.",
+    "Listening illustrations must be checked against A/B/C ordering in final pages.",
+    "No April recording inspected or audio-engine provenance asserted. Repeats, pauses, pronunciation and full transcript delivery remain separate future checks if audio is produced."
+  ],
+  "closure_source_sha256": "07FEFCCC3434311548DB97A85151DAE21618862A93DEABF606327F88E3DE396D"
+}

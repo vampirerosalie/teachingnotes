@@ -1,0 +1,684 @@
+{
+  "part1": [
+    {
+      "number": 1,
+      "stimulus": {
+        "kind": "notice",
+        "title": "RIVERSIDE WALK: SATURDAY UPDATE",
+        "lines": [
+          "Heavy rain has damaged part of the riverside path. Our guided walk will use the town route instead.",
+          "Meet at the visitor centre at 8.30 a.m. as booked. The riverside car park is closed; use the parking area behind the centre.",
+          "Anyone who prefers not to join the replacement walk may move their booking to next month at no charge."
+        ]
+      },
+      "question": "What has changed for people who still wish to attend on Saturday?",
+      "options": [
+        "They must meet the guide at a different building at the original time.",
+        "They will follow another route but keep their original meeting arrangements.",
+        "They must transfer their booking to next month because the riverside path is unavailable."
+      ],
+      "answer": "B",
+      "reason": "The route changes, while the visitor-centre meeting at 8.30 remains. Only those who do not want the replacement walk need to move their booking."
+    },
+    {
+      "number": 2,
+      "stimulus": {
+        "kind": "chat",
+        "title": "DRAMA GROUP",
+        "lines": [
+          "Aina: I have to leave at four for my bus. Will I miss the whole rehearsal?",
+          "Mr Lee: Your scene is first, from 3.15 to 3.45. We will record the group discussion afterwards.",
+          "Aina: Should I send you my suggestions tonight?",
+          "Mr Lee: Listen to the recording first. Bring your suggestions on Thursday, when we will try the changes."
+        ]
+      },
+      "question": "What should Aina do?",
+      "options": [
+        "Miss the rehearsal and send suggestions after listening to the recording that evening.",
+        "Attend her scene and give her suggestions before the group discussion is recorded.",
+        "Attend her scene, listen to the later discussion and prepare suggestions for Thursday."
+      ],
+      "answer": "C",
+      "reason": "Aina can finish her scene before her bus. She should hear the recorded discussion before preparing suggestions for Thursday."
+    },
+    {
+      "number": 3,
+      "stimulus": {
+        "kind": "timetable",
+        "title": "SATURDAY TASTER SESSIONS",
+        "lines": [
+          "Each session lasts one hour. Allow ten minutes to move between rooms. Sam is available from 9.30 a.m. until noon and wants to try two activities."
+        ],
+        "headers": [
+          "Activity",
+          "Starts",
+          "Room"
+        ],
+        "rows": [
+          [
+            "Photography",
+            "9.30 / 11.00",
+            "Studio"
+          ],
+          [
+            "Pottery",
+            "10.00 / 11.00",
+            "Workshop"
+          ],
+          [
+            "Drama",
+            "9.00 / 10.30",
+            "Hall"
+          ]
+        ]
+      },
+      "question": "Which plan allows Sam to complete both sessions?",
+      "options": [
+        "Photography at 9.30, then pottery at 11.00.",
+        "Photography at 9.30, then drama at 10.30.",
+        "Pottery at 10.00, then photography at 11.00."
+      ],
+      "answer": "A",
+      "reason": "Photography ends at 10.30, leaving time to reach pottery for 11.00 and finish by noon. The other plans allow no travelling time between sessions."
+    },
+    {
+      "number": 4,
+      "stimulus": {
+        "kind": "email",
+        "title": "FROM: HANA  |  TO: DANIEL",
+        "lines": [
+          "Hi Daniel,",
+          "The community hall has reopened after the storm. We have enough people carrying boxes, but visitors keep asking which activities are still running. Could you update the board near the entrance? Use the list Mrs Tan has checked, not last week's poster; two groups are meeting elsewhere.",
+          "Thanks,",
+          "Hana"
+        ]
+      },
+      "question": "Why does Hana need Daniel's help?",
+      "options": [
+        "To persuade the two groups to return to the hall now that it has reopened.",
+        "To make sure visitors receive current information about the available activities.",
+        "To tell visitors that all the groups have returned to the reopened hall."
+      ],
+      "answer": "B",
+      "reason": "Visitors need reliable current information. Mrs Tan's checked list replaces the outdated poster because two groups now meet elsewhere."
+    },
+    {
+      "number": 5,
+      "stimulus": {
+        "kind": "poster",
+        "title": "A DIFFERENT VIEW: PHOTO CHALLENGE",
+        "lines": [
+          "Photograph an ordinary object from an unusual angle. Submit one photograph taken by you during this week.",
+          "You may crop your photograph or adjust its brightness, but do not add or remove objects digitally. A phone camera is enough; judges will consider your idea, not the price of your equipment.",
+          "Entries close on Friday at 6 p.m."
+        ]
+      },
+      "question": "Which entry follows the challenge rules?",
+      "options": [
+        "A photograph taken this week, with its edges trimmed to focus attention on the subject.",
+        "A photograph taken this week, with an unwanted bottle digitally removed from the background.",
+        "An older photograph taken by the entrant, with its brightness adjusted before Friday's deadline."
+      ],
+      "answer": "A",
+      "reason": "Cropping is permitted and the photograph is recent enough. Removing an object digitally and submitting an older photograph both break stated rules."
+    },
+    {
+      "number": 6,
+      "stimulus": {
+        "kind": "ticket",
+        "title": "OUTDOOR FILM NIGHT: BOOKING UPDATE",
+        "lines": [
+          "Your Friday screening has been cancelled because of strong winds. Your ticket is valid for Sunday's indoor screening.",
+          "If you cannot attend on Sunday, request a refund by Monday noon. Refunds are not automatic. If you use your ticket on Sunday, it cannot also be exchanged for another screening.",
+          "Booking reference: F482"
+        ]
+      },
+      "question": "What must a customer who cannot attend on Sunday do to get their money back?",
+      "options": [
+        "Wait until Monday noon, when unused tickets will be refunded automatically.",
+        "Exchange the ticket for another screening before asking for the refund.",
+        "Contact the organiser before the stated deadline to request the refund."
+      ],
+      "answer": "C",
+      "reason": "A customer must request the refund by Monday noon. Simply leaving the ticket unused does not trigger a refund."
+    },
+    {
+      "number": 7,
+      "stimulus": {
+        "kind": "diary",
+        "title": "MY FIRST CLAY MODEL",
+        "lines": [
+          "I almost hid my cracked bowl before the club display. Then Zara showed me her three unsuccessful attempts beside her finished one. Visitors asked her how she had solved each problem. I put my bowl out with a short note about what I would change. For the first time, a mistake gave me something useful to discuss."
+        ]
+      },
+      "question": "What did the writer learn from Zara's display?",
+      "options": [
+        "An unfinished piece usually attracts more attention than a successful piece.",
+        "The cracked bowl should be displayed after a successful replacement has been completed.",
+        "Showing a difficulty can help others understand the learning behind a piece of work."
+      ],
+      "answer": "C",
+      "reason": "Showing an unsuccessful attempt can lead to useful discussion about learning. The writer displays the cracked bowl without waiting for a successful replacement; the text does not compare which pieces are more popular."
+    },
+    {
+      "number": 8,
+      "stimulus": {
+        "kind": "course_list",
+        "title": "CHOOSE YOUR WEEKEND COURSE",
+        "lines": [
+          "Irfan has never painted before. He can spend up to RM40 and has no materials of his own."
+        ],
+        "headers": [
+          "Course",
+          "Fee",
+          "What to know"
+        ],
+        "rows": [
+          [
+            "Colour Start",
+            "RM35",
+            "Beginners; materials included"
+          ],
+          [
+            "Paint Outdoors",
+            "RM30",
+            "Beginners; bring paints and brushes"
+          ],
+          [
+            "Develop Your Style",
+            "RM40",
+            "For experienced painters; materials included"
+          ]
+        ]
+      },
+      "question": "Which course meets all of Irfan's needs?",
+      "options": [
+        "Colour Start, because he can begin without buying his own equipment.",
+        "Paint Outdoors, because it welcomes new painters and has the lowest fee.",
+        "Develop Your Style, because materials are included and the fee is within his budget."
+      ],
+      "answer": "A",
+      "reason": "Colour Start fits his budget, experience and equipment situation. Paint Outdoors requires his own materials; Develop Your Style is not a beginner course."
+    },
+    {
+      "number": 9,
+      "stimulus": {
+        "kind": "review",
+        "title": "REVIEW: COMMUNITY COOKERY CLUB",
+        "lines": [
+          "I expected the leader to fix every problem for us. Instead, she asked us to compare what we had done with the instructions. It took longer, but I finally understood why my dough was too wet. I would recommend the club to someone who wants to learn how to improve, although not to someone expecting a meal to be prepared for them."
+        ]
+      },
+      "question": "What does the reviewer value most about the club?",
+      "options": [
+        "The leader completes difficult steps so beginners can finish their meals quickly.",
+        "Members are guided to understand mistakes instead of having everything corrected for them.",
+        "Members improve by copying the leader's demonstrations rather than checking their own methods."
+      ],
+      "answer": "B",
+      "reason": "The reviewer values understanding the cause of a problem by comparing members' own methods with the instructions. The leader neither completes their work nor supplies demonstrations for them to copy."
+    },
+    {
+      "number": 10,
+      "stimulus": {
+        "kind": "message",
+        "title": "FROM THE TRIP LEADER",
+        "lines": [
+          "Our return coach is delayed. Stay with your group inside the visitor centre; a staff member will tell us when it arrives.",
+          "If a parent is collecting you instead, ask them to speak to me before you leave. A message passed through another pupil is not enough. Everyone else will travel back together when the coach is ready."
+        ]
+      },
+      "question": "When may a pupil leave with a parent?",
+      "options": [
+        "After telling another pupil where the parent is waiting.",
+        "As soon as the parent reaches the visitor centre entrance.",
+        "After the parent has confirmed the arrangement with the trip leader."
+      ],
+      "answer": "C",
+      "reason": "The parent must speak directly to the trip leader before collection. Arrival alone or an indirect message does not satisfy the instruction."
+    },
+    {
+      "number": 11,
+      "stimulus": {
+        "kind": "instructions",
+        "title": "WEEKEND MAKERS: CLAY DECORATIONS",
+        "lines": [
+          "Shape and paint your decoration during today's workshop. Leave it on the labelled shelf afterwards; it needs two days to dry.",
+          "Collect it on Tuesday or Wednesday, then tie on the ribbon at home. We will provide the ribbon at collection. Please do not attach it today, as moving the soft clay could damage your work."
+        ]
+      },
+      "question": "Which part of the project should participants complete after collecting their work?",
+      "options": [
+        "Adding the ribbon once the decoration is dry enough to handle.",
+        "Painting the decoration after leaving it untouched for two days.",
+        "Leaving the decoration on its labelled shelf at home for two days."
+      ],
+      "answer": "A",
+      "reason": "Shaping and painting take place at the workshop. Attaching the supplied ribbon is deliberately delayed until the dried work has been collected."
+    },
+    {
+      "number": 12,
+      "stimulus": {
+        "kind": "announcement",
+        "title": "YOUTH THEATRE: BACKSTAGE HELPERS",
+        "lines": [
+          "You do not need acting experience to help backstage. New volunteers will learn how to organise props with an experienced helper.",
+          "Training is on Wednesday at 4 p.m. You must attend before helping at Saturday's show. If you cannot come on Wednesday, register for next month's group rather than arriving at the show without training."
+        ]
+      },
+      "question": "Who can help backstage at this Saturday's show?",
+      "options": [
+        "A new volunteer who has acted before but cannot attend Wednesday's session.",
+        "A new volunteer who has never acted but completes Wednesday's training.",
+        "A new volunteer who registers for next month and arrives early on Saturday."
+      ],
+      "answer": "B",
+      "reason": "Acting experience is unnecessary, but attending the training is compulsory. Registering for a later group does not qualify someone for this Saturday."
+    }
+  ],
+  "part2": {
+    "title": "The Delayed Photography Trip",
+    "paragraphs": [
+      "Our photography club had [[13|went]] to a nature centre to practise taking pictures. We had been [[14|walk]] along the marked path for nearly an hour when the guide received a weather warning. She asked [[15|we]] to return to the main building. Nobody argued, although we had not reached the lake that we wanted to photograph.",
+      "Inside, Amir discovered that his camera batteries [[16|was]] almost empty. He was disappointed, but our teacher suggested sketching the view through the window instead. We could [[17|heard]] the rain against the roof while we worked. The guide's advice [[18|were]] to wait for the trip leader to confirm our new arrangements.",
+      "I listened [[19|careful]] as the leader explained that our coach would collect us at the main entrance. She had already spoken to [[20|a]] experienced driver who knew the area. We agreed to [[21|waiting]] indoors rather than leave separately. Meanwhile, two members helped organise a small display of the photographs we had taken earlier.",
+      "Before the coach arrived, the students checked [[22|they]] bags and returned the centre's pencils. The outing had been shorter than expected, yet I had learned something useful. Good photographs mattered, but changing our plans calmly mattered more. On the journey home, we discussed how our sketches might help us choose better angles during our next visit."
+    ],
+    "answers": [
+      {
+        "number": 13,
+        "correction": "gone",
+        "reason": "Had takes the past participle gone, not the past-simple form went."
+      },
+      {
+        "number": 14,
+        "correction": "walking",
+        "reason": "The past perfect continuous uses had been followed by the -ing form."
+      },
+      {
+        "number": 15,
+        "correction": "us",
+        "reason": "The object of asked must be the object pronoun us."
+      },
+      {
+        "number": 16,
+        "correction": "were",
+        "reason": "The plural subject batteries takes were."
+      },
+      {
+        "number": 17,
+        "correction": "hear",
+        "reason": "The modal could is followed by the base form hear."
+      },
+      {
+        "number": 18,
+        "correction": "was",
+        "reason": "Advice is an uncountable singular noun and takes was."
+      },
+      {
+        "number": 19,
+        "correction": "carefully",
+        "reason": "The adverb carefully describes how the writer listened."
+      },
+      {
+        "number": 20,
+        "correction": "an",
+        "reason": "Experienced begins with a vowel sound, so it takes an."
+      },
+      {
+        "number": 21,
+        "correction": "wait",
+        "reason": "Agree to is followed by the base form wait."
+      },
+      {
+        "number": 22,
+        "correction": "their",
+        "reason": "A possessive determiner is needed before bags."
+      }
+    ]
+  },
+  "part3": {
+    "title": "A Club That Listens",
+    "paragraphs": [
+      "When the media club decided to collect stories about their town, its members expected the recording to be easy. Their first interview took place beside a busy road. On playback, passing traffic covered much of the conversation. Although the speaker had interesting memories, the recording could not be used. The students realised that choosing a quiet setting mattered as much as preparing good questions.",
+      "At the public library, members could borrow small recorders without paying for them. Before arranging interviews, they spoke to six neighbours about possible topics. The responses changed their original plan: instead of asking everyone about famous buildings, they would explore ordinary activities that had brought people together. An elderly shopkeeper described evening games, while another resident recalled learning to sew with her friends.",
+      "The club set a limit of four minutes for each finished recording. This was long enough to develop one memory without losing listeners' attention. During editing, useful details were written on green cards and moved around until the account followed a clear order. The students removed long pauses but kept the speaker's meaning. They also prepared printed summaries for visitors who preferred reading or could not hear the recordings clearly.",
+      "Before a recording was shared, each speaker listened to the edited version and approved its use. One resident asked the club to remove a family name, and the students respected that request. Copies of the approved files were stored on the school server, so a damaged personal device would not destroy their work. Only the English teacher could upload a final recording to the project's public page.",
+      "At the launch, visitors left suggestions in a comment box rather than interrupting interviews that were still taking place. Several suggested subjects the club had overlooked. The members decided to collect these ideas for a second series. Their hobby had become more than operating equipment: it required patience, careful selection and respect for the people whose experiences they were presenting."
+    ],
+    "questions": [
+      {
+        "number": 23,
+        "prompt": "Sound that made the first conversation difficult to hear",
+        "answer": "passing traffic",
+        "reason": "The initial roadside recording was obscured by passing traffic."
+      },
+      {
+        "number": 24,
+        "prompt": "Organisation that supplied equipment without charging the club",
+        "answer": "public library",
+        "alternatives": [
+          "the public library"
+        ],
+        "reason": "Members could borrow recorders at the public library without payment."
+      },
+      {
+        "number": 25,
+        "prompt": "People consulted before the interview subjects were selected",
+        "answer": "six neighbours",
+        "reason": "The students spoke to six neighbours, whose responses changed the topic plan."
+      },
+      {
+        "number": 26,
+        "prompt": "Longest permitted running time for one completed audio item",
+        "answer": "four minutes",
+        "reason": "Each finished recording was limited to four minutes."
+      },
+      {
+        "number": 27,
+        "prompt": "Movable planning materials used to organise an account",
+        "answer": "green cards",
+        "reason": "Details were written on green cards, which could be rearranged to create a clear sequence."
+      },
+      {
+        "number": 28,
+        "prompt": "Alternative format offered to visitors unable to follow the audio",
+        "answer": "printed summaries",
+        "reason": "Printed summaries were available for people who preferred reading or could not hear clearly."
+      },
+      {
+        "number": 29,
+        "prompt": "Person whose agreement was required before their edited interview was released",
+        "answer": "each speaker",
+        "reason": "Each speaker heard the edited version and approved its use before sharing."
+      },
+      {
+        "number": 30,
+        "prompt": "Backup location protecting the approved work from personal-device failure",
+        "answer": "school server",
+        "alternatives": [
+          "the school server"
+        ],
+        "reason": "Approved copies were stored on the school server in case a personal device was damaged."
+      },
+      {
+        "number": 31,
+        "prompt": "Person authorised to put the completed audio online",
+        "answer": "English teacher",
+        "alternatives": [
+          "the English teacher"
+        ],
+        "reason": "Only the English teacher could upload a final recording to the public page."
+      },
+      {
+        "number": 32,
+        "prompt": "Place for audience feedback that would not disturb ongoing conversations",
+        "answer": "comment box",
+        "alternatives": [
+          "a comment box"
+        ],
+        "reason": "Visitors used a comment box instead of interrupting interviews during the launch."
+      }
+    ]
+  },
+  "part4": {
+    "title": "The Route We Did Not Take",
+    "paragraphs": [
+      "Ben had been looking forward to reaching the waterfall on his school's nature trip. The group had walked for an hour when their guide received news of a damaged footbridge farther along the route. The path beyond it was closed. Ben was reluctant to turn back; he had promised his sister a photograph of the waterfall. However, the guide explained that there would be another chance to visit, and the group followed her away from the closed path.",
+      "They waited in a village hall while their teacher contacted the visitor centre. The centre manager arranged a different collection point with the coach driver. Before setting out that morning, the teacher had left a printed route card at the centre. It helped the manager understand where the group had intended to go and where they could now be collected. Nobody needed to guess which direction the pupils had taken.",
+      "The wait seemed long, especially after the rain began. Some pupils repeatedly asked when they would leave. Ben suggested a storytelling game in which each person added one sentence. At first the stories made little sense, but soon everyone was laughing. Meanwhile, the teacher sent messages to families through the school office. Parents would receive one checked update rather than several different versions passed between pupils. The driver would give a collection time once the changed route had been confirmed.",
+      "When the coach arrived, Asha could not find her notebook. Ben wanted to board immediately, but the teacher asked everyone to check their seats. Asha found it underneath a cushion. The guide counted the group again before anyone left the hall. Ben was reassured by the careful checks; earlier, he had thought they were only slowing things down. He now understood why the adults kept checking people and belongings after each change of plan.",
+      "Back at school, his sister asked whether the outing had been a failure. Ben showed her a photograph of his friends telling their ridiculous story. He had not taken the picture he had planned, yet staying together had mattered more than reaching the waterfall. He would remember how they had dealt with disappointment, not simply the place they had missed."
+    ],
+    "questions": [
+      {
+        "number": 33,
+        "kind": "question",
+        "prompt": "What had made part of the intended walk unavailable?",
+        "answer": "a damaged footbridge",
+        "alternatives": [
+          "damaged footbridge"
+        ],
+        "reason": "The group received news of a damaged footbridge, and the path beyond it was closed."
+      },
+      {
+        "number": 34,
+        "kind": "question",
+        "prompt": "Where did the pupils stay while a new journey home was arranged?",
+        "answer": "a village hall",
+        "alternatives": [
+          "village hall"
+        ],
+        "reason": "They waited in a village hall while the teacher contacted the visitor centre."
+      },
+      {
+        "number": 35,
+        "kind": "question",
+        "prompt": "Who organised the revised pickup with the driver?",
+        "answer": "The centre manager",
+        "alternatives": [
+          "centre manager",
+          "the centre manager"
+        ],
+        "reason": "The centre manager arranged a different collection point with the coach driver."
+      },
+      {
+        "number": 36,
+        "kind": "blank",
+        "prompt": "The teacher had provided _____ so that staff knew the group's intended journey.",
+        "answer": "a printed route card",
+        "alternatives": [
+          "printed route card"
+        ],
+        "reason": "The printed route card left at the centre showed where the group had planned to go."
+      },
+      {
+        "number": 37,
+        "kind": "question",
+        "prompt": "What activity helped the pupils stop focusing on the delay?",
+        "answer": "a storytelling game",
+        "alternatives": [
+          "storytelling game"
+        ],
+        "reason": "Ben suggested a storytelling game, and soon the waiting pupils were laughing."
+      },
+      {
+        "number": 38,
+        "kind": "blank",
+        "prompt": "Families received a reliable update through _____ rather than several pupil messages.",
+        "answer": "the school office",
+        "alternatives": [
+          "school office"
+        ],
+        "reason": "The teacher sent messages through the school office so parents would receive one checked update."
+      },
+      {
+        "number": 39,
+        "kind": "question",
+        "prompt": "What belonging was recovered during the checks before departure?",
+        "answer": "her notebook",
+        "alternatives": [
+          "notebook"
+        ],
+        "reason": "Asha found her notebook underneath a cushion before the group left the hall."
+      },
+      {
+        "number": 40,
+        "kind": "blank",
+        "prompt": "Ben finally considered _____ more important than arriving at the planned attraction.",
+        "answer": "staying together",
+        "reason": "The final paragraph explicitly contrasts staying together with reaching the waterfall."
+      },
+      {
+        "number": 41,
+        "kind": "vocabulary",
+        "prompt": "Find a word that means unwilling to do something.",
+        "answer": "reluctant",
+        "reason": "Ben was reluctant to turn back because he wanted to reach the waterfall."
+      },
+      {
+        "number": 42,
+        "kind": "vocabulary",
+        "prompt": "Find a word that means made to feel less worried.",
+        "answer": "reassured",
+        "reason": "The careful checks reassured Ben by showing him that the adults were keeping track of the group."
+      }
+    ]
+  },
+  "part5": [
+    {
+      "title": "Before We Pressed Send",
+      "paragraphs": [
+        "Our school outing had been delayed by heavy rain when a dramatic photograph appeared in our group chat. It showed water covering the road beside the visitor centre. I was about to forward it to Mum, but a friend found the original post. It had been published two years earlier. [[43]] The scene was familiar, but it did not show what was happening that afternoon.",
+        "Our teacher asked three of us to help prepare an update for families. I wrote that everyone was safe and removed the explanation about our delayed coach. I thought this would prevent unnecessary worry. [[44]] A parent might otherwise leave home to collect a child at the usual time and find nobody there.",
+        "We knew where the group was waiting, but the driver had not yet confirmed when he could reach us. [[45]] Instead, we said that another update would follow as soon as the new collection time was known.",
+        "The teacher checked our message and asked the school office to send it to every family on the trip list. [[46]] If pupils had forwarded separate versions, some parents might have missed the change. Using one contact list made the next message easier to manage.",
+        "The first reply thanked us and asked which entrance parents should use later. [[47]] We added that detail to the next update after checking it with the teacher. Nobody asked for a more dramatic photograph.",
+        "At our next media-club meeting, I showed both my original draft and the version we had sent. [[48]] A message could be calm without being vague, and interesting without spreading an unsupported claim. Now I wanted our club's work to be useful before it was impressive."
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "My first draft had hidden the very change that families needed to plan for."
+        },
+        {
+          "letter": "B",
+          "text": "We compared several recent photographs before choosing the clearest one to attach."
+        },
+        {
+          "letter": "C",
+          "text": "An exact arrival time would sound like a guarantee that we could not yet make."
+        },
+        {
+          "letter": "D",
+          "text": "I had treated an image as proof without asking when it was made."
+        },
+        {
+          "letter": "E",
+          "text": "A later correction could then reach exactly the same people as the earlier version."
+        },
+        {
+          "letter": "F",
+          "text": "What they needed next was a practical instruction, not another description of the weather."
+        },
+        {
+          "letter": "G",
+          "text": "The difference showed me that checking information must come before choosing how to present it."
+        },
+        {
+          "letter": "H",
+          "text": "We decided that an update could wait until the driver gave us a definite arrival time."
+        }
+      ],
+      "answers": [
+        {
+          "number": 43,
+          "letter": "D",
+          "reason": "The discovered publication date shows that the writer mistook an old image for current evidence. The following sentence contrasts the familiar scene with the actual afternoon."
+        },
+        {
+          "number": 44,
+          "letter": "A",
+          "reason": "Removing the coach delay hides information families need. The next sentence explains the practical consequence: a parent could arrive at the usual time unnecessarily."
+        },
+        {
+          "number": 45,
+          "letter": "C",
+          "reason": "The collection time is not confirmed. The next sentence begins Instead and explains their choice to promise an update rather than an unreliable arrival time."
+        },
+        {
+          "number": 46,
+          "letter": "E",
+          "reason": "The school office uses one complete trip list. This makes later corrections reach the original recipients, unlike separate pupil forwards described immediately afterwards."
+        },
+        {
+          "number": 47,
+          "letter": "F",
+          "reason": "The parent's question is about an entrance, a practical next step. They therefore check and add that detail instead of supplying a dramatic image."
+        },
+        {
+          "number": 48,
+          "letter": "G",
+          "reason": "Comparing the original draft with the sent message supports the writer's general lesson about checking facts before presentation. The remaining sentences explain that new priority."
+        }
+      ]
+    },
+    {
+      "title": "Behind the Curtain",
+      "paragraphs": [
+        "I wanted to join the school play, but the idea of standing in front of an audience made me nervous. I nearly put away the registration form. Then Leela invited me to help with sound effects behind the curtain. [[49]] There was a way to contribute without taking a speaking role.",
+        "At the first rehearsal, I confidently played a recording of rain as soon as the scene began. It covered an important line. [[50]] On our next attempt, I waited for the actor's pause before starting the recording quietly. The audience needed to hear the words before noticing the storm.",
+        "Leela later asked someone else to cover my job while I attended a class meeting. My notes said only 'effect one' and 'effect two'. [[51]] I replaced them with the name of each sound and the action that came just before it. My replacement could finally follow the sequence without asking me each time.",
+        "I also tried writing exact times beside every effect. However, the same scene lasted longer when an actor spoke more slowly. [[52]] I began listening for agreed words and watching movements instead of staring at a clock.",
+        "During the performance, I missed one cue. For a moment, I considered returning to the beginning of the recording. [[53]] I followed the actors and prepared the next effect instead. The teacher later praised me for keeping the scene moving rather than trying to erase the mistake.",
+        "Afterwards, several parents discussed the story, but nobody mentioned the person operating the sound. I was surprised to feel pleased. [[54]] I had helped create something they could enjoy without needing to be its centre. At the next club meeting, I volunteered again and offered to train a new helper using the clearer notes."
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "The difficulty was judging when to remain silent, not just knowing which button to press."
+        },
+        {
+          "letter": "B",
+          "text": "We agreed to stop the actors after each effect so that I could check the equipment."
+        },
+        {
+          "letter": "C",
+          "text": "My private reminders were useless to someone who had never followed my routine."
+        },
+        {
+          "letter": "D",
+          "text": "A fixed schedule could not allow for those small changes in how people performed."
+        },
+        {
+          "letter": "E",
+          "text": "Repeating everything would have turned a small error into an interruption of the whole scene."
+        },
+        {
+          "letter": "F",
+          "text": "I asked the cast to speak at exactly the same speed so that my original plan would work."
+        },
+        {
+          "letter": "G",
+          "text": "I had mistaken joining a production for being one of the people its audience could see."
+        },
+        {
+          "letter": "H",
+          "text": "Their attention remaining on the action was a sign that my unseen contribution had worked."
+        }
+      ],
+      "answers": [
+        {
+          "number": 49,
+          "letter": "G",
+          "reason": "The writer initially equates joining the play with appearing before the audience. Leela's backstage invitation reveals the alternative explained in the next sentence."
+        },
+        {
+          "number": 50,
+          "letter": "A",
+          "reason": "An effect has covered dialogue. The writer learns to judge the right moment and demonstrates that change by waiting for a pause on the next attempt."
+        },
+        {
+          "number": 51,
+          "letter": "C",
+          "reason": "A replacement cannot understand the writer's private labels. The following sentences show how full names and preceding actions make the notes usable by someone else."
+        },
+        {
+          "number": 52,
+          "letter": "D",
+          "reason": "Different speaking speeds make exact timings unreliable. The writer therefore begins following words and movement instead of the clock."
+        },
+        {
+          "number": 53,
+          "letter": "E",
+          "reason": "The missed cue creates a temptation to restart. E explains why that would be worse and leads logically to continuing with the actors."
+        },
+        {
+          "number": 54,
+          "letter": "H",
+          "reason": "Parents notice the story rather than the operator. H explains why this makes the writer pleased and connects to the next sentence about helping without being the centre."
+        }
+      ]
+    }
+  ]
+}

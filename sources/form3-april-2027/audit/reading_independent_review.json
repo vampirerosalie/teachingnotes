@@ -1,0 +1,31 @@
+{
+  "scope": "Independent read of April Reading Parts 3, 4 and both Part 5 texts against their keys; no content edits made",
+  "must_fix": [],
+  "part3": {
+    "result": "pass",
+    "uniqueness": "All ten fact-file prompts identify one explicit detail in the text. Quiet-setting failure, free equipment, consultation, duration, editing materials, accessibility format, consent, backup, upload authority and feedback are distinct targets.",
+    "paraphrase": "Prompts rephrase the evidence: equipment without charging versus borrow without paying; movable planning materials versus cards rearranged; unable to follow audio versus cannot hear clearly; authorised online release versus only the teacher could upload.",
+    "word_limits": "Canonical answers fit the three-word limit, including stated article alternatives. No required answer needs information absent from the passage."
+  },
+  "part4": {
+    "result": "pass",
+    "uniqueness": "Questions 33-40 have explicit and distinct evidence; 41 reluctant and 42 reassured are appropriate vocabulary matches. Revised pickup is specifically arranged by the centre manager, while family updates specifically go through the school office.",
+    "paraphrase": "The prompts use unavailable/intended walk, revised pickup, intended journey, stop focusing on the delay, reliable update and recovered belonging rather than merely copying whole source sentences.",
+    "format": "The mix of direct questions and sentence-completion items 36, 38 and 40 preserves the user's requested fill-in-the-blank form. Answers fit the five-word limit."
+  },
+  "part5_before_we_pressed_send": {
+    "result": "pass",
+    "key": "43 D, 44 A, 45 C, 46 E, 47 F, 48 G",
+    "uniqueness": "Each correct insertion has both backward reference and a forward consequence. Date/current evidence, hidden coach delay, unconfirmed time, shared recipient list, practical entrance detail and the final comparison form separate links.",
+    "distractors": "B is tempting beside the photograph but invents an attachment-selection step and weakens the next sentence's reference to the outdated scene. H fits the topic of an uncertain time but conflicts with sending an update now and promising another one later.",
+    "lexical_shortcuts": "The photo-related distractor shares vocabulary with the first gap; draft and version recur across several paragraphs. Correct placement requires the argument and reference chain, not merely one repeated word."
+  },
+  "part5_behind_the_curtain": {
+    "result": "pass",
+    "key": "49 G, 50 A, 51 C, 52 D, 53 E, 54 H",
+    "uniqueness": "Backstage participation, timing silence, comprehensible handover notes, flexible cues, recovery from error and invisible contribution follow six different developments. No second option gives an equally coherent local-and-global sequence.",
+    "distractors": "B incorrectly turns rehearsing the scene into stopping after every sound to check equipment. F is a plausible but rejected fixed-timing response: the next sentence instead switches to watching and listening for live cues.",
+    "lexical_shortcuts": "The same-speed distractor deliberately competes with the exact-times paragraph. Other correct links paraphrase notes as private reminders and unseen work as attention remaining on the action."
+  },
+  "conclusion": "No answer-key mismatch, necessary missing evidence or equally valid competing Part 5 sentence found. No must-fix content change requested."
+}

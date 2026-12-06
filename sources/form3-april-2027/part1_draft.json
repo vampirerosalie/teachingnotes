@@ -1,0 +1,279 @@
+{
+  "part1": [
+    {
+      "number": 1,
+      "stimulus": {
+        "kind": "notice",
+        "title": "RIVERSIDE WALK: SATURDAY UPDATE",
+        "lines": [
+          "Heavy rain has damaged part of the riverside path. Our guided walk will use the town route instead.",
+          "Meet at the visitor centre at 8.30 a.m. as booked. The riverside car park is closed; use the parking area behind the centre.",
+          "Anyone who prefers not to join the replacement walk may move their booking to next month at no charge."
+        ]
+      },
+      "question": "What has changed for people who still wish to attend on Saturday?",
+      "options": [
+        "They must meet the guide at a different building at the original time.",
+        "They will follow another route but keep their original meeting arrangements.",
+        "They must make a new booking before using the parking area behind the centre."
+      ],
+      "answer": "B",
+      "reason": "The route changes, while the visitor-centre meeting at 8.30 remains. Only those who do not want the replacement walk need to move their booking."
+    },
+    {
+      "number": 2,
+      "stimulus": {
+        "kind": "chat",
+        "title": "DRAMA GROUP",
+        "lines": [
+          "Aina: I have to leave at four for my bus. Will I miss the whole rehearsal?",
+          "Mr Lee: Your scene is first, from 3.15 to 3.45. We will record the group discussion afterwards.",
+          "Aina: Should I send you my suggestions tonight?",
+          "Mr Lee: Listen to the recording first. Bring your suggestions on Thursday, when we will try the changes."
+        ]
+      },
+      "question": "What should Aina do?",
+      "options": [
+        "Miss the rehearsal and send suggestions after listening to the recording that evening.",
+        "Attend her scene and give her suggestions before the group discussion is recorded.",
+        "Attend her scene, listen to the later discussion and prepare suggestions for Thursday."
+      ],
+      "answer": "C",
+      "reason": "Aina can finish her scene before her bus. She should hear the recorded discussion before preparing suggestions for Thursday."
+    },
+    {
+      "number": 3,
+      "stimulus": {
+        "kind": "timetable",
+        "title": "SATURDAY TASTER SESSIONS",
+        "lines": [
+          "Each session lasts one hour. Allow ten minutes to move between rooms. Sam is available from 9.30 a.m. until noon and wants to try two activities."
+        ],
+        "headers": [
+          "Activity",
+          "Starts",
+          "Room"
+        ],
+        "rows": [
+          [
+            "Photography",
+            "9.30 / 11.00",
+            "Studio"
+          ],
+          [
+            "Pottery",
+            "10.00 / 11.00",
+            "Workshop"
+          ],
+          [
+            "Drama",
+            "9.00 / 10.30",
+            "Hall"
+          ]
+        ]
+      },
+      "question": "Which plan allows Sam to complete both sessions?",
+      "options": [
+        "Photography at 9.30, then pottery at 11.00.",
+        "Photography at 9.30, then drama at 10.30.",
+        "Pottery at 10.00, then photography at 11.00."
+      ],
+      "answer": "A",
+      "reason": "Photography ends at 10.30, leaving time to reach pottery for 11.00 and finish by noon. The other plans allow no travelling time between sessions."
+    },
+    {
+      "number": 4,
+      "stimulus": {
+        "kind": "email",
+        "title": "FROM: HANA  |  TO: DANIEL",
+        "lines": [
+          "Hi Daniel,",
+          "The community hall has reopened after the storm. We have enough people carrying boxes, but visitors keep asking which activities are still running. Could you update the board near the entrance? Use the list Mrs Tan has checked, not last week's poster; two groups are meeting elsewhere.",
+          "Thanks,",
+          "Hana"
+        ]
+      },
+      "question": "Why does Hana need Daniel's help?",
+      "options": [
+        "To persuade the two groups to return to the hall now that it has reopened.",
+        "To make sure visitors receive current information about the available activities.",
+        "To explain why the old poster should be kept beside the board at the entrance."
+      ],
+      "answer": "B",
+      "reason": "Visitors need reliable current information. Mrs Tan's checked list replaces the outdated poster because two groups now meet elsewhere."
+    },
+    {
+      "number": 5,
+      "stimulus": {
+        "kind": "poster",
+        "title": "A DIFFERENT VIEW: PHOTO CHALLENGE",
+        "lines": [
+          "Photograph an ordinary object from an unusual angle. Submit one photograph taken by you during this week.",
+          "You may crop your photograph or adjust its brightness, but do not add or remove objects digitally. A phone camera is enough; judges will consider your idea, not the price of your equipment.",
+          "Entries close on Friday at 6 p.m."
+        ]
+      },
+      "question": "Which entry follows the challenge rules?",
+      "options": [
+        "A photograph taken this week, with its edges trimmed to focus attention on the subject.",
+        "A photograph taken this week, with an unwanted bottle digitally removed from the background.",
+        "An older photograph taken by the entrant, with its brightness adjusted before Friday's deadline."
+      ],
+      "answer": "A",
+      "reason": "Cropping is permitted and the photograph is recent enough. Removing an object digitally and submitting an older photograph both break stated rules."
+    },
+    {
+      "number": 6,
+      "stimulus": {
+        "kind": "ticket",
+        "title": "OUTDOOR FILM NIGHT: BOOKING UPDATE",
+        "lines": [
+          "Your Friday screening has been cancelled because of strong winds. Your ticket is valid for Sunday's indoor screening.",
+          "If you cannot attend on Sunday, request a refund by Monday noon. Refunds are not automatic. If you use your ticket on Sunday, it cannot also be exchanged for another screening.",
+          "Booking reference: F482"
+        ]
+      },
+      "question": "What must a customer who cannot attend on Sunday do to get their money back?",
+      "options": [
+        "Wait until Monday noon, when unused tickets will be refunded automatically.",
+        "Exchange the ticket for another screening before asking for the refund.",
+        "Contact the organiser before the stated deadline to request the refund."
+      ],
+      "answer": "C",
+      "reason": "A customer must request the refund by Monday noon. Simply leaving the ticket unused does not trigger a refund."
+    },
+    {
+      "number": 7,
+      "stimulus": {
+        "kind": "diary",
+        "title": "MY FIRST CLAY MODEL",
+        "lines": [
+          "I almost hid my cracked bowl before the club display. Then Zara showed me her three unsuccessful attempts beside her finished one. Visitors asked her how she had solved each problem. I put my bowl out with a short note about what I would change. For the first time, a mistake gave me something useful to discuss."
+        ]
+      },
+      "question": "What did the writer learn from Zara's display?",
+      "options": [
+        "An unfinished piece usually attracts more attention than a successful piece.",
+        "The cracked bowl should be displayed after a successful replacement has been completed.",
+        "Showing a difficulty can help others understand the learning behind a piece of work."
+      ],
+      "answer": "C",
+      "reason": "The writer sees that showing an unsuccessful attempt can lead to discussion about learning and improvement. The text does not claim unsuccessful work is always more popular or that improvement is unnecessary."
+    },
+    {
+      "number": 8,
+      "stimulus": {
+        "kind": "course_list",
+        "title": "CHOOSE YOUR WEEKEND COURSE",
+        "lines": [
+          "Irfan has never painted before. He can spend up to RM40 and has no materials of his own."
+        ],
+        "headers": [
+          "Course",
+          "Fee",
+          "What to know"
+        ],
+        "rows": [
+          [
+            "Colour Start",
+            "RM35",
+            "Beginners; materials included"
+          ],
+          [
+            "Paint Outdoors",
+            "RM30",
+            "Beginners; bring paints and brushes"
+          ],
+          [
+            "Develop Your Style",
+            "RM40",
+            "For experienced painters; materials included"
+          ]
+        ]
+      },
+      "question": "Which course meets all of Irfan's needs?",
+      "options": [
+        "Colour Start, because he can begin without buying his own equipment.",
+        "Paint Outdoors, because it welcomes new painters and has the lowest fee.",
+        "Develop Your Style, because materials are included and the fee is within his budget."
+      ],
+      "answer": "A",
+      "reason": "Colour Start fits his budget, experience and equipment situation. Paint Outdoors requires his own materials; Develop Your Style is not a beginner course."
+    },
+    {
+      "number": 9,
+      "stimulus": {
+        "kind": "review",
+        "title": "REVIEW: COMMUNITY COOKERY CLUB",
+        "lines": [
+          "I expected the leader to fix every problem for us. Instead, she asked us to compare what we had done with the instructions. It took longer, but I finally understood why my dough was too wet. I would recommend the club to someone who wants to learn how to improve, although not to someone expecting a meal to be prepared for them."
+        ]
+      },
+      "question": "What does the reviewer value most about the club?",
+      "options": [
+        "The leader completes difficult steps so beginners can finish their meals quickly.",
+        "Members are guided to understand mistakes instead of having everything corrected for them.",
+        "Members can choose different instructions whenever the original method takes too long."
+      ],
+      "answer": "B",
+      "reason": "The reviewer values understanding the cause of a problem through guided comparison. The leader neither does the work for members nor tells them to abandon the instructions."
+    },
+    {
+      "number": 10,
+      "stimulus": {
+        "kind": "message",
+        "title": "FROM THE TRIP LEADER",
+        "lines": [
+          "Our return coach is delayed. Stay with your group inside the visitor centre; a staff member will tell us when it arrives.",
+          "If a parent is collecting you instead, ask them to speak to me before you leave. A message passed through another pupil is not enough. Everyone else will travel back together when the coach is ready."
+        ]
+      },
+      "question": "When may a pupil leave with a parent?",
+      "options": [
+        "After telling another pupil where the parent is waiting.",
+        "As soon as the parent reaches the visitor centre entrance.",
+        "After the parent has confirmed the arrangement with the trip leader."
+      ],
+      "answer": "C",
+      "reason": "The parent must speak directly to the trip leader before collection. Arrival alone or an indirect message does not satisfy the instruction."
+    },
+    {
+      "number": 11,
+      "stimulus": {
+        "kind": "instructions",
+        "title": "WEEKEND MAKERS: CLAY DECORATIONS",
+        "lines": [
+          "Shape and paint your decoration during today's workshop. Leave it on the labelled shelf afterwards; it needs two days to dry.",
+          "Collect it on Tuesday or Wednesday, then tie on the ribbon at home. We will provide the ribbon at collection. Please do not attach it today, as moving the soft clay could damage your work."
+        ]
+      },
+      "question": "Which part of the project should participants complete after collecting their work?",
+      "options": [
+        "Adding the ribbon once the decoration is dry enough to handle.",
+        "Painting the decoration after leaving it untouched for two days.",
+        "Shaping the decoration again before placing it on the labelled shelf."
+      ],
+      "answer": "A",
+      "reason": "Shaping and painting take place at the workshop. Attaching the supplied ribbon is deliberately delayed until the dried work has been collected."
+    },
+    {
+      "number": 12,
+      "stimulus": {
+        "kind": "announcement",
+        "title": "YOUTH THEATRE: BACKSTAGE HELPERS",
+        "lines": [
+          "You do not need acting experience to help backstage. New volunteers will learn how to organise props with an experienced helper.",
+          "Training is on Wednesday at 4 p.m. You must attend before helping at Saturday's show. If you cannot come on Wednesday, register for next month's group rather than arriving at the show without training."
+        ]
+      },
+      "question": "Who can help backstage at this Saturday's show?",
+      "options": [
+        "A new volunteer who has acted before but cannot attend Wednesday's session.",
+        "A new volunteer who has never acted but completes Wednesday's training.",
+        "A new volunteer who registers for next month and arrives early on Saturday."
+      ],
+      "answer": "B",
+      "reason": "Acting experience is unnecessary, but attending the training is compulsory. Registering for a later group does not qualify someone for this Saturday."
+    }
+  ]
+}

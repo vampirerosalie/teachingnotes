@@ -1,0 +1,126 @@
+{
+  "reviewer": "march_listening",
+  "status": "passed",
+  "scope": "Actual saved raster art viewed at readable size, compared with the current grammar_notes in grammar_writing.json and all 18 choices in listening_image_brief.json. No source/art changes made.",
+  "grammar": [
+    {
+      "asset": "grammar_u7_core.png",
+      "status": "passed",
+      "findings": [
+        "All four rules and five examples match the source, including had packed, had been walking, were crossing, had filled and had been collecting.",
+        "Both form summaries and the state-verb reminder are correct; the Chinese sentences are legible and faithful.",
+        "The four panels, English examples, Chinese explanation strips and bottom reminders fit their boundaries."
+      ]
+    },
+    {
+      "asset": "grammar_u7_questions.png",
+      "status": "passed",
+      "findings": [
+        "Positive statement/negative tag and negative statement/positive tag examples are correct.",
+        "Who called Sara? versus Who did Sara call? preserves the subject/object distinction.",
+        "Didn't you bring a torch? is followed by correct fact-based Yes, I did / No, I didn't guidance; Chinese also states brought/not brought correctly.",
+        "All examples, Chinese translations and form reminders fit the page."
+      ]
+    },
+    {
+      "asset": "grammar_u8_ability.png",
+      "status": "passed",
+      "findings": [
+        "Can/could/be able to, may/might, must/can't, should/ought to rules and examples match the fresh source.",
+        "The painting example now explicitly says That red painting can't be mine; I used only blue paint. The artwork shows a visibly red painting signed Jo and a separate blue painting, so the visual evidence supports the deduction.",
+        "The will be able to / not will can reminder and Chinese translations are correct and legible.",
+        "No text clipping or malformed limbs identified at review size."
+      ]
+    },
+    {
+      "asset": "grammar_u8_obligation.png",
+      "status": "passed",
+      "findings": [
+        "Permission/request, obligation, prohibition and lack-of-necessity sections match the source.",
+        "Mustn't is correctly distinguished from needn't / don't have to in both English and Chinese; the action is still allowed under lack of necessity.",
+        "Visitors must sign in and Ella has to bring her own apron have correct verb forms.",
+        "Negative forms and all explanatory text fit the panels; the no-touch sign supports the prohibition example."
+      ]
+    }
+  ],
+  "listening_atlas": {
+    "asset": "listening.png",
+    "status": "passed",
+    "rows": [
+      {
+        "row": 0,
+        "question": "Example",
+        "abc": [
+          "Painting",
+          "Cookery",
+          "Drama"
+        ],
+        "finding": "Easel/brush, bread kneading/bowl and script/curtains are distinct and correctly ordered."
+      },
+      {
+        "row": 1,
+        "question": 1,
+        "abc": [
+          "A waterproof jacket",
+          "A torch",
+          "A whistle"
+        ],
+        "finding": "All three complete objects are visible; whistle mouthpiece and opening are recognisable."
+      },
+      {
+        "row": 2,
+        "question": 2,
+        "abc": [
+          "At the visitor centre",
+          "At the cafe",
+          "In the car park"
+        ],
+        "finding": "Map/counter, cafe tables/cups and two parked cars distinguish the three places."
+      },
+      {
+        "row": 3,
+        "question": 3,
+        "abc": [
+          "Playing the guitar",
+          "Photography",
+          "Pottery"
+        ],
+        "finding": "Guitar, camera photographing flower and pottery wheel match the brief. Hands/objects readable without an obvious extra limb."
+      },
+      {
+        "row": 4,
+        "question": 4,
+        "abc": [
+          "Act on stage",
+          "Play the keyboard",
+          "Control the stage lights"
+        ],
+        "finding": "Actor/script, electronic keyboard and lighting desk/spotlight are distinct and correctly ordered."
+      },
+      {
+        "row": 5,
+        "question": 5,
+        "abc": [
+          "At a shelter",
+          "On a bridge",
+          "Beside the river"
+        ],
+        "finding": "Roofed shelter, railed footbridge and open river bank are distinct; river-bank image contains neither bridge nor shelter."
+      }
+    ],
+    "rendered_crop_review": "Pages 27 and 28 were also viewed in full. All 18 choices have correct A/B/C order and captions, no adjacent atlas cell intrudes, and the relevant subjects remain visible."
+  },
+  "must_fix_art_issues": [],
+  "pending_assets": [],
+  "source_sha256": {
+    "grammar_writing.json": "a12c02d369f78fd83a10fdf7f140cf6d02395cf57f6a2e389bcf487f85d70f1c",
+    "listening_image_brief.json": "4746a465c402faf9f954df53a3387f776b070cd727fbf4a9bff485ec5a9d5e5b"
+  },
+  "asset_sha256": {
+    "grammar_u7_core.png": "df2bb2be54a20821496f4828df39f2b1354be3cc3545f474b78eaef2fc637a97",
+    "grammar_u7_questions.png": "0e80b3b8b3af8c85fc4aee4354e4bcc0d5e7b7036f7374e0640cf05752ae7bdd",
+    "grammar_u8_ability.png": "f9d71dc75e83a3cca78c32ae30aa5779a08d32d57ab4e5710598226aa7a1aa75",
+    "grammar_u8_obligation.png": "a665968e4efa39a8866ec39b54253c8cbecc04f3d895235fa62e5e8a863f501d",
+    "listening.png": "b8eb083bd8b6d87c9556f6eb6cd168dc825ec5c184a97e16bfc4c092d401c580"
+  }
+}

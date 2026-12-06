@@ -1,0 +1,1024 @@
+{
+  "document": "April 2027 Form 3 English mother-template contract",
+  "status": "Pre-build specification; April content and final render checks are not yet performed",
+  "scope": {
+    "month": "April",
+    "year": 2027,
+    "units": [
+      7,
+      8
+    ],
+    "unit_titles": [
+      "Extreme Situations",
+      "Time to Spare"
+    ],
+    "grammar_note_pages": 4,
+    "expected_pages": 49,
+    "source_of_extension": "Root decision after textbook research: two illustrated grammar pages per unit; preserve other approved section structures and geometry.",
+    "grammar_clusters": [
+      "Unit 7: past perfect simple and continuous",
+      "Unit 7: tag, subject/object and negative questions (extension)",
+      "Unit 8: ability, possibility and advice",
+      "Unit 8: permission, obligation, prohibition and no obligation"
+    ]
+  },
+  "authority": {
+    "primary_format": "Approved January Units 1–2 and February Units 3–4 V6 as restored in active March format modules",
+    "subsequent_user_overrides": [
+      "Times New Roman",
+      "Two guided essays instead of emails",
+      "Five full WH-question bubbles for each essay",
+      "One plain ruled continuation page immediately after EACH essay",
+      "No paragraph-location hints in Reading Q41–42",
+      "Preserve generous spacing, especially Reading Part 4 Q35–40 and Part 5 pages",
+      "Forty vocabulary items including phrasal verbs and idioms"
+    ],
+    "source_warning": "Do not copy stale March verification successes or historical audio-provenance claims into April."
+  },
+  "reference_evidence": {
+    "pdf": "tmp/march_revision/Form_3_English_March_2027_Units_5_6.pdf",
+    "sha256": "b95322d19d5ef3d2f90800cb92ad0a7e3c7352dae5afdd664a250d6b51115854",
+    "pages": 47,
+    "source_files": [
+      "build_pdf.py",
+      "format_part1.py",
+      "format_reading.py",
+      "format_tail.py",
+      "format_requirements.json",
+      "page_index.json",
+      "verify_master.py"
+    ],
+    "review": "Source read completely for active layout modules; all 47 current March page silhouettes visually checked in 3 contact sheets. No claim of newly re-opening the original January/February PDFs, which are absent locally."
+  },
+  "global": {
+    "paper_points": [
+      595.276,
+      841.89
+    ],
+    "orientation": "portrait",
+    "coordinate_system": "top-of-page points except PDF native footer",
+    "background": "white",
+    "active_body_left": 44,
+    "active_body_width": 507,
+    "reading_margin": 42,
+    "reading_content_width": 511.276,
+    "header": "No running month/unit header. Section title/instruction only as specified.",
+    "footer": {
+      "content": "page number only",
+      "font": "Times New Roman",
+      "size": 9,
+      "center_x": 297.638,
+      "native_baseline_y": 20
+    },
+    "fonts": {
+      "english": "Times New Roman embedded regular/bold/italic/bold-italic",
+      "chinese": "SimSun embedded for vocabulary translations",
+      "note": "Integrated illustration lettering must be separately proofread visually; the font list of extracted PDF text cannot validate raster-image text."
+    },
+    "rules": [
+      "No rounded modern cards replacing exam boxes",
+      "Use rectangular black rules and only the source's light grey headers/example panels",
+      "No shrink-to-fit solution: shorten/reflow content within the approved geometry",
+      "No unnecessary repeated section heading on continuation pages",
+      "Main answer/text bottom at or above 786 pt; footer separate; paragraph absolute guard805pt is not alone a sufficient layout test",
+      "Generate section page references from INDEX rather than hardcode"
+    ],
+    "line_weights_points": {
+      "general_box": 0.65,
+      "table": 0.55,
+      "writing": 0.55
+    }
+  },
+  "counts": {
+    "reading": 54,
+    "reading_parts": {
+      "part1": 12,
+      "part2": 10,
+      "part3": 10,
+      "part4": 10,
+      "part5": 12
+    },
+    "grammar": 20,
+    "vocabulary": 40,
+    "weeks": 4,
+    "per_week": 10,
+    "essays": 2,
+    "essay_wh_questions_each": 5,
+    "listening": 25,
+    "listening_examples": 5
+  },
+  "page_flow": [
+    {
+      "pages": [
+        1,
+        6
+      ],
+      "section": "Reading Part 1",
+      "questions": "1–12",
+      "count": 6
+    },
+    {
+      "pages": [
+        7,
+        7
+      ],
+      "section": "Reading Part 2",
+      "questions": "13–22",
+      "count": 1
+    },
+    {
+      "pages": [
+        8,
+        9
+      ],
+      "section": "Reading Part 3 source and fact file",
+      "questions": "23–32",
+      "count": 2
+    },
+    {
+      "pages": [
+        10,
+        11
+      ],
+      "section": "Reading Part 4 source and mixed question forms",
+      "questions": "33–42",
+      "count": 2
+    },
+    {
+      "pages": [
+        12,
+        15
+      ],
+      "section": "Reading Part 5: text/options/text/options",
+      "questions": "43–48; 49–54",
+      "count": 4
+    },
+    {
+      "pages": [
+        16,
+        19
+      ],
+      "section": "Four whole-page illustrated grammar lessons",
+      "count": 4
+    },
+    {
+      "pages": [
+        20,
+        21
+      ],
+      "section": "Grammar practice",
+      "questions": "1–10; 11–20",
+      "count": 2
+    },
+    {
+      "pages": [
+        22,
+        22
+      ],
+      "section": "Essay planning",
+      "count": 1
+    },
+    {
+      "pages": [
+        23,
+        24
+      ],
+      "section": "Essay 1 with five WH bubbles, then plain writing continuation",
+      "count": 2
+    },
+    {
+      "pages": [
+        25,
+        26
+      ],
+      "section": "Essay 2 with five WH bubbles, then plain writing continuation",
+      "count": 2
+    },
+    {
+      "pages": [
+        27,
+        28
+      ],
+      "section": "Listening Part 1: example and five picture MCQs",
+      "questions": "1–5",
+      "count": 2
+    },
+    {
+      "pages": [
+        29,
+        29
+      ],
+      "section": "Listening Part 2 matching",
+      "questions": "6–10",
+      "count": 1
+    },
+    {
+      "pages": [
+        30,
+        30
+      ],
+      "section": "Listening Part 3 MCQs",
+      "questions": "11–15",
+      "count": 1
+    },
+    {
+      "pages": [
+        31,
+        32
+      ],
+      "section": "Listening Parts 4/5 forms",
+      "questions": "16–20; 21–25",
+      "count": 2
+    },
+    {
+      "pages": [
+        33,
+        33
+      ],
+      "section": "Four weekly vocabulary tables",
+      "count": 1
+    },
+    {
+      "pages": [
+        34,
+        35
+      ],
+      "section": "Reading Part 1 keys and explanations",
+      "count": 2
+    },
+    {
+      "pages": [
+        36,
+        36
+      ],
+      "section": "Reading Part 2 correction/reason table",
+      "count": 1
+    },
+    {
+      "pages": [
+        37,
+        37
+      ],
+      "section": "Reading Parts 3–5 concise keys",
+      "count": 1
+    },
+    {
+      "pages": [
+        38,
+        39
+      ],
+      "section": "Grammar keys and explanations",
+      "count": 2
+    },
+    {
+      "pages": [
+        40,
+        40
+      ],
+      "section": "Two essay models",
+      "count": 1
+    },
+    {
+      "pages": [
+        41,
+        43
+      ],
+      "section": "Listening keys/explanations split 9/9/7",
+      "count": 3
+    },
+    {
+      "pages": [
+        44,
+        49
+      ],
+      "section": "Full transcripts: Part1 two pages, Parts2–5 one each",
+      "count": 6
+    }
+  ],
+  "sections": {
+    "reading_part1": {
+      "pages": "1–6",
+      "question_numbers": [
+        1,
+        12
+      ],
+      "stimuli": 12,
+      "per_page": 2,
+      "form": "Each full notice/message/email/timetable/receipt/review stimulus is a single illustrated image with ALL stimulus words integrated in that image. The question and A/B/C options are typeset below, never inside a substitute text card beside a thumbnail.",
+      "image_geometry": {
+        "first_page_tops": [
+          94,
+          459
+        ],
+        "continuation_tops": [
+          50,
+          415
+        ],
+        "block_interval": 365,
+        "max_image_height": 208,
+        "max_width": 511.276,
+        "image_to_question_gap": 20,
+        "item_max_height": 351
+      },
+      "typography": {
+        "heading": 14,
+        "instruction": 12.5,
+        "question": 12.5,
+        "question_leading": 17,
+        "options": 12,
+        "option_leading": 16,
+        "option_gap": 4
+      },
+      "content_tests": [
+        "One uniquely supported correct option",
+        "Credible distractors sharing the same plausible situation; no absurd/irrelevant giveaway",
+        "Assess meaning/intention/inference; avoid excessive trivial copying",
+        "Check every integrated word, number, date, price, participant name and sign-off",
+        "Email sign-off is on the left"
+      ],
+      "assets": "New April prompt_01.png through prompt_12.png; no reused March semantic artwork"
+    },
+    "reading_part2": {
+      "page": 7,
+      "questions": [
+        13,
+        22
+      ],
+      "passage_box": {
+        "x": 42,
+        "top": 115,
+        "bottom": 536,
+        "width": 511.276
+      },
+      "title": {
+        "x": 55,
+        "top": 127,
+        "size": 13.5
+      },
+      "passage": {
+        "x": 55,
+        "top": 151,
+        "width": 485.276,
+        "size": 13,
+        "min_leading": 19,
+        "max_leading": 25,
+        "paragraph_gap": 7
+      },
+      "example": {
+        "top": 84,
+        "text": "A worked Example0 outside the passage box"
+      },
+      "answer_tables": {
+        "top": 554,
+        "width": 248,
+        "height": 150,
+        "row_height": 30,
+        "number_width": 29,
+        "left_x": 42,
+        "right_x": 305,
+        "groups": [
+          [
+            13,
+            17
+          ],
+          [
+            18,
+            22
+          ]
+        ]
+      },
+      "content_tests": [
+        "Exactly ten numbered underlined single-word errors",
+        "Change only that word; no correction requiring insertion of several words",
+        "All correct unmarked text grammatical",
+        "Every correction and explanation matches the marked error"
+      ],
+      "march_reference_words": 209
+    },
+    "reading_part3": {
+      "pages": [
+        8,
+        9
+      ],
+      "questions": [
+        23,
+        32
+      ],
+      "source": {
+        "box": [
+          42,
+          90,
+          511.276,
+          678
+        ],
+        "title_top": 102,
+        "title_size": 13.5,
+        "text_top": 126,
+        "text_size": 13,
+        "min_leading": 19,
+        "max_leading": 28,
+        "paragraph_gap": 14
+      },
+      "fact_file": {
+        "instruction_top": 30,
+        "table_top": 62,
+        "widths": [
+          279,
+          230
+        ],
+        "header_height": 32,
+        "row_height": 60,
+        "header": [
+          "article title",
+          "Answer"
+        ],
+        "question_number_location": "right answer cell",
+        "font": 12.5
+      },
+      "answer_rule": "No more than three words and/or a number from the text",
+      "content_tests": [
+        "Question prompts substantially paraphrase the passage",
+        "Answer remains extractable within the stated limit",
+        "No accidental duplicate valid answer or unsupported inference",
+        "No answer-location giveaway"
+      ],
+      "march_reference_words": 372
+    },
+    "reading_part4": {
+      "pages": [
+        10,
+        11
+      ],
+      "questions": {
+        "instruction_tops": [
+          29,
+          46
+        ],
+        "font": 13,
+        "leading": 18,
+        "tops": {
+          "33": 82,
+          "34": 147,
+          "35": 212,
+          "36": 295,
+          "37": 342,
+          "38": 425,
+          "39": 472,
+          "40": 555
+        },
+        "direct_questions": [
+          33,
+          34,
+          35,
+          37,
+          39
+        ],
+        "answer_line_y": {
+          "33": 130,
+          "34": 195,
+          "35": 260,
+          "37": 390,
+          "39": 520
+        },
+        "answer_line_x": 61,
+        "answer_line_width": 485,
+        "sentence_completion_questions": [
+          36,
+          38,
+          40
+        ],
+        "inline_blank_widths": {
+          "36": 190,
+          "38": 150,
+          "40": 150
+        },
+        "minimum_clearance_before_answer_line": 8
+      },
+      "source": {
+        "box": [
+          42,
+          88,
+          511.276,
+          698
+        ],
+        "title_top": 100,
+        "text_top": 124,
+        "font": 13,
+        "min_leading": 19,
+        "max_leading": 25.4,
+        "paragraph_gap": 14
+      },
+      "vocabulary": {
+        "instruction_top": 635,
+        "table_top": 665,
+        "widths": [
+          346,
+          161
+        ],
+        "header_height": 25,
+        "row_heights": [
+          44,
+          44
+        ],
+        "header": [
+          "Meaning",
+          "Word"
+        ],
+        "questions": [
+          41,
+          42
+        ],
+        "rule": "Definitions only. No paragraph number/location hints in questions or table."
+      },
+      "answer_rule": "Q33–40 no more than five words and/or a number from the text; Q41–42 one word each",
+      "content_tests": [
+        "Strong question paraphrasing while maintaining extractable answers",
+        "Must include sentence-completion items; not all direct questions",
+        "Do not compress Q35–40 spacing",
+        "Synonym meanings have one unique target in the article"
+      ],
+      "march_reference_words": 377
+    },
+    "reading_part5": {
+      "pages": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "passages": 2,
+      "gaps_per_passage": 6,
+      "options_per_passage": 8,
+      "extra_options": 2,
+      "numbers": [
+        [
+          43,
+          48
+        ],
+        [
+          49,
+          54
+        ]
+      ],
+      "text": {
+        "boxed": false,
+        "title_top": 96,
+        "title_size": 15,
+        "body_top": 130,
+        "font": 13,
+        "min_leading": 23,
+        "max_leading": 25.4,
+        "paragraph_gap": 13,
+        "bottom": 780
+      },
+      "options": {
+        "box": [
+          44,
+          62,
+          507,
+          420
+        ],
+        "heading_top": 30,
+        "first_top": 75,
+        "interval": 49,
+        "letter_x": 58,
+        "text_x": 81,
+        "text_width": 456,
+        "font": 13,
+        "leading": 18,
+        "max_option_height": 38
+      },
+      "content_tests": [
+        "Correct sentence must fit both preceding and following discourse",
+        "No repeated word/phrase that immediately identifies the key without reading meaning",
+        "Pronoun references, chronology, cause and contrast must make sense",
+        "Two plausible but contextually wrong extra sentences",
+        "Separate full option page for each passage; never shrink text to combine pages"
+      ],
+      "march_reference_words": [
+        305,
+        310
+      ]
+    },
+    "grammar_notes": {
+      "pages": [
+        16,
+        19
+      ],
+      "count": 4,
+      "layout": "Whole-page illustrated lesson: scene/banner + four panels with embedded English teaching text and Chinese explanation boxes",
+      "art_rectangle": [
+        50,
+        31,
+        495,
+        742.5
+      ],
+      "additional_header": false,
+      "source_image_march_pixels": [
+        1024,
+        1536
+      ],
+      "content_tests": [
+        "All four selected grammar clusters covered accurately",
+        "Examples natural and unambiguous",
+        "Chinese translation faithful",
+        "Text, examples and labels must be visible inside artwork",
+        "Missing art must block production; placeholder cannot pass"
+      ]
+    },
+    "grammar_practice": {
+      "pages": [
+        20,
+        21
+      ],
+      "count": 20,
+      "split": [
+        10,
+        10
+      ],
+      "font": 12.8,
+      "leading": 18,
+      "layout": "Open page, no unnecessary outer box. Mainly inline blanks; interpretation/correction items and transformations mixed.",
+      "page_one": {
+        "top_after_instruction": "instruction end+17",
+        "bottom_target": 770,
+        "min_gap": 14,
+        "short_answer_items": [
+          9,
+          10
+        ],
+        "short_line_offset": 22
+      },
+      "page_two": {
+        "top": 28,
+        "bottom_target": 778,
+        "min_gap": 11,
+        "two_line_items": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "line_offsets_after_prompt": [
+          26,
+          59
+        ],
+        "line_width": 487
+      },
+      "content_tests": [
+        "Cover all four April grammar clusters fairly rather than reusing March future forms",
+        "Unique intended form or accepted alternatives explicitly keyed",
+        "No forced grammar form where context supports a competing answer",
+        "Grammar examples, exercises, keys and explanations use same rule"
+      ]
+    },
+    "writing": {
+      "pages": [
+        22,
+        26
+      ],
+      "task_count": 2,
+      "word_target": "about 120 words",
+      "planning": {
+        "page": 22,
+        "point_reason_detail_box": [
+          44,
+          109,
+          507,
+          145
+        ],
+        "checklist_box": [
+          44,
+          441,
+          507,
+          282
+        ],
+        "checklist": "all five questions; logical paragraphs; suitable links; pronouns/verb forms/punctuation",
+        "example": "Replace March club noticeboard example with relevant April example without altering box geometry"
+      },
+      "essay_pages": [
+        23,
+        25
+      ],
+      "prompt_rule": "A clear situational essay task followed by 'You must use the notes below' or equivalent; no email salutation/sign-off. No claim this exact five-bubble count is officially mandated.",
+      "map": {
+        "central_topic": "Clear task-specific essay topic",
+        "notes": "Exactly five COMPLETE WH questions ending in question marks, not noun phrases",
+        "notes_font": 13,
+        "notes_leading": 17.5,
+        "center_font": 13.5,
+        "diagram_height": 288,
+        "top_note": [
+          195.5,
+          0,
+          204,
+          66
+        ],
+        "upper_left": [
+          44,
+          83,
+          170,
+          76
+        ],
+        "upper_right": [
+          381,
+          83,
+          170,
+          76
+        ],
+        "lower_left": [
+          44,
+          212,
+          170,
+          76
+        ],
+        "lower_right": [
+          381,
+          212,
+          170,
+          76
+        ],
+        "center": [
+          218.5,
+          116,
+          158,
+          74
+        ],
+        "text_width_standard": 142,
+        "text_width_top": 170,
+        "text_width_center": 132,
+        "min_inner_vertical_space": 20
+      },
+      "response": {
+        "x": 44,
+        "width": 507,
+        "bottom": 782,
+        "top": "map bottom+18+34",
+        "desired_rows": 11,
+        "minimum_line_spacing": 28
+      },
+      "continuation_pages": [
+        24,
+        26
+      ],
+      "continuation": {
+        "outer_rectangle": [
+          44,
+          42,
+          507,
+          740
+        ],
+        "rows": 24,
+        "row_height": 30.833333,
+        "content": "ruled rows plus page number only; no added title/instruction/activity"
+      },
+      "models": {
+        "page": 40,
+        "count": 2,
+        "body_font": 12.5,
+        "leading": 18,
+        "word_count": "Recompute actual count; about120, not stale119/117",
+        "coverage": "Each model must answer ALL five specific WH questions",
+        "note": "Models are sample responses, accept relevant alternatives"
+      }
+    },
+    "listening": {
+      "pages": [
+        27,
+        32
+      ],
+      "questions": 25,
+      "parts": 5,
+      "examples": 1,
+      "repeats": "Each recording twice as in approved structure; script and announced instructions must agree",
+      "part1": {
+        "pages": [
+          27,
+          28
+        ],
+        "items": "example plus Q1–5, three rows/page",
+        "row_interval": 214,
+        "first_top": [
+          106,
+          72
+        ],
+        "question_font": 12.5,
+        "question_leading": 17,
+        "choice_boxes": {
+          "x0": 43,
+          "interval": 171,
+          "width": 161,
+          "height": 145,
+          "gutter": 10,
+          "image_area": [
+            145,
+            111
+          ],
+          "caption_font": 10.7,
+          "caption_leading": 14
+        },
+        "letters": "A/B/C below their respective boxes, example key visibly labeled",
+        "art": "Use new individually audited choice illustrations; existing March atlas crop coordinates are not transferable"
+      },
+      "part2": {
+        "page": 29,
+        "questions": [
+          6,
+          10
+        ],
+        "structure": "Wide grey EXAMPLE box, meaningful left/right category headings above a rule, five labeled answer lines left, eight lettered options right",
+        "example_box": [
+          44,
+          "max(175,instruction_end)",
+          505,
+          77
+        ],
+        "left_row_interval": 65,
+        "right_row_interval": 48,
+        "left_blank_width": 75,
+        "answer_rule": "Use each letter once; example consumes one option, leaving two extras for five questions",
+        "content_warning": "DAY/PROBLEM and Tuesday–Saturday are March context, not immutable template headings"
+      },
+      "part3": {
+        "page": 30,
+        "questions": [
+          11,
+          15
+        ],
+        "structure": "Grey EXAMPLE question-and-options box; five open MCQs below",
+        "question_and_option_font": 12.5,
+        "leading": 17,
+        "min_inter_item_gap": 12
+      },
+      "parts4_5": {
+        "pages": [
+          31,
+          32
+        ],
+        "questions": [
+          [
+            16,
+            20
+          ],
+          [
+            21,
+            25
+          ]
+        ],
+        "structure": "Merged grey form-title row, one example row then five numbered rows; label left, number+long answer line right",
+        "x": 44,
+        "total_width": 505,
+        "title_height": 47,
+        "column_widths": [
+          225,
+          280
+        ],
+        "row_height": 61,
+        "label_font": 12.5,
+        "number_x": 272,
+        "answer_line_x": 300,
+        "answer_line_width": 234,
+        "word_limit": "No more than three words and/or a number",
+        "forbidden": "No generic Information/Answer header replacing the form title"
+      },
+      "content_tests": [
+        "All questions and examples grounded in exact recording script",
+        "Distractors plausibly mentioned or inferential, not absurd",
+        "Numbers/names/times and accepted alternatives consistent",
+        "No overflow in script pages; trim/edit rather than silently omit"
+      ]
+    },
+    "vocabulary": {
+      "page": 33,
+      "count": 40,
+      "weeks": 4,
+      "items_per_week": 10,
+      "layout": "2×2 weekly tables with No./English/Meaning columns",
+      "table_width": 248.64,
+      "table_height": 296,
+      "column_widths": [
+        29,
+        121,
+        98.64
+      ],
+      "left_x": 43,
+      "right_x": 303.64,
+      "week_heading_tops": [
+        115,
+        448
+      ],
+      "header_height": 26,
+      "row_height": 27,
+      "font": 9.5,
+      "leading": 10.7,
+      "cell_pad": 6,
+      "max_text_height": 22,
+      "mandatory_types": [
+        "phrasal verbs",
+        "idioms"
+      ],
+      "approved_march_distribution": {
+        "words": 22,
+        "phrases": 6,
+        "phrasal_verbs": 8,
+        "idioms": 4
+      },
+      "distribution_authority": "40 and inclusion of PV/ID are user requirements. 8PV+4ID is approved March baseline to retain unless April content warrants an explicit adjustment.",
+      "labels": "PV and ID labels plus legend",
+      "chinese_wrap": "Wrap before/after semicolon or parenthesis when needed, then by actual glyph width. Render with both primary and second PDF engines to catch clipping.",
+      "content_tests": [
+        "Exactly ten items/week",
+        "No duplicates/padded variants",
+        "Natural accurate Chinese meanings in context",
+        "No invented phrasal-verb or idiom classification"
+      ]
+    },
+    "answers": {
+      "pages": [
+        34,
+        43
+      ],
+      "part1": "two pages, six letter+answer+explanation blocks/page",
+      "part2": "one rectangular correction table: No./original > correction/Reason",
+      "parts3_4_5": "one concise page with separate headings; include accepted alternatives within limits",
+      "grammar": "two pages, ten explained answers/page",
+      "essays": "one page, two complete sample models and actual word counts",
+      "listening": "three pages, 9/9/7 answers with explanations",
+      "typography": "generally12–12.5pt body,17–18pt leading; answer headings bold",
+      "rule": "Regenerate all keys from April content. Never copy March keys or validate merely by key presence."
+    },
+    "transcripts": {
+      "pages": [
+        44,
+        49
+      ],
+      "split": "Part1 example+Q1–2 on first, Q3–5 on second; Parts2–5 one page each",
+      "font": 12.5,
+      "leading": 18,
+      "utterance_gap": 7,
+      "speaker_labels": "clear inline speaker names",
+      "rule": "Must match April script and eventual published audio; old March selected recording does not establish April voice identities"
+    }
+  },
+  "ten_check_gate": [
+    {
+      "n": 1,
+      "name": "Reference structure and section flow",
+      "evidence": "49-page dynamic index; all section counts; all page footers; compare geometry to mother contract"
+    },
+    {
+      "n": 2,
+      "name": "Integrated visual prompt text and illustrations",
+      "evidence": "Proofread all12 full Part1 images and all4 grammar images word-by-word; check listening picture choices independently"
+    },
+    {
+      "n": 3,
+      "name": "Boxes and response affordances",
+      "evidence": "Correct passage/option/example/form boxes; numbered answer cells; inline blanks; fiveWHmaps and both continuation pages"
+    },
+    {
+      "n": 4,
+      "name": "Numbering and completeness",
+      "evidence": "Reading1–54,grammar1–20,listening1–25,40vocab10/week,2essaymodels,alltranscripts"
+    },
+    {
+      "n": 5,
+      "name": "Difficulty, distractors and paraphrase",
+      "evidence": "Independent read of everyPart1 key/distractor; Part3/4prompt-to-passage paraphrase audit; Part5both-sidecoherence and no lexical giveaways"
+    },
+    {
+      "n": 6,
+      "name": "Typography, spacing and available writing space",
+      "evidence": "No shrink-to-fit; Part4gaps andPart5leading; tablecells andallresponseareas; fontembedding"
+    },
+    {
+      "n": 7,
+      "name": "Question-to-answer correctness",
+      "evidence": "Every key checked in passage/script; wordlimits, alternatives, grammarcontext, vocabmeanings; bothmodels cover5prompts with actualcounts"
+    },
+    {
+      "n": 8,
+      "name": "Final PDF renders and glyph geometry",
+      "evidence": "Reopen exact finalhash; inspect EVERY49page at readable scale; secondrenderer for representativeCJK/complexpages; actualglyphbbox not onlyallocatedParagraph rectangles"
+    },
+    {
+      "n": 9,
+      "name": "Audio/script integrity if audio produced",
+      "evidence": "Use independently approvedvoicechoice; full decode; duration; repeats/pauses/numbers/script alignment; no unverified claims about priorvoicegenerator"
+    },
+    {
+      "n": 10,
+      "name": "Cloud delivery and reproducibility",
+      "evidence": "Same intendedapprovedfiles only; Drive metadata/public exacthashes/catalog; sourceassetsrestorable; report onlycheckedfacts, no inheritedpassflags"
+    }
+  ],
+  "implementation_warnings": [
+    "Active format modules directly create pages. build_pdf.py start(), longtext(), sprite() are dormant legacy helpers and can reintroduce wrong header/style if reused.",
+    "Use dynamic page-index lookups for April49 rather than March47 positions; vocab33/model40 etc.",
+    "March verify_revision.py is a historical change-comparison test, not an April verifier.",
+    "Old asset_manifest.json and PDF hash belong to March and cannot certify April assets.",
+    "Layout_log.json misses raster text and actual glyph overhang; manual render review remains required.",
+    "Selected March audio is external user-selected file21:40; historical Kokoro settings cannot be asserted as its provenance or reused as exact voice identity."
+  ]
+}
+

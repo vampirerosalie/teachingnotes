@@ -1,0 +1,347 @@
+{
+  "status": "Authored and source-checked; independent content review completed with identified improvements applied; final artwork/PDF render review not yet performed",
+  "files": {
+    "content": "grammar_writing.json",
+    "illustration_draft": "grammar_notes_draft.json",
+    "source_checks": "audit/grammar_source_checks.json"
+  },
+  "counts": {
+    "grammar_pages": 4,
+    "panels": 16,
+    "grammar_questions": 20,
+    "grammar_questions_per_cluster": {
+      "u7_core": 5,
+      "u7_questions": 5,
+      "u8_ability": 5,
+      "u8_obligation": 5
+    },
+    "vocabulary": 40,
+    "weekly": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "vocabulary_kinds": {
+      "word": 25,
+      "phrase": 3,
+      "phrasal verb": 9,
+      "idiom": 3
+    },
+    "essays": 2,
+    "wh_questions": [
+      5,
+      5
+    ],
+    "model_word_counts": [
+      120,
+      121
+    ]
+  },
+  "grammar_answer_review": [
+    {
+      "number": 1,
+      "cluster": "u7_core",
+      "response_type": "inline blank",
+      "answer": "had moved",
+      "alternatives": [],
+      "rationale": "The move was complete before the boat arrived, so use had + past participle.",
+      "author_uniqueness_note": "Tense/form/meaning explicitly constrained to avoid multiple equally valid target forms."
+    },
+    {
+      "number": 2,
+      "cluster": "u7_core",
+      "response_type": "inline blank",
+      "answer": "had been climbing",
+      "alternatives": [],
+      "rationale": "The focus is the duration of an activity before a past point: had been + verb-ing.",
+      "author_uniqueness_note": "Tense/form/meaning explicitly constrained to avoid multiple equally valid target forms."
+    },
+    {
+      "number": 3,
+      "cluster": "u7_core",
+      "response_type": "inline blank",
+      "answer": "were pitching",
+      "alternatives": [],
+      "rationale": "The tent-pitching was in progress when the storm began. We takes were.",
+      "author_uniqueness_note": "Tense/form/meaning explicitly constrained to avoid multiple equally valid target forms."
+    },
+    {
+      "number": 4,
+      "cluster": "u7_core",
+      "response_type": "inline blank",
+      "answer": "had not brought",
+      "alternatives": [
+        "hadn't brought"
+      ],
+      "rationale": "The earlier failure to bring the key explains the later problem. Bring has the past participle brought.",
+      "author_uniqueness_note": "Tense/form/meaning explicitly constrained to avoid multiple equally valid target forms."
+    },
+    {
+      "number": 5,
+      "cluster": "u7_questions",
+      "response_type": "inline blank",
+      "answer": "hadn't she",
+      "alternatives": [],
+      "rationale": "A positive statement with had takes a negative tag. Nora becomes she.",
+      "author_uniqueness_note": "Context and required form support the key; accept listed alternatives where relevant."
+    },
+    {
+      "number": 6,
+      "cluster": "u7_questions",
+      "response_type": "inline blank",
+      "answer": "are they",
+      "alternatives": [],
+      "rationale": "A negative statement with are takes a positive tag. These boots becomes they.",
+      "author_uniqueness_note": "Context and required form support the key; accept listed alternatives where relevant."
+    },
+    {
+      "number": 7,
+      "cluster": "u7_questions",
+      "response_type": "inline blank",
+      "answer": "did you call",
+      "alternatives": [],
+      "rationale": "Who is the object; use did + subject + base verb in a past simple object question.",
+      "author_uniqueness_note": "Tense/form/meaning explicitly constrained to avoid multiple equally valid target forms."
+    },
+    {
+      "number": 8,
+      "cluster": "u8_ability",
+      "response_type": "inline blank",
+      "answer": "could",
+      "alternatives": [],
+      "rationale": "Could describes a general ability someone had in the past.",
+      "author_uniqueness_note": "Tense/form/meaning explicitly constrained to avoid multiple equally valid target forms."
+    },
+    {
+      "number": 9,
+      "cluster": "u7_questions",
+      "response_type": "short answer",
+      "answer": "the subject",
+      "alternatives": [
+        "subject"
+      ],
+      "rationale": "Who asks about the person who performed the action found. No did is needed here.",
+      "author_uniqueness_note": "Who is the grammatical subject, not the object."
+    },
+    {
+      "number": 10,
+      "cluster": "u8_obligation",
+      "response_type": "short answer",
+      "answer": "to",
+      "alternatives": [],
+      "rationale": "Must is followed by the base verb without to: Visitors must sign in.",
+      "author_uniqueness_note": "Remove to only; the resulting sentence is grammatical."
+    },
+    {
+      "number": 11,
+      "cluster": "u8_ability",
+      "response_type": "inline blank",
+      "answer": "will be able to",
+      "alternatives": [],
+      "rationale": "Use will be able to for future ability. Will can is not grammatical.",
+      "author_uniqueness_note": "Tense/form/meaning explicitly constrained to avoid multiple equally valid target forms."
+    },
+    {
+      "number": 12,
+      "cluster": "u8_ability",
+      "response_type": "inline blank",
+      "answer": "might perform",
+      "alternatives": [],
+      "rationale": "Might + base verb expresses a possibility, not a confirmed plan.",
+      "author_uniqueness_note": "Tense/form/meaning explicitly constrained to avoid multiple equally valid target forms."
+    },
+    {
+      "number": 13,
+      "cluster": "u8_ability",
+      "response_type": "inline blank",
+      "answer": "ought to",
+      "alternatives": [],
+      "rationale": "Ought is followed by to + base verb when giving advice.",
+      "author_uniqueness_note": "Tense/form/meaning explicitly constrained to avoid multiple equally valid target forms."
+    },
+    {
+      "number": 14,
+      "cluster": "u8_obligation",
+      "response_type": "inline blank",
+      "answer": "mustn't",
+      "alternatives": [
+        "must not"
+      ],
+      "rationale": "The rule prohibits students from entering. Mustn't means not allowed.",
+      "author_uniqueness_note": "The supplied contrast distinguishes prohibition from lack of obligation."
+    },
+    {
+      "number": 15,
+      "cluster": "u8_obligation",
+      "response_type": "inline blank",
+      "answer": "don't have to",
+      "alternatives": [
+        "do not have to"
+      ],
+      "rationale": "Free entry removes the need to pay. Don't have to expresses lack of obligation, not prohibition.",
+      "author_uniqueness_note": "The supplied contrast distinguishes prohibition from lack of obligation."
+    },
+    {
+      "number": 16,
+      "cluster": "u8_obligation",
+      "response_type": "inline blank",
+      "answer": "has to",
+      "alternatives": [],
+      "rationale": "Each member is singular, so use has to. The rule makes bringing an apron necessary.",
+      "author_uniqueness_note": "Context and required form support the key; accept listed alternatives where relevant."
+    },
+    {
+      "number": 17,
+      "cluster": "u7_core",
+      "response_type": "transformation with two ruled lines",
+      "answer": "By the time the guide returned, we had put away all the equipment.",
+      "alternatives": [],
+      "rationale": "Putting away the equipment was completed before the guide returned. Put has the past participle put.",
+      "author_uniqueness_note": "Context and required form support the key; accept listed alternatives where relevant."
+    },
+    {
+      "number": 18,
+      "cluster": "u7_questions",
+      "response_type": "transformation with two ruled lines",
+      "answer": "Didn't you bring a torch?",
+      "alternatives": [
+        "Didn't you bring your torch?"
+      ],
+      "rationale": "Didn't + subject + base verb makes a negative past simple question expressing the speaker's expectation.",
+      "author_uniqueness_note": "Context and required form support the key; accept listed alternatives where relevant."
+    },
+    {
+      "number": 19,
+      "cluster": "u8_ability",
+      "response_type": "transformation with two ruled lines",
+      "answer": "Ravi can't be the person at our front door because he is in school now.",
+      "alternatives": [
+        "Ravi cannot be the person at our front door because he is in school now.",
+        "Ravi is in school now, so he can't be the person at our front door.",
+        "Ravi is in school now, so he cannot be the person at our front door."
+      ],
+      "rationale": "Can't be expresses a negative logical conclusion based on evidence. Keep the reason and both linked ideas.",
+      "author_uniqueness_note": "Context and required form support the key; accept listed alternatives where relevant."
+    },
+    {
+      "number": 20,
+      "cluster": "u8_obligation",
+      "response_type": "transformation with two ruled lines",
+      "answer": "The club provides brushes, so you needn't bring your own.",
+      "alternatives": [
+        "You needn't bring your own brushes because the club provides them.",
+        "The club provides brushes, so you need not bring your own."
+      ],
+      "rationale": "Needn't means not necessary, like don't have to. It does not mean that bringing brushes is forbidden.",
+      "author_uniqueness_note": "Context and required form support the key; accept listed alternatives where relevant."
+    }
+  ],
+  "vocabulary_review": {
+    "all_40_research_candidates_present": true,
+    "duplicates": 0,
+    "original_examples": 40,
+    "classification_notes": [
+      {
+        "entries": [
+          "cope with",
+          "deal with"
+        ],
+        "display_kind": "phrase",
+        "precise_category": "prepositional verb",
+        "source": "https://dictionary.cambridge.org/grammar/british-grammar/phrasal-verbs",
+        "reason": "Both are also broadly grouped as phrasal verbs in some learner dictionaries; precise grammar category is retained in metadata rather than forcing a misleading label."
+      },
+      {
+        "entry": "be cut out for",
+        "display_kind": "idiom",
+        "source": "https://dictionary.cambridge.org/dictionary/english/not-be-cut-out-for",
+        "reason": "Idiomatic suitability expression. Retain be in the headword and natural example."
+      }
+    ],
+    "chinese_glosses": "Taken from researched candidate meanings with original contextual examples; no final PDF clipping check claimed."
+  },
+  "essay_review": [
+    {
+      "number": 1,
+      "title": "A Frightening Experience",
+      "count": 120,
+      "coverage": [
+        {
+          "question": "Where were you when it happened?",
+          "model_evidence": "forest trail near our campsite; Last Saturday"
+        },
+        {
+          "question": "Who was with you?",
+          "model_evidence": "my cousin"
+        },
+        {
+          "question": "What unexpected problem did you face?",
+          "model_evidence": "heavy rain hid the path; could no longer see the next sign"
+        },
+        {
+          "question": "How did you get help and reach safety?",
+          "model_evidence": "called the campsite office; guide led us back along a safer path"
+        },
+        {
+          "question": "What did you learn from the experience?",
+          "model_evidence": "tell someone our route, carry useful supplies and ask for help"
+        }
+      ],
+      "narrative_tenses": "was walking; had checked; had been walking; called/found/led/learnt",
+      "sensitivity": "Task expressly allows imagined experience; no real personal trauma disclosure is required."
+    },
+    {
+      "number": 2,
+      "title": "A Hobby Worth Trying",
+      "count": 121,
+      "coverage": [
+        {
+          "question": "What hobby would you recommend?",
+          "model_evidence": "nature photography"
+        },
+        {
+          "question": "When and where could your friend do it?",
+          "model_evidence": "neighbourhood park on Saturday mornings"
+        },
+        {
+          "question": "What equipment or materials would your friend need?",
+          "model_evidence": "simple phone camera; small notebook"
+        },
+        {
+          "question": "How could a beginner start safely and improve?",
+          "model_evidence": "marked paths; do not disturb wildlife; adult for unfamiliar place; different angles and comparisons"
+        },
+        {
+          "question": "Why is this hobby worth trying?",
+          "model_evidence": "patience, observation, outdoor time and sharing discoveries; leaf/insect example"
+        }
+      ],
+      "modals": "could/can, needn't, should; used for recommendation, optional expense and practical advice",
+      "adaptation": "Uses approved essay format; does not falsely claim to reproduce the textbook postcard task."
+    }
+  ],
+  "layout_source_check": {
+    "english_bubbles_font_pt": 13,
+    "all_bubble_questions_fit": true,
+    "max_bubble_text_height_pt": 52.5,
+    "grammar_first_page_inter_item_gap_pt": 32,
+    "grammar_second_page_inter_item_gap_pt": 14,
+    "note": "These are ReportLab text measurements in source geometry; generated infographic text, printed examples and final page glyphs still require visual checks."
+  },
+  "independent_review": {
+    "report": "audit/independent_grammar.json",
+    "finding_summary": "No incorrect grammar key, mismatched vocabulary meaning or missing essay prompt coverage reported. One logical-evidence example was strengthened; answer flexibility was clarified.",
+    "applied_changes": [
+      "The can't deduction now explicitly contrasts a red painting with the speaker's use of only blue paint, in both full content and illustration draft.",
+      "Q20 accepts need not as well as needn't.",
+      "A concise common note accepts correct Q17-20 rewrites using the required form and preserving meaning."
+    ]
+  },
+  "publication_claims": "None. This is content authoring, not delivered or final verified April PDF.",
+  "pending": [
+    "Four infographic images checked against exact source",
+    "Final PDF page/answer/table/glyph layout checks",
+    "Cloud publication and exact-byte verification if later authorized"
+  ]
+}

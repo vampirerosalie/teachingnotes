@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-12-06T12:09:34.952376+00:00",
+  "pdf": "Form_3_English_April_2027_Units_7_8.pdf",
+  "bytes": 50325973,
+  "sha256": "bb0bc14b725cb79e46d432dade1d4813dd785e85597bcd0a2138d740631b95da",
+  "pages": 49,
+  "check_count": 1364,
+  "errors": [],
+  "fonts": [
+    "SimSun-0",
+    "TimesNewRomanPS-BoldMT",
+    "TimesNewRomanPS-ItalicMT",
+    "TimesNewRomanPSMT"
+  ],
+  "text_overlap_count": 0,
+  "max_logged_text_bottom": 784.0,
+  "recoverable_images": 17,
+  "reading_primary_answers_checked_in_passages": 20,
+  "vocabulary_items": 40,
+  "vocabulary_kinds": {
+    "word": 25,
+    "phrase": 3,
+    "phrasal verb": 9,
+    "idiom": 3
+  },
+  "cjk_glyph_spans_checked": 41,
+  "grammar_items": 20,
+  "essay_model_word_counts": [
+    120,
+    121
+  ],
+  "listening_items": 25,
+  "transcript_utterances_checked": 64,
+  "scope": "Automated source/extracted-text/log-geometry/font/image-integrity checks only. No image-text proofreading, semantic uniqueness, paraphrase quality, audio matching or human visual-inspection claim."
+}

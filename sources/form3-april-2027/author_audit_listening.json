@@ -1,0 +1,86 @@
+{
+  "status": "Authoring and structural/content checks complete; final rendered PDF review remains with the parent workflow.",
+  "files": ["listening.json", "listening_image_brief.json"],
+  "source_sha256": "ed43cc3f2c4f9bea93458c8707feeb5ef3bc8a1d17ce52a8513db9bc9ca7e7ac",
+  "scope": {
+    "month": "April 2027",
+    "units": [7, 8],
+    "unit_titles": ["Extreme Situations", "Time to Spare"],
+    "alignment_basis": "source_notes.json; original content applying the reported textbook aims, not reproducing its passages or claiming an official monthly exam sequence.",
+    "unit7_alignment": "A guided outing with changed conditions, clear sequence of earlier events, practical decisions and reasons; listening for precise information and main ideas.",
+    "unit8_alignment": "Cookery, photography, drama, model-making and animation; picture-choice listening, hobbies and reasoning about available options.",
+    "level": "Form 3, moderate: familiar situations, plausible alternatives, paraphrased main ideas and explicit evidence. Gap-fill answers remain short."
+  },
+  "structure_checks": {
+    "schema": "Matches March listening.json",
+    "numbering": "Questions 1-25 continuous, no duplicates or missing numbers",
+    "examples": 5,
+    "part1": "Example plus five questions; exactly three picture choices each",
+    "picture_brief": "Six rows by three columns; exact question text, labels and A/B/C order matched programmatically",
+    "part2": "Five assessed days plus Monday example; eight options, six distinct used letters and exactly two unused letters",
+    "part2_used_letters": ["C", "E", "B", "A", "D", "F"],
+    "part2_unused_letters": ["G", "H"],
+    "part3": "Example plus five three-option questions; reasons use paraphrase rather than matching one repeated word",
+    "parts4_5": "Five form entries and one example each; all main answers and accepted alternatives are within three words and/or a number",
+    "speakers": ["Ben", "Maya", "Assistant", "Teacher"],
+    "audio_generated": false
+  },
+  "answer_key": {
+    "1": "C", "2": "A", "3": "B", "4": "C", "5": "A",
+    "6": "E", "7": "B", "8": "A", "9": "D", "10": "F",
+    "11": "B", "12": "A", "13": "C", "14": "B", "15": "A",
+    "16": "stop motion", "17": "11.30", "18": "small toy", "19": "studio two", "20": "email",
+    "21": "3", "22": "opening scene", "23": "paper map", "24": "4 minutes", "25": "decision"
+  },
+  "evidence_review": [
+    "Part 1: all three pictured possibilities appear naturally in each conversation, with the required person, day or purpose distinguishing the answer. Example: Saturday's cookery workshop versus a full painting class and Sunday's drama rehearsal.",
+    "Q1 asks what must still be bought, not what must be carried: the borrowed jacket and loan torch cannot also be valid purchases.",
+    "Q2 clearly separates the former car-park meeting point, current visitor-centre meeting and later cafe visit.",
+    "Q3 distinguishes Maya's enrolled photography class, a timetable clash for guitar and her friend's pottery choice.",
+    "Q4 separates Ben's unsuccessful acting try-out, his backstage lighting role and his sister's keyboard role.",
+    "Q5 uses earlier river photographs, an unreached bridge and the shelter where the whole group actually waited. The leader stays with the pupils.",
+    "Part 2 problems do not overlap: unsuitable card, missed reverse-page instructions, insufficient brushes, an unfinished detailed task, broken completed work and noise from a neighbouring band. Cost and getting lost are not problems.",
+    "Q11 asks Ben's motive, not the cousin's availability or the route's difficulty; Q12 asks the reason for changing route, not the current weather.",
+    "Q13 paraphrases a useful task as something that reduced worry; Q14 focuses on the exact meeting point shared with family; Q15 contrasts observation with dramatic scenery.",
+    "Part 4 explicitly distinguishes animation from live action, the full 9.30 session from the booked 11.30 session, a supplied tablet from a required toy, Studio Two from the main hall landmark, and full email details from a text reminder.",
+    "Part 5 distinguishes three performers from an unnecessary fourth pupil, the opening scene from a title, a required paper map from an optional compass, performance length from rehearsal length, and explaining a decision from listing costumes."
+  ],
+  "word_counts": {
+    "part1_example_and_questions": [54, 57, 56, 54, 53, 57],
+    "part2": 180,
+    "part3_main": 240,
+    "part3_example": 24,
+    "part4": 184,
+    "part5": 194,
+    "all_dialogue_once": 1153,
+    "march_reference_all_dialogue_once": 1195
+  },
+  "render_measurements": {
+    "method": "Measured with the same Windows Times New Roman fonts, ReportLab paragraph wrapping, widths and point sizes used by format_tail.py; did not change the renderer.",
+    "part3_gap_between_questions_points": 15.75,
+    "minimum_required_gap_points": 12,
+    "transcript_end_positions_points_from_top": {
+      "part1_page1": 573, "part1_page2": 573, "part2": 486, "part3": 620, "part4": 443, "part5": 365
+    },
+    "answer_page_end_positions_points_from_top": [742, 725, 575],
+    "page_bottom_limit": 805,
+    "overflow_check": "Passed for measured question, answer and transcript layouts"
+  },
+  "future_audio_notes": {
+    "target": "Approximately 20-23 minutes when spoken naturally with the mother-format two playings, preparation and answer/review pauses; this is an estimate, not a measured recording duration.",
+    "method": "Keep the approved original script structure. Do not pad dialogue merely to reach a duration. Confirm final voice selection before generating.",
+    "important_builder_adaptation": "The earlier March audio builder hard-codes its month, example explanations and example assertions. They must be updated for April before use; do not run that old builder unchanged.",
+    "april_examples": {
+      "part1": "B: Cookery; Maya joins Saturday's bread-making workshop.",
+      "part2": "C: Monday's card was too thin for the models.",
+      "part3": "A: A local nature club organised the walk.",
+      "part4": "Saturday",
+      "part5": "May"
+    },
+    "no_answer_leakage": "Only printed examples may be explained aloud; do not read the assessed answer keys or reasons."
+  },
+  "remaining_checks": [
+    "Parent to visually inspect final picture crops, label placement and the rendered PDF.",
+    "Final audio duration, complete decoding, transcript repetition and voice approval checks apply only after a recording is authorised and generated."
+  ]
+}
