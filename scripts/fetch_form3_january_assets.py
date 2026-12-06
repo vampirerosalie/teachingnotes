@@ -8,7 +8,6 @@ from pathlib import Path
 import os
 import hashlib
 import time
-from urllib.request import Request, urlopen
 
 import gdown
 
@@ -22,7 +21,13 @@ ASSETS = (
     (
         "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt",
         Path("dist/assets/materials/f3-bi-units5-6-march-2027-listening.mp3"),
-        21_905_120,
+        15_595_927,
+        None,
+    ),
+    (
+        "1ZeB3c6Nmb_lGjPr3N5yjY1xfOFB-TshU",
+        Path("dist/assets/materials/f3-bi-units3-4-february-2027-listening.mp3"),
+        12_989_475,
         None,
     ),
     (
@@ -92,37 +97,20 @@ for drive_id, destination, expected_size, signature in ASSETS:
                 digest = hashlib.sha256(destination.read_bytes()).hexdigest()
                 if digest != "9a11e05da5ecafe50f13f835f5e4c8c209203c9fd4ee8f193ed0731fd5dded2a":
                     raise RuntimeError("February PDF does not match the approved revision")
-            march_hashes = {
+            verified_hashes = {
                 "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq": "b95322d19d5ef3d2f90800cb92ad0a7e3c7352dae5afdd664a250d6b51115854",
-                "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt": "9f0953c0f245339798feeae619fc3b8aebaacac4a49f425cde2168ea80c31e61",
+                "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt": "fead872ea93b2602c190de9c64611810160907be848e31f811dafbc5b2ed3ba2",
+                "1ZeB3c6Nmb_lGjPr3N5yjY1xfOFB-TshU": "dc0cd96555ef180a589e4614f0ea308ac0dee21d68c310f3fec30b0ef579ece7",
             }
-            if drive_id in march_hashes:
+            if drive_id in verified_hashes:
                 digest = hashlib.sha256(destination.read_bytes()).hexdigest()
-                if digest != march_hashes[drive_id]:
-                    raise RuntimeError("March material does not match the verified master")
+                if digest != verified_hashes[drive_id]:
+                    raise RuntimeError("Material does not match the verified master")
             print(f"Verified {destination}: {actual:,} bytes", flush=True)
             break
         except Exception as exc:
             print(f"Download check failed: {exc}", flush=True)
             destination.unlink(missing_ok=True)
-            if attempt == 3 and drive_id == "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt":
-                # Preserve the already-published March audio if its external Drive
-                # source changes. Never accept different bytes or weaken its hash.
-                published = "https://vampirerosalie.github.io/teachingnotes/assets/materials/f3-bi-units5-6-march-2027-listening.mp3"
-                try:
-                    request = Request(published, headers={"Accept-Encoding": "identity"})
-                    with urlopen(request, timeout=60) as response, destination.open("wb") as output:
-                        while chunk := response.read(1024 * 1024):
-                            output.write(chunk)
-                    actual = destination.stat().st_size
-                    digest = hashlib.sha256(destination.read_bytes()).hexdigest()
-                    if actual != expected_size or digest != "9f0953c0f245339798feeae619fc3b8aebaacac4a49f425cde2168ea80c31e61":
-                        raise RuntimeError("Published March audio does not match the committed version")
-                    print(f"Preserved verified published March audio: {actual:,} bytes", flush=True)
-                    break
-                except Exception:
-                    destination.unlink(missing_ok=True)
-                    raise
             if attempt == 3:
                 raise
             time.sleep(attempt * 2)
