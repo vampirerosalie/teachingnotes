@@ -8,6 +8,7 @@ from pathlib import Path
 import os
 import hashlib
 import time
+from urllib.request import Request, urlopen
 
 import gdown
 
@@ -104,6 +105,24 @@ for drive_id, destination, expected_size, signature in ASSETS:
         except Exception as exc:
             print(f"Download check failed: {exc}", flush=True)
             destination.unlink(missing_ok=True)
+            if attempt == 3 and drive_id == "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt":
+                # Preserve the already-published March audio if its external Drive
+                # source changes. Never accept different bytes or weaken its hash.
+                published = "https://vampirerosalie.github.io/teachingnotes/assets/materials/f3-bi-units5-6-march-2027-listening.mp3"
+                try:
+                    request = Request(published, headers={"Accept-Encoding": "identity"})
+                    with urlopen(request, timeout=60) as response, destination.open("wb") as output:
+                        while chunk := response.read(1024 * 1024):
+                            output.write(chunk)
+                    actual = destination.stat().st_size
+                    digest = hashlib.sha256(destination.read_bytes()).hexdigest()
+                    if actual != expected_size or digest != "9f0953c0f245339798feeae619fc3b8aebaacac4a49f425cde2168ea80c31e61":
+                        raise RuntimeError("Published March audio does not match the committed version")
+                    print(f"Preserved verified published March audio: {actual:,} bytes", flush=True)
+                    break
+                except Exception:
+                    destination.unlink(missing_ok=True)
+                    raise
             if attempt == 3:
                 raise
             time.sleep(attempt * 2)
