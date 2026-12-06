@@ -508,14 +508,14 @@
       {
         "number": 41,
         "kind": "vocabulary",
-        "prompt": "Find a word in paragraph 2 that means unsure about taking action.",
+        "prompt": "Find a word that means unsure about taking action.",
         "answer": "hesitant",
         "reason": "Maya was hesitant because the alternative place was short and busy."
       },
       {
         "number": 42,
         "kind": "vocabulary",
-        "prompt": "Find a word in paragraph 5 that means changed something to suit new conditions.",
+        "prompt": "Find a word that means changed something to suit new conditions.",
         "answer": "adapted",
         "reason": "They adapted the training to a different space and timetable."
       }
@@ -678,3 +678,4 @@
     }
   ]
 }
+

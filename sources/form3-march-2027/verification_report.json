@@ -1,13 +1,13 @@
 {
-  "title": "March 2027 Form 3 master - ten verification passes",
+  "title": "March 2027 Form 3 master - 47-page revision verification",
   "reference": "Approved January Units 1–2 and February Units 3–4 V6",
-  "pdf_sha256": "ec7f9cb4db5543a16e8a661261a27b737387b7e1689bac4e151c8a620b3adbfa",
+  "pdf_sha256": "32494d882f00742cab4742d6210192a1ea2a8f78091ef4e884353fd802fa4883",
   "passes": [
     {
       "n": 1,
       "focus": "Mother-template and section sequence",
       "status": "passed",
-      "evidence": "The 45-page section sequence was checked against both references, using the latest February layout. March uses the requested Times New Roman font and replaces the three email pages with two essay tasks and a planning page."
+      "evidence": "The reference-based sequence is retained. The revised booklet has 47 pages: one planning page, two bubble-map essay tasks (21 and 23), and a plain ruled continuation page after each task (22 and 24). Times New Roman remains embedded."
     },
     {
       "n": 2,
@@ -19,7 +19,7 @@
       "n": 3,
       "focus": "Passage, example, option and answer boxes",
       "status": "passed",
-      "evidence": "Reading Parts 2–5 boxes were restored, with fact-file question numbers in the answer column. Listening example boxes, forms and the lined essay response rectangle follow the reference."
+      "evidence": "Reading Parts 2–5 boxes were restored, with fact-file question numbers in the answer column. Listening example boxes, forms and the lined essay response rectangle follow the reference. The two essay tasks now use central topic ovals connected to their four original prompt notes, as requested; the ruled response rectangles remain."
     },
     {
       "n": 4,
@@ -37,7 +37,7 @@
       "n": 6,
       "focus": "Typography and available answer space",
       "status": "passed",
-      "evidence": "Times New Roman is embedded, with SimSun for Chinese. Reading Part 4 has long inline blanks; Part 5 uses approximately 25 pt leading. All 45 pages were rendered individually and checked for clipping."
+      "evidence": "Original type sizes and answer spacing are retained. Essay task pages each have 12 rows at 30.17 pt spacing; continuation pages each have 24 rows at 30.83 pt spacing. The 45 pre-continuation page bodies match the previous revision pixel-for-pixel, excluding shifted footer numbers."
     },
     {
       "n": 7,
@@ -49,35 +49,38 @@
       "n": 8,
       "focus": "Final rendered PDF and geometry",
       "status": "passed",
-      "evidence": "All 45 pages were visually inspected across the primary and independent reviewers; revised pages 1, 5 and 9 were rendered again. The text geometry check found zero overlaps; text ends at or before 784 pt from the top, clear of the footer. All 15 embedded image assets can be extracted. Second-renderer Poppler check found and corrected two Chinese vocabulary explanations crossing cell borders. Actual glyph bounds now pass; final page29 rerendered and visually verified."
+      "evidence": "The original 45-page version was inspected across primary and independent reviewers. For this revision, Poppler renders of pages 11, 21–25 and 31 were inspected by both reviewers. The 42 unchanged original page bodies are pixel-identical at 72 dpi; only Q41/Q42 hints, the two essay maps and the two new plain ruled pages differ. All 47 footer numbers pass. Text geometry reports zero overlaps and a maximum text bottom of 784 pt. Chinese vocabulary glyph bounds pass on page 31. All 15 images are recoverable from the delivered PDF."
     },
     {
       "n": 9,
       "focus": "Kokoro audio source, repetitions, pauses and decodability",
-      "status": "passed",
-      "evidence": "Kokoro local synthesis complete:103/103 chunks nonempty,no clipping,each repeated section uses identical clips,script hashes match,full MP3 decode passed;30:25. This is automated audio verification,not human audition."
+      "status": "automated_checks_passed_voice_under_revision",
+      "evidence": "The previously supplied Kokoro MP3 passed automated checks for 103 nonempty chunks, clipping, repeated-clip identity, script hashes and decoding. Its voice has not been accepted as final; the user is reviewing voice options. The current PDF-only release does not replace the MP3 or claim it matches the January voice."
     },
     {
       "n": 10,
       "focus": "Cloud delivery and exact-byte verification",
-      "status": "passed",
-      "evidence": "Google Drive and the deployed GitHub Library both match the exact final PDF and MP3 sizes and SHA-256 hashes. Library catalog contains one March PDF and one March audio entry. GitHub Pages run 47620720169 passed, including JavaScript checks and iPad annotation tests. Live assets were streamed and hashed without retaining download copies."
+      "status": "pending_current_deployment",
+      "evidence": "The 47-page PDF has been verified locally. The Drive file was updated by the primary agent; the current GitHub Pages deployment and live exact-byte check are pending."
     }
   ],
-  "scope_note": "Ten distinct verification passes are recorded above. Visual inspection and source comparisons are distinguished from automated geometry and audio checks. Audio checks do not claim human audition.",
-  "checked_at_utc": "2026-12-06T07:17:00.674Z",
+  "scope_note": "Historical checks of unchanged content are distinguished from the current PDF revision checks. Current detailed geometry and page comparisons are in master_checks.json and revision_checks.json. Audio voice selection remains under revision; byte checks do not imply human approval or a match to earlier recordings.",
+  "checked_at_utc": "2026-12-06T07:44:44.730Z",
   "delivery": {
-    "library_commit": "f717dc25983d3ae62fe6df72162cbfe35b3a6dca",
-    "workflow_run": 47620720169,
+    "library_commit": null,
+    "workflow_run": null,
     "pdf": {
       "drive_id": "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq",
-      "size": 42073057,
-      "sha256": "ec7f9cb4db5543a16e8a661261a27b737387b7e1689bac4e151c8a620b3adbfa"
+      "size": 42075451,
+      "sha256": "32494d882f00742cab4742d6210192a1ea2a8f78091ef4e884353fd802fa4883",
+      "pages": 47
     },
     "audio": {
       "drive_id": "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt",
       "size": 21905120,
-      "sha256": "9f0953c0f245339798feeae619fc3b8aebaacac4a49f425cde2168ea80c31e61"
+      "sha256": "9f0953c0f245339798feeae619fc3b8aebaacac4a49f425cde2168ea80c31e61",
+      "voice_status": "under_revision",
+      "acceptance": "Not accepted as final voice; existing audio bytes retained."
     }
   }
 }

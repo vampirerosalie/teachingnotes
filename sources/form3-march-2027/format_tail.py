@@ -88,7 +88,7 @@ for q,h in zip(qs,heights):
     t+=h+gap
 
 # The writing content is the user-requested change from emails to essays.
-# Retain a prompt box and one full-width ruled response box on each essay page.
+# Keep both essay bubble maps and add one plain ruled continuation page per task.
 tail_page('Essay Writing - Planning your answer','Writing')
 tail_instruction('Use the notes to develop an essay of about 120 words.')
 rect(44,109,507,145,colors.HexColor('#f5f5f5'),lw=.7)
@@ -104,21 +104,42 @@ for y,tx in [(494,'Read all four notes and choose relevant details.'),(536,'Writ
     paragraph(tx,57,y,480,13,20)
 paragraph('The next two tasks are essays. They do not need an email greeting or sign-off.',57,669,480,12.5,18,'TNR-I')
 
+def essay_bubble_map(essay, top):
+    """A central topic and four connected prompts, on each writing-task page."""
+    center = (297.5, top + 125)
+    bubbles = [(44, top, 218, 80), (333, top, 218, 80),
+               (44, top + 170, 218, 80), (333, top + 170, 218, 80)]
+    C.setStrokeColor(colors.black); C.setLineWidth(.75)
+    for x, y, w, h in bubbles:
+        C.line(center[0], H-center[1], x+w/2, H-y-h/2)
+
+    def bubble(text, x, y, w, h, font='TNR', size=12.5, text_width=170, fill=colors.white):
+        ph = paragraph(text, 0, 0, text_width, size, 17, font, align=1, draw=False)
+        if ph > h-20:
+            raise ValueError('Essay bubble text needs more space: '+text)
+        C.setFillColor(fill); C.setStrokeColor(colors.black); C.setLineWidth(.8)
+        C.ellipse(x, H-y-h, x+w, H-y, stroke=1, fill=1)
+        paragraph(text, x+(w-text_width)/2, y+(h-ph)/2, text_width,
+                  size, 17, font, align=1)
+
+    for point, bounds in zip(essay['notes'], bubbles):
+        bubble(point, *bounds)
+    bubble(essay['title'], 208.5, top+88, 178, 74, 'TNR-B', 13.5, 140,
+           colors.HexColor('#f4f4f4'))
+    return top+250
+
 for essay in G['essays']:
     tail_page('QUESTION '+str(essay['number'])+' - Essay Writing','Writing')
     end=tail_instruction(essay['prompt'],70)+16
-    bh=145
-    rect(44,end,507,bh,None,lw=.7)
-    paragraph(essay['title'],56,end+10,483,14,19,'TNR-B',align=1)
-    y=end+40
-    for point in essay['notes']:
-        y+=paragraph('- '+point,58,y,479,12.5,18)+5
-    if y>end+bh-5:raise ValueError('Essay notes need more height')
-    y=end+bh+18
+    y=essay_bubble_map(essay,end)+18
     paragraph('Write your essay in about 120 words.',44,y,507,12.5,18,'TNR-B')
     top=y+34;bottom=782
     rect(44,top,507,bottom-top,None,lw=.55)
     n=max(10,int((bottom-top)/28))
+    for i in range(1,n):tail_line(44,top+i*(bottom-top)/n,507)
+    tail_page('', 'Writing continuation - Question '+str(essay['number']))
+    top=42;bottom=782;n=24
+    rect(44,top,507,bottom-top,None,lw=.55)
     for i in range(1,n):tail_line(44,top+i*(bottom-top)/n,507)
 
 # Listening picture choices: separate three boxes with gutters, captions inside,
@@ -317,4 +338,5 @@ for pn in [2,3,4,5]:
         t=dialogue_rows(p['example']['dialogue'],t)+10
         t+=paragraph('Questions 11-15',44,t,507,13,18,'TNR-B')+8
     dialogue_rows(p['dialogue'],t)
+
 

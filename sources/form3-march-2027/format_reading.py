@@ -103,8 +103,8 @@ for q in R['part4']['questions'][:8]:
 paragraph('Find one word in the article for each meaning below.', 44, 635, 507, 12, 17, 'TNR-B')
 vocab_rows = []
 for q in R['part4']['questions'][8:]:
-    match = re.match(r'Find a word in paragraph (\d+) that means (.+)\.', q['prompt'])
-    meaning = (match.group(2) + ' (paragraph ' + match.group(1) + ')') if match else q['prompt']
+    match = re.match(r'Find a word that means (.+)\.', q['prompt'])
+    meaning = match.group(1) if match else q['prompt']
     vocab_rows.append([str(q['number']) + '. ' + meaning, ''])
 table(['Meaning', 'Word'], vocab_rows, 44, 665, [346, 161], [44, 44], size=12, pad=5, headerh=25, headerfill=colors.white)
 
@@ -130,3 +130,4 @@ for data in R['part5']:
         height = paragraph(option['text'], 81, top, 456, 13, 18)
         if height > 38:
             raise ValueError(f'Option {option["letter"]} needs shortening inside the reference box')
+

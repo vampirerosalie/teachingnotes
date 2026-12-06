@@ -1,0 +1,231 @@
+{
+  "pdf_sha256": "32494d882f00742cab4742d6210192a1ea2a8f78091ef4e884353fd802fa4883",
+  "pages": 47,
+  "changed_original_page_bodies_against_approved_pdf": [
+    11,
+    21,
+    22
+  ],
+  "new_plain_continuation_pages": [
+    22,
+    24
+  ],
+  "unchanged_original_page_bodies_pixel_identical_at_72dpi": 42,
+  "all_45_pre_continuation_page_bodies_pixel_identical_at_72dpi": true,
+  "page_mapping_from_previous_45_page_pdf": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      12,
+      12
+    ],
+    [
+      13,
+      13
+    ],
+    [
+      14,
+      14
+    ],
+    [
+      15,
+      15
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      17,
+      17
+    ],
+    [
+      18,
+      18
+    ],
+    [
+      19,
+      19
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      21,
+      21
+    ],
+    [
+      22,
+      23
+    ],
+    [
+      23,
+      25
+    ],
+    [
+      24,
+      26
+    ],
+    [
+      25,
+      27
+    ],
+    [
+      26,
+      28
+    ],
+    [
+      27,
+      29
+    ],
+    [
+      28,
+      30
+    ],
+    [
+      29,
+      31
+    ],
+    [
+      30,
+      32
+    ],
+    [
+      31,
+      33
+    ],
+    [
+      32,
+      34
+    ],
+    [
+      33,
+      35
+    ],
+    [
+      34,
+      36
+    ],
+    [
+      35,
+      37
+    ],
+    [
+      36,
+      38
+    ],
+    [
+      37,
+      39
+    ],
+    [
+      38,
+      40
+    ],
+    [
+      39,
+      41
+    ],
+    [
+      40,
+      42
+    ],
+    [
+      41,
+      43
+    ],
+    [
+      42,
+      44
+    ],
+    [
+      43,
+      45
+    ],
+    [
+      44,
+      46
+    ],
+    [
+      45,
+      47
+    ]
+  ],
+  "all_47_footer_page_numbers_verified": true,
+  "q41_q42_paragraph_hints_removed": true,
+  "essay_pages": [
+    {
+      "page": 21,
+      "topic_and_prompt_ovals": 5,
+      "original_prompt_notes_retained": 4,
+      "answer_rows": 12,
+      "minimum_row_spacing_pt": 30.17
+    },
+    {
+      "page": 23,
+      "topic_and_prompt_ovals": 5,
+      "original_prompt_notes_retained": 4,
+      "answer_rows": 12,
+      "minimum_row_spacing_pt": 30.17
+    }
+  ],
+  "continuation_pages": [
+    {
+      "page": 22,
+      "ruled_rows": 24,
+      "minimum_row_spacing_pt": 30.83,
+      "only_footer_text": true
+    },
+    {
+      "page": 24,
+      "ruled_rows": 24,
+      "minimum_row_spacing_pt": 30.83,
+      "only_footer_text": true
+    }
+  ],
+  "visual_review": "Poppler renders of pages 11, 21-25 and 31 inspected: bubble maps and unchanged prompts fit; new pages contain only generous ruled rows and footers; the vocabulary table remains within its column bounds.",
+  "master_checks": "See master_checks.json: zero text overlaps; all text within margins; actual Chinese glyph bounds on page 31 checked; all 15 illustrations recoverable."
+}
