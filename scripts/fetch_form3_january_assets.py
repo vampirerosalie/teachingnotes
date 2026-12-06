@@ -13,6 +13,18 @@ import gdown
 
 ASSETS = (
     (
+        "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq",
+        Path("dist/assets/materials/f3-bi-units5-6-march-2027.pdf"),
+        42_073_057,
+        b"%PDF-",
+    ),
+    (
+        "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt",
+        Path("dist/assets/materials/f3-bi-units5-6-march-2027-listening.mp3"),
+        21_905_120,
+        None,
+    ),
+    (
         "1ZeB3c6Nmb_lGjPr3N5yjY1xfOFB-TshU",
         Path("dist/assets/materials/f3-bi-units3-4-february-2027-listening.mp3"),
         8_578_700,
@@ -89,6 +101,14 @@ for drive_id, destination, expected_size, signature in ASSETS:
                 digest = hashlib.sha256(destination.read_bytes()).hexdigest()
                 if digest != "c2c3dfe1f4e4ccb92a3c6bc36873fdfd0d3848fd5251a9a6ca1a43fbe8548403":
                     raise RuntimeError("February audio does not match the selected Drive file")
+            march_hashes = {
+                "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq": "ec7f9cb4db5543a16e8a661261a27b737387b7e1689bac4e151c8a620b3adbfa",
+                "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt": "9f0953c0f245339798feeae619fc3b8aebaacac4a49f425cde2168ea80c31e61",
+            }
+            if drive_id in march_hashes:
+                digest = hashlib.sha256(destination.read_bytes()).hexdigest()
+                if digest != march_hashes[drive_id]:
+                    raise RuntimeError("March material does not match the verified master")
             print(f"Verified {destination}: {actual:,} bytes", flush=True)
             break
         except Exception as exc:

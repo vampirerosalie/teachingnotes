@@ -1,0 +1,680 @@
+{
+  "part1": [
+    {
+      "number": 1,
+      "stimulus": {
+        "kind": "notice",
+        "title": "MAPLE COURT: WEEKEND PAINTING",
+        "lines": [
+          "Hall painting: Saturday.",
+          "Move bicycles and shoe racks into your flat by Friday evening. Corridors must stay clear.",
+          "Borrow the caretaker's trolley on Friday afternoon and return it as soon as you finish. The stairs stay open while the lift doors are covered."
+        ]
+      },
+      "question": "Which resident has followed the notice correctly?",
+      "options": [
+        "Lina leaves her shoe rack outside her front door until the entrance hall is ready to use again.",
+        "Adam takes his bicycle into his flat on Friday and returns the borrowed trolley as soon as he finishes.",
+        "Ravi waits until Saturday morning to use the trolley because the stairs will still be open then."
+      ],
+      "answer": "B",
+      "reason": "Belongings must be inside each flat by Friday evening. Adam meets the deadline and returns the shared trolley promptly. The corridor is not an alternative storage area."
+    },
+    {
+      "number": 2,
+      "stimulus": {
+        "kind": "chat",
+        "title": "SATURDAY TRAINING",
+        "lines": [
+          "Maya: Shall I bring the cones?",
+          "Coach: They are in my car. Wet pitch: use the hall at 10 a.m.; arrive 9.45. Bring soft balls; our usual ones are not allowed indoors.",
+          "Imran: My lift arrives at 9.30.",
+          "Coach: Wait at reception until ten. Another group has the hall before us."
+        ]
+      },
+      "question": "Which message correctly passes on the arrangements?",
+      "options": [
+        "\"Arrive at nine-forty-five with the soft balls and go straight into the hall to prepare.\"",
+        "\"Arrive at nine-forty-five with the usual balls; the hall will be available from ten.\"",
+        "\"Arrive at nine-forty-five, use the soft balls and wait until ten before entering the hall.\""
+      ],
+      "answer": "C",
+      "reason": "Arrival is fifteen minutes before ten, but the hall cannot be used until ten. The soft balls replace the usual outdoor ones."
+    },
+    {
+      "number": 3,
+      "stimulus": {
+        "kind": "timetable",
+        "title": "DISPLAY HOME VIEWINGS",
+        "lines": [
+          "Visits last 30 minutes. Allow 15 minutes between houses. Farah is free from 2.15 to 3.45 p.m. Visits must finish by each house's closing time."
+        ],
+        "headers": [
+          "House",
+          "Start times",
+          "Closes"
+        ],
+        "rows": [
+          [
+            "Cedar",
+            "2.00 / 3.00",
+            "3.30"
+          ],
+          [
+            "Willow",
+            "2.30 / 3.30",
+            "4.00"
+          ],
+          [
+            "Birch",
+            "2.15 / 3.15",
+            "3.45"
+          ]
+        ]
+      },
+      "question": "Which pair of visits can Farah complete?",
+      "options": [
+        "Birch at 2.15, followed by Cedar at 3.00.",
+        "Willow at 2.30, followed by Cedar at 3.00.",
+        "Cedar at 3.00, followed by Willow at 3.30."
+      ],
+      "answer": "A",
+      "reason": "Birch finishes at 2.45, allowing fifteen minutes to reach Cedar for 3.00. B and C leave no time to walk between houses."
+    },
+    {
+      "number": 4,
+      "stimulus": {
+        "kind": "results",
+        "title": "NEXT TERM'S CLUB ACTIVITY",
+        "lines": [
+          "Repeat one activity: average attendance at least 12; beginner rating at least 4/5. If several qualify, choose the lowest equipment cost."
+        ],
+        "headers": [
+          "Activity",
+          "Attendance",
+          "Beginner rating",
+          "Cost"
+        ],
+        "rows": [
+          [
+            "Table tennis",
+            "14",
+            "4",
+            "RM90"
+          ],
+          [
+            "Badminton",
+            "18",
+            "3",
+            "RM60"
+          ],
+          [
+            "Floorball",
+            "12",
+            "5",
+            "RM120"
+          ]
+        ]
+      },
+      "question": "Which activity should the club choose under its rule?",
+      "options": [
+        "Badminton, because it attracted the largest group and had the lowest equipment cost.",
+        "Table tennis, because it meets both requirements and costs less than the other qualifying activity.",
+        "Floorball, because beginners rated it more highly than the other two activities."
+      ],
+      "answer": "B",
+      "reason": "Table tennis and floorball meet both minimums. Table tennis has the lower cost. Badminton fails the beginner-rating requirement despite its attendance and price."
+    },
+    {
+      "number": 5,
+      "stimulus": {
+        "kind": "email",
+        "title": "FROM: LEENA  |  TO: AMIR",
+        "lines": [
+          "Hi Amir,",
+          "Window light shines on my laptop; closing the curtains darkens the bedroom. Dad offered the living-room table, but he takes work calls there after lunch. I'll first turn my desk so the window is beside me.",
+          "Leena"
+        ]
+      },
+      "question": "Why does Leena prefer to adjust her current desk first?",
+      "options": [
+        "She wants to keep a quieter study place while reducing the difficulty caused by the sunlight.",
+        "She expects her father's work calls to finish before she needs the living-room table.",
+        "She believes closing the bedroom curtains will make her existing desk more comfortable than a shared table."
+      ],
+      "answer": "A",
+      "reason": "Her bedroom avoids Dad's afternoon calls. Turning the desk may reduce glare without losing that quieter space. The calls take place after lunch, and closing the curtains has already made the room too dark."
+    },
+    {
+      "number": 6,
+      "stimulus": {
+        "kind": "notice",
+        "title": "BORROWING SPORTS EQUIPMENT",
+        "lines": [
+          "Return rackets by 5 p.m. If the desk is closed, use the labelled cupboard, not reception.",
+          "Deposits are refunded after an assistant checks the rackets. If nobody is available at five, collect your deposit the next day. The deadline stays unchanged; keeping equipment overnight without permission means a late fee."
+        ]
+      },
+      "question": "What should Nabil do if no club assistant is available at five?",
+      "options": [
+        "Leave the rackets at reception and collect his deposit when the equipment desk reopens.",
+        "Keep the rackets safely overnight and return them when an assistant can refund the deposit.",
+        "Use the return cupboard by five and come back for his deposit after the rackets have been checked."
+      ],
+      "answer": "C",
+      "reason": "The cupboard permits an on-time return without staff present. The deposit may be collected later, but that does not permit an overnight loan."
+    },
+    {
+      "number": 7,
+      "stimulus": {
+        "kind": "diary",
+        "title": "MONDAY: OUR FIRST PRACTICE",
+        "lines": [
+          "Zain wanted to shorten my exercise. I resisted after planning it carefully. Then I saw pupils waiting while one person completed the course. His paired version kept more pupils moving while practising the same skill. Next time we will test my plan together first."
+        ]
+      },
+      "question": "What changed the writer's view of Zain's suggestion?",
+      "options": [
+        "Realising that Zain's version could finish sooner, leaving time for an additional activity.",
+        "Seeing that pupils needed more time to learn the skill before attempting it on their own.",
+        "Seeing that the revised arrangement increased participation without losing the purpose of the exercise."
+      ],
+      "answer": "C",
+      "reason": "The pair version reduces waiting while keeping the same skill. The writer changes their judgement of the suggestion, not the planned learning goal."
+    },
+    {
+      "number": 8,
+      "stimulus": {
+        "kind": "receipt",
+        "title": "HALL HIRE CONFIRMATION",
+        "lines": [
+          "Court hire: RM48",
+          "Equipment hire: RM12",
+          "Refundable security deposit: RM20",
+          "Already paid online: RM30",
+          "Pay the balance before entry. The deposit is returned after inspection if nothing is damaged. It is not a discount on the booking."
+        ]
+      },
+      "question": "How much must Hana's group pay when it arrives, before any deposit is returned?",
+      "options": [
+        "RM50",
+        "RM30",
+        "RM60"
+      ],
+      "answer": "A",
+      "reason": "The total due before use is RM48 + RM12 + RM20 = RM80. RM30 has already been paid, leaving RM50. The later deposit refund is a separate step."
+    },
+    {
+      "number": 9,
+      "stimulus": {
+        "kind": "review",
+        "title": "REVIEW: THE FOLD-AWAY TABLE",
+        "lines": [
+          "Folds behind our kitchen door; easy to set up alone. Steady enough for a laptop and books, but shakes when my brother leans on it to draw. Two people cannot sit opposite comfortably. Useful for my solo work before I clear it away for dinner, not our family's main table."
+        ]
+      },
+      "question": "For whom would the reviewer most likely recommend this table?",
+      "options": [
+        "A family needing a permanent dining space for several people in a small kitchen.",
+        "Someone working at home who needs to make a shared space available again once they finish.",
+        "A child who likes to spread out large drawings and lean on the table while working."
+      ],
+      "answer": "B",
+      "reason": "The recommendation depends on the reviewer's successful use: one person, light study materials and easy storage. The other uses match limitations described in the review."
+    },
+    {
+      "number": 10,
+      "stimulus": {
+        "kind": "chat",
+        "title": "PREPARING THE GUEST ROOM",
+        "lines": [
+          "Mum: Auntie arrives at six. Keep the chair free for putting on shoes; towels go on the shelf.",
+          "Irfan: Could she use the kitchen stool?",
+          "Mum: She found that difficult to get up from last time. Put the boxes under the bed and clear your model-making things off the desk."
+        ]
+      },
+      "question": "What is Mum mainly considering when she suggests where to put the towels?",
+      "options": [
+        "Making the shelf easier to reach without moving the model-making equipment.",
+        "Keeping the room tidy enough for Auntie to unpack before the evening meal.",
+        "Ensuring that Auntie can use a suitable seat comfortably during her stay."
+      ],
+      "answer": "C",
+      "reason": "Mum links the clear chair to putting on shoes and rejects a low stool that Auntie found difficult. Her concern is usable, comfortable seating rather than appearance alone."
+    },
+    {
+      "number": 11,
+      "stimulus": {
+        "kind": "instructions",
+        "title": "PAINTING THE CLUBROOM",
+        "lines": [
+          "Friday: furniture into store; cover floor.",
+          "Saturday: paint after the caretaker checks.",
+          "Sunday: return furniture only after the caretaker confirms the walls are dry. Rain may delay drying. Use the library for the meeting if necessary. Expected visitors do not change this rule. The caretaker keeps the store key."
+        ]
+      },
+      "question": "Which plan follows the instructions if the walls are still damp on Sunday morning?",
+      "options": [
+        "Leave the furniture in the store and hold the meeting in the library until the room is ready.",
+        "Return the furniture carefully before the meeting, keeping every item away from the painted walls.",
+        "Hold the meeting in the library but return the furniture so visitors can inspect the clubroom afterwards."
+      ],
+      "answer": "A",
+      "reason": "The caretaker's confirmation, not the arrival of visitors, controls the furniture move. A library meeting is already provided as the alternative."
+    },
+    {
+      "number": 12,
+      "stimulus": {
+        "kind": "notice",
+        "title": "TRY THE JUNIOR CLIMBING CLUB",
+        "lines": [
+          "Taster: ages 12-15; no previous regular classes. Book before Friday noon. Fee includes shoes.",
+          "Bring a parent-signed permission form; parents need not stay. Arrive 20 minutes early for the equipment check. If you miss it, join a later group if space remains, even if you have booked."
+        ]
+      },
+      "question": "Which pupil can join the 10 a.m. session as arranged?",
+      "options": [
+        "A thirteen-year-old regular member who books on Thursday and arrives at 9.40 with a signed form.",
+        "A fourteen-year-old newcomer who books on Thursday and arrives at 9.40 with a signed form.",
+        "A fifteen-year-old newcomer who books on Thursday and arrives at 9.55 with a signed form."
+      ],
+      "answer": "B",
+      "reason": "B meets the age, newcomer, advance-booking, permission and equipment-check conditions. A has attended regular classes; C misses the required check time."
+    }
+  ],
+  "part2": {
+    "title": "An Afternoon Space",
+    "paragraphs": [
+      "Our block [[13|have]] a small room beside the entrance that nobody uses after lunch. Last month, the residents decided to turn it into a place for quiet exercise. We are going [[14|too]] try the idea for six weeks before buying any new equipment. A neighbour who teaches movement classes offered to help us plan the sessions.",
+      "If the weather [[15|stay]] dry, we will begin outside in the courtyard. If it rains, everyone will [[16|brings]] their own mat into the room. We will keep the entrance clear so people can still reach their flats. My sister suggested putting up [[17|an]] useful notice to explain where bags should go.",
+      "Before the first session, the room was [[18|clean]] by a team of volunteers. There were too [[19|much]] broken chairs inside, so the caretaker arranged to remove them. We placed the remaining equipment [[20|careful]] against the wall and checked that the windows could open.",
+      "We agreed to [[21|leaving]] enough time between groups for people to collect their things. Next Friday, the organisers will ask everyone for comments before they make [[22|them]] final decisions. They want to know whether the timetable suits both students and older residents. The room may be small, but we hope it can become a useful part of our home."
+    ],
+    "answers": [
+      {
+        "number": 13,
+        "correction": "has",
+        "reason": "The singular subject our block takes has."
+      },
+      {
+        "number": 14,
+        "correction": "to",
+        "reason": "Be going to is followed by the base form of a verb."
+      },
+      {
+        "number": 15,
+        "correction": "stays",
+        "reason": "A future condition uses the present simple; weather is singular."
+      },
+      {
+        "number": 16,
+        "correction": "bring",
+        "reason": "Will is followed by the base form of the verb."
+      },
+      {
+        "number": 17,
+        "correction": "a",
+        "reason": "Useful begins with the consonant sound /j/, so it takes a."
+      },
+      {
+        "number": 18,
+        "correction": "cleaned",
+        "reason": "The passive form is was + past participle."
+      },
+      {
+        "number": 19,
+        "correction": "many",
+        "reason": "Chairs is a plural countable noun, so use many."
+      },
+      {
+        "number": 20,
+        "correction": "carefully",
+        "reason": "An adverb describes how the equipment was placed."
+      },
+      {
+        "number": 21,
+        "correction": "leave",
+        "reason": "Agree to is followed by the base form."
+      },
+      {
+        "number": 22,
+        "correction": "their",
+        "reason": "A possessive determiner is needed before final decisions."
+      }
+    ]
+  },
+  "part3": {
+    "title": "A Room for Everyone",
+    "paragraphs": [
+      "The ground-floor room at Cedar Court had once been a meeting place, but it had become a store for broken furniture. Fifteen-year-old Sara suggested reopening it rather than building somewhere new. Her group spoke to households over three evenings. They had first planned a morning meeting, but this would have excluded several night-shift workers, who were usually asleep then. Residents wanted both a quiet reading area and somewhere for gentle exercise when it rained.",
+      "Before buying anything, the students marked possible areas on the floor with blue tape. They borrowed folding chairs and invited residents to try the layout. One person found the route from the entrance to the windows too narrow, so they moved the reading area. They also checked whether two people could pass each other when someone was seated. A clear route mattered more than another table. Testing first helped them avoid buying items that would prevent people from moving easily through the room.",
+      "The nearby library supplied books from its reading programmes. A furniture shop offered low cupboards cheaply, but these would have been difficult to move. The group chose wheeled shelves instead. They could divide the space during quiet sessions and roll back against the wall before exercise began. Neither activity needed a permanent claim on the whole space. The students checked that residents could move them safely without needing someone stronger to help each time.",
+      "A booking could last no more than two hours, including time for putting things away. This prevented one group from occupying the room all afternoon. The caretaker kept the key, while a timetable showed everyone which periods were free. Deliveries through the main entrance interrupted sessions, so suppliers were asked to use the side door. Clear labels then helped volunteers put the boxes away without disturbing the people already using the room.",
+      "After a month, the residents' committee agreed to organise repairs and replace damaged items. The students would continue collecting suggestions, but would not be responsible for every practical job. A helper could explain the booking system to anyone who found it confusing. Sara was pleased that the project had become part of everyday life. Expensive equipment had not made the room successful; testing how people would share it had."
+    ],
+    "questions": [
+      {
+        "number": 23,
+        "prompt": "Items that had prevented the old meeting room from being used",
+        "answer": "broken furniture",
+        "reason": "The room had become a store for broken furniture, leaving too little gathering space."
+      },
+      {
+        "number": 24,
+        "prompt": "Length of the household consultation",
+        "answer": "three evenings",
+        "reason": "Sara's group spoke to households over three evenings."
+      },
+      {
+        "number": 25,
+        "prompt": "Residents likely to be left out by a morning-only meeting",
+        "answer": "night-shift workers",
+        "reason": "These workers were usually asleep during the morning."
+      },
+      {
+        "number": 26,
+        "prompt": "Temporary material used to show where each area might go",
+        "answer": "blue tape",
+        "reason": "The possible areas were marked with blue tape before purchases were made."
+      },
+      {
+        "number": 27,
+        "prompt": "Organisation that provided the reading material",
+        "answer": "library",
+        "alternatives": [
+          "the nearby library",
+          "nearby library"
+        ],
+        "reason": "The nearby library supplied books from its reading programmes."
+      },
+      {
+        "number": 28,
+        "prompt": "Storage chosen so that the room could be rearranged between activities",
+        "answer": "wheeled shelves",
+        "reason": "Wheeled shelves could divide the space or be rolled back for exercise."
+      },
+      {
+        "number": 29,
+        "prompt": "Maximum length of one group's reservation",
+        "answer": "two hours",
+        "reason": "A booking could last no more than two hours, including time to put things away."
+      },
+      {
+        "number": 30,
+        "prompt": "Person who looked after the key between sessions",
+        "answer": "caretaker",
+        "alternatives": [
+          "the caretaker"
+        ],
+        "reason": "The caretaker kept the key."
+      },
+      {
+        "number": 31,
+        "prompt": "Entrance selected to reduce disruption when supplies arrived",
+        "answer": "side door",
+        "alternatives": [
+          "the side door"
+        ],
+        "reason": "Suppliers used the side door instead of interrupting sessions through the main entrance."
+      },
+      {
+        "number": 32,
+        "prompt": "Group that would keep the reopened room in good condition",
+        "answer": "residents' committee",
+        "alternatives": [
+          "the residents' committee"
+        ],
+        "reason": "After a month, the residents' committee agreed to organise repairs and replacement of damaged items."
+      }
+    ]
+  },
+  "part4": {
+    "title": "A Place in the Relay",
+    "paragraphs": [
+      "When Nadia moved farther from school, she thought she would have to leave the relay team. Her bus left at four, while training finished at half past four. Running alone near home would not help her practise passing the baton with Maya. Rather than dropping out, she explained the problem to her teacher.",
+      "Maya was hesitant about practising at lunchtime. The courtyard was shorter than the track, and pupils crossed it to reach the canteen. The school caretaker showed them a clear strip beside the garden. After checking with their teacher, he drew a chalk line to mark the start. They could practise the handover there without trying to run a complete race.",
+      "At first, Nadia waited until Maya called her name before she began moving. Maya was already too close, so both girls had to slow down. They tried again with an agreed signal. Nadia realised that timing mattered more than speed. They changed one thing at a time so they could see which adjustment helped. When classmates stopped nearby, she became so worried about being watched that she kept looking behind her. Their teacher approved an earlier, quieter practice time. Soon Nadia could keep her eyes ahead and trust Maya to place the baton in her hand.",
+      "Three weeks later, a change to the bus timetable created another difficulty. The school meet was on Saturday, when Nadia's usual service would finish before the last race. She did not want the team to rearrange the programme for her. Her mother contacted a neighbour who worked near the school. He agreed to collect Nadia on his way home, after checking the arrangement with her mother. She wrote down the collection point and made sure both adults had each other's number.",
+      "On the day, their handover went smoothly, but another teammate dropped the baton. Nadia thought their practice had been wasted. Then she saw Maya encouraging the runner to continue. Nadia joined in, and the team completed the race. Finishing together mattered more to her than their position on the results board. Afterwards, she described how they had adapted their training to a different space and timetable. Winning still mattered, but staying in the team had taught her to find another way when the usual one was unavailable."
+    ],
+    "questions": [
+      {
+        "number": 33,
+        "kind": "question",
+        "prompt": "Why could Nadia no longer stay until the normal end of training?",
+        "answer": "Her bus left at four",
+        "reason": "Her bus departed before the usual 4.30 p.m. finish. The complete phrase has five words."
+      },
+      {
+        "number": 34,
+        "kind": "question",
+        "prompt": "Who identified an alternative practice area for the girls?",
+        "answer": "The school caretaker",
+        "alternatives": [
+          "school caretaker",
+          "the caretaker",
+          "caretaker"
+        ],
+        "reason": "The caretaker showed them a clear strip beside the garden."
+      },
+      {
+        "number": 35,
+        "kind": "question",
+        "prompt": "What showed the girls where their practice run could begin?",
+        "answer": "a chalk line",
+        "alternatives": [
+          "chalk line"
+        ],
+        "reason": "The caretaker drew a chalk line to mark the start."
+      },
+      {
+        "number": 36,
+        "kind": "blank",
+        "prompt": "At first, Nadia did not start moving until _____.",
+        "answer": "Maya called her name",
+        "reason": "The first attempt failed because she waited for Maya's call and began too late."
+      },
+      {
+        "number": 37,
+        "kind": "question",
+        "prompt": "What made Nadia repeatedly turn to look behind her?",
+        "answer": "being watched",
+        "reason": "She was worried about being watched by classmates."
+      },
+      {
+        "number": 38,
+        "kind": "blank",
+        "prompt": "A later alteration to _____ made travelling home after the school meet difficult.",
+        "answer": "the bus timetable",
+        "reason": "The Saturday bus service would end before Nadia's last race."
+      },
+      {
+        "number": 39,
+        "kind": "question",
+        "prompt": "Who agreed to take Nadia home after the event?",
+        "answer": "a neighbour",
+        "alternatives": [
+          "neighbour"
+        ],
+        "reason": "A neighbour working near the school agreed to collect her on his way home."
+      },
+      {
+        "number": 40,
+        "kind": "blank",
+        "prompt": "By the end of the race, Nadia valued _____ more than the team's final placing.",
+        "answer": "finishing together",
+        "reason": "The article states that finishing together mattered more than their position."
+      },
+      {
+        "number": 41,
+        "kind": "vocabulary",
+        "prompt": "Find a word in paragraph 2 that means unsure about taking action.",
+        "answer": "hesitant",
+        "reason": "Maya was hesitant because the alternative place was short and busy."
+      },
+      {
+        "number": 42,
+        "kind": "vocabulary",
+        "prompt": "Find a word in paragraph 5 that means changed something to suit new conditions.",
+        "answer": "adapted",
+        "reason": "They adapted the training to a different space and timetable."
+      }
+    ]
+  },
+  "part5": [
+    {
+      "title": "The Room on the Plan",
+      "paragraphs": [
+        "Before we moved into our new flat, I copied a bedroom layout from a website. It had a large desk by the window and two wide beds. My brother looked at my drawing, then at the measurements Mum had written down. [[43]] The room we would share was long and narrow, so the arrangement on my page could not simply be transferred into it.",
+        "We cut small paper shapes for the furniture and placed them on a larger sheet. [[44]] Moving the desk to the other wall opened a clear route to the door, but left room for only one chair. I thought this meant my brother would need to study elsewhere. He pointed out that his homework time was usually earlier than mine.",
+        "[[45]] We made a weekly plan and left a drawer for each person's books. We also agreed that either of us could ask to change a time when a project needed longer. The desk no longer had to belong permanently to one person.",
+        "Grandma noticed something else when she visited. She wanted to sit by the window, but our model left little space between the beds. [[46]] We shifted one bed and tried walking through the real room with a chair in place. The new route worked without losing the storage underneath. We had to think beyond the needs of the two people sharing it.",
+        "After moving day, the room looked less impressive than the picture I had copied. [[47]] We could both reach our things, open the door fully and put away our bags. When my brother later needed a wider surface for a model, we used a folding board over the desk for that afternoon.",
+        "[[48]] I kept the paper furniture in an envelope rather than throwing it away. We would probably need it again as our routines changed."
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Our disagreement was really about when, rather than where, we would study."
+        },
+        {
+          "letter": "B",
+          "text": "We checked whether smaller beds would leave room for two separate work areas."
+        },
+        {
+          "letter": "C",
+          "text": "Leaving space for another change turned out to be part of the design."
+        },
+        {
+          "letter": "D",
+          "text": "I had not checked whether the room shown had the same proportions as ours."
+        },
+        {
+          "letter": "E",
+          "text": "We could test an alternative without having to lift anything heavy."
+        },
+        {
+          "letter": "F",
+          "text": "The needs of someone who did not sleep there had not entered our discussion."
+        },
+        {
+          "letter": "G",
+          "text": "By then, ease of use had become more important to us than appearance."
+        },
+        {
+          "letter": "H",
+          "text": "We decided to choose the storage units before working out where the beds should go."
+        }
+      ],
+      "answers": [
+        {
+          "number": 43,
+          "letter": "D",
+          "reason": "D identifies the unchecked assumption behind the copied layout. The next sentence explains why it failed: their room was long and narrow."
+        },
+        {
+          "number": 44,
+          "letter": "E",
+          "reason": "The paper shapes allow a layout to be tested without lifting real furniture. The next sentence gives one successful change."
+        },
+        {
+          "number": 45,
+          "letter": "A",
+          "reason": "The brothers discover their homework times differ. A connects that discovery to the weekly sharing plan that follows."
+        },
+        {
+          "number": 46,
+          "letter": "F",
+          "reason": "Grandma's visit reveals a need they had overlooked. The next sentences show them making room for her chair and access."
+        },
+        {
+          "number": 47,
+          "letter": "G",
+          "reason": "G explains why the less impressive appearance is no longer a disappointment. The examples that follow show practical ease of use."
+        },
+        {
+          "number": 48,
+          "letter": "C",
+          "reason": "The temporary folding board demonstrates that a design can keep changing. Keeping the paper pieces then becomes a sensible final action."
+        }
+      ]
+    },
+    {
+      "title": "A Different Kind of Progress",
+      "paragraphs": [
+        "Our badminton club used to end every practice with a short match. I usually won against Ben, so I assumed I was improving faster. Then our coach asked us to keep one simple record: how many times we could return the shuttle to a partner without stopping. [[49]] My best run was seven, while Ben's was nearly three times as long.",
+        "I argued that a match was different. A difficult shot could win a point even if my partner could not reach it. The coach agreed, but asked what happened when an opponent returned that shot. [[50]] I often had no plan for the next return because I had expected the point to be over.",
+        "For the next week, Ben and I worked towards a shared target. We had to keep an exchange going twenty times. [[51]] At first I hit harder whenever we approached the target, and the shuttle landed beyond Ben. We started again from zero, with neither of us able to improve the total alone.",
+        "Ben suggested that I aim for an area he could reach comfortably. I worried that this would make the exercise too easy. [[52]] It required me to control where the shuttle went instead of simply sending it over the net. By the fourth session, we reached our target twice.",
+        "When we returned to match practice, I did not suddenly win every point. [[53]] I was recovering my position after each shot and keeping longer exchanges alive. That gave me more chances to notice when the other player left a space.",
+        "I still recorded match results, but added a second column to my notebook. [[54]] On weeks when I lost a close game, I could see whether another part of my play had improved. Ben and I continued the shared exercise before our matches, even when we were going to face each other."
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "For once, a successful attempt depended on making my partner's next attempt possible."
+        },
+        {
+          "letter": "B",
+          "text": "However, I was less likely to treat one attacking move as the end of my job."
+        },
+        {
+          "letter": "C",
+          "text": "We agreed to raise the target whenever one player won two matches in a row."
+        },
+        {
+          "letter": "D",
+          "text": "That question exposed a weakness which the final score had hidden."
+        },
+        {
+          "letter": "E",
+          "text": "The number in it described something I could work on, even without winning."
+        },
+        {
+          "letter": "F",
+          "text": "We decided to exchange partners so that each of us could practise against a stronger player."
+        },
+        {
+          "letter": "G",
+          "text": "The new measure put our performances in a rather different order."
+        },
+        {
+          "letter": "H",
+          "text": "I soon realised that placing it accurately was a challenge of its own."
+        }
+      ],
+      "answers": [
+        {
+          "number": 49,
+          "letter": "G",
+          "reason": "G links the change of measure to the surprising comparison that follows: Ben's record is much higher despite losing matches."
+        },
+        {
+          "number": 50,
+          "letter": "D",
+          "reason": "The coach's question reveals a weakness hidden by winning points. The next sentence explains the lack of preparation for a return."
+        },
+        {
+          "number": 51,
+          "letter": "A",
+          "reason": "A shared sequence requires both players to succeed. The following failed attempts show why hitting beyond Ben cannot improve their total."
+        },
+        {
+          "number": 52,
+          "letter": "H",
+          "reason": "H responds to the writer's belief that reachable shots would be too easy. The following sentence explains the separate challenge of control."
+        },
+        {
+          "number": 53,
+          "letter": "B",
+          "reason": "B identifies the improvement despite imperfect results. The next sentences explain recovery, longer exchanges and reading the opponent."
+        },
+        {
+          "number": 54,
+          "letter": "E",
+          "reason": "It refers to the newly added notebook column. The next sentence explains how this measure reveals progress even after a loss."
+        }
+      ]
+    }
+  ]
+}

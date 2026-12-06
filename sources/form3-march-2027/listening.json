@@ -1,0 +1,231 @@
+{
+  "part1": {
+    "instruction": "You will hear six short conversations, including an example. For Questions 1-5, circle the correct answer, A, B or C. You will hear each conversation twice.",
+    "example": {
+      "question": "What will Maya take to the reading corner?",
+      "options": ["A desk lamp", "A cushion", "A storage box"],
+      "answer": "B",
+      "dialogue": [
+        {"speaker": "Ben", "text": "We have cleared the reading corner. Can you bring that little lamp from your room?"},
+        {"speaker": "Maya", "text": "My sister needs it for her homework, but I can bring something soft to sit on. The floor is quite hard."},
+        {"speaker": "Ben", "text": "Good idea. We already have a large box for the books, so there is nothing else to carry."}
+      ]
+    },
+    "items": [
+      {
+        "number": 1,
+        "question": "Where will Ben study this afternoon?",
+        "options": ["In the living room", "In his bedroom", "In the dining room"],
+        "answer": "C",
+        "reason": "His bedroom is being painted and his sister is practising in the living room. His books are moved to the dining table, which is free until dinner.",
+        "dialogue": [
+          {"speaker": "Maya", "text": "Are you going to work in your bedroom, Ben?"},
+          {"speaker": "Ben", "text": "Dad is painting it today. I've moved my books to the dining table. Nobody needs it until dinner."},
+          {"speaker": "Maya", "text": "Wouldn't the sofa be more comfortable?"},
+          {"speaker": "Ben", "text": "Perhaps, but my sister is practising the violin in the living room. I need somewhere I can concentrate, even if the chair is harder."}
+        ]
+      },
+      {
+        "number": 2,
+        "question": "What does Maya need to buy before the badminton session?",
+        "options": ["A water bottle", "A racket", "A pair of sports shoes"],
+        "answer": "A",
+        "reason": "Her container leaks, so it needs replacing. Her cousin will lend her a racket and her current shoes are suitable.",
+        "dialogue": [
+          {"speaker": "Ben", "text": "Have you got everything for badminton tomorrow?"},
+          {"speaker": "Maya", "text": "Almost. My drink leaked all over my bag yesterday, so I need a new container that closes properly."},
+          {"speaker": "Ben", "text": "What about a racket and shoes?"},
+          {"speaker": "Maya", "text": "My cousin is lending me her spare racket. The coach has checked my shoes and says they're suitable. I'll wait until I've tried the sport before buying anything else."}
+        ]
+      },
+      {
+        "number": 3,
+        "question": "What will Ben put beside the front door?",
+        "options": ["A coat hook", "An umbrella stand", "A shoe rack"],
+        "answer": "C",
+        "reason": "The new item will have shelves to keep footwear off the floor. There is already a place for wet umbrellas, and coats are kept upstairs.",
+        "dialogue": [
+          {"speaker": "Maya", "text": "The entrance to your house looks much tidier. Are you putting hooks on that empty wall?"},
+          {"speaker": "Ben", "text": "We keep coats upstairs. Mum wants two low shelves beside the door so that our trainers don't block the way."},
+          {"speaker": "Maya", "text": "Will there be room for wet umbrellas too?"},
+          {"speaker": "Ben", "text": "They already stand in the tall pot outside. We can leave that where it is."}
+        ]
+      },
+      {
+        "number": 4,
+        "question": "Which activity has Maya arranged for Sunday?",
+        "options": ["Cycling", "Table tennis", "Swimming"],
+        "answer": "B",
+        "reason": "The cycling trip is on Saturday. On Sunday, Maya has reserved a table and borrowed bats; her brother, not Maya, will be swimming.",
+        "dialogue": [
+          {"speaker": "Ben", "text": "Are we still going cycling on Sunday?"},
+          {"speaker": "Maya", "text": "We've moved that to Saturday because the weather should be better. For Sunday, I've reserved a table at the sports centre and borrowed two bats."},
+          {"speaker": "Ben", "text": "Is your brother joining us?"},
+          {"speaker": "Maya", "text": "He has a swimming lesson there. We can meet him afterwards, but I don't fancy getting in the pool myself."}
+        ]
+      },
+      {
+        "number": 5,
+        "question": "What is Ben responsible for bringing to practice?",
+        "options": ["A stopwatch", "A ball", "A whistle"],
+        "answer": "A",
+        "reason": "Ben must bring a device for measuring how long the relay teams take. The ball is already at school and Maya will bring the whistle.",
+        "dialogue": [
+          {"speaker": "Maya", "text": "I'll bring the whistle for tomorrow's practice. Can you check how long each relay team takes?"},
+          {"speaker": "Ben", "text": "Certainly. I'll bring the timer I use for running. Do you need me to carry the ball as well?"},
+          {"speaker": "Maya", "text": "No, that's already in the school cupboard. Just make sure your timer works."},
+          {"speaker": "Ben", "text": "I've checked it, and the battery is fine."}
+        ]
+      }
+    ]
+  },
+  "part2": {
+    "instruction": "Listen to Maya telling Ben about a sports club week. What difficulty did the club have on each day? For Questions 6-10, write a letter A-H beside each day. Use each letter only once. There are two extra letters. You will hear the conversation twice.",
+    "example": {"label": "Monday", "answer": "C"},
+    "labels": [
+      {"number": 6, "label": "Tuesday"},
+      {"number": 7, "label": "Wednesday"},
+      {"number": 8, "label": "Thursday"},
+      {"number": 9, "label": "Friday"},
+      {"number": 10, "label": "Saturday"}
+    ],
+    "options": [
+      {"letter": "A", "text": "A session began later than planned."},
+      {"letter": "B", "text": "An activity was too advanced for the group."},
+      {"letter": "C", "text": "There was not enough space for everyone."},
+      {"letter": "D", "text": "Some equipment had been damaged."},
+      {"letter": "E", "text": "The results were not written down."},
+      {"letter": "F", "text": "Visitors could not find the right room."},
+      {"letter": "G", "text": "The cost was higher than expected."},
+      {"letter": "H", "text": "The jobs were not shared fairly."}
+    ],
+    "dialogue": [
+      {"speaker": "Ben", "text": "How did sports club week go?"},
+      {"speaker": "Maya", "text": "Monday was crowded. Two groups had booked the same court, and we couldn't all move safely. We split the hour between us."},
+      {"speaker": "Ben", "text": "Was Tuesday easier?"},
+      {"speaker": "Maya", "text": "The coach thought we'd played before. His first task needed skills that none of us had learnt, so he had to go back to the basics."},
+      {"speaker": "Ben", "text": "What happened on Wednesday?"},
+      {"speaker": "Maya", "text": "An old poster sent our guests to the upstairs room. They wandered around until someone brought them downstairs to us."},
+      {"speaker": "Ben", "text": "Did Thursday's training start on time?"},
+      {"speaker": "Maya", "text": "We were ready, but the coach's bus broke down. He arrived half an hour after the starting time. Nobody missed the training; we just finished later."},
+      {"speaker": "Ben", "text": "And Friday?"},
+      {"speaker": "Maya", "text": "Two pupils put everything out and packed it away while the others stood chatting. Next time we'll give everybody a particular job."},
+      {"speaker": "Ben", "text": "At least Saturday's races went smoothly?"},
+      {"speaker": "Maya", "text": "The stopwatch worked, and we timed every runner. Unfortunately, nobody put the times on paper. By the afternoon, we couldn't remember them accurately enough to compare the runners."}
+    ],
+    "answers": [
+      {"number": 6, "answer": "B", "reason": "The coach assumed the pupils had experience and set a task beyond their existing skills."},
+      {"number": 7, "answer": "F", "reason": "An outdated poster directed visitors upstairs, although the group was downstairs."},
+      {"number": 8, "answer": "A", "reason": "The coach arrived late after his bus broke down, so training started late."},
+      {"number": 9, "answer": "H", "reason": "Two pupils did all the setting up and packing away while the others did not help."},
+      {"number": 10, "answer": "E", "reason": "The times were measured successfully but no written record was kept."}
+    ]
+  },
+  "part3": {
+    "instruction": "Listen to Maya and Ben discussing a sports morning. For Questions 11-15, circle the correct answer, A, B or C. You will hear the conversation twice.",
+    "example": {
+      "question": "Who is the sports morning intended for?",
+      "options": ["People living in the neighbourhood", "Members of the school team", "Experienced sports club members"],
+      "answer": "A",
+      "dialogue": [
+        {"speaker": "Maya", "text": "Is the sports morning only for your school team?"},
+        {"speaker": "Ben", "text": "No. Anyone living around here can join us, including families who have never belonged to a club."}
+      ]
+    },
+    "items": [
+      {
+        "number": 11,
+        "question": "What first encouraged Ben to organise the morning?",
+        "options": ["New residents were unsure where to find organised activities.", "People wanted to be active but worried about keeping up with others.", "Local families wanted opportunities to meet experienced players."],
+        "answer": "B",
+        "reason": "The families were interested in sport but believed club members would be much better than them. Their concern was their own ability, not finding a venue or meeting experienced players."
+      },
+      {
+        "number": 12,
+        "question": "Why will the pupils work in small groups?",
+        "options": ["To increase how often each person can practise", "To keep people of similar ability together", "To let each group focus on its favourite activity"],
+        "answer": "A",
+        "reason": "Ben wants shorter queues so that everyone gets more turns. He does not say the groups will be organised by ability or by a preferred activity."
+      },
+      {
+        "number": 13,
+        "question": "What did Ben change after the trial session?",
+        "options": ["He asked learners to watch the whole demonstration twice.", "He kept the demonstration continuous but made it slower.", "He included practice between short stages of the demonstration."],
+        "answer": "C",
+        "reason": "Ben will show a short stage, let people try it, and then continue. He changes the sequence of showing and practising rather than repeating or slowing a complete demonstration."
+      },
+      {
+        "number": 14,
+        "question": "What is Ben's advice for volunteers helping a beginner?",
+        "options": ["Adapt the task so the learner can manage an early success.", "Let a confident partner demonstrate before the learner tries again.", "Keep the task unchanged and allow several attempts."],
+        "answer": "A",
+        "reason": "Moving the target nearer makes the task easier at first, before the challenge gradually increases. The advice is to adapt the task, not to rely on another demonstration or unchanged repetition."
+      },
+      {
+        "number": 15,
+        "question": "What will Ben use to judge whether the morning was successful?",
+        "options": ["Whether people feel they have improved during the morning", "Whether participants are keen to join a similar activity later", "Whether everyone tries every activity available"],
+        "answer": "B",
+        "reason": "The question 'When can we do this again?' is the sign Ben values most. Wanting to return is his main measure, rather than reported improvement or completing every activity."
+      }
+    ],
+    "dialogue": [
+      {"speaker": "Maya", "text": "What gave you the idea for the sports morning, Ben?"},
+      {"speaker": "Ben", "text": "Two families moved into our block recently. They wanted to be active but thought everyone at a club would be much better than them. We already have a good court. What they needed was an easier way to get started."},
+      {"speaker": "Maya", "text": "Will everyone try the activities together?"},
+      {"speaker": "Ben", "text": "In small groups. At school, I once spent most of a session standing behind twenty people. If our queues are short, everyone will get more turns. The groups won't compete against one another, so people can move between them."},
+      {"speaker": "Maya", "text": "You tested one activity yesterday. Did it work?"},
+      {"speaker": "Ben", "text": "The activity was fine, but I explained the whole sequence at once. By the time I'd finished, people had forgotten the beginning. Now I'll show one short stage, let them try it, and then show the next. Extra instructions on a poster wouldn't solve that problem."},
+      {"speaker": "Maya", "text": "What should the volunteers do if somebody finds an activity difficult?"},
+      {"speaker": "Ben", "text": "Make the first step smaller. For example, move a target nearer so the person can experience success, then move it back gradually. They mustn't take over. We're not asking volunteers to demonstrate how brilliant they are; we want them to help other people keep trying."},
+      {"speaker": "Maya", "text": "Are you going to record everyone's best time?"},
+      {"speaker": "Ben", "text": "Only if they want us to. For me, a cheerful 'When can we do this again?' matters more than a fast result. Even with very few spectators, I'll be pleased if people leave feeling that they belong here."}
+    ]
+  },
+  "part4": {
+    "instruction": "You will hear a conversation between a student and a booking assistant. Complete Questions 16-20. Write no more than three words and/or a number for each answer. You will hear the conversation twice.",
+    "title": "Community Sports Workshop Booking",
+    "example": {"prompt": "Day of the workshop", "answer": "Sunday"},
+    "items": [
+      {"number": 16, "prompt": "Total number of people attending", "answer": "16", "alternatives": ["sixteen"], "reason": "The original estimate was eighteen, but the confirmed total, including helpers, is sixteen."},
+      {"number": 17, "prompt": "Room reserved for the group", "answer": "garden room", "alternatives": ["the garden room"], "reason": "The group needs the garden room with its open floor, rather than the upstairs meeting room."},
+      {"number": 18, "prompt": "Time the workshop itself begins", "answer": "10.15", "alternatives": ["10:15", "10.15 a.m.", "10:15 a.m."], "reason": "Arrival and registration are at ten. The workshop starts at quarter past ten."},
+      {"number": 19, "prompt": "One item each participant must bring", "answer": "hand towel", "alternatives": ["a hand towel"], "reason": "Mats and water are provided. Participants must bring their own hand towel."},
+      {"number": 20, "prompt": "Document needed to confirm the booking", "answer": "permission form", "alternatives": ["a permission form", "the permission form"], "reason": "The assistant can confirm the places after the signed permission form is returned."}
+    ],
+    "dialogue": [
+      {"speaker": "Ben", "text": "Hello. I'm calling about our community sports workshop booking for Sunday."},
+      {"speaker": "Assistant", "text": "Certainly. I have an estimate of eighteen people here. Is that still correct?"},
+      {"speaker": "Ben", "text": "Two can't come. There will be sixteen altogether, including the helpers. Please don't add the helpers again."},
+      {"speaker": "Assistant", "text": "Understood. Would you like the meeting room upstairs?"},
+      {"speaker": "Ben", "text": "We need room to move around. Could we use the garden room instead? It has an open floor."},
+      {"speaker": "Assistant", "text": "Yes, I'll reserve the garden room. Please arrive at ten for registration. The workshop itself begins at quarter past ten and lasts an hour."},
+      {"speaker": "Ben", "text": "Is there somewhere we can leave our school bags while we exercise?"},
+      {"speaker": "Assistant", "text": "Yes. There are lockers just outside the room. Please keep bags off the floor so that nobody trips over them."},
+      {"speaker": "Ben", "text": "Do we need to bring exercise mats?"},
+      {"speaker": "Assistant", "text": "Those are provided, and there is drinking water beside the room. Each participant must bring a hand towel. We don't lend those out."},
+      {"speaker": "Ben", "text": "Is there anything else you need from me before Sunday?"},
+      {"speaker": "Assistant", "text": "Please return the permission form with the required signatures. Once I receive that, I can confirm your places. You can bring the payment on the day; it isn't needed to confirm the booking."},
+      {"speaker": "Ben", "text": "Thank you. I'll collect the signatures and send it back tomorrow."}
+    ]
+  },
+  "part5": {
+    "instruction": "You will hear a teacher giving information about a room-design exhibition. Complete Questions 21-25. Write no more than three words and/or a number for each answer. You will hear the recording twice.",
+    "title": "Small Space, Big Ideas Exhibition",
+    "example": {"prompt": "Month of the exhibition", "answer": "April"},
+    "items": [
+      {"number": 21, "prompt": "Drawing showing the room from above", "answer": "floor plan", "alternatives": ["a floor plan"], "reason": "Each entry begins with a floor plan, described as a view looking straight down into the room."},
+      {"number": 22, "prompt": "Feature every design must make better use of", "answer": "natural light", "reason": "All designs must use natural light more effectively; adding an expensive lamp is not the aim."},
+      {"number": 23, "prompt": "Maximum number of words in each label", "answer": "6", "alternatives": ["six"], "reason": "Two or three words may be enough, but the absolute limit is six words per label."},
+      {"number": 24, "prompt": "New location of the display", "answer": "entrance hall", "alternatives": ["the entrance hall"], "reason": "The display has moved from the library to the entrance hall, where visiting families will see it."},
+      {"number": 25, "prompt": "Visitors will respond using", "answer": "coloured stickers", "reason": "Visitors will place coloured stickers beside useful ideas instead of leaving written comments."}
+    ],
+    "dialogue": [
+      {"speaker": "Teacher", "text": "Our Small Space, Big Ideas exhibition will take place in April. Your task is to improve a room without making it bigger. You may choose your own bedroom or invent a room for a teenager."},
+      {"speaker": "Teacher", "text": "Begin with a floor plan. That means showing the room as if you were looking straight down into it. Mark the door, windows and furniture clearly. A picture of the outside of the house won't show us how the room works."},
+      {"speaker": "Teacher", "text": "Every design must make better use of natural light. Think about where a desk could go without blocking a window. This task isn't about buying an expensive lamp or adding more electrical equipment."},
+      {"speaker": "Teacher", "text": "Add short labels to explain your ideas. Two or three words may be enough, but don't use more than six words in any one label. You can give a fuller explanation when you speak to visitors."},
+      {"speaker": "Teacher", "text": "We planned to put the display in the library. It will now be in the entrance hall, where visiting families can see it easily. Visitors will use coloured stickers to mark ideas they find useful. They won't need to write comments. Afterwards, we'll discuss which ideas could work in our own homes."}
+    ]
+  }
+}

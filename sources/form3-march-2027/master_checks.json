@@ -1,0 +1,20 @@
+{
+  "pdf": "Form_3_English_March_2027_Units_5_6.pdf",
+  "bytes": 42073057,
+  "sha256": "ec7f9cb4db5543a16e8a661261a27b737387b7e1689bac4e151c8a620b3adbfa",
+  "pages": 45,
+  "text_overlap_count": 0,
+  "fonts": [
+    "SimSun-0",
+    "TimesNewRomanPS-BoldMT",
+    "TimesNewRomanPS-ItalicMT",
+    "TimesNewRomanPSMT"
+  ],
+  "max_text_bottom": 784.0,
+  "recoverable_images": 15,
+  "reading_answers_in_passages": 20,
+  "vocabulary_items": 40,
+  "grammar_items": 20,
+  "essay_models": 2,
+  "q32_correction_verified": true
+}

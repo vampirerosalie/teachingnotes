@@ -1,0 +1,140 @@
+{
+  "pdf_sha256": "ec7f9cb4db5543a16e8a661261a27b737387b7e1689bac4e151c8a620b3adbfa",
+  "assets": [
+    {
+      "file": "prompt_01.png",
+      "pixel_sha256": "62ec5c3a8c54d8cde73b70eb4428e614bc52d63fc29a0944a2603a89639cee37",
+      "xref": 3,
+      "size": [
+        1918,
+        820
+      ]
+    },
+    {
+      "file": "prompt_02.png",
+      "pixel_sha256": "7973fb0b32e95325f06817292bf2ca4dbbf11b6c5f4c10880f01ec43664a17ac",
+      "xref": 4,
+      "size": [
+        1774,
+        887
+      ]
+    },
+    {
+      "file": "prompt_03.png",
+      "pixel_sha256": "f517ddad5c5301892ccb3fc56233292a946ec913ddfe2343fcaec5dba226b3d2",
+      "xref": 6,
+      "size": [
+        1942,
+        809
+      ]
+    },
+    {
+      "file": "prompt_04.png",
+      "pixel_sha256": "436533c1af907bdb155e9df1a840737a1df7e0bf97b4dbd98810d9d3f42fa682",
+      "xref": 7,
+      "size": [
+        1919,
+        820
+      ]
+    },
+    {
+      "file": "prompt_05.png",
+      "pixel_sha256": "438fa590c165922ca87e884dbf6badcf684b373ef939cf96ca5c1b8b4df510c8",
+      "xref": 9,
+      "size": [
+        1774,
+        887
+      ]
+    },
+    {
+      "file": "prompt_06.png",
+      "pixel_sha256": "0ee7b2cfb7f7e8697cb42da039ff8ea7c8224d2bf4f4d03a006446854a25a5a8",
+      "xref": 10,
+      "size": [
+        1942,
+        809
+      ]
+    },
+    {
+      "file": "prompt_07.png",
+      "pixel_sha256": "651b5fede90a1e9a8bbcb3a0fa423c8e51b5198ceb285cce8e973335b2f0ecab",
+      "xref": 12,
+      "size": [
+        1920,
+        819
+      ]
+    },
+    {
+      "file": "prompt_08.png",
+      "pixel_sha256": "68718a7f6dc94190ba188b80a37d1363c383adba8d58bac0687f57bc51bf79cb",
+      "xref": 13,
+      "size": [
+        1942,
+        809
+      ]
+    },
+    {
+      "file": "prompt_09.png",
+      "pixel_sha256": "cb0b470e5b2266289c9952d587dd8a6fd98fe12b944f189584ddd9498bab99c5",
+      "xref": 15,
+      "size": [
+        1944,
+        809
+      ]
+    },
+    {
+      "file": "prompt_10.png",
+      "pixel_sha256": "e775b9b97cd3cc8cb85b746ef65e42453910f0b9a9b3c6980ccdb366e57e4772",
+      "xref": 16,
+      "size": [
+        1914,
+        822
+      ]
+    },
+    {
+      "file": "prompt_11.png",
+      "pixel_sha256": "6d7be9dfd913b6c3cb743448809b7e10f2a7613ee4d6c1fd2ee97db9b4b338ef",
+      "xref": 18,
+      "size": [
+        1890,
+        832
+      ]
+    },
+    {
+      "file": "prompt_12.png",
+      "pixel_sha256": "7b43b572a1d6dae2bda8030d98bc3b37373a94a4ba64bc67fc5019e5a3259fb6",
+      "xref": 19,
+      "size": [
+        1854,
+        848
+      ]
+    },
+    {
+      "file": "grammar_unit5.png",
+      "pixel_sha256": "e85682b762fb86eceff7d7a0291db5323b84065b8f6e3a4efb019f936977a6f8",
+      "xref": 30,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "file": "grammar_unit6.png",
+      "pixel_sha256": "ce2ead3258f929b2bca90db497cb47b623ae30bccb1809296bf68c3a250dfd29",
+      "xref": 32,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "file": "listening.png",
+      "pixel_sha256": "94b25957bc3c66dcdff2ada59d815c2ccd45ba902071c604106b3607530fe506",
+      "xref": 39,
+      "size": [
+        1024,
+        1536
+      ]
+    }
+  ]
+}

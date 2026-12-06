@@ -1,0 +1,23 @@
+FORM 3 ENGLISH MARCH 2027 - UNITS 5 AND 6
+Production source and reusable PDF master
+
+Approved layout reference: January Units 1-2; refined February Units 3-4 V6.
+Use format_requirements.json as the page-by-page master. Do not replace illustrated prompts with a small thumbnail plus separate typeset text.
+
+Restore workflow:
+1. Download the delivered Form_3_English_March_2027_Units_5_6.pdf into this source folder.
+   Drive: https://drive.google.com/file/d/1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq/view
+2. Install reportlab, pymupdf and pillow in an isolated Python environment.
+3. Run restore_assets.py. It verifies the exact original PDF and restores all 15 production illustrations from it.
+4. Edit reading.json, grammar_writing.json or listening.json only as requested.
+5. Run build_pdf.py, then verify_master.py. Render and visually inspect every page.
+6. Preserve the integrated text in all prompt and grammar images. If their words change, regenerate/edit the complete corresponding image and proofread it.
+
+Font files: the builder uses Windows Times New Roman and SimSun from C:/Windows/Fonts. Supply locally licensed equivalents and update font paths on other systems.
+Audio: build_audio.py uses Kokoro ONNX locally. See audio_requirements.txt, model provenance and voice configuration. Download models with download_kokoro.py. No lesson text needs to be sent to a speech service.
+Do not commit model binaries, dependencies, generated audio caches, intermediate PDFs or PNG renders.
+
+Content: 54 reading questions, 20 grammar questions, 40 vocabulary items (8 phrasal verbs,4 idioms), two guided essays,25 listening questions,answers and full transcripts.
+Page structure:45pages, matching the reference sequence. The user specifically replaced the email section with an essay planning page and two guided essays.
+Cloud delivery is canonical. Local working artifacts may be deleted after Drive and GitHub publication has been verified.
+

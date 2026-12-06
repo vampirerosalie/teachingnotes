@@ -1,0 +1,68 @@
+{
+  "title": "March 2027 Form 3 master - ten verification passes",
+  "reference": "Approved January Units 1–2 and February Units 3–4 V6",
+  "pdf_sha256": "ec7f9cb4db5543a16e8a661261a27b737387b7e1689bac4e151c8a620b3adbfa",
+  "passes": [
+    {
+      "n": 1,
+      "focus": "Mother-template and section sequence",
+      "status": "passed",
+      "evidence": "The 45-page section sequence was checked against both references, using the latest February layout. March uses the requested Times New Roman font and replaces the three email pages with two essay tasks and a planning page."
+    },
+    {
+      "n": 2,
+      "focus": "All integrated prompt-image text",
+      "status": "passed",
+      "evidence": "All 12 complete prompt images were visually checked against the source JSON, including times, prices, table entries, speaker labels and the email sign-off on the left. The extra clock was removed, and the foldaway table was made freestanding."
+    },
+    {
+      "n": 3,
+      "focus": "Passage, example, option and answer boxes",
+      "status": "passed",
+      "evidence": "Reading Parts 2–5 boxes were restored, with fact-file question numbers in the answer column. Listening example boxes, forms and the lined essay response rectangle follow the reference."
+    },
+    {
+      "n": 4,
+      "focus": "Numbering and content completeness",
+      "status": "passed",
+      "evidence": "Reading questions 1–54, Grammar questions 1–20 and Listening questions 1–25 are present, along with 40 vocabulary items (10 per week), two guided essays and models, and complete transcripts."
+    },
+    {
+      "n": 5,
+      "focus": "Distractors and answer uniqueness",
+      "status": "passed",
+      "evidence": "All 12 Reading Part 1 keys were checked for unique support. Part 5 sentence sequences were independently checked, and the reading distractors were reviewed for obvious repeated-word clues."
+    },
+    {
+      "n": 6,
+      "focus": "Typography and available answer space",
+      "status": "passed",
+      "evidence": "Times New Roman is embedded, with SimSun for Chinese. Reading Part 4 has long inline blanks; Part 5 uses approximately 25 pt leading. All 45 pages were rendered individually and checked for clipping."
+    },
+    {
+      "n": 7,
+      "focus": "Question-answer source correspondence",
+      "status": "passed",
+      "evidence": "All 20 Reading Part 3–4 answers occur in the passages and meet the word limits. Question 32 was corrected after the passage was shortened. The 20 Grammar keys, vocabulary meanings, essay models (119 and 117 words) and 25 Listening keys were independently checked."
+    },
+    {
+      "n": 8,
+      "focus": "Final rendered PDF and geometry",
+      "status": "passed",
+      "evidence": "All 45 pages were visually inspected across the primary and independent reviewers; revised pages 1, 5 and 9 were rendered again. The text geometry check found zero overlaps; text ends at or before 784 pt from the top, clear of the footer. All 15 embedded image assets can be extracted. Second-renderer Poppler check found and corrected two Chinese vocabulary explanations crossing cell borders. Actual glyph bounds now pass; final page29 rerendered and visually verified."
+    },
+    {
+      "n": 9,
+      "focus": "Kokoro audio source, repetitions, pauses and decodability",
+      "status": "passed",
+      "evidence": "Kokoro local synthesis complete:103/103 chunks nonempty,no clipping,each repeated section uses identical clips,script hashes match,full MP3 decode passed;30:25. This is automated audio verification,not human audition."
+    },
+    {
+      "n": 10,
+      "focus": "Cloud delivery and exact-byte verification",
+      "status": "in_progress",
+      "evidence": "Drive PDF and MP3 sizes and SHA256 checked. Library deployment and live asset checks pending."
+    }
+  ],
+  "scope_note": "Visual inspection and source comparisons are distinguished from automated geometry and audio checks. This report does not claim that a human listened to the audio. Pending checks remain pending."
+}

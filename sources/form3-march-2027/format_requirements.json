@@ -1,0 +1,39 @@
+{
+  "reference": "Approved February Units 3–4 V6, checked visually against January",
+  "global": [
+    "A4 portrait, plain white exam pages, Times New Roman as requested; no new running header",
+    "Plain bold section titles; centred page number at the bottom",
+    "No modern rounded cards or grey generic table headers substituted for the reference structures",
+    "Keep all instruction text, answer labels, question numbers and meaningful writing space"
+  ],
+  "pages1_6": "Reading Part 1: 12 complete illustrated prompts, two per page. Each prompt is one image with its actual notice, message, timetable, receipt or other stimulus text integrated into the artwork. Do not replace it with a typeset paragraph beside a small illustration. Question and A/B/C options sit below the image. Only page 1 carries the PART 1 title and instruction. Maintain separate 365 pt item blocks, image height no more than 208 pt, and at least 20 pt between image and question. Verify every word, number, speaker label and email sign-off in the image against the source.",
+  "page7": "Reading Part 2: instruction and Example 0 above a single rectangular passage box. Numbered errors are underlined inside the passage. Below it are two separate five-row answer tables: 13–17 on the left, 18–22 on the right. Each table has a narrow number column and a blank answer column. Use the restored box at top 115 to bottom 536 pt and tables at top 554 pt, each 248 x 150 pt. Preserve at least 19 pt passage leading rather than shrinking text to fit.",
+  "page8": "Reading Part 3 source: PART 3 title and instruction, then one rectangular article box from top 90 to bottom 768 pt. The article title is inside the box. Body text is Times New Roman 13 pt with at least 19 pt leading and clear paragraph gaps.",
+  "page9": "Reading Part 3 fact file: instruction at the top without a repeated section title. One two-column table starts at 62 pt. Its grey header contains the article title on the left and Answer on the right. Ten 60 pt rows follow: prompt in the left cell, question number 23–32 in the right answer cell. Do not put question numbers in the prompt column or substitute a generic Information header.",
+  "page10": "Reading Part 4 source: PART 4 title and instruction, then one rectangular article box from top 88 to bottom 786 pt. Keep the article title inside, 13 pt body text, at least 19 pt leading and paragraph gaps.",
+  "page11": "Reading Part 4 questions: two instruction lines, then a mixture of direct questions and sentence completions. Questions 33, 34, 35, 37 and 39 have long answer lines beneath them; questions 36, 38 and 40 retain a blank inside the sentence, with line widths of 190, 150 and 150 pt respectively. Keep generous spacing between items. At the foot, questions 41–42 form a separate Meaning/Word vocabulary table after the instruction to find one word in the article. Do not turn every item into a direct question or remove the vocabulary table.",
+  "pages12_and14": "Reading Part 5: two separate unboxed gapped-text pages, one passage per page. PART 5, the A–H instruction and the article title precede the body. Use 13 pt Times New Roman, leading of at least 23 pt (normally about 25 pt), and clear paragraph gaps so that the text occupies the page comfortably. Preserve gaps 43–48 and 49–54 respectively.",
+  "pages13_and15": "Reading Part 5 options: each passage is followed by its own Sentences A–H page. Put all eight lettered choices inside one outer rectangular box at top 62 pt, width 507 pt, height 420 pt. Letters align in a narrow left column; full sentences align at the same text start. Keep 49 pt option intervals and no more than two text lines per option. Do not replace the box with a loose unboxed list.",
+  "pages16_17": "Whole-page illustrated grammar infographics: a character scene/banner and four illustrated panels whose English teaching text is integrated in the picture. Chinese explanation boxes below each panel.",
+  "pages18_19": "Grammar practice. Questions 1–16 mainly use inline blanks, with short answer lines for interpretation/correction questions 9–10; questions 17–20 have two long ruled answer lines. Open-page layout and ample item spacing, no unnecessary outer box.",
+  "pages20_22": "User exception: replace email tasks with two essays and a planning page. Each essay retains the reference prompt rectangle and full-width outer ruled response rectangle.",
+  "pages23_24": "Listening Part 1, example plus five questions. Three separate bordered picture-choice boxes with gutters per row; captions inside, A/B/C below; three questions per page.",
+  "page25": "Listening Part 2. Full-width grey EXAMPLE box; DAY and PROBLEM headers over a rule; five days with short ruled blanks left, A–H options right.",
+  "page26": "Listening Part 3. Full-width grey EXAMPLE question and options box; five numbered MCQs below, bold A/B/C and question stem, with spacing between questions.",
+  "pages27_28": "Listening Parts 4–5 form. One merged grey title row, example row, five numbered rows. Label at left; question number and long answer line at right. No Information/Answer header.",
+  "page29": "Four equal 10-item weekly vocabulary tables in a 2 x 2 layout. No./English/Meaning columns; phrasal verbs and idioms present; no clipped Chinese or long phrase labels.",
+  "pages30_31": "Part 1 keys and explanations, six answers per page.",
+  "page32": "Part 2 correction table: No./original > correction/reason.",
+  "page33": "Part 3, Part 4 and Part 5 concise keys together in clearly headed sections.",
+  "pages34_35": "Grammar answers with accepted alternatives and explanation.",
+  "page36": "Both essay models, separated by clear headings.",
+  "pages37_39": "Listening answers and explanations split 9/9/7 for readability.",
+  "pages40_45": "Listening transcripts. Part 1 over two pages; Parts 2–5 one page each. Speaker names clear and script identical to audio source.",
+  "verification": [
+    "Render and inspect every page at readable scale",
+    "Check all text against boxes and footer margins",
+    "Check question labels and answer keys against source JSON",
+    "Reject production PDF if either grammar infographic is missing",
+    "Compare revised page layouts against reference rather than relying only on text extraction"
+  ]
+}

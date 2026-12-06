@@ -1,0 +1,678 @@
+{
+  "grammar_notes": [
+    {
+      "unit": 5,
+      "title": "Future forms: will and be going to",
+      "form": "will / will not (won't) + base verb | am / is / are going to + base verb",
+      "reminder": "After when, after, until and as soon as, normally use a present tense for future time: We will unpack after the van arrives.",
+      "reminder_chinese": "时间从句表示将来时，通常用现在时，不用 will。",
+      "sections": [
+        {
+          "heading": "A decision or an offer now",
+          "rule": "Use will for a decision made while speaking or an offer to help.",
+          "chinese": "临时决定或主动提供帮助，常用 will。",
+          "examples": [
+            {
+              "text": "'The doorbell is ringing.' 'I'll answer it.'",
+              "note": "A decision made now."
+            },
+            {
+              "text": "Those bags look heavy. I'll carry one.",
+              "note": "An offer to help."
+            }
+          ]
+        },
+        {
+          "heading": "A prediction or a promise",
+          "rule": "Use will for beliefs about the future, promises and future facts. It often follows think, believe or expect.",
+          "chinese": "预测、承诺及将来的事实可用 will。",
+          "examples": [
+            {
+              "text": "I think the new lift will make life easier.",
+              "note": "A belief about the future."
+            },
+            {
+              "text": "I won't leave my shoes in the doorway again.",
+              "note": "A promise."
+            }
+          ]
+        },
+        {
+          "heading": "A plan already decided",
+          "rule": "Use be going to for an intention or plan decided before speaking. Match am, is or are to the subject.",
+          "chinese": "事先决定的计划，用 be going to。",
+          "examples": [
+            {
+              "text": "We are going to paint the kitchen on Saturday.",
+              "note": "We have already made the plan."
+            },
+            {
+              "text": "Is your family going to move this year?",
+              "note": "Put is before the subject in a question."
+            }
+          ]
+        },
+        {
+          "heading": "A prediction with evidence",
+          "rule": "Use be going to when something you can see now supports a prediction.",
+          "chinese": "根据眼前迹象作预测，用 be going to。",
+          "examples": [
+            {
+              "text": "Look at those dark clouds. It is going to rain.",
+              "note": "The clouds are present evidence."
+            },
+            {
+              "text": "The van is full. These boxes aren't going to fit.",
+              "note": "The lack of space supports the prediction."
+            }
+          ],
+          "warning": "Both future forms can sometimes be possible. Choose the form that matches the intended meaning."
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "title": "Zero and first conditionals",
+      "form": "Zero: if / when + present simple, present simple | First: if + present simple, will + base verb",
+      "reminder": "The zero conditional describes a general result. The first conditional describes a possible result in a particular future situation.",
+      "reminder_chinese": "零条件句：一般规律。第一条件句：某个将来情况可能产生的结果。",
+      "sections": [
+        {
+          "heading": "Zero conditional: rules and facts",
+          "rule": "Use present simple in both clauses for general results or rules. When can replace if when the meaning is whenever.",
+          "chinese": "表示规律或规则，两部分都用一般现在时。",
+          "examples": [
+            {
+              "text": "If the timer reaches zero, the buzzer sounds.",
+              "note": "This happens every time."
+            },
+            {
+              "text": "When players break this rule, they lose a point.",
+              "note": "A general rule in this game."
+            }
+          ]
+        },
+        {
+          "heading": "First conditional: a future possibility",
+          "rule": "Use if + present simple for a possible future condition. Use will + base verb for the expected result.",
+          "chinese": "if 后用现在时；预计的将来结果用 will。",
+          "examples": [
+            {
+              "text": "If the rain stops, we will practise outside.",
+              "note": "One possible situation later."
+            },
+            {
+              "text": "We won't enter the race if we miss registration.",
+              "note": "A negative future result."
+            }
+          ]
+        },
+        {
+          "heading": "Other results and instructions",
+          "rule": "The result can use may or might for possibility, can for ability or permission, or an instruction.",
+          "chinese": "结果也可用 may、might、can，或祈使句。",
+          "examples": [
+            {
+              "text": "If we finish early, we may play another game.",
+              "note": "A possible result, not a promise."
+            },
+            {
+              "text": "If the floor is wet, use the other entrance.",
+              "note": "An instruction."
+            }
+          ]
+        },
+        {
+          "heading": "Clause order and punctuation",
+          "rule": "Put a comma after an if-clause that comes first. Usually omit the comma when the if-clause comes second.",
+          "chinese": "if 从句在前，后加逗号；在后通常不用逗号。",
+          "examples": [
+            {
+              "text": "If Amir arrives first, he will collect the rackets."
+            },
+            {
+              "text": "Amir will collect the rackets if he arrives first."
+            }
+          ],
+          "warning": "For the usual future condition, write if he arrives, not if he will arrive."
+        }
+      ]
+    }
+  ],
+  "grammar_practice": [
+    {
+      "number": 1,
+      "prompt": "We chose the colour yesterday and have bought the paint. We ____________________ (paint) the kitchen on Saturday. Use be going to for the plan.",
+      "answer": "are going to paint",
+      "reason": "The subject we takes are; going to is followed by the base verb paint."
+    },
+    {
+      "number": 2,
+      "prompt": "'I can't carry this box and open the door.' 'I ____________________ (open) it for you.' Use will to make an offer.",
+      "answer": "will open",
+      "alternatives": [
+        "'ll open"
+      ],
+      "reason": "An offer made while speaking uses will followed by the base verb."
+    },
+    {
+      "number": 3,
+      "prompt": "Look! That stack of boxes is leaning dangerously. It ____________________ (fall). Use be going to for the prediction.",
+      "answer": "is going to fall",
+      "reason": "The leaning boxes provide present evidence. The subject it takes is."
+    },
+    {
+      "number": 4,
+      "prompt": "I promise I ____________________ (not leave) the front door unlocked again. Use will.",
+      "answer": "will not leave",
+      "alternatives": [
+        "won't leave"
+      ],
+      "reason": "The negative form is will not or won't, followed by leave."
+    },
+    {
+      "number": 5,
+      "prompt": "____________________ (you / carry) the small table upstairs, please? Use will to make a request.",
+      "answer": "Will you carry",
+      "reason": "In a question, will comes before the subject, followed by the base verb."
+    },
+    {
+      "number": 6,
+      "prompt": "Mum will inspect the room as soon as the decorator ____________________ (finish).",
+      "answer": "finishes",
+      "alternatives": [
+        "has finished"
+      ],
+      "reason": "The future-time clause uses a present tense. Finishes is the expected present simple form; has finished can emphasise completion."
+    },
+    {
+      "number": 7,
+      "prompt": "We won't move the sofa back until the paint ____________________ (dry).",
+      "answer": "dries",
+      "alternatives": [
+        "has dried",
+        "is dry"
+      ],
+      "reason": "Use a present tense after until for a future time. Has dried stresses completion; is dry is also a valid present-tense description of the paint's condition."
+    },
+    {
+      "number": 8,
+      "prompt": "We have already agreed to keep the spare chair. Where ____________________ (you / put) it? Use be going to.",
+      "answer": "are you going to put",
+      "reason": "The question form is are + you + going to + put."
+    },
+    {
+      "number": 9,
+      "prompt": "'I hadn't thought about dinner. I'll make some soup now.' Is the speaker making a promise, making an immediate decision, or describing an earlier plan?",
+      "answer": "making an immediate decision",
+      "alternatives": [
+        "an immediate decision"
+      ],
+      "reason": "The speaker decides what to do at the moment of speaking."
+    },
+    {
+      "number": 10,
+      "prompt": "Correct one word: The workers will replaces the damaged roof next month.",
+      "answer": "replace",
+      "reason": "Will is followed by the base form, not the third-person form."
+    },
+    {
+      "number": 11,
+      "prompt": "In our class game, if a player ____________________ (step) outside the marked area, the referee ____________________ (stop) play. Use the zero conditional.",
+      "answer": "steps; stops",
+      "reason": "A general game rule uses present simple in both clauses; both subjects are singular."
+    },
+    {
+      "number": 12,
+      "prompt": "If the weather ____________________ (improve) this afternoon, we ____________________ (practise) outdoors. Use the first conditional with will.",
+      "answer": "improves; will practise",
+      "reason": "The condition uses present simple; the possible future result uses will plus the base verb."
+    },
+    {
+      "number": 13,
+      "prompt": "We ____________________ (not enter) Saturday's match if we ____________________ (not find) another player. Use the first conditional with will.",
+      "answer": "will not enter; do not find",
+      "alternatives": [
+        "won't enter; don't find"
+      ],
+      "reason": "Use won't in the result clause and present simple don't find in the if-clause."
+    },
+    {
+      "number": 14,
+      "prompt": "In this game, a team ____________________ (win) whenever it ____________________ (collect) five flags. Use the zero conditional.",
+      "answer": "wins; collects",
+      "reason": "Whenever introduces a general rule. A team and it both take singular present simple verbs."
+    },
+    {
+      "number": 15,
+      "prompt": "If there ____________________ (be) fewer than six players tomorrow, we can use the smaller court.",
+      "answer": "are",
+      "reason": "Fewer than six players is plural. The if-clause uses present simple even though the situation is tomorrow."
+    },
+    {
+      "number": 16,
+      "prompt": "If your partner ____________________ (not understand) the rules, explain them again before you start.",
+      "answer": "does not understand",
+      "alternatives": [
+        "doesn't understand"
+      ],
+      "reason": "Use present simple in the condition before the instruction explain."
+    },
+    {
+      "number": 17,
+      "prompt": "Join the sentences using after. Begin with We.\nThe electrician will finish the repairs. Then we will switch on the lights.",
+      "answer": "We will switch on the lights after the electrician finishes the repairs.",
+      "alternatives": [
+        "We will switch on the lights after the electrician has finished the repairs."
+      ],
+      "reason": "Keep will in the main clause and a present tense after after."
+    },
+    {
+      "number": 18,
+      "prompt": "Write a question using be going to.\nwhere / you / live / next year",
+      "answer": "Where are you going to live next year?",
+      "reason": "The question begins Where are you, followed by going to and the base verb live."
+    },
+    {
+      "number": 19,
+      "prompt": "Join the sentences using the zero conditional. Begin with If.\nIn our game, a player hits the target. The player earns two points.",
+      "answer": "If a player hits the target in our game, the player earns two points.",
+      "alternatives": [
+        "If a player hits the target in our game, they earn two points.",
+        "If a player hits the target, the player earns two points.",
+        "If a player hits the target, they earn two points."
+      ],
+      "reason": "A general game rule uses present simple in both clauses. Accept a suitable pronoun and a comma after the if-clause."
+    },
+    {
+      "number": 20,
+      "prompt": "Join the sentences using the first conditional. Begin with If.\nThe school may close the field tomorrow. We will use the hall in that case.",
+      "answer": "If the school closes the field tomorrow, we will use the hall.",
+      "reason": "The possible condition takes present simple closes; the result takes will use."
+    }
+  ],
+  "vocabulary": [
+    {
+      "number": 1,
+      "week": 1,
+      "word": "bungalow",
+      "meaning": "单层独立屋",
+      "kind": "word",
+      "example": "My grandparents live in a bungalow."
+    },
+    {
+      "number": 2,
+      "week": 1,
+      "word": "cottage",
+      "meaning": "乡间小屋",
+      "kind": "word",
+      "example": "They stayed in a cottage beside the river."
+    },
+    {
+      "number": 3,
+      "week": 1,
+      "word": "detached house",
+      "meaning": "独立式住宅",
+      "kind": "phrase",
+      "example": "A detached house does not share walls with another home."
+    },
+    {
+      "number": 4,
+      "week": 1,
+      "word": "semi-detached house",
+      "meaning": "半独立式住宅",
+      "kind": "phrase",
+      "example": "Their semi-detached house shares one wall with the next home."
+    },
+    {
+      "number": 5,
+      "week": 1,
+      "word": "terraced house",
+      "meaning": "排屋",
+      "kind": "phrase",
+      "example": "Our terraced house is in a row of similar homes."
+    },
+    {
+      "number": 6,
+      "week": 1,
+      "word": "block of flats",
+      "meaning": "公寓楼",
+      "kind": "phrase",
+      "example": "A new block of flats stands near the station."
+    },
+    {
+      "number": 7,
+      "week": 1,
+      "word": "ceiling",
+      "meaning": "天花板",
+      "kind": "word",
+      "example": "The fan hangs from the ceiling."
+    },
+    {
+      "number": 8,
+      "week": 1,
+      "word": "roof",
+      "meaning": "屋顶",
+      "kind": "word",
+      "example": "The workers repaired the leaking roof."
+    },
+    {
+      "number": 9,
+      "week": 1,
+      "word": "move in",
+      "meaning": "搬入",
+      "kind": "phrasal verb",
+      "example": "We will move in after the rooms are painted."
+    },
+    {
+      "number": 10,
+      "week": 1,
+      "word": "feel at home",
+      "meaning": "感到自在；宾至如归",
+      "kind": "idiom",
+      "example": "My aunt's warm welcome made me feel at home."
+    },
+    {
+      "number": 11,
+      "week": 2,
+      "word": "garage",
+      "meaning": "车库",
+      "kind": "word",
+      "example": "Dad keeps his bicycle in the garage."
+    },
+    {
+      "number": 12,
+      "week": 2,
+      "word": "neighbourhood",
+      "meaning": "社区；住宅区",
+      "kind": "word",
+      "example": "There is a small library in our neighbourhood."
+    },
+    {
+      "number": 13,
+      "week": 2,
+      "word": "furniture",
+      "meaning": "家具",
+      "kind": "word",
+      "example": "We moved the furniture away from the wet wall."
+    },
+    {
+      "number": 14,
+      "week": 2,
+      "word": "housework",
+      "meaning": "家务",
+      "kind": "word",
+      "example": "Everyone in our family shares the housework."
+    },
+    {
+      "number": 15,
+      "week": 2,
+      "word": "plumber",
+      "meaning": "水管工",
+      "kind": "word",
+      "example": "The plumber fixed the tap in the kitchen."
+    },
+    {
+      "number": 16,
+      "week": 2,
+      "word": "make one's bed",
+      "meaning": "整理床铺",
+      "kind": "phrase",
+      "example": "I make my bed before I leave for school."
+    },
+    {
+      "number": 17,
+      "week": 2,
+      "word": "move out",
+      "meaning": "搬出",
+      "kind": "phrasal verb",
+      "example": "The neighbours will move out at the end of May."
+    },
+    {
+      "number": 18,
+      "week": 2,
+      "word": "put away",
+      "meaning": "收好；放回原处",
+      "kind": "phrasal verb",
+      "example": "Please put away your books before dinner."
+    },
+    {
+      "number": 19,
+      "week": 2,
+      "word": "tidy up",
+      "meaning": "收拾整齐",
+      "kind": "phrasal verb",
+      "example": "We tidy up the living room together."
+    },
+    {
+      "number": 20,
+      "week": 2,
+      "word": "a roof over one's head",
+      "meaning": "栖身之所；住处",
+      "kind": "idiom",
+      "example": "The family was grateful to have a roof over their heads."
+    },
+    {
+      "number": 21,
+      "week": 3,
+      "word": "athlete",
+      "meaning": "运动员",
+      "kind": "word",
+      "example": "The young athlete trains before school."
+    },
+    {
+      "number": 22,
+      "week": 3,
+      "word": "referee",
+      "meaning": "裁判员",
+      "kind": "word",
+      "example": "The referee stopped the match to check the ball."
+    },
+    {
+      "number": 23,
+      "week": 3,
+      "word": "tournament",
+      "meaning": "锦标赛",
+      "kind": "word",
+      "example": "Eight teams will enter the tournament."
+    },
+    {
+      "number": 24,
+      "week": 3,
+      "word": "track",
+      "meaning": "跑道",
+      "kind": "word",
+      "example": "The runners completed two laps of the track."
+    },
+    {
+      "number": 25,
+      "week": 3,
+      "word": "pitch",
+      "meaning": "球场",
+      "kind": "word",
+      "example": "The football pitch is too wet to use."
+    },
+    {
+      "number": 26,
+      "week": 3,
+      "word": "racket",
+      "meaning": "球拍",
+      "kind": "word",
+      "example": "May lent me a racket for our tennis lesson."
+    },
+    {
+      "number": 27,
+      "week": 3,
+      "word": "helmet",
+      "meaning": "头盔",
+      "kind": "word",
+      "example": "Adam checked his helmet before the cycling activity."
+    },
+    {
+      "number": 28,
+      "week": 3,
+      "word": "warm up",
+      "meaning": "热身",
+      "kind": "phrasal verb",
+      "example": "We warm up before we begin training."
+    },
+    {
+      "number": 29,
+      "week": 3,
+      "word": "take up",
+      "meaning": "开始从事（兴趣或运动）",
+      "kind": "phrasal verb",
+      "example": "Kian wants to take up judo this year."
+    },
+    {
+      "number": 30,
+      "week": 3,
+      "word": "get the ball rolling",
+      "meaning": "开始行动；让事情开始",
+      "kind": "idiom",
+      "example": "To get the ball rolling, Sara invited pupils to join the club."
+    },
+    {
+      "number": 31,
+      "week": 4,
+      "word": "opponent",
+      "meaning": "对手",
+      "kind": "word",
+      "example": "She thanked her opponent after the match."
+    },
+    {
+      "number": 32,
+      "week": 4,
+      "word": "teamwork",
+      "meaning": "团队合作",
+      "kind": "word",
+      "example": "Good teamwork helped us finish the relay."
+    },
+    {
+      "number": 33,
+      "week": 4,
+      "word": "concentration",
+      "meaning": "专注；注意力",
+      "kind": "word",
+      "example": "The noise made concentration difficult."
+    },
+    {
+      "number": 34,
+      "week": 4,
+      "word": "coordination",
+      "meaning": "协调能力",
+      "kind": "word",
+      "example": "Catching and throwing games improve coordination."
+    },
+    {
+      "number": 35,
+      "week": 4,
+      "word": "compete",
+      "meaning": "参赛；竞争",
+      "kind": "word",
+      "example": "Three schools will compete for the cup."
+    },
+    {
+      "number": 36,
+      "week": 4,
+      "word": "individual sport",
+      "meaning": "个人运动项目",
+      "kind": "phrase",
+      "example": "An individual sport lets you work towards your own goals."
+    },
+    {
+      "number": 37,
+      "week": 4,
+      "word": "training",
+      "meaning": "训练",
+      "kind": "word",
+      "example": "Our training session begins at four."
+    },
+    {
+      "number": 38,
+      "week": 4,
+      "word": "cool down",
+      "meaning": "运动后放松身体",
+      "kind": "phrasal verb",
+      "example": "After the run, we walk slowly to cool down."
+    },
+    {
+      "number": 39,
+      "week": 4,
+      "word": "carry on",
+      "meaning": "继续",
+      "kind": "phrasal verb",
+      "example": "After a short break, the team carried on practising."
+    },
+    {
+      "number": 40,
+      "week": 4,
+      "word": "be on the ball",
+      "meaning": "反应敏捷；机警",
+      "kind": "idiom",
+      "example": "A referee needs to be on the ball during a fast match."
+    }
+  ],
+  "essays": [
+    {
+      "number": 1,
+      "title": "A Home I Would Like to Live In",
+      "prompt": "Your class has been discussing homes that suit different families. In about 120 words, write an essay about a home you would like to live in. Use the notes below to help you.",
+      "notes": [
+        "Where it would be and what type of home it would be",
+        "Features you would like and why they matter",
+        "How the home would suit your family",
+        "One future plan for looking after or using the home"
+      ],
+      "planning": [
+        "Introduce the location and type of home.",
+        "Choose useful features and explain their purpose.",
+        "Explain how your family could use the space.",
+        "End with a future plan or the quality that matters most."
+      ],
+      "model": "My ideal home is a small terraced house near a park. It does not need to be expensive, but it should be comfortable for my whole family.\n\nI would like a bright living room where we can read and talk together. A quiet study corner is also important because my sister and I need somewhere to finish our homework.\n\nThere should be a small garden behind the kitchen. We can grow herbs there and spend less time looking at screens. In the future, I am going to help my parents look after the plants.\n\nFor me, a good home is more than a beautiful building. It is a place where everyone feels welcome and has enough space to relax.",
+      "model_word_count": 119,
+      "teaching_points": [
+        "Develop features with a reason or use; a list of rooms alone does not fully answer the task.",
+        "Use would like for a preference and be going to or will for a suitable future plan.",
+        "Accept different kinds of homes. Assess clear organisation, relevant details and language rather than how expensive the imagined home is."
+      ],
+      "checklist": [
+        "I have covered all four notes.",
+        "I have explained my choices with reasons or examples.",
+        "I have organised my ideas into paragraphs.",
+        "I have checked verbs, spelling and punctuation."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "A Sports Activity for Our Class",
+      "prompt": "Your teacher wants the class to choose a sports activity that everyone can try. In about 120 words, write an essay recommending an activity. Use the notes below to help you.",
+      "notes": [
+        "The activity you recommend and its benefits",
+        "Equipment and other arrangements needed",
+        "How beginners can take part",
+        "What you will do if a problem occurs"
+      ],
+      "planning": [
+        "Name the activity and explain why it suits your class.",
+        "Describe the equipment and arrangements.",
+        "Explain how everyone can join in.",
+        "Use a possible problem and a sensible response to complete your plan."
+      ],
+      "model": "I think our class should try badminton next month. It is a good choice because we can practise in pairs and learn to work with different classmates.\n\nBefore the session, we need to book the school hall and borrow enough rackets. Everyone should bring drinking water and wear suitable shoes.\n\nSome pupils have never played before, so we can begin with simple games instead of a competition. More experienced players can help their partners learn how to serve. If someone finds the game difficult, we will let them practise from a shorter distance.\n\nAfterwards, we can change partners and play again. This activity will help us stay active while giving everyone a fair chance to join in.",
+      "model_word_count": 117,
+      "teaching_points": [
+        "The recommendation needs reasons, practical preparation and a way to include beginners.",
+        "Use a first conditional for a possible problem and response: If ..., we will ... .",
+        "Other suitable sports and realistic solutions are acceptable; the model is one possible response."
+      ],
+      "checklist": [
+        "I have recommended one clear activity.",
+        "I have explained benefits and practical preparations.",
+        "I have included beginners and planned for a problem.",
+        "I have checked my paragraphs, conditional sentence and word count."
+      ]
+    }
+  ]
+}
