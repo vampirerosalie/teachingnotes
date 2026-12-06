@@ -44,6 +44,10 @@ for b in d[30].get_text('dict')['blocks']:
             assert s['bbox'][2]<=right-5,(s['text'],s['bbox'],right)
 for e in G['essays']:
     assert norm(e['model']) in norm(texts[37]),e['title']
+    assert len(e['notes'])==5
+    assert all(re.match(r'^(What|Where|Who|How|Why)\b.+\?$',q) for q in e['notes'])
+    assert len(e['model'].split())==e['model_word_count']
+assert 'all five questions' in norm(texts[19])
 
 overlaps=[]
 for i,a in enumerate(log):

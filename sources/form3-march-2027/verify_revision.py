@@ -6,14 +6,14 @@ B = Path(__file__).parent
 old = fitz.open(B / 'approved_before.pdf')
 pdf = B / 'Form_3_English_March_2027_Units_5_6.pdf'
 new = fitz.open(pdf)
-previous = fitz.open(B / 'before_continuation.pdf')
-assert len(old) == len(previous) == 45 and len(new) == 47
+previous = fitz.open(B / 'before_five_questions.pdf')
+assert len(old) == 45 and len(previous) == len(new) == 47
 
 def new_page_number(old_number):
     return old_number if old_number <= 21 else old_number + (1 if old_number == 22 else 2)
 
 changed = []
-unchanged_from_previous = []
+page_mapping = []
 for i in range(45):
     j = new_page_number(i + 1) - 1
     clip = fitz.Rect(0, 0, new[j].rect.width, 805)
@@ -21,10 +21,15 @@ for i in range(45):
     b = new[j].get_pixmap(matrix=fitz.Matrix(1, 1), clip=clip, alpha=False)
     if hashlib.sha256(a.samples).digest() != hashlib.sha256(b.samples).digest():
         changed.append(i + 1)
-    c = previous[i].get_pixmap(matrix=fitz.Matrix(1, 1), clip=clip, alpha=False)
-    assert hashlib.sha256(c.samples).digest() == hashlib.sha256(b.samples).digest(), (i+1,j+1)
-    unchanged_from_previous.append([i+1,j+1])
-assert changed == [11, 21, 22], changed
+    page_mapping.append([i+1,j+1])
+assert changed == [11, 20, 21, 22], changed
+latest_changed = []
+for i in range(47):
+    a = previous[i].get_pixmap(matrix=fitz.Matrix(1,1), alpha=False)
+    b = new[i].get_pixmap(matrix=fitz.Matrix(1,1), alpha=False)
+    if hashlib.sha256(a.samples).digest() != hashlib.sha256(b.samples).digest():
+        latest_changed.append(i+1)
+assert latest_changed == [20, 21, 23], latest_changed
 
 def norm(s):
     return re.sub(r'\s+', ' ', s).strip()
@@ -41,7 +46,9 @@ for i, e in zip([20, 22], g['essays']):
     for note in e['notes']:
         assert norm(note) in text, note
     curves = [d for d in page.get_drawings() if sum(it[0] == 'c' for it in d['items']) == 4]
-    assert len(curves) == 5, len(curves)
+    assert len(curves) == 6, len(curves)
+    assert len(e['notes']) == 5
+    assert all(re.match(r'^(What|Where|Who|How|Why)\b.+\?$', q) for q in e['notes'])
     boxes = [d['rect'] for d in page.get_drawings() if any(it[0] == 're' for it in d['items']) and d['rect'].y0 > 380]
     assert len(boxes) == 1
     answer = boxes[0]
@@ -54,7 +61,7 @@ for i, e in zip([20, 22], g['essays']):
     spacing = [b - a for a, b in zip(bounds, bounds[1:])]
     assert min(spacing) >= 28, spacing
     essay_checks.append({'page':i+1, 'topic_and_prompt_ovals':len(curves),
-                         'original_prompt_notes_retained':len(e['notes']),
+                         'complete_wh_question_bubbles':len(e['notes']),
                          'answer_rows':len(spacing),
                          'minimum_row_spacing_pt':round(min(spacing),2)})
 continuation_checks = []
@@ -81,14 +88,15 @@ report = {
     'pdf_sha256':hashlib.sha256(pdf.read_bytes()).hexdigest(),
     'pages':len(new), 'changed_original_page_bodies_against_approved_pdf':changed,
     'new_plain_continuation_pages':[22,24],
-    'unchanged_original_page_bodies_pixel_identical_at_72dpi':42,
-    'all_45_pre_continuation_page_bodies_pixel_identical_at_72dpi':True,
-    'page_mapping_from_previous_45_page_pdf':unchanged_from_previous,
+    'unchanged_original_page_bodies_pixel_identical_at_72dpi':41,
+    'changed_pages_from_intermediate_47_page_version':latest_changed,
+    'other_44_pages_pixel_identical_at_72dpi':True,
+    'page_mapping_from_original_45_page_pdf':page_mapping,
     'all_47_footer_page_numbers_verified':True,
     'q41_q42_paragraph_hints_removed':True,
     'essay_pages':essay_checks,
     'continuation_pages':continuation_checks,
-    'visual_review':'Poppler renders of pages 11, 21-25 and 31 inspected: bubble maps and unchanged prompts fit; new pages contain only generous ruled rows and footers; the vocabulary table remains within its column bounds.',
+    'visual_review':'Poppler renders of pages 20-24 and 38 inspected: both maps have five complete WH questions with readable type; the two plain ruled continuation pages and both model essays remain unchanged.',
     'master_checks':'See master_checks.json: zero text overlaps; all text within margins; actual Chinese glyph bounds on page 31 checked; all 15 illustrations recoverable.'
 }
 (B/'revision_checks.json').write_text(json.dumps(report,indent=2),encoding='utf-8')

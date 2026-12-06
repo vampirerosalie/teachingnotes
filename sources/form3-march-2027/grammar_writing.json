@@ -617,28 +617,30 @@
     {
       "number": 1,
       "title": "A Home I Would Like to Live In",
-      "prompt": "Your class has been discussing homes that suit different families. In about 120 words, write an essay about a home you would like to live in. Use the notes below to help you.",
+      "prompt": "Your class has been discussing homes that suit different families. In about 120 words, write an essay about a home you would like to live in. You must use the notes below.",
       "notes": [
-        "Where it would be and what type of home it would be",
-        "Features you would like and why they matter",
-        "How the home would suit your family",
-        "One future plan for looking after or using the home"
+        "What type of home would you like?",
+        "Where would it be?",
+        "Who would live there with you?",
+        "What special features would it have?",
+        "Why would this home suit your family?"
       ],
       "planning": [
-        "Introduce the location and type of home.",
-        "Choose useful features and explain their purpose.",
-        "Explain how your family could use the space.",
-        "End with a future plan or the quality that matters most."
+        "Name the type of home you would like.",
+        "Describe its location.",
+        "Say who would live there with you.",
+        "Describe special features with relevant details.",
+        "Explain why it would suit your family; a future plan is optional."
       ],
       "model": "My ideal home is a small terraced house near a park. It does not need to be expensive, but it should be comfortable for my whole family.\n\nI would like a bright living room where we can read and talk together. A quiet study corner is also important because my sister and I need somewhere to finish our homework.\n\nThere should be a small garden behind the kitchen. We can grow herbs there and spend less time looking at screens. In the future, I am going to help my parents look after the plants.\n\nFor me, a good home is more than a beautiful building. It is a place where everyone feels welcome and has enough space to relax.",
       "model_word_count": 119,
       "teaching_points": [
         "Develop features with a reason or use; a list of rooms alone does not fully answer the task.",
-        "Use would like for a preference and be going to or will for a suitable future plan.",
+        "Use would like for preferences. A suitable future plan with be going to or will can be an additional detail, but is not required by the five questions.",
         "Accept different kinds of homes. Assess clear organisation, relevant details and language rather than how expensive the imagined home is."
       ],
       "checklist": [
-        "I have covered all four notes.",
+        "I have answered all five guiding questions.",
         "I have explained my choices with reasons or examples.",
         "I have organised my ideas into paragraphs.",
         "I have checked verbs, spelling and punctuation."
@@ -647,31 +649,33 @@
     {
       "number": 2,
       "title": "A Sports Activity for Our Class",
-      "prompt": "Your teacher wants the class to choose a sports activity that everyone can try. In about 120 words, write an essay recommending an activity. Use the notes below to help you.",
+      "prompt": "Your teacher wants the class to choose a sports activity that everyone can try. In about 120 words, write an essay recommending an activity. You must use the notes below.",
       "notes": [
-        "The activity you recommend and its benefits",
-        "Equipment and other arrangements needed",
-        "How beginners can take part",
-        "What you will do if a problem occurs"
+        "What activity would you suggest?",
+        "Where and when would it take place?",
+        "What would you need to prepare?",
+        "How could everyone take part?",
+        "Why would it be good for your class?"
       ],
       "planning": [
-        "Name the activity and explain why it suits your class.",
-        "Describe the equipment and arrangements.",
-        "Explain how everyone can join in.",
-        "Use a possible problem and a sensible response to complete your plan."
+        "Recommend one activity.",
+        "Say where and when it would take place.",
+        "Explain the equipment and other preparations.",
+        "Describe how everyone, including beginners, could join in.",
+        "Explain why it would be good for the class."
       ],
       "model": "I think our class should try badminton next month. It is a good choice because we can practise in pairs and learn to work with different classmates.\n\nBefore the session, we need to book the school hall and borrow enough rackets. Everyone should bring drinking water and wear suitable shoes.\n\nSome pupils have never played before, so we can begin with simple games instead of a competition. More experienced players can help their partners learn how to serve. If someone finds the game difficult, we will let them practise from a shorter distance.\n\nAfterwards, we can change partners and play again. This activity will help us stay active while giving everyone a fair chance to join in.",
       "model_word_count": 117,
       "teaching_points": [
         "The recommendation needs reasons, practical preparation and a way to include beginners.",
-        "Use a first conditional for a possible problem and response: If ..., we will ... .",
+        "A first conditional can add a useful detail about helping beginners: If ..., we will ... . It is an optional extension, not a separate required content point.",
         "Other suitable sports and realistic solutions are acceptable; the model is one possible response."
       ],
       "checklist": [
-        "I have recommended one clear activity.",
+        "I have answered all five guiding questions.",
         "I have explained benefits and practical preparations.",
-        "I have included beginners and planned for a problem.",
-        "I have checked my paragraphs, conditional sentence and word count."
+        "I have explained how everyone can take part.",
+        "I have checked my paragraphs, verbs and word count."
       ]
     }
   ]

@@ -1,8 +1,9 @@
 {
-  "pdf_sha256": "32494d882f00742cab4742d6210192a1ea2a8f78091ef4e884353fd802fa4883",
+  "pdf_sha256": "b95322d19d5ef3d2f90800cb92ad0a7e3c7352dae5afdd664a250d6b51115854",
   "pages": 47,
   "changed_original_page_bodies_against_approved_pdf": [
     11,
+    20,
     21,
     22
   ],
@@ -10,9 +11,14 @@
     22,
     24
   ],
-  "unchanged_original_page_bodies_pixel_identical_at_72dpi": 42,
-  "all_45_pre_continuation_page_bodies_pixel_identical_at_72dpi": true,
-  "page_mapping_from_previous_45_page_pdf": [
+  "unchanged_original_page_bodies_pixel_identical_at_72dpi": 41,
+  "changed_pages_from_intermediate_47_page_version": [
+    20,
+    21,
+    23
+  ],
+  "other_44_pages_pixel_identical_at_72dpi": true,
+  "page_mapping_from_original_45_page_pdf": [
     [
       1,
       1
@@ -199,17 +205,17 @@
   "essay_pages": [
     {
       "page": 21,
-      "topic_and_prompt_ovals": 5,
-      "original_prompt_notes_retained": 4,
-      "answer_rows": 12,
-      "minimum_row_spacing_pt": 30.17
+      "topic_and_prompt_ovals": 6,
+      "complete_wh_question_bubbles": 5,
+      "answer_rows": 11,
+      "minimum_row_spacing_pt": 29.45
     },
     {
       "page": 23,
-      "topic_and_prompt_ovals": 5,
-      "original_prompt_notes_retained": 4,
-      "answer_rows": 12,
-      "minimum_row_spacing_pt": 30.17
+      "topic_and_prompt_ovals": 6,
+      "complete_wh_question_bubbles": 5,
+      "answer_rows": 11,
+      "minimum_row_spacing_pt": 29.45
     }
   ],
   "continuation_pages": [
@@ -226,6 +232,6 @@
       "only_footer_text": true
     }
   ],
-  "visual_review": "Poppler renders of pages 11, 21-25 and 31 inspected: bubble maps and unchanged prompts fit; new pages contain only generous ruled rows and footers; the vocabulary table remains within its column bounds.",
+  "visual_review": "Poppler renders of pages 20-24 and 38 inspected: both maps have five complete WH questions with readable type; the two plain ruled continuation pages and both model essays remain unchanged.",
   "master_checks": "See master_checks.json: zero text overlaps; all text within margins; actual Chinese glyph bounds on page 31 checked; all 15 illustrations recoverable."
 }

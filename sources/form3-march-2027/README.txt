@@ -25,7 +25,7 @@ The model download needs internet access. Synthesis itself is local, with networ
 Do not commit model binaries, dependencies, generated audio caches, intermediate PDFs or PNG renders.
 
 Content: 54 reading questions, 20 grammar questions, 40 vocabulary items (8 phrasal verbs,4 idioms), two guided essays,25 listening questions,answers and full transcripts.
-Page structure: 47 pages, following the reference sequence. The user replaced the email section with an essay planning page and two guided essays. Each essay has a bubble-map prompt and one additional page containing only ruled writing rows and its page-number footer.
+Page structure: 47 pages, following the reference sequence. The user replaced the email section with an essay planning page and two guided essays. Each essay has five complete WH questions around a central bubble-map topic and one additional page containing only ruled writing rows and its page-number footer.
 Cloud delivery is canonical. Local working artifacts may be deleted after Drive and GitHub publication has been verified.
 
 

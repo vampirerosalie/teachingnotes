@@ -100,33 +100,35 @@ paragraph('A short point: Our club needs a noticeboard.',44,316,507,13,20)
 paragraph('A developed point: Our club needs a noticeboard near the entrance so that members can check changes before they go to practice.',44,354,507,13,22)
 rect(44,441,507,282,None,lw=.7)
 paragraph('Before you write',57,456,480,14,19,'TNR-B')
-for y,tx in [(494,'Read all four notes and choose relevant details.'),(536,'Write a few keywords for each paragraph.'),(578,'Link ideas using because, so, before or if when suitable.'),(620,'Check that pronouns, verb forms and punctuation are clear.')]:
+for y,tx in [(494,'Read all five questions and choose relevant details.'),(536,'Write a few keywords for each paragraph.'),(578,'Link ideas using because, so, before or if when suitable.'),(620,'Check that pronouns, verb forms and punctuation are clear.')]:
     paragraph(tx,57,y,480,13,20)
 paragraph('The next two tasks are essays. They do not need an email greeting or sign-off.',57,669,480,12.5,18,'TNR-I')
 
 def essay_bubble_map(essay, top):
-    """A central topic and four connected prompts, on each writing-task page."""
-    center = (297.5, top + 125)
-    bubbles = [(44, top, 218, 80), (333, top, 218, 80),
-               (44, top + 170, 218, 80), (333, top + 170, 218, 80)]
+    """A central topic with five complete WH questions around it."""
+    assert len(essay['notes']) == 5
+    center = (297.5, top + 153)
+    bubbles = [(195.5, top, 204, 66),
+               (44, top + 83, 170, 76), (381, top + 83, 170, 76),
+               (44, top + 212, 170, 76), (381, top + 212, 170, 76)]
     C.setStrokeColor(colors.black); C.setLineWidth(.75)
     for x, y, w, h in bubbles:
         C.line(center[0], H-center[1], x+w/2, H-y-h/2)
 
-    def bubble(text, x, y, w, h, font='TNR', size=12.5, text_width=170, fill=colors.white):
-        ph = paragraph(text, 0, 0, text_width, size, 17, font, align=1, draw=False)
+    def bubble(text, x, y, w, h, font='TNR', size=13, text_width=142, fill=colors.white):
+        ph = paragraph(text, 0, 0, text_width, size, 17.5, font, align=1, draw=False)
         if ph > h-20:
             raise ValueError('Essay bubble text needs more space: '+text)
         C.setFillColor(fill); C.setStrokeColor(colors.black); C.setLineWidth(.8)
         C.ellipse(x, H-y-h, x+w, H-y, stroke=1, fill=1)
         paragraph(text, x+(w-text_width)/2, y+(h-ph)/2, text_width,
-                  size, 17, font, align=1)
+                  size, 17.5, font, align=1)
 
     for point, bounds in zip(essay['notes'], bubbles):
-        bubble(point, *bounds)
-    bubble(essay['title'], 208.5, top+88, 178, 74, 'TNR-B', 13.5, 140,
+        bubble(point, *bounds, text_width=170 if bounds[2] == 204 else 142)
+    bubble(essay['title'], 218.5, top+116, 158, 74, 'TNR-B', 13.5, 132,
            colors.HexColor('#f4f4f4'))
-    return top+250
+    return top+288
 
 for essay in G['essays']:
     tail_page('QUESTION '+str(essay['number'])+' - Essay Writing','Writing')
