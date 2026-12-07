@@ -1,0 +1,410 @@
+{
+  "status": "content_review_passed",
+  "checked_at_utc": "2026-12-07T08:57:53.795001+00:00",
+  "source": "march_gap_draft.json",
+  "source_sha256": "3dff8495876176860bf3704e793bfc3fb4ca474b9159e3ddedba8b779ebf9701",
+  "scope": "Independent source-level grammar/Chinese-meaning review of4lessons,24questions,keys and14March-omission mappings. Not an artwork/PDF layout/printed-completeness pass.",
+  "questions": [
+    {
+      "number": 21,
+      "status": "accepted",
+      "independent_reason": "Singular scheduled event: begins.",
+      "source_answer": "begins",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 22,
+      "status": "accepted",
+      "independent_reason": "Does/start/does: do-support and base form.",
+      "source_answer": "Does; start; does",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 23,
+      "status": "accepted",
+      "independent_reason": "Negative arranged future: are not meeting; contraction accepted.",
+      "source_answer": "are not meeting / aren't meeting",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 24,
+      "status": "accepted",
+      "independent_reason": "Question Are/visiting; first-person short answer am.",
+      "source_answer": "Are; visiting; am",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 25,
+      "status": "accepted",
+      "independent_reason": "Might reduce replaces perhaps will reduce.",
+      "source_answer": "The new app might reduce our waiting time.",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 26,
+      "status": "accepted",
+      "independent_reason": "Could fall expresses uncertain future possibility.",
+      "source_answer": "The price could fall next month.",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 27,
+      "status": "accepted",
+      "independent_reason": "Will you save...for me,please; please may precede save.",
+      "source_answer": "Will you save a copy for me, please?",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 28,
+      "status": "accepted",
+      "independent_reason": "Will tell plus threatened consequence correctly distinguishes function.",
+      "source_answer": "will tell; a threatened consequence",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 29,
+      "status": "accepted",
+      "independent_reason": "Future continuous negative correctly contextualised by repair in progress.",
+      "source_answer": "will not be using / won't be using",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 30,
+      "status": "accepted",
+      "independent_reason": "Will/be testing/won't; emphatic will not is grammatical.",
+      "source_answer": "Will; be testing; won't / will not",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 31,
+      "status": "accepted",
+      "independent_reason": "Will have finished marks completion by deadline.",
+      "source_answer": "will have finished",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 32,
+      "status": "accepted",
+      "independent_reason": "Will/have saved/will: correct future perfect question and short answer.",
+      "source_answer": "Will; have saved; will",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 33,
+      "status": "accepted",
+      "independent_reason": "Had/would make: unreal present possession is explicitly stated.",
+      "source_answer": "had; would make",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 34,
+      "status": "accepted",
+      "independent_reason": "If I were you,I would back up... is appropriate; coherent my/the/your files variants should remain accepted.",
+      "source_answer": "If I were you, I would back up my files before updating the app.",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 35,
+      "status": "accepted",
+      "independent_reason": "Had/could type: unreal keyboard and imagined ability.",
+      "source_answer": "If the tablet had a keyboard, I could type quickly.",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 36,
+      "status": "accepted",
+      "independent_reason": "Were/might buy: requested hypothetical form and uncertain result.",
+      "source_answer": "were; might buy",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 37,
+      "status": "accepted",
+      "independent_reason": "Unless charge replaces if not charge; negative result preserved.",
+      "source_answer": "Unless you charge the tablet, it will not work.",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 38,
+      "status": "accepted",
+      "independent_reason": "Intended meaning explicitly stated; removing do not avoids the otherwise grammatical but opposite meaning.",
+      "source_answer": "Cross out do not: Unless you save the file, you will lose your work.",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 39,
+      "status": "accepted",
+      "independent_reason": "When+present,present expresses given general rule; reversed clause order accepted.",
+      "source_answer": "When you press this key, the screen lights up.",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 40,
+      "status": "accepted",
+      "independent_reason": "If finishes,could test correctly expresses realistic future possibility;we/they permitted.",
+      "source_answer": "If the team finishes early, we could test the model today.",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 41,
+      "status": "accepted",
+      "independent_reason": "Will for possible grant, would for unreal funds; clear contrast.",
+      "source_answer": "(a) will; (b) would",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 42,
+      "status": "accepted",
+      "independent_reason": "Were/would not need: hypothetical present with negative result.",
+      "source_answer": "were; would not need / wouldn't need",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 43,
+      "status": "accepted",
+      "independent_reason": "Won't bring and Will Leena bring...? preserve base verb and chronology.",
+      "source_answer": "(a) Leena won't bring her laptop tomorrow. (b) Will Leena bring her laptop tomorrow?",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    },
+    {
+      "number": 44,
+      "status": "accepted",
+      "independent_reason": "Are you going to...? No,I am not. Correct be agreement; contraction accepted.",
+      "source_answer": "Are; am not / 'm not",
+      "ambiguity_control": "Requested form or interpretation specified; meaningful equivalents accepted where appropriate."
+    }
+  ],
+  "coverage": [
+    {
+      "audit_point": "will: polite request question",
+      "previous_status": "practice_only",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "will: polite request question",
+        "note": "future_time_forms / Requests and threats",
+        "questions": [
+          27
+        ],
+        "closure": "Explicit explanation plus sentence construction."
+      }
+    },
+    {
+      "audit_point": "will: threats",
+      "previous_status": "missing",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "will: threats",
+        "note": "future_time_forms / Requests and threats",
+        "questions": [
+          28
+        ],
+        "closure": "Explicit explanation plus function recognition; does not endorse threatening behaviour."
+      }
+    },
+    {
+      "audit_point": "Present simple for future timetables",
+      "previous_status": "missing",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "Present simple for future timetables",
+        "note": "future_choices / Timetables; Questions and negatives",
+        "questions": [
+          21,
+          22
+        ],
+        "closure": "Affirmative, question and short-answer practice."
+      }
+    },
+    {
+      "audit_point": "Present continuous for fixed future arrangements",
+      "previous_status": "missing",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "Present continuous for fixed future arrangements",
+        "note": "future_choices / Fixed arrangements; Questions and negatives",
+        "questions": [
+          23,
+          24
+        ],
+        "closure": "Meaning, negative, question and short-answer practice."
+      }
+    },
+    {
+      "audit_point": "might/could for uncertain future predictions",
+      "previous_status": "incidental_only",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "might/could for uncertain future predictions",
+        "note": "future_choices / Uncertain predictions",
+        "questions": [
+          25,
+          26
+        ],
+        "closure": "Both modals explicitly taught and produced."
+      }
+    },
+    {
+      "audit_point": "Future continuous: will be + ing for an ongoing future action/arrangement",
+      "previous_status": "missing",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "Future continuous: will be + ing for an ongoing future action/arrangement",
+        "note": "future_time_forms / In progress then; Ask and answer",
+        "questions": [
+          29,
+          30
+        ],
+        "closure": "Both ongoing and expected-arrangement meanings illustrated; targeted ongoing-action form practice."
+      }
+    },
+    {
+      "audit_point": "Future perfect: will have + participle, completed by a future time",
+      "previous_status": "missing",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "Future perfect: will have + participle, completed by a future time",
+        "note": "future_time_forms / Finished by then; Ask and answer",
+        "questions": [
+          31,
+          32
+        ],
+        "closure": "Meaning, affirmative and question/short-answer practice."
+      }
+    },
+    {
+      "audit_point": "Future-form negatives, questions and short answers",
+      "previous_status": "practice_only",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "Future-form negatives, questions and short answers",
+        "note": "future_choices / Questions and negatives; future_time_forms / Ask and answer and reminder",
+        "questions": [
+          22,
+          23,
+          24,
+          29,
+          30,
+          32,
+          43,
+          44
+        ],
+        "closure": "Explicit forms and targeted practice across present simple/continuous, will, future continuous/perfect and be going to. This is representative form coverage, not every form combination."
+      }
+    },
+    {
+      "audit_point": "when replacing if for general truths",
+      "previous_status": "missing",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "when replacing if for general truths",
+        "note": "conditions_unless / General rules: if or when",
+        "questions": [
+          39
+        ],
+        "closure": "Exact equivalent examples and general-rule construction with explanatory key."
+      }
+    },
+    {
+      "audit_point": "could as a first-conditional possible result",
+      "previous_status": "missing",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "could as a first-conditional possible result",
+        "note": "conditions_unless / Real future possibilities",
+        "questions": [
+          40
+        ],
+        "closure": "Both form and function are explicitly taught and produced."
+      }
+    },
+    {
+      "audit_point": "Second conditional: unlikely/unreal present or future situation",
+      "previous_status": "missing",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "Second conditional: unlikely/unreal present or future situation",
+        "note": "imagined_situations / The second conditional and form reminder; conditions_unless / Possible or imagined?",
+        "questions": [
+          33,
+          35,
+          36,
+          41,
+          42
+        ],
+        "closure": "Meaning, forms, negative result and first/second contrast."
+      }
+    },
+    {
+      "audit_point": "Second conditional advice: If I were you",
+      "previous_status": "missing",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "Second conditional advice: If I were you",
+        "note": "imagined_situations / Giving advice",
+        "questions": [
+          34
+        ],
+        "closure": "Explicit advice frame and meaningful advice rewrite."
+      }
+    },
+    {
+      "audit_point": "Second conditional result alternatives could/might",
+      "previous_status": "missing",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "Second conditional result alternatives could/might",
+        "note": "imagined_situations / Ability or possibility",
+        "questions": [
+          35,
+          36
+        ],
+        "closure": "Both alternatives taught and produced, with ability versus uncertainty explanations."
+      }
+    },
+    {
+      "audit_point": "unless = if not, including transformations",
+      "previous_status": "missing",
+      "mapped": true,
+      "evidence": {
+        "audit_point": "unless = if not, including transformations",
+        "note": "conditions_unless / Unless means if not",
+        "questions": [
+          37,
+          38
+        ],
+        "closure": "Meaning-preserving rewrite and correction of a reversed condition."
+      }
+    }
+  ],
+  "notes_review": [
+    {
+      "asset_key": "future_choices",
+      "status": "accepted",
+      "findings": "Rules/examples accurate at Form3level. Chinese explanations preserve the intended grammar meaning; actual image text still needs comparison."
+    },
+    {
+      "asset_key": "future_time_forms",
+      "status": "accepted",
+      "findings": "Rules/examples accurate at Form3level. Chinese explanations preserve the intended grammar meaning; actual image text still needs comparison."
+    },
+    {
+      "asset_key": "imagined_situations",
+      "status": "accepted",
+      "findings": "Rules/examples accurate at Form3level. Chinese explanations preserve the intended grammar meaning; actual image text still needs comparison."
+    },
+    {
+      "asset_key": "conditions_unless",
+      "status": "accepted",
+      "findings": "Rules/examples accurate at Form3level. Chinese explanations preserve the intended grammar meaning; actual image text still needs comparison."
+    }
+  ],
+  "acceptance_note": "Q34 should accept coherent pronoun variants (my/the/your files) when preserving advice and If I were you,I would...; use the printed general acceptance instruction,not a rule that only my is allowed.",
+  "limitations": [
+    "Fourteen omission rows now have explicit source-level notes and targeted practice. Representative form coverage does not test every tense/function combination.",
+    "Future-continuous expected-arrangement use is illustrated but the added targeted exercises test ongoing future actions.",
+    "Do not assert all Units1-9 grammar gaps solved; other-month gaps remain outside the user's corrected March-to-May request."
+  ],
+  "final_source_sha256": "dda9e5d3fb97eee80fcd614a7b0c236232877fab9857880fc90fdc89af7d1951",
+  "final_pdf_sha256": "33039f367bb0f19de1a71bad6a0094eb57b92d9c448a68f9b646ab35c75adac5",
+  "acceptance_note_resolved": "Q34printedexplanationonpage45nowexplicitlyacceptsconsistentmy/the/your files."
+}

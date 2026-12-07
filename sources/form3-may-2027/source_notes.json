@@ -522,5 +522,24 @@
     ],
     "variety_rule": "Avoid repeating April's delayed-adventure, rescue, photography-workshop, sewing-club and backstage-sound stories. Use different purposes, protagonists and conflicts.",
     "format": "Approved mother page design; Times New Roman; full-size integrated stimulus artwork; clear answer spaces and teacher explanations."
+  },
+  "grammar_revision": {
+    "user_request": "Integrate March omissions directly into May Grammar, without original unit/month labels. March PDF and all non-grammar May content remain unchanged.",
+    "source_urls": [
+      "https://online.anyflip.com/kdisn/llop/files/basic-html/page66.html",
+      "https://online.anyflip.com/kdisn/llop/files/basic-html/page78.html",
+      "https://online.anyflip.com/kdisn/llop/files/basic-html/page167.html",
+      "https://online.anyflip.com/kdisn/llop/files/basic-html/page168.html"
+    ],
+    "topics": [
+      "Talking about the future",
+      "Future actions and useful forms",
+      "Imagining a different situation",
+      "Conditions: facts, possibilities and unless"
+    ],
+    "coverage_map": "march_gap_draft.json",
+    "notes_added": 4,
+    "questions_added": 24,
+    "grammar_total": 44
   }
 }

@@ -1,0 +1,317 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-12-07T09:04:00.182504+00:00",
+  "method": "Independent visual reading of each actual asset against march_gap_draft.json, including all English/Chinese teaching text. This records observed artifact content,not just source intent.",
+  "assets": [
+    {
+      "asset_key": "future_choices",
+      "file": "grammar_future_choices.png",
+      "file_sha256": "939b6a116196b6d101e24cfcdbe8def83a504aee5e91425bf8e6999a813b6a07",
+      "pixel_sha256": "4afc1e25d6fa9688c25d317c7e7dff66ff6dbd9dcd6b4db42a19c249ed9dd3a7",
+      "size": [
+        1024,
+        1536
+      ],
+      "status": "accepted",
+      "reviewed_fields": [
+        "title",
+        "form",
+        "four section headings",
+        "fourEnglishrules",
+        "fourChineseexplanations",
+        "all suppliedexamplesandnotes",
+        "English/Chinesereminder"
+      ],
+      "specific_checks": [
+        "Timetables: present-simple rule, Chinese text, starts-at-nine example and timetable9:00 match.",
+        "Fixed arrangements: am/is/are+-ing, future time and tomorrow15:00calendar match.",
+        "Might/could uncertain prediction examples and Chinese meanings retained.",
+        "Question/negative examples include does/does not and are/aren't plus both short answers.",
+        "Footer distinguishes timetable,arrangement,prediction and includes complete Chinese reminder.",
+        "Footer-reminder enlargement rechecked: full English and Chinese wording retained; larger lettering reads clearly,with no cut-off or overlap. All four panels and examples re-read after the edit."
+      ],
+      "anatomy": "No obvious extra or disconnected limb detected in this full-resolution inspection.",
+      "layout": "Footer reminder enlarged; illustrations within bottom panels use less vertical room. All four rules,Chinese boxes,examples,notes and reminder remain visible and contained.",
+      "old_unit_month_label": "None visible; generic Form3Grammar header only."
+    },
+    {
+      "asset_key": "future_time_forms",
+      "file": "grammar_future_time_forms.png",
+      "file_sha256": "e1cc561f97710a522985619c2ee95fa36ecd6a2f4b7bc0da6e81427e974086cf",
+      "pixel_sha256": "34fe40706ef115e9b5b87f90a4fe7681a79e9dd0028dab8a5642d836b8bb3daf",
+      "size": [
+        1024,
+        1536
+      ],
+      "status": "accepted",
+      "reviewed_fields": [
+        "title",
+        "form",
+        "four section headings",
+        "fourEnglishrules",
+        "fourChineseexplanations",
+        "all suppliedexamplesandnotes",
+        "English/Chinesereminder"
+      ],
+      "specific_checks": [
+        "Future continuous formula and ongoing/expected-arrangement meanings retained;10o'clock drawing agrees with example.",
+        "Future perfect will have+pastparticiple and Friday completion example retained.",
+        "Will you request and threat-function examples accurately distinguished; both Chinese sentences present.",
+        "Will question and short-answer examples plus futureperfectquestion note retained.",
+        "Footer negative-will and be-going-to question/short-answer reminders retained in English/Chinese.",
+        "Footer-reminder enlargement rechecked: full English and Chinese wording retained; larger lettering reads clearly,with no cut-off or overlap. All four panels and examples re-read after the edit."
+      ],
+      "anatomy": "No obvious extra or disconnected limb detected in this full-resolution inspection.",
+      "layout": "Footer reminder enlarged; illustrations within bottom panels use less vertical room. All four rules,Chinese boxes,examples,notes and reminder remain visible and contained.",
+      "old_unit_month_label": "None visible; generic Form3Grammar header only."
+    },
+    {
+      "asset_key": "imagined_situations",
+      "file": "grammar_imagined_situations.png",
+      "file_sha256": "3c118ef9a17d7a0f195b2c57a67354faebecf05816e8c0d9aa36bde12ca8b143",
+      "pixel_sha256": "9404634315d6cd982ceb3bb36d813ba0c4b3ce23d803aabe4a4682e6a4f111f2",
+      "size": [
+        1024,
+        1536
+      ],
+      "status": "accepted",
+      "reviewed_fields": [
+        "title",
+        "form",
+        "four section headings",
+        "fourEnglishrules",
+        "fourChineseexplanations",
+        "all suppliedexamplesandnotes",
+        "English/Chinesereminder"
+      ],
+      "specific_checks": [
+        "Secondconditional formula uses pastsimple pluswould/could/might+baseverb; examplehad/wouldmake correct.",
+        "If I were you advice and formalwere explanation correct in both languages.",
+        "Could ability and might uncertainty examples/readableChinese retained.",
+        "Negative result and reversed clause-order example complete.",
+        "Footer explains hypotheticalpast versus completedpastevent correctly.",
+        "Repaired bottom-right student has two visible arms/hands,one holding each sheet; no thirdhand visible."
+      ],
+      "anatomy": "No obvious extra or disconnected limb detected in this full-resolution inspection.",
+      "layout": "All4panels,examples,Chinese boxes and footer are legible and contained; consistent monochrome illustrated-lesson style.",
+      "old_unit_month_label": "None visible; generic Form3Grammar header only."
+    },
+    {
+      "asset_key": "conditions_unless",
+      "file": "grammar_conditions_unless.png",
+      "file_sha256": "47a76d6077f031f3ee4c747578e419e900bd3b317ab0fa47a4283b7cda2101e7",
+      "pixel_sha256": "468f595648f282c414640627e6511e99935d8ea26ddb29287ab6b920e7706b1d",
+      "size": [
+        1024,
+        1536
+      ],
+      "status": "accepted",
+      "reviewed_fields": [
+        "title",
+        "form",
+        "four section headings",
+        "fourEnglishrules",
+        "fourChineseexplanations",
+        "all suppliedexamplesandnotes",
+        "English/Chinesereminder"
+      ],
+      "specific_checks": [
+        "Zero conditional and if/when equivalence both printed with complete examples.",
+        "Firstconditional present-simple condition/could possible result and Chinese accurate.",
+        "Unless rewrite removesconditiondo not and preservesnegative result; both examplescomplete.",
+        "Realgrantpossibility versus unrealinsufficientmoney contrast retained.",
+        "Comma reminder complete in both languages."
+      ],
+      "anatomy": "No obvious extra or disconnected limb detected in this full-resolution inspection.",
+      "layout": "All4panels,examples,Chinese boxes and footer are legible and contained; consistent monochrome illustrated-lesson style.",
+      "old_unit_month_label": "None visible; generic Form3Grammar header only."
+    }
+  ],
+  "errors": [],
+  "limits": "Observed four assets and ten addedfinalPDFpages. Originalpagepreservation and otherfinalchecks are recorded separately.",
+  "final_pdf_review": {
+    "pdf_sha256": "e5d85729b7939aedf6682d1416699915ce4393e6945df8d5ff27673ed3334579",
+    "status": "passed_with_delta_binding",
+    "previous_review_pdf_sha256": "33039f367bb0f19de1a71bad6a0094eb57b92d9c448a68f9b646ab35c75adac5",
+    "previously_inspected_pages": [
+      18,
+      19,
+      20,
+      21,
+      24,
+      25,
+      26,
+      44,
+      45,
+      46
+    ],
+    "changed_pages": [
+      18,
+      19
+    ],
+    "unchanged_page_body_count": 54,
+    "changed_assets_reinspected": [
+      "grammar_future_choices.png",
+      "grammar_future_time_forms.png"
+    ],
+    "findings": [
+      "The four panels and complete reminder of each edited asset were independently reread in English and Chinese. No content changed or missing.",
+      "Both footer reminders now have materially larger,readable lettering,without clipping.",
+      "Exact90dpi full-bodyrender comparison verifies that the remaining54PDFpagebodies are unchanged from the previouslyreviewedPDF."
+    ],
+    "limits": "Currentchangedassets visually inspected;root owns final currentPDFscaling/renders. Unchangedpagevisualreview is linked by exactrenderdelta,not falselyclaimed as fresh manualinspection."
+  },
+  "revision_history": [
+    {
+      "reviewed_pdf_sha256": "33039f367bb0f19de1a71bad6a0094eb57b92d9c448a68f9b646ab35c75adac5",
+      "assets": [
+        {
+          "asset_key": "future_choices",
+          "file": "grammar_future_choices.png",
+          "file_sha256": "cd7e009751bb9cc4bd969321f72d76d44cd2dfdf4c9a4d6e3b345f5cab114062",
+          "pixel_sha256": "3beac1c2bf6e3849e63535df4459128aea84d5209741d8dd88ec2413f643720c",
+          "size": [
+            1024,
+            1536
+          ],
+          "status": "accepted",
+          "reviewed_fields": [
+            "title",
+            "form",
+            "four section headings",
+            "fourEnglishrules",
+            "fourChineseexplanations",
+            "all suppliedexamplesandnotes",
+            "English/Chinesereminder"
+          ],
+          "specific_checks": [
+            "Timetables: present-simple rule, Chinese text, starts-at-nine example and timetable9:00 match.",
+            "Fixed arrangements: am/is/are+-ing, future time and tomorrow15:00calendar match.",
+            "Might/could uncertain prediction examples and Chinese meanings retained.",
+            "Question/negative examples include does/does not and are/aren't plus both short answers.",
+            "Footer distinguishes timetable,arrangement,prediction and includes complete Chinese reminder."
+          ],
+          "anatomy": "No obvious extra or disconnected limb detected in this full-resolution inspection.",
+          "layout": "All4panels,examples,Chinese boxes and footer are legible and contained; consistent monochrome illustrated-lesson style.",
+          "old_unit_month_label": "None visible; generic Form3Grammar header only."
+        },
+        {
+          "asset_key": "future_time_forms",
+          "file": "grammar_future_time_forms.png",
+          "file_sha256": "bd501665376223e8c0e2e045735dcc87651062e3b4c6f6891f80d3633280ffef",
+          "pixel_sha256": "012fa72801ce01c1eb8f32fcee7becfdc34bc6d1f9d56026a427ab16edea5665",
+          "size": [
+            1024,
+            1536
+          ],
+          "status": "accepted",
+          "reviewed_fields": [
+            "title",
+            "form",
+            "four section headings",
+            "fourEnglishrules",
+            "fourChineseexplanations",
+            "all suppliedexamplesandnotes",
+            "English/Chinesereminder"
+          ],
+          "specific_checks": [
+            "Future continuous formula and ongoing/expected-arrangement meanings retained;10o'clock drawing agrees with example.",
+            "Future perfect will have+pastparticiple and Friday completion example retained.",
+            "Will you request and threat-function examples accurately distinguished; both Chinese sentences present.",
+            "Will question and short-answer examples plus futureperfectquestion note retained.",
+            "Footer negative-will and be-going-to question/short-answer reminders retained in English/Chinese."
+          ],
+          "anatomy": "No obvious extra or disconnected limb detected in this full-resolution inspection.",
+          "layout": "All4panels,examples,Chinese boxes and footer are legible and contained; consistent monochrome illustrated-lesson style.",
+          "old_unit_month_label": "None visible; generic Form3Grammar header only."
+        },
+        {
+          "asset_key": "imagined_situations",
+          "file": "grammar_imagined_situations.png",
+          "file_sha256": "3c118ef9a17d7a0f195b2c57a67354faebecf05816e8c0d9aa36bde12ca8b143",
+          "pixel_sha256": "9404634315d6cd982ceb3bb36d813ba0c4b3ce23d803aabe4a4682e6a4f111f2",
+          "size": [
+            1024,
+            1536
+          ],
+          "status": "accepted",
+          "reviewed_fields": [
+            "title",
+            "form",
+            "four section headings",
+            "fourEnglishrules",
+            "fourChineseexplanations",
+            "all suppliedexamplesandnotes",
+            "English/Chinesereminder"
+          ],
+          "specific_checks": [
+            "Secondconditional formula uses pastsimple pluswould/could/might+baseverb; examplehad/wouldmake correct.",
+            "If I were you advice and formalwere explanation correct in both languages.",
+            "Could ability and might uncertainty examples/readableChinese retained.",
+            "Negative result and reversed clause-order example complete.",
+            "Footer explains hypotheticalpast versus completedpastevent correctly.",
+            "Repaired bottom-right student has two visible arms/hands,one holding each sheet; no thirdhand visible."
+          ],
+          "anatomy": "No obvious extra or disconnected limb detected in this full-resolution inspection.",
+          "layout": "All4panels,examples,Chinese boxes and footer are legible and contained; consistent monochrome illustrated-lesson style.",
+          "old_unit_month_label": "None visible; generic Form3Grammar header only."
+        },
+        {
+          "asset_key": "conditions_unless",
+          "file": "grammar_conditions_unless.png",
+          "file_sha256": "47a76d6077f031f3ee4c747578e419e900bd3b317ab0fa47a4283b7cda2101e7",
+          "pixel_sha256": "468f595648f282c414640627e6511e99935d8ea26ddb29287ab6b920e7706b1d",
+          "size": [
+            1024,
+            1536
+          ],
+          "status": "accepted",
+          "reviewed_fields": [
+            "title",
+            "form",
+            "four section headings",
+            "fourEnglishrules",
+            "fourChineseexplanations",
+            "all suppliedexamplesandnotes",
+            "English/Chinesereminder"
+          ],
+          "specific_checks": [
+            "Zero conditional and if/when equivalence both printed with complete examples.",
+            "Firstconditional present-simple condition/could possible result and Chinese accurate.",
+            "Unless rewrite removesconditiondo not and preservesnegative result; both examplescomplete.",
+            "Realgrantpossibility versus unrealinsufficientmoney contrast retained.",
+            "Comma reminder complete in both languages."
+          ],
+          "anatomy": "No obvious extra or disconnected limb detected in this full-resolution inspection.",
+          "layout": "All4panels,examples,Chinese boxes and footer are legible and contained; consistent monochrome illustrated-lesson style.",
+          "old_unit_month_label": "None visible; generic Form3Grammar header only."
+        }
+      ],
+      "final_pdf_review": {
+        "pdf_sha256": "33039f367bb0f19de1a71bad6a0094eb57b92d9c448a68f9b646ab35c75adac5",
+        "pages": [
+          18,
+          19,
+          20,
+          21,
+          24,
+          25,
+          26,
+          44,
+          45,
+          46
+        ],
+        "renderer": "Poppler page-NN.png from revision_render",
+        "status": "passed",
+        "findings": [
+          "All four rendered grammar notes remain legible,contained,and match independently proofread assets.",
+          "All24newpracticeitems are readable with distinct item spacing; rewrites have allocated lines and blanks are present.",
+          "All24printedkeys and reasons are complete; Q34explicitlyacceptsconsistentmy/the/your files references.",
+          "No content reaches the numberedfooter; questionbodiesretain12.8pt and instructionsfollowmother12.5pt."
+        ],
+        "limits": "These10addedpages were independently inspected in full-page renders. Original46pagebodypreservation is separately verified by exact90dpi pixelidentity,not presented here as a new visualinspection of all46."
+      }
+    }
+  ],
+  "footer_revision_checked_at_utc": "2026-12-07T09:09:19.861865+00:00"
+}

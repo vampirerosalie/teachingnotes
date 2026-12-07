@@ -39,7 +39,7 @@ def main():
     texts={i+1:p.get_text() for i,p in enumerate(d)}
     def text(pn):return norm(texts[pn])
     digest=hashlib.sha256(pdf_bytes).hexdigest()
-    check(len(d)==contract['scope']['expected_pages']==46,'46 pages',len(d))
+    check(len(d)==contract['scope']['expected_pages']==56,'56 pages',len(d))
     check([p['page'] for p in index]==list(range(1,len(d)+1)),'index matches PDF')
     check('May 2027' in (d.metadata.get('title') or '') and 'Unit 9' in (d.metadata.get('title') or ''),'May PDF title')
     check([q['number'] for q in R['part1']]==list(range(1,13)),'Reading1-12')
@@ -68,12 +68,20 @@ def main():
         check(len(p['answers'])==6 and len(set(a['letter'] for a in p['answers']))==6 and all(a['letter'] in 'ABCDEFGH' for a in p['answers']),'Part5 six distinct valid keys')
 
     note_keys=[n['asset_key'] for n in G['grammar_notes']]
-    check(note_keys==['u9_passive_core','u9_passive_extension'],'two grammar records')
-    check(len(pages(section='Grammar notes'))==2 and all(len(n['sections'])==4 for n in G['grammar_notes']),'two grammar pages/four panels each')
-    check([q['number'] for q in G['grammar_practice']]==list(range(1,21)),'grammar1-20')
+    check(len(note_keys)==6 and len(set(note_keys))==6 and note_keys[:2]==['u9_passive_core','u9_passive_extension'],'six grammar records; original two retained first')
+    check(len(pages(section='Grammar notes'))==6 and all(len(n['sections'])==4 for n in G['grammar_notes']),'six grammar pages/four panels each')
+    check([q['number'] for q in G['grammar_practice']]==list(range(1,45)),'grammar1-44')
     grammar_key_pages=pages(title='Grammar practice - Answers')
-    check(len(grammar_key_pages)==2,'two grammar answer pages')
-    for q in G['grammar_practice']:check(norm(str(q['number'])+'. '+q['answer']) in text(grammar_key_pages[(q['number']-1)//10]),'Grammar primary key printed',q['number'])
+    key_splits=contract['sections']['grammar_practice']['split']
+    check(key_splits==[10,10,8,8,8] and len(grammar_key_pages)==len(key_splits),'five grammar answer pages in 10/10/8/8/8 split')
+    key_page_by_number={};offset=0
+    for pn,amount in zip(grammar_key_pages,key_splits):
+        for q in G['grammar_practice'][offset:offset+amount]:key_page_by_number[q['number']]=pn
+        offset+=amount
+    for q in G['grammar_practice']:
+        pn=key_page_by_number.get(q['number'])
+        check(pn is not None and norm(str(q['number'])+'. '+q['answer']) in text(pn),'Grammar primary key printed',q['number'])
+        check(pn is not None and norm(q['reason']) in text(pn),'Grammar explanation printed',q['number'])
     vocab_page=one(section='Vocabulary')
     check([v['number'] for v in G['vocabulary']]==list(range(1,41)),'vocabulary1-40')
     check([sum(v['week']==w for v in G['vocabulary']) for w in range(1,5)]==[10]*4,'ten vocab/week')
@@ -159,7 +167,7 @@ def main():
         im=Image.open(io.BytesIO(d.extract_image(xref)['image'])).convert('RGB')
         by_hash[hashlib.sha256(im.tobytes()).hexdigest()]={'xref':xref,'size':list(im.size)}
     used=[f'prompt_{i:02}.png' for i in range(1,13)]+['grammar_'+k+'.png' for k in note_keys]+['listening.png'];assets=[]
-    check(len(used)==15,'15 required image assets')
+    check(len(used)==19,'19 required image assets')
     for name in used:
         path=BASE/'assets'/name;check(path.is_file(),'required art file exists',name)
         if not path.is_file():continue
@@ -168,7 +176,7 @@ def main():
         if h in by_hash:assets.append({'file':name,'pixel_sha256':h,**by_hash[h]})
     report={'status':'passed' if not errors else 'failed','checked_at_utc':datetime.now(timezone.utc).isoformat(),'pdf':PDF.name,'bytes':PDF.stat().st_size,'sha256':digest,'pages':len(d),'check_count':check_count,'errors':errors,'fonts':fonts,'text_overlap_count':len(overlaps),'max_logged_text_bottom':max(a['top']+a['h'] for a in log),'recoverable_images':len(assets),'reading_primary_answers_checked_in_passages':reading_count,'vocabulary_items':len(G['vocabulary']),'vocabulary_kinds':dict(kinds),'cjk_glyph_spans_checked':cjk_count,'grammar_items':len(G['grammar_practice']),'essay_model_word_counts':counts,'listening_items':len(answers),'transcript_utterances_checked':len(utterances),'scope':'Automated source/extracted-text/log-geometry/font/image-integrity checks only. No image-text proofreading, semantic uniqueness, paraphrase quality, audio matching or human visual-inspection claim.'}
     (BASE/'master_checks.json').write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding='utf-8')
-    if not errors:(BASE/'asset_manifest.json').write_text(json.dumps({'pdf_sha256':digest,'assets':assets},indent=2),encoding='utf-8')
+    if not errors:(BASE/'asset_manifest.json').write_text(json.dumps({'pdf_sha256':digest,'pages':len(d),'image_count':len(assets),'assets':assets},indent=2),encoding='utf-8')
     print(json.dumps(report,ensure_ascii=False))
     if errors:raise SystemExit(1)
 

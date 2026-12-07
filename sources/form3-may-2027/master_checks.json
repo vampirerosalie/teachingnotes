@@ -1,11 +1,11 @@
 {
   "status": "passed",
-  "checked_at_utc": "2026-12-07T07:45:18.878333+00:00",
+  "checked_at_utc": "2026-12-07T09:09:09.354354+00:00",
   "pdf": "Form_3_English_May_2027_Unit_9.pdf",
-  "bytes": 25074135,
-  "sha256": "7510f032aef489873feb557c18a9628913a34b646ae296e5bc8c68a805d1f214",
-  "pages": 46,
-  "check_count": 1373,
+  "bytes": 34717923,
+  "sha256": "e5d85729b7939aedf6682d1416699915ce4393e6945df8d5ff27673ed3334579",
+  "pages": 56,
+  "check_count": 1550,
   "errors": [],
   "fonts": [
     "SimSun-0",
@@ -15,7 +15,7 @@
   ],
   "text_overlap_count": 0,
   "max_logged_text_bottom": 784.0,
-  "recoverable_images": 15,
+  "recoverable_images": 19,
   "reading_primary_answers_checked_in_passages": 20,
   "vocabulary_items": 40,
   "vocabulary_kinds": {
@@ -25,7 +25,7 @@
     "idiom": 2
   },
   "cjk_glyph_spans_checked": 44,
-  "grammar_items": 20,
+  "grammar_items": 44,
   "essay_model_word_counts": [
     120
   ],

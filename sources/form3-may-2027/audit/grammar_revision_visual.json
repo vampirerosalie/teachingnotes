@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "pdf_sha256": "e5d85729b7939aedf6682d1416699915ce4393e6945df8d5ff27673ed3334579",
+  "checked_at_utc": "2026-12-07T09:10:32.868199+00:00",
+  "new_pages_reviewed": [
+    18,
+    19,
+    20,
+    21,
+    24,
+    25,
+    26,
+    44,
+    45,
+    46
+  ],
+  "method": "Poppler 1500px full-page review of all10addedpages; final18/19 rerendered and reread after reminder enlargement. Original46 reviewed separately; final54unchangedpages bound through exact pixel delta.",
+  "new_notes": "English/Chinese rules and examples visually read against source, corrected extra hand on p20, enlarged p18/19 reminders.",
+  "practice": "Eight questions per page; 12.8pt question text; long inline blanks, 31pt ruled-line intervals, no crowding or clipping.",
+  "answers": "24keys and English explanations present; variants match prompts.",
+  "whole_packet_evidence": [
+    "grammar_revision_unchanged_visual.json",
+    "grammar_revision_render_delta.json",
+    "revision_preservation_checks.json"
+  ],
+  "second_renderer": "PyMuPDF retained vocabulary37 reviewed separately; images checked both as originals and embedded Poppler renders."
+}

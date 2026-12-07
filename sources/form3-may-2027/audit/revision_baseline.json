@@ -1,0 +1,3062 @@
+{
+  "created_at_utc": "2026-12-07T08:53:27.498495+00:00",
+  "original_pdf_sha256": "7510f032aef489873feb557c18a9628913a34b646ae296e5bc8c68a805d1f214",
+  "original_pdf_bytes": 25074135,
+  "original_pages": 46,
+  "sources": {
+    "reading.json": {
+      "part1": [
+        {
+          "number": 1,
+          "stimulus": {
+            "kind": "notice",
+            "title": "COMMUNITY DEVICE CLINIC",
+            "lines": [
+              "Saturday, 9 a.m.–noon. Volunteers will examine small devices with their owners and explain possible repairs. Replacement parts are charged separately.",
+              "Book a time online and bring the device with its charger. If it cannot be repaired during your appointment, you may be advised to visit a repair shop. Please do not leave items at the hall."
+            ]
+          },
+          "question": "What should a visitor expect from an appointment?",
+          "options": [
+            "A diagnosis and advice, with any new parts paid for separately.",
+            "A completed repair, provided the device is brought with its charger.",
+            "A place to leave the device until a volunteer has finished repairing it."
+          ],
+          "answer": "A",
+          "reason": "Volunteers examine the device with its owner and explain possible repairs. A repair is not guaranteed, parts cost extra, and devices must not be left at the hall."
+        },
+        {
+          "number": 2,
+          "stimulus": {
+            "kind": "chat",
+            "title": "SCIENCE PRESENTATION",
+            "lines": [
+              "Mira: I downloaded our slides yesterday. Shall I add the final diagram to my copy?",
+              "Jin: I corrected two labels this morning. Use the shared version instead, or those corrections will be lost.",
+              "Mira: Should I change the title too?",
+              "Jin: Leave it for now. Add the diagram and send me the link before lunch."
+            ]
+          },
+          "question": "What does Jin want Mira to do?",
+          "options": [
+            "Add the diagram to yesterday's copy, then send it for the labels to be corrected.",
+            "Change the title in the shared version before adding the diagram.",
+            "Add the diagram to the current shared version without changing the title."
+          ],
+          "answer": "C",
+          "reason": "The shared version contains Jin's latest corrections. Mira should add the diagram there, leave the title unchanged and send its link before lunch."
+        },
+        {
+          "number": 3,
+          "stimulus": {
+            "kind": "timetable",
+            "title": "DIGITAL LAB: TASTER SESSIONS",
+            "lines": [
+              "Each session lasts 45 minutes. Allow 15 minutes to move between rooms. Sara is free from 10 a.m. to noon and wants to try two activities."
+            ],
+            "headers": [
+              "Activity",
+              "Start times"
+            ],
+            "rows": [
+              [
+                "Animation",
+                "10.00 / 11.15"
+              ],
+              [
+                "Coding",
+                "10.45 / 11.00"
+              ],
+              [
+                "Sound editing",
+                "9.30 / 11.30"
+              ]
+            ]
+          },
+          "question": "Which plan meets all of Sara's requirements?",
+          "options": [
+            "Animation at 10.00, then coding at 10.45.",
+            "Animation at 10.00, then coding at 11.00.",
+            "Coding at 10.45, then sound editing at 11.30."
+          ],
+          "answer": "B",
+          "reason": "Animation finishes at 10.45, allowing fifteen minutes to reach coding at 11.00, which ends at 11.45. A allows no transfer time; C allows no transfer time and finishes after noon."
+        },
+        {
+          "number": 4,
+          "stimulus": {
+            "kind": "email",
+            "title": "FROM: AISHA  |  TO: BEN",
+            "lines": [
+              "Hi Ben,",
+              "The captions match our video, but viewers have to read them too quickly. Keep the wording we agreed on and let each caption stay on screen longer. Please send me that version before we add music, so I can check the timing without distractions.",
+              "Thanks,",
+              "Aisha"
+            ]
+          },
+          "question": "Which change is Aisha asking Ben to make first?",
+          "options": [
+            "Reduce the amount of text so each caption can be read more quickly.",
+            "Add background sound before checking how long the captions remain visible.",
+            "Adjust the display time while keeping the approved caption text."
+          ],
+          "answer": "C",
+          "reason": "Aisha wants each existing caption displayed for longer, with its wording unchanged. Music should be added only after she has checked the timing."
+        },
+        {
+          "number": 5,
+          "stimulus": {
+            "kind": "poster",
+            "title": "OLD DEVICES, NEW POSSIBILITIES",
+            "lines": [
+              "Our collection accepts phones and tablets, including ones that no longer work. We cannot accept loose batteries.",
+              "Ask an adult to remove personal files before donation. Chargers may be donated on their own; label which device they fit. Volunteers will sort the equipment on Friday, then send it to an approved recycling centre."
+            ]
+          },
+          "question": "Which donation meets the collection conditions?",
+          "options": [
+            "A charger without a phone, clearly labelled with the device it fits.",
+            "A working tablet whose owner expects volunteers to delete its personal files.",
+            "A phone battery removed from its device and labelled with the model name."
+          ],
+          "answer": "A",
+          "reason": "A charger may be donated on its own if its compatible device is identified. Personal files must be removed before donation, and loose batteries are not accepted."
+        },
+        {
+          "number": 6,
+          "stimulus": {
+            "kind": "service_note",
+            "title": "LAPTOP REPAIR: COLLECTION NOTE",
+            "lines": [
+              "Your laptop is ready. Bring this note when you collect it.",
+              "The charging fault has been repaired and tested. We have not installed the optional storage upgrade because it would exceed the amount you approved. Your original files remain on the laptop. If you still want the upgrade, contact us for a separate quotation."
+            ]
+          },
+          "question": "What does the note tell the laptop's owner?",
+          "options": [
+            "The laptop is being kept until the owner approves the additional storage cost.",
+            "The necessary repair is finished, while the extra improvement needs a new price agreement.",
+            "The storage improvement has been completed without affecting the owner's files."
+          ],
+          "answer": "B",
+          "reason": "The repaired laptop can be collected now. The optional upgrade was not installed because it exceeded the approved budget and needs a separate quotation."
+        },
+        {
+          "number": 7,
+          "stimulus": {
+            "kind": "journal",
+            "title": "OUR ROBOT TEST",
+            "lines": [
+              "Our robot crossed the classroom without difficulty. At the exhibition, it stopped at the first dark stripe on the floor. We had only tested it on plain tiles. Once we included several floor patterns in our tests, we found the problem. Next time, a successful trial will be the start of our checking, not the end."
+            ]
+          },
+          "question": "What lesson does the writer draw from the experience?",
+          "options": [
+            "The team should repeat its original trial more often before showing the robot.",
+            "A successful result should be checked under a wider range of conditions.",
+            "An exhibition floor should be changed to match the surface used for testing."
+          ],
+          "answer": "B",
+          "reason": "The robot worked on plain tiles but failed on a patterned floor. Testing more conditions exposed a problem that repeating the same classroom trial could miss."
+        },
+        {
+          "number": 8,
+          "stimulus": {
+            "kind": "course_list",
+            "title": "AFTER-SCHOOL DIGITAL COURSES",
+            "lines": [
+              "Leo is a beginner. He can attend only on Tuesday and needs to borrow a computer."
+            ],
+            "headers": [
+              "Course",
+              "Day",
+              "Details"
+            ],
+            "rows": [
+              [
+                "First Steps",
+                "Tuesday",
+                "Beginners; bring a laptop"
+              ],
+              [
+                "Create Together",
+                "Tuesday",
+                "Beginners; computers supplied"
+              ],
+              [
+                "Digital Studio",
+                "Thursday",
+                "Beginners; computers supplied"
+              ]
+            ]
+          },
+          "question": "Which course is suitable for Leo?",
+          "options": [
+            "First Steps",
+            "Digital Studio",
+            "Create Together"
+          ],
+          "answer": "C",
+          "reason": "Create Together accepts beginners, runs on Tuesday and supplies computers. First Steps requires his own laptop; Digital Studio runs on a day he cannot attend."
+        },
+        {
+          "number": 9,
+          "stimulus": {
+            "kind": "review",
+            "title": "REVIEW: WORD TRAIL APP",
+            "lines": [
+              "I download the week's exercises at school and practise on the bus without using mobile data. My scores appear straight away, but my teacher cannot see them until I connect again. The app suits my journey, although I have to remember that completing an exercise is not the same as sending the result."
+            ]
+          },
+          "question": "What must the reviewer remember after practising on the bus?",
+          "options": [
+            "Reconnect later so that the completed work becomes visible to the teacher.",
+            "Repeat the exercises online so that the app can calculate a score.",
+            "Remain connected during the exercises if the teacher needs to receive the results."
+          ],
+          "answer": "A",
+          "reason": "Exercises and scores work offline once downloaded, but results are sent to the teacher only after reconnection. The work does not have to be repeated or completed while online."
+        },
+        {
+          "number": 10,
+          "stimulus": {
+            "kind": "message",
+            "title": "FROM THE SCHOOL LIBRARIAN",
+            "lines": [
+              "The new self-service scanner is being tested this week. You may use it to borrow books, but please return books at the desk as usual.",
+              "Keep your printed receipt until Friday. If an item appears on your account after you have brought it back, show the receipt to a member of staff so we can check the record."
+            ]
+          },
+          "question": "Why are pupils asked to keep their receipts?",
+          "options": [
+            "To confirm that the scanner accepted a book when they returned it.",
+            "To check that newly borrowed books have been removed from their accounts.",
+            "To help staff investigate a possible error in a borrowing record."
+          ],
+          "answer": "C",
+          "reason": "The receipt helps staff check an item that is still shown on an account after being returned. Returns continue at the desk, and the receipt is not permission to borrow."
+        },
+        {
+          "number": 11,
+          "stimulus": {
+            "kind": "instructions",
+            "title": "SAVE YOUR CLUB POSTER",
+            "lines": [
+              "Keep a copy in the editable project format before exporting the finished poster as a PDF. Send only the PDF to the printer.",
+              "If the meeting details change later, update the saved project and export a new PDF. The exported file is for printing; it does not replace your working copy."
+            ]
+          },
+          "question": "Why should the club keep both versions of the poster?",
+          "options": [
+            "One preserves the ability to make changes; the other supplies the printer with the finished layout.",
+            "One is sent to the printer; the other is kept only until the first printed copy has arrived.",
+            "One records the original details; the other should be edited directly whenever the meeting changes."
+          ],
+          "answer": "A",
+          "reason": "The editable project is retained for future changes, while the PDF is supplied for printing. The project must remain available, and later changes are made there before a new PDF is exported."
+        },
+        {
+          "number": 12,
+          "stimulus": {
+            "kind": "announcement",
+            "title": "STUDENT INVENTION SHOWCASE",
+            "lines": [
+              "Shortlisted teams will demonstrate their models to visitors next month. Selection is based on how clearly a model addresses a need, not on how many features it contains.",
+              "Models do not have to work perfectly yet. Teams must explain one limitation and describe the next test they plan to carry out. Commercially bought models cannot be entered."
+            ]
+          },
+          "question": "Which team best meets the showcase requirements?",
+          "options": [
+            "A team with a purchased model that demonstrates several useful functions reliably.",
+            "A team with its own useful model, an identified weakness and a plan to investigate it.",
+            "A team with its own complex model that presents its successes without discussing remaining faults."
+          ],
+          "answer": "B",
+          "reason": "The showcase accepts imperfect student-made models if teams explain a limitation and a future test. Bought models are excluded, and a high number of features does not replace that explanation."
+        }
+      ],
+      "part2": {
+        "title": "Old Machines, New Questions",
+        "paragraphs": [
+          "Our technology club organised a small exhibition about tools used before smartphones became common. The first machines [[13|was]] displayed beside photographs that had been [[14|take]] in local offices many years earlier. Short labels were written [[15|from]] club members so visitors could understand how each object had been used.",
+          "We did not want the exhibition to become a row of unfamiliar objects. Visitors could [[16|compares]] an old address book with a contact list on a screen. Some information [[17|were]] easier to find digitally, but the paper book could be opened without a charged battery. We asked people to think about both advantages and disadvantages.",
+          "Each pair checked [[18|they]] display before the doors opened. My partner brought [[19|a]] old calculator that still worked. When a visitor explained how similar machines had been used in her shop, we listened [[20|careful]]. Her story showed us why a simple object could once have seemed surprising.",
+          "By the end of the afternoon, we enjoyed [[21|explain]] the differences between the objects rather than just naming them. Several visitors asked whether older equipment can be [[22|reuse]] instead of thrown away. We added their questions to a board for our next club meeting. The exhibition had made us curious about the choices behind the technology we use every day."
+        ],
+        "answers": [
+          {
+            "number": 13,
+            "correction": "were",
+            "reason": "Machines is plural, so the past passive needs were displayed."
+          },
+          {
+            "number": 14,
+            "correction": "taken",
+            "reason": "Had been is followed by the past participle taken in the passive."
+          },
+          {
+            "number": 15,
+            "correction": "by",
+            "reason": "By introduces the agent who performed the action: club members. From cannot introduce the writer of these labels in this passive construction."
+          },
+          {
+            "number": 16,
+            "correction": "compare",
+            "reason": "The modal could is followed by the base form compare."
+          },
+          {
+            "number": 17,
+            "correction": "was",
+            "reason": "Information is an uncountable singular noun, so it takes was."
+          },
+          {
+            "number": 18,
+            "correction": "their",
+            "reason": "The possessive determiner their is needed before display."
+          },
+          {
+            "number": 19,
+            "correction": "an",
+            "reason": "Old begins with a vowel sound, so the article must be an."
+          },
+          {
+            "number": 20,
+            "correction": "carefully",
+            "reason": "The adverb carefully describes how the pupils listened."
+          },
+          {
+            "number": 21,
+            "correction": "explaining",
+            "reason": "Enjoyed is followed by an -ing form."
+          },
+          {
+            "number": 22,
+            "correction": "reused",
+            "reason": "The modal passive uses can be followed by a past participle: reused."
+          }
+        ]
+      },
+      "part3": {
+        "title": "A Map More People Could Use",
+        "paragraphs": [
+          "A local museum invited our design club to improve its visitor map. The existing version was colourful, but its small labels were difficult to read. A phone app had been suggested, yet some visitors did not carry smartphones. The museum wanted a guide that could be used without a screen. Our group began by watching where visitors stopped and asked staff for directions, rather than immediately choosing a piece of equipment.",
+          "We borrowed a plan of the building from the reception desk. Before producing anything, we invited two visitors with limited sight to describe how they found their way around unfamiliar places. Their advice helped us reduce the map to the main rooms and routes. Our first model was made from cardboard, which was cheap enough to cut up and change. Raised arrows showed the direction of travel, while different textures marked entrances and stairways.",
+          "The first trial lasted six minutes. One participant followed an arrow that seemed to lead straight through a wall. We had placed two rooms too close together, so the entrance between them was difficult to distinguish. Moving them apart on the map solved the problem. This taught us that a map did not need to copy every distance exactly in order to give useful directions. It needed to make important choices clear.",
+          "Once the layout had been improved, a local college helped us produce stronger copies using a three-dimensional printer. Each copy had an orange band along the edge nearest the user, making it easier to start with the map facing the right way. Large-print sheets were provided alongside the maps for people who wanted written room names. Visitors could collect both from the museum's front lobby. We checked the raised shapes after printing because even a small rough edge could make them uncomfortable to touch.",
+          "During the first month, visitors returned completed feedback cards to a box beside the exit. The museum's education officer reviewed the suggestions with us each Friday. A useful suggestion led us to add a symbol for the lift. The project was not finished when the printer stopped: we still needed to discover whether our design helped the people who would use it."
+        ],
+        "questions": [
+          {
+            "number": 23,
+            "prompt": "Source of the building layout used at the start",
+            "answer": "reception desk",
+            "alternatives": [
+              "the reception desk"
+            ],
+            "reason": "The club borrowed the building plan from the reception desk."
+          },
+          {
+            "number": 24,
+            "prompt": "Number of people consulted about navigating with reduced vision",
+            "answer": "two",
+            "alternatives": [
+              "two visitors",
+              "2",
+              "2 visitors"
+            ],
+            "reason": "Two visitors with limited sight advised the club before anything was produced."
+          },
+          {
+            "number": 25,
+            "prompt": "Inexpensive material used for the version that could easily be altered",
+            "answer": "cardboard",
+            "reason": "The first model was cardboard because it was cheap enough to cut up and change."
+          },
+          {
+            "number": 26,
+            "prompt": "Features indicating which way a person should move",
+            "answer": "raised arrows",
+            "reason": "Raised arrows showed travel direction; textures identified entrances and stairways."
+          },
+          {
+            "number": 27,
+            "prompt": "Length of the initial practical test",
+            "answer": "six minutes",
+            "reason": "The first trial lasted six minutes.",
+            "alternatives": [
+              "6 minutes"
+            ]
+          },
+          {
+            "number": 28,
+            "prompt": "Institution that helped manufacture more durable versions",
+            "answer": "local college",
+            "alternatives": [
+              "a local college"
+            ],
+            "reason": "A local college helped produce stronger printed copies after the layout was improved."
+          },
+          {
+            "number": 29,
+            "prompt": "Coloured feature helping a visitor position the guide correctly",
+            "answer": "orange band",
+            "alternatives": [
+              "an orange band"
+            ],
+            "reason": "The orange band belonged at the edge nearest the user, indicating the correct orientation."
+          },
+          {
+            "number": 30,
+            "prompt": "Extra resources offering room names in larger lettering",
+            "answer": "large-print sheets",
+            "reason": "Large-print sheets accompanied the maps for visitors who wanted written names."
+          },
+          {
+            "number": 31,
+            "prompt": "Place where visitors could obtain the guides and written resources",
+            "answer": "front lobby",
+            "alternatives": [
+              "the front lobby"
+            ],
+            "reason": "Both the maps and large-print sheets could be collected from the front lobby."
+          },
+          {
+            "number": 32,
+            "prompt": "Staff member who considered users' suggestions with the club",
+            "answer": "education officer",
+            "alternatives": [
+              "the education officer"
+            ],
+            "reason": "The education officer reviewed feedback with the club each Friday."
+          }
+        ]
+      },
+      "part4": {
+        "title": "The Score We Checked",
+        "paragraphs": [
+          "Nadia had volunteered to operate the electronic scoreboard at her school's charity quiz. A large screen near the entrance showed each team's running total as scores arrived from the activity stations. Her cousin played for the Green Team, which was close behind the leaders. Nadia enjoyed seeing the figures appear instantly. A teacher reminded her, however, that the screen showed provisional results until the judges had checked every score card.",
+          "Near the end, the Blue Team suddenly gained twelve points and moved well ahead. A few supporters began to celebrate. Nadia felt uneasy because she remembered entering that team's latest result only a short time earlier. Two helpers had been allowed to add scores from separate tables. When she opened the entry history, she saw the same task number listed twice for the Blue Team. The two records had been submitted less than a minute apart.",
+          "Nadia could have removed one entry immediately, but she was not certain which record was wrong. She placed a notice saying 'Results being checked' beside the screen and took the original paper cards to the chief judge. He compared them with the entry history and confirmed that a result had been counted twice. The score was corrected only after he had signed the record. Nadia's cousin asked whether the Green Team was now winning, but she said the other teams' records still needed checking.",
+          "Some pupils were impatient with the delay. Nadia explained that fast information was not always reliable information. The chief judge thanked her for keeping the original cards instead of treating the screen as proof. Before the final totals were announced, the two helpers agreed to divide the remaining cards into separate numbered piles. A coloured sticker on each completed card would show that its score had already been entered. This simple change made their responsibilities easier to follow.",
+          "The Green Team eventually finished second. Nadia was disappointed for her cousin, but she was relieved that the result could be explained. Afterwards, the teacher asked what she would change next time. She suggested rehearsing with both helpers before the event, including a deliberately repeated card, to find out how their procedure handled mistakes. She had learnt that useful technology depended on careful people as well as a quick display."
+        ],
+        "questions": [
+          {
+            "number": 33,
+            "kind": "question",
+            "prompt": "Where could spectators see the teams' changing totals?",
+            "answer": "near the entrance",
+            "reason": "The large scoreboard screen was near the entrance."
+          },
+          {
+            "number": 34,
+            "kind": "question",
+            "prompt": "What did Nadia examine to investigate the unexpected increase?",
+            "answer": "the entry history",
+            "alternatives": [
+              "entry history"
+            ],
+            "reason": "She opened the entry history and discovered two records for the same task number."
+          },
+          {
+            "number": 35,
+            "kind": "question",
+            "prompt": "What original evidence was used to verify the digital records?",
+            "answer": "the original paper cards",
+            "alternatives": [
+              "original paper cards",
+              "paper cards"
+            ],
+            "reason": "Nadia took the original paper cards to the chief judge, who compared them with the entry history."
+          },
+          {
+            "number": 36,
+            "kind": "blank",
+            "prompt": "The disputed score was changed after _____ had signed the record.",
+            "answer": "the chief judge",
+            "alternatives": [],
+            "reason": "The chief judge confirmed the duplicate and signed before the score was corrected."
+          },
+          {
+            "number": 37,
+            "kind": "question",
+            "prompt": "How were unprocessed results divided between the two helpers?",
+            "answer": "into separate numbered piles",
+            "alternatives": [
+              "separate numbered piles"
+            ],
+            "reason": "The remaining cards were divided into separate numbered piles to clarify responsibility."
+          },
+          {
+            "number": 38,
+            "kind": "blank",
+            "prompt": "Each processed card would carry _____ to prevent its result being entered again.",
+            "answer": "a coloured sticker",
+            "alternatives": [],
+            "reason": "The sticker indicated that a completed card's score had already been entered."
+          },
+          {
+            "number": 39,
+            "kind": "question",
+            "prompt": "What final position did Nadia's cousin's team achieve?",
+            "answer": "second",
+            "reason": "The Green Team, which included Nadia's cousin, finished second.",
+            "alternatives": [
+              "2nd"
+            ]
+          },
+          {
+            "number": 40,
+            "kind": "blank",
+            "prompt": "For a future practice session, Nadia proposed using _____ to test the checking procedure.",
+            "answer": "a deliberately repeated card",
+            "alternatives": [],
+            "reason": "She suggested a rehearsal including a deliberately repeated card so they could test how mistakes were handled."
+          },
+          {
+            "number": 41,
+            "kind": "vocabulary",
+            "prompt": "Find a word that means temporary and not yet final.",
+            "answer": "provisional",
+            "reason": "The displayed results were provisional until the judges checked all the score cards."
+          },
+          {
+            "number": 42,
+            "kind": "vocabulary",
+            "prompt": "Find a word that means trusted to be accurate or dependable.",
+            "answer": "reliable",
+            "reason": "Nadia contrasts fast information with reliable information while explaining the checks."
+          }
+        ]
+      },
+      "part5": [
+        {
+          "title": "The Message That Needed More",
+          "paragraphs": [
+            "Our class was sharing an online magazine with pupils at another school. I volunteered to draw the cover. After seeing my first sketch, my partner, Mei, sent a short message: 'Perhaps something simpler?' I thought she disliked everything I had done. [[43]] Before replying, I asked whether we could talk after class. I wanted to understand what she meant instead of sending an angry answer.",
+            "During the call, Mei explained that the cover would often appear as a small image on a phone. She liked the idea, but the tiny details would be difficult to see. [[44]] I had been judging the drawing at its full size on my computer. We agreed to test a version with fewer details before choosing between them.",
+            "I sent both versions to three classmates without telling them which one I preferred. I asked what they noticed first and what they thought the magazine was about. [[45]] Their answers showed that the simpler version communicated the topic more clearly, although they liked the colours in the first.",
+            "I combined those colours with the simpler design. This time, I explained the changes in my message instead of attaching the picture alone. [[46]] Mei could then comment on the decisions I had made, rather than guessing why the cover looked different.",
+            "A week later, Mei sent me an article and asked for feedback. I spotted a section that seemed confusing. [[47]] I mentioned the part I understood, identified where I lost track and asked what she wanted readers to learn. She explained her idea, and we worked on a clearer order together.",
+            "Our magazine was ready by the deadline. I still preferred talking when a comment might be misunderstood, but I no longer expected every short message to contain the whole story. [[48]] The screen had carried our words; asking questions had helped us understand each other."
+          ],
+          "options": [
+            {
+              "letter": "A",
+              "text": "The problem was how the image would be viewed, rather than the subject I had chosen."
+            },
+            {
+              "letter": "B",
+              "text": "I chose the version that received the most votes and sent it on without making any changes."
+            },
+            {
+              "letter": "C",
+              "text": "With no explanation of her reasons, I had supplied a negative explanation of my own."
+            },
+            {
+              "letter": "D",
+              "text": "I wanted to understand each cover's message, rather than find out which one people liked best."
+            },
+            {
+              "letter": "E",
+              "text": "I included what our classmates had noticed and how that had influenced the new version."
+            },
+            {
+              "letter": "F",
+              "text": "Remembering my own reaction, I chose to describe the difficulty rather than dismiss her work."
+            },
+            {
+              "letter": "G",
+              "text": "I had learnt to check the meaning behind a comment before deciding how to respond."
+            },
+            {
+              "letter": "H",
+              "text": "Her explanation persuaded me to abandon the topic and start with a completely different subject."
+            }
+          ],
+          "answers": [
+            {
+              "number": 43,
+              "letter": "C",
+              "reason": "Mei's brief request lacks a reason, and the writer assumes rejection. C explains that assumption and the decision to ask for clarification instead of replying angrily."
+            },
+            {
+              "number": 44,
+              "letter": "A",
+              "reason": "Mei likes the idea but worries about tiny details on a phone. A contrasts viewing conditions with subject choice; the writer then recognises having viewed the image at full size. H wrongly changes the subject."
+            },
+            {
+              "number": 45,
+              "letter": "D",
+              "reason": "The classmates are asked what they notice and understand, not which image they prefer. D explains this method. B introduces an unsupported vote and says the chosen version was sent unchanged, contradicting the next paragraph, where the writer combines elements from both designs."
+            },
+            {
+              "number": 46,
+              "letter": "E",
+              "reason": "The writer explains changes in the accompanying message. E gives the evidence and reasoning included, enabling Mei to discuss the decisions without guessing."
+            },
+            {
+              "number": 47,
+              "letter": "F",
+              "reason": "The writer is now giving feedback and remembers the earlier hurt reaction. F explains the careful, specific response described immediately afterwards."
+            },
+            {
+              "number": 48,
+              "letter": "G",
+              "reason": "The conclusion contrasts assuming a complete meaning from a short message with asking questions. G states that lesson and leads to the final distinction between carrying words and understanding people."
+            }
+          ]
+        },
+        {
+          "title": "A Shortcut We Had to Test",
+          "paragraphs": [
+            "Our school eco-club wanted a quicker way to count the reusable bottles pupils brought each day. I found a program that could identify objects in photographs and suggested trying it. It recognised every bottle in the first picture I uploaded. [[49]] I was ready to recommend it before my friend asked what else had been in that picture.",
+            "We tried again with bottles of different shapes placed among lunch boxes and pencil cases. The program missed two bottles and counted a tall container that was not one. [[50]] The first photograph had shown a small, tidy arrangement very different from an ordinary school table.",
+            "I began changing the way we photographed the objects, hoping to improve the results. My friend suggested keeping a written count beside each photograph. [[51]] Without it, we would be judging success by whether the number on the screen looked reasonable, not by whether it was correct.",
+            "Clearer photographs helped, but arranging every item took longer than counting by hand. [[52]] A method that appeared fast at one stage might still create more work overall. We timed the whole process, including setting up the table, taking the photograph and checking the result.",
+            "At our next meeting, I presented the unsuccessful trials as well as the successful one. I expected the group to reject the idea completely. [[53]] Members suggested trying it on a smaller collection where the objects could stay in fixed positions. That would let us investigate a different use without pretending our original plan had worked.",
+            "We continued counting the daily bottles ourselves while a small team explored the new possibility. I no longer felt that a useful project had to end with a clever program doing everything. [[54]] Our tests had shown us where help was possible and where a simple method still suited the task better."
+          ],
+          "options": [
+            {
+              "letter": "A",
+              "text": "We needed an independent result to compare with whatever the software produced."
+            },
+            {
+              "letter": "B",
+              "text": "The extra preparation made us question whether we were measuring speed in the right way."
+            },
+            {
+              "letter": "C",
+              "text": "That early success had made me treat one easy example as proof of a much wider ability."
+            },
+            {
+              "letter": "D",
+              "text": "Instead, they saw the failures as information that could help them choose a more suitable task."
+            },
+            {
+              "letter": "E",
+              "text": "We had changed the conditions, revealing weaknesses that the neat first arrangement had hidden."
+            },
+            {
+              "letter": "F",
+              "text": "Understanding the limits of a tool could be as valuable as finding a new use for it."
+            },
+            {
+              "letter": "G",
+              "text": "The mistakes showed that the software had stopped working after its first successful attempt."
+            },
+            {
+              "letter": "H",
+              "text": "The group decided to replace the daily hand count and use the program on all the bottles."
+            }
+          ],
+          "answers": [
+            {
+              "number": 49,
+              "letter": "C",
+              "reason": "One successful photograph makes the writer ready to recommend the tool. C explains this premature generalisation, which the friend's question then challenges."
+            },
+            {
+              "number": 50,
+              "letter": "E",
+              "reason": "The second test includes varied shapes and other objects, exposing errors absent from the tidy first picture. E explains the effect of changed conditions; G incorrectly claims that the software stopped working."
+            },
+            {
+              "number": 51,
+              "letter": "A",
+              "reason": "The friend's written count supplies a known correct value. A explains its purpose, while the following sentence contrasts an actual check with judging whether a displayed number merely looks plausible."
+            },
+            {
+              "number": 52,
+              "letter": "B",
+              "reason": "Preparing a clearer photograph takes longer than hand counting. B introduces the need to assess total time, developed in the next two sentences. H claims a decision to replace hand counting that contradicts the final paragraph."
+            },
+            {
+              "number": 53,
+              "letter": "D",
+              "reason": "The writer expects outright rejection, but the members propose a smaller, fixed collection instead. D explains that response and links the evidence from failed trials to a better-matched task."
+            },
+            {
+              "number": 54,
+              "letter": "F",
+              "reason": "The club keeps the simple daily counting method while investigating another use. F captures the value of understanding limits, which the final sentence explains."
+            }
+          ]
+        }
+      ]
+    },
+    "listening.json": {
+      "part1": {
+        "instruction": "You will hear six short conversations, including an example. For Questions 1-5, circle the correct answer, A, B or C. You will hear each conversation twice.",
+        "example": {
+          "question": "What will Aisha do at the technology fair?",
+          "options": [
+            "Demonstrate a robot",
+            "Design a poster",
+            "Record a video"
+          ],
+          "answer": "C",
+          "dialogue": [
+            {
+              "speaker": "Ben",
+              "text": "Are you demonstrating your robot at the fair, Aisha?"
+            },
+            {
+              "speaker": "Aisha",
+              "text": "My partner knows the controls better, so he's doing that. I offered to make a poster, but the art club has already finished one."
+            },
+            {
+              "speaker": "Ben",
+              "text": "What job have you taken, then?"
+            },
+            {
+              "speaker": "Aisha",
+              "text": "I'll move between the stalls with the school's camera and record short interviews. We can use them in a video for pupils who can't come."
+            }
+          ]
+        },
+        "items": [
+          {
+            "number": 1,
+            "question": "Which device will Aisha borrow for her design project?",
+            "options": [
+              "A laptop",
+              "A tablet",
+              "An e-reader"
+            ],
+            "answer": "B",
+            "reason": "Aisha wants to draw directly on a screen with a pen. Ben offers a tablet with that feature, and she agrees to borrow it; her laptop is heavy and the e-reader is for reading.",
+            "dialogue": [
+              {
+                "speaker": "Aisha",
+                "text": "I need to sketch some ideas on the train tomorrow. My laptop works, but it would make my bag rather heavy."
+              },
+              {
+                "speaker": "Ben",
+                "text": "What about that little device you read novels on?"
+              },
+              {
+                "speaker": "Aisha",
+                "text": "It's easy to carry, but I can't draw on it. I'd like to make changes directly on a screen, rather than use a mouse."
+              },
+              {
+                "speaker": "Ben",
+                "text": "My tablet comes with a pen. You can borrow it."
+              },
+              {
+                "speaker": "Aisha",
+                "text": "That sounds right for what I need. I'll collect it this evening."
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "question": "How will Ben take his video to the club meeting?",
+            "options": [
+              "On a USB drive",
+              "On his laptop",
+              "On his phone"
+            ],
+            "answer": "A",
+            "reason": "The file is on Ben's laptop, but he will copy it to Aisha's USB drive and use the meeting-room computer. He will not carry the laptop or play the video from his phone.",
+            "dialogue": [
+              {
+                "speaker": "Aisha",
+                "text": "Is your video ready for the club meeting?"
+              },
+              {
+                "speaker": "Ben",
+                "text": "Yes, it's saved on my laptop. I was going to take the whole machine, although it's quite heavy."
+              },
+              {
+                "speaker": "Aisha",
+                "text": "There's a computer in the meeting room. Why not take my USB drive and put the video on that?"
+              },
+              {
+                "speaker": "Ben",
+                "text": "Would playing it from my phone be easier?"
+              },
+              {
+                "speaker": "Aisha",
+                "text": "We'd need a different cable. My drive works with the computer there."
+              },
+              {
+                "speaker": "Ben",
+                "text": "All right. I'll copy the file before I leave."
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "question": "Which model will Aisha build for the class display?",
+            "options": [
+              "A bridge",
+              "A robot arm",
+              "Traffic lights"
+            ],
+            "answer": "C",
+            "reason": "The bridge and robot arm have already been chosen by other pupils. Aisha decides to make a model showing how crossing signals change, which means traffic lights.",
+            "dialogue": [
+              {
+                "speaker": "Ben",
+                "text": "Have you picked something for the technology display? I saw a great model bridge online."
+              },
+              {
+                "speaker": "Aisha",
+                "text": "Sara is building one. I thought of a robot arm, but our group would then have two very similar exhibits."
+              },
+              {
+                "speaker": "Ben",
+                "text": "Could you show how something near our school works?"
+              },
+              {
+                "speaker": "Aisha",
+                "text": "Yes. The signals outside the gate could be interesting. I'll make the red, amber and green lights change in the proper order."
+              },
+              {
+                "speaker": "Ben",
+                "text": "Then visitors could press a button to ask to cross."
+              },
+              {
+                "speaker": "Aisha",
+                "text": "Exactly. That's the model I'll build."
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "question": "Which item will Ben return to the shop?",
+            "options": [
+              "A keyboard",
+              "A headset",
+              "A speaker"
+            ],
+            "answer": "B",
+            "reason": "Ben received a headset with the wrong connector and will take it back. The keyboard is a gift he is keeping; the speaker has not arrived.",
+            "dialogue": [
+              {
+                "speaker": "Aisha",
+                "text": "Did all the things you ordered for your computer arrive?"
+              },
+              {
+                "speaker": "Ben",
+                "text": "The speaker is coming tomorrow. The keyboard arrived this morning, and my sister will be pleased with it."
+              },
+              {
+                "speaker": "Aisha",
+                "text": "Isn't it for you?"
+              },
+              {
+                "speaker": "Ben",
+                "text": "No, it's her birthday present. I also got a headset for our online club meetings, but its connector doesn't fit my computer."
+              },
+              {
+                "speaker": "Aisha",
+                "text": "Will you buy an adapter?"
+              },
+              {
+                "speaker": "Ben",
+                "text": "The shop has the version I need, so I'll take this one back and exchange it."
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "question": "What will Aisha do with her photographs first?",
+            "options": [
+              "Make a backup",
+              "Edit the colours",
+              "Print the photographs"
+            ],
+            "answer": "A",
+            "reason": "Aisha wants to adjust the colours before printing, but first agrees to save a second copy of the original photographs on her external drive.",
+            "dialogue": [
+              {
+                "speaker": "Aisha",
+                "text": "I've chosen the photographs for our display. Shall I adjust the colours now?"
+              },
+              {
+                "speaker": "Ben",
+                "text": "Before changing anything, have you saved another copy of the originals?"
+              },
+              {
+                "speaker": "Aisha",
+                "text": "They're all in one folder on this computer. I was planning to print the best six once I'd edited them."
+              },
+              {
+                "speaker": "Ben",
+                "text": "Keep that plan, but put a second copy on your external drive first. Then you can go back to the originals if you need to."
+              },
+              {
+                "speaker": "Aisha",
+                "text": "You're right. I'll do that before opening the editing program."
+              }
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "instruction": "Listen to Aisha telling Ben about Technology Week at school. What problem did the pupils notice on each day? For Questions 6-10, write a letter A-H beside each day. Use each letter only once. There are two extra letters. You will hear the conversation twice.",
+        "example": {
+          "label": "Monday",
+          "answer": "B"
+        },
+        "labels": [
+          {
+            "number": 6,
+            "label": "Tuesday"
+          },
+          {
+            "number": 7,
+            "label": "Wednesday"
+          },
+          {
+            "number": 8,
+            "label": "Thursday"
+          },
+          {
+            "number": 9,
+            "label": "Friday"
+          },
+          {
+            "number": 10,
+            "label": "Saturday"
+          }
+        ],
+        "options": [
+          {
+            "letter": "A",
+            "text": "Feedback came from too few different users."
+          },
+          {
+            "letter": "B",
+            "text": "The original picture lacked detail."
+          },
+          {
+            "letter": "C",
+            "text": "There was not enough equipment to share."
+          },
+          {
+            "letter": "D",
+            "text": "The information was out of date."
+          },
+          {
+            "letter": "E",
+            "text": "The internet connection kept failing."
+          },
+          {
+            "letter": "F",
+            "text": "The text was difficult to read."
+          },
+          {
+            "letter": "G",
+            "text": "The room was booked for too little time."
+          },
+          {
+            "letter": "H",
+            "text": "The instructions were too advanced."
+          }
+        ],
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "text": "Did Technology Week give your class many problems to solve?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "Yes. On Monday we tried to enlarge an old team photograph. The editing program worked, but the tiny original had hardly any detail. Making it bigger just made the faces less clear."
+          },
+          {
+            "speaker": "Ben",
+            "text": "What happened on Tuesday?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "We followed a guide to making a website. The writer expected readers to know several computer terms already. We were beginners, so even the first step needed an explanation from our teacher."
+          },
+          {
+            "speaker": "Ben",
+            "text": "And Wednesday?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "We were sending our finished videos to the school website. They played perfectly on our computers, but every time a file was halfway through sending, we went offline. It took several attempts to get them all there."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Was Thursday's digital noticeboard better?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "It looked excellent. Then someone pointed out that the concert date had already passed. We'd taken the details from an older version of the school calendar."
+          },
+          {
+            "speaker": "Ben",
+            "text": "What did you discover on Friday?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "Our information screen had all the correct details, but visitors kept moving closer and asking what it said. We'd used tiny pale letters on a light background. It looked stylish on our own computer, but it wasn't useful from a distance."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Did you finish testing the school app on Saturday?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "We thought so. All four people who tried it knew the design because they were in our club. They found everything quickly, but that didn't tell us whether a new pupil could use it. Our teacher asked us to find people who hadn't helped make it."
+          }
+        ],
+        "answers": [
+          {
+            "number": 6,
+            "answer": "H",
+            "reason": "The guide assumed knowledge of computer terms that the beginners did not have, so its instructions were too advanced."
+          },
+          {
+            "number": 7,
+            "answer": "E",
+            "reason": "The videos worked locally, but the pupils repeatedly went offline while uploading them. The connection was the problem."
+          },
+          {
+            "number": 8,
+            "answer": "D",
+            "reason": "The concert details came from an old calendar and described a date that had already passed."
+          },
+          {
+            "number": 9,
+            "answer": "F",
+            "reason": "Tiny pale lettering on a light background forced visitors to move closer or ask for help reading it."
+          },
+          {
+            "number": 10,
+            "answer": "A",
+            "reason": "Only club members familiar with the design tried the app. Feedback from new users was still needed."
+          }
+        ]
+      },
+      "part3": {
+        "instruction": "Listen to Ben telling Aisha about a bottle handle he designed. For Questions 11-15, circle the correct answer, A, B or C. You will hear the conversation twice.",
+        "example": {
+          "question": "Where was Ben's handle printed?",
+          "options": [
+            "At a science centre",
+            "At his school",
+            "At his home"
+          ],
+          "answer": "A",
+          "dialogue": [
+            {
+              "speaker": "Aisha",
+              "text": "Did you use your school's three-dimensional printer to make the handle?"
+            },
+            {
+              "speaker": "Ben",
+              "text": "We drew the design on the school computers, but a local science centre printed it for us on Saturday. I took it home to try afterwards."
+            }
+          ]
+        },
+        "items": [
+          {
+            "number": 11,
+            "question": "What first convinced Ben that a handle would be useful?",
+            "options": [
+              "His grandfather wanted a brighter-looking bottle.",
+              "His grandfather had difficulty holding the bottle.",
+              "His grandfather needed a smaller bottle to carry."
+            ],
+            "answer": "B",
+            "reason": "Ben noticed his grandfather wrapping a cloth around the bottle to get a firmer hold. The bottle already held the amount of water he wanted; decoration had been Ben's earlier idea."
+          },
+          {
+            "number": 12,
+            "question": "What did Ben learn from testing the first handle?",
+            "options": [
+              "The bottle's measurements needed to be more exact.",
+              "The plastic needed to bend more easily.",
+              "The space for the user's hand needed checking."
+            ],
+            "answer": "C",
+            "reason": "The handle fitted the bottle as planned, but Ben's grandfather could barely get his fingers through the gap. Measuring the bottle was not enough; the user's hand also had to fit comfortably."
+          },
+          {
+            "number": 13,
+            "question": "What made his grandfather's later feedback more useful?",
+            "options": [
+              "Trying the handle during his usual activities",
+              "Hearing about the work that had gone into the design",
+              "Comparing pictures of the different versions"
+            ],
+            "answer": "A",
+            "reason": "His grandfather first admired the project after seeing pictures of its stages. After using the handle in the garden, he identified a practical problem: it caught on the bag he carried."
+          },
+          {
+            "number": 14,
+            "question": "Why will Ben alter just one feature in the next version?",
+            "options": [
+              "To shorten the wait for another printing session",
+              "To identify the effect of that particular change",
+              "To keep the design looking close to the first model"
+            ],
+            "answer": "B",
+            "reason": "Changing both the width and angle together would make it unclear which change improved comfort. Ben will change the angle alone so he can interpret the result."
+          },
+          {
+            "number": 15,
+            "question": "How does Ben now decide whether a design is successful?",
+            "options": [
+              "By considering how neat the finished object looks",
+              "By checking how quickly the object can be printed",
+              "By observing whether it helps the person using it"
+            ],
+            "answer": "C",
+            "reason": "Ben initially judged the handle by its appearance on screen. He now wants to see whether his grandfather finds it useful in everyday life, rather than judging its finish or printing speed."
+          }
+        ],
+        "dialogue": [
+          {
+            "speaker": "Aisha",
+            "text": "Why did you choose a bottle handle?"
+          },
+          {
+            "speaker": "Ben",
+            "text": "I'd seen colourful decorations for bottles online and thought of making one. Grandad likes his bottle because it holds enough water for an afternoon in the garden. But after watering the plants, he'd wrap a cloth round it to get a firmer hold. That made me think a handle would help more than decoration."
+          },
+          {
+            "speaker": "Aisha",
+            "text": "Did your first one work?"
+          },
+          {
+            "speaker": "Ben",
+            "text": "It fitted the bottle neatly. I'd measured that twice. But Grandad could barely get his fingers through the gap. On my screen, the shape had looked fine. We made the opening wider, even though I thought the original looked tidier."
+          },
+          {
+            "speaker": "Aisha",
+            "text": "Was he happy to tell you what needed improving?"
+          },
+          {
+            "speaker": "Ben",
+            "text": "At first he just said it was clever. I'd shown him pictures of all the stages, and he was impressed by the work. I left it with him for a day. After using it outside, he mentioned that the handle kept catching on his gardening bag. That was something I hadn't noticed at my desk."
+          },
+          {
+            "speaker": "Aisha",
+            "text": "What will you change next?"
+          },
+          {
+            "speaker": "Ben",
+            "text": "We only get one printing session a week, so I wanted to change the width and the angle together. My teacher asked how I'd know which change made it more comfortable. So I'll keep the width as it is and alter the angle first. Then Grandad can compare them."
+          },
+          {
+            "speaker": "Aisha",
+            "text": "It sounds as though making it is only part of the job."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Definitely. I used to judge it by how good the model looked on screen. Now I'm more interested in whether Grandad reaches for it when he goes outside. If it makes the bottle easier for him to use, that's a better result than something tidy that stays in a cupboard."
+          }
+        ]
+      },
+      "part4": {
+        "instruction": "You will hear a student asking about a school robot challenge. Complete Questions 16-20. Write no more than three words and/or a number for each answer. You will hear the conversation twice.",
+        "title": "School Robot Challenge",
+        "example": {
+          "prompt": "Month of the challenge",
+          "answer": "June"
+        },
+        "items": [
+          {
+            "number": 16,
+            "prompt": "Category Ben will enter",
+            "answer": "delivery",
+            "alternatives": [
+              "delivery robot"
+            ],
+            "reason": "Ben chooses the delivery category, in which a robot carries an object. The racing category is mentioned as another choice."
+          },
+          {
+            "number": 17,
+            "prompt": "Number of pupils in Ben's team",
+            "answer": "3",
+            "alternatives": [
+              "three"
+            ],
+            "reason": "Ben has a team of three. A fourth pupil is allowed by the rules, but his team does not need one."
+          },
+          {
+            "number": 18,
+            "prompt": "Object the robot must carry",
+            "answer": "tennis ball",
+            "alternatives": [
+              "a tennis ball"
+            ],
+            "reason": "The teacher specifies a tennis ball. A small box was used in a previous challenge and is no longer the required object."
+          },
+          {
+            "number": 19,
+            "prompt": "Day Ben's team will practise",
+            "answer": "Thursday",
+            "alternatives": [],
+            "reason": "Wednesday's session clashes with Ben's club. He accepts the Thursday session instead."
+          },
+          {
+            "number": 20,
+            "prompt": "Room for the practice session",
+            "answer": "science lab",
+            "alternatives": [
+              "the science lab",
+              "science laboratory"
+            ],
+            "reason": "The practice has moved to the science lab. The hall will be used for the challenge itself."
+          }
+        ],
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "text": "Could I ask about the robot challenge in June? My friends and I would like to enter."
+          },
+          {
+            "speaker": "Teacher",
+            "text": "Of course. There are two categories. In racing, the robot follows a marked route as quickly as possible. In delivery, it carries an object to the far end without dropping it."
+          },
+          {
+            "speaker": "Ben",
+            "text": "We've made something that moves steadily rather than quickly. Delivery would suit it better."
+          },
+          {
+            "speaker": "Teacher",
+            "text": "Fine. How many of you are working on it? You can have up to four pupils in a team."
+          },
+          {
+            "speaker": "Ben",
+            "text": "There are three of us. I can work on the wheels, and the others will build and test the holder. I don't think we need a fourth person."
+          },
+          {
+            "speaker": "Teacher",
+            "text": "That sounds sensible. Make sure the holder fits a tennis ball. It must stay on the robot throughout the route."
+          },
+          {
+            "speaker": "Ben",
+            "text": "I thought we had to carry a small box."
+          },
+          {
+            "speaker": "Teacher",
+            "text": "That was last year's object. This time we're using a tennis ball, which will be harder to keep still. You'll get a chance to try the route before the event."
+          },
+          {
+            "speaker": "Ben",
+            "text": "When can we do that?"
+          },
+          {
+            "speaker": "Teacher",
+            "text": "There's a practice on Wednesday after school, or you can come on Thursday."
+          },
+          {
+            "speaker": "Ben",
+            "text": "I have a club on Wednesday, so we'll take Thursday. Is the practice in the hall?"
+          },
+          {
+            "speaker": "Teacher",
+            "text": "The challenge itself will be. For practice, come to the science lab. We've moved the trial route there because the hall is being used for rehearsals."
+          },
+          {
+            "speaker": "Ben",
+            "text": "I'll tell the others. We'll bring our robot then."
+          }
+        ]
+      },
+      "part5": {
+        "instruction": "You will hear a teacher explaining a smart-garden trial. Complete Questions 21-25. Write no more than three words and/or a number for each answer. You will hear the announcement twice.",
+        "title": "School Smart-garden Trial",
+        "example": {
+          "prompt": "Place where the plants will be kept",
+          "answer": "greenhouse"
+        },
+        "items": [
+          {
+            "number": 21,
+            "prompt": "Length of the trial",
+            "answer": "2 weeks",
+            "alternatives": [
+              "two weeks"
+            ],
+            "reason": "The trial lasts two weeks. The teacher mentions a month only as a possible longer study in the future."
+          },
+          {
+            "number": 22,
+            "prompt": "What the sensor will measure",
+            "answer": "soil moisture",
+            "alternatives": [
+              "moisture",
+              "moisture in soil"
+            ],
+            "reason": "The sensor measures soil moisture, meaning how wet the soil is. Air temperature is not the measurement used in this trial."
+          },
+          {
+            "number": 23,
+            "prompt": "When to record readings each morning",
+            "answer": "before watering",
+            "alternatives": [],
+            "reason": "Readings must be taken before watering each morning, so pupils record the condition that determines whether water is needed."
+          },
+          {
+            "number": 24,
+            "prompt": "Where each group will enter its results",
+            "answer": "shared spreadsheet",
+            "alternatives": [
+              "a shared spreadsheet"
+            ],
+            "reason": "Pupils will enter readings in the shared spreadsheet. They may take paper notes while standing beside the plants, but these are not the final record."
+          },
+          {
+            "number": 25,
+            "prompt": "First action after noticing an unusual reading",
+            "answer": "check again",
+            "alternatives": [
+              "check them again",
+              "repeat the measurement",
+              "take another reading"
+            ],
+            "reason": "The teacher tells pupils to check again if a number is very different from previous readings. They should not delete it simply because it is unexpected."
+          }
+        ],
+        "dialogue": [
+          {
+            "speaker": "Teacher",
+            "text": "Next week we will begin our smart-garden trial in the greenhouse. You'll compare two groups of plants. One group will be watered after checking a sensor; the other will follow our usual watering routine."
+          },
+          {
+            "speaker": "Teacher",
+            "text": "The trial will last two weeks. We might carry out a longer study of a month later, but for now we need a short trial that every group can complete."
+          },
+          {
+            "speaker": "Teacher",
+            "text": "The sensor measures soil moisture. In other words, it tells us how wet the soil is. It doesn't measure the temperature of the air. Keep the plants in similar light so that the comparison is fair."
+          },
+          {
+            "speaker": "Teacher",
+            "text": "Take and record your readings before watering each morning. If you measure just afterwards, you'll mainly see the effect of the water you've just added. We want to know what the plants need first."
+          },
+          {
+            "speaker": "Teacher",
+            "text": "Each group will put its results in our shared spreadsheet. You may jot numbers on paper while you're beside the plants, but enter them in the spreadsheet during the lesson. That way, everyone can compare the same record."
+          },
+          {
+            "speaker": "Teacher",
+            "text": "If a reading is very different from yesterday's, check again. Make sure the sensor is in the right position and take another reading. An unexpected number may be real, or the equipment may have been moved. Don't remove it just because it looks unusual; keep a note of what you found and discuss it with me."
+          }
+        ]
+      }
+    },
+    "grammar_writing.json": {
+      "grammar_notes": [
+        {
+          "unit": 9,
+          "asset_key": "u9_passive_core",
+          "title": "Passive voice: focus on the action",
+          "form": "Passive: subject + be in the correct tense + past participle",
+          "reminder": "Choose be to match the time and subject. Keep the past participle: build - built; choose - chosen.",
+          "reminder_chinese": "be 要配合时态和主语；主要动词用过去分词。",
+          "sections": [
+            {
+              "heading": "Change the focus",
+              "rule": "Use the passive when the action or its receiver matters more than who does it.",
+              "chinese": "强调动作或动作的承受者时，可用被动语态。",
+              "examples": [
+                {
+                  "text": "Technicians repair these tablets.",
+                  "note": "Active: technicians do the action."
+                },
+                {
+                  "text": "These tablets are repaired by technicians.",
+                  "note": "Passive: the tablets receive the action."
+                }
+              ]
+            },
+            {
+              "heading": "Present, past and future",
+              "rule": "Use am/is/are, was/were or will be + past participle to match the time.",
+              "chinese": "现在用 am/is/are；过去用 was/were；将来用 will be，再接过去分词。",
+              "examples": [
+                {
+                  "text": "The badges are printed every Monday.",
+                  "note": "A regular present action."
+                },
+                {
+                  "text": "The first robot was tested yesterday.",
+                  "note": "A completed past action."
+                },
+                {
+                  "text": "The screen will be replaced tomorrow.",
+                  "note": "A future action."
+                }
+              ]
+            },
+            {
+              "heading": "Perfect forms",
+              "rule": "Use has/have been, had been or will have been + past participle.",
+              "chinese": "完成时的被动语态：has/have been、had been 或 will have been，再接过去分词。",
+              "examples": [
+                {
+                  "text": "The files have already been saved.",
+                  "note": "A completed result now."
+                },
+                {
+                  "text": "The files had been saved before the laptop crashed.",
+                  "note": "Complete before a past event."
+                },
+                {
+                  "text": "The files will have been saved by noon.",
+                  "note": "Complete by a future time."
+                }
+              ]
+            },
+            {
+              "heading": "By or with?",
+              "rule": "Use by for the person or thing doing the action. Use with for a tool or material.",
+              "chinese": "by 引出动作的执行者；with 引出工具或材料。",
+              "examples": [
+                {
+                  "text": "The model was built by Sara.",
+                  "note": "Sara is the maker."
+                },
+                {
+                  "text": "The screen was cleaned with a soft cloth.",
+                  "note": "The cloth is the tool."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 9,
+          "asset_key": "u9_passive_extension",
+          "title": "More passive forms",
+          "form": "Ongoing: be + being + past participle | Modal: modal + be + past participle",
+          "reminder": "After a modal, keep be: can be repaired. Compare these passive patterns: needs to be charged; enjoys being taught.",
+          "reminder_chinese": "情态动词后用 be；比较：needs to be charged、enjoys being taught。",
+          "sections": [
+            {
+              "heading": "An action in progress",
+              "rule": "Use am/is/are being for an action happening now; use was/were being for an action in progress in the past.",
+              "chinese": "现在正被……用 am/is/are being；过去当时正被……用 was/were being。",
+              "examples": [
+                {
+                  "text": "The batteries are being checked now.",
+                  "note": "The checks are in progress."
+                },
+                {
+                  "text": "The app was being updated when I arrived.",
+                  "note": "The update was in progress then."
+                }
+              ]
+            },
+            {
+              "heading": "Passives after modals",
+              "rule": "Use can, must or should + be + past participle. Keep the modal meaning.",
+              "chinese": "情态动词后接 be + 过去分词，保留原来的语气。",
+              "examples": [
+                {
+                  "text": "Passwords must be kept private.",
+                  "note": "A requirement."
+                },
+                {
+                  "text": "The cable can be replaced.",
+                  "note": "A possibility."
+                }
+              ]
+            },
+            {
+              "heading": "Passive infinitives",
+              "rule": "Use to be + past participle where a passive infinitive is needed.",
+              "chinese": "被动不定式的结构是 to be + 过去分词。",
+              "examples": [
+                {
+                  "text": "This device needs to be charged.",
+                  "note": "The device receives the action."
+                },
+                {
+                  "text": "The club hopes to be invited.",
+                  "note": "Someone may invite the club."
+                }
+              ]
+            },
+            {
+              "heading": "Passive gerunds",
+              "rule": "Use being + past participle after verbs such as enjoy or dislike.",
+              "chinese": "enjoy、dislike 等后面可用 being + 过去分词。",
+              "examples": [
+                {
+                  "text": "The pupils enjoy being taught in small groups.",
+                  "note": "Someone teaches the pupils."
+                },
+                {
+                  "text": "Tom dislikes being filmed.",
+                  "note": "Someone films Tom."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "grammar_practice": [
+        {
+          "number": 1,
+          "prompt": "The library's tablets ____________________ (check) every Friday. Use the present simple passive.",
+          "answer": "are checked",
+          "reason": "Tablets is plural. A regular passive action uses are + past participle.",
+          "cluster": "u9_passive_core"
+        },
+        {
+          "number": 2,
+          "prompt": "The first sample ____________________ (print) yesterday. Use the past simple passive.",
+          "answer": "was printed",
+          "reason": "Sample is singular. A completed action yesterday uses was + past participle.",
+          "cluster": "u9_passive_core"
+        },
+        {
+          "number": 3,
+          "prompt": "The new sensors ____________________ (deliver) next Monday. Use will in the passive.",
+          "answer": "will be delivered",
+          "reason": "The sensors receive the future action. Use will be + past participle.",
+          "cluster": "u9_passive_core"
+        },
+        {
+          "number": 4,
+          "prompt": "The files ____________________ (save) already. Use the present perfect passive.",
+          "answer": "have been saved",
+          "reason": "Files is plural, so use have been + past participle for the completed result.",
+          "cluster": "u9_passive_core"
+        },
+        {
+          "number": 5,
+          "prompt": "Complete with by or with: The school robot was built ____________________ a team of pupils.",
+          "answer": "by",
+          "reason": "The team performs the action. By introduces the makers of the robot.",
+          "cluster": "u9_passive_core"
+        },
+        {
+          "number": 6,
+          "prompt": "Complete with by or with: The dusty keys were cleaned ____________________ a small brush.",
+          "answer": "with",
+          "reason": "The brush is the tool used for cleaning, so use with.",
+          "cluster": "u9_passive_core"
+        },
+        {
+          "number": 7,
+          "prompt": "The alarm sensors ____________________ (test) now. Use the present continuous passive.",
+          "answer": "are being tested",
+          "reason": "The tests are in progress now. Plural sensors takes are being + past participle.",
+          "cluster": "u9_passive_extension"
+        },
+        {
+          "number": 8,
+          "prompt": "The app ____________________ (update) before I arrived. Use the past perfect passive.",
+          "answer": "had been updated",
+          "reason": "The update was complete before a later past event. Use had been + past participle.",
+          "cluster": "u9_passive_core"
+        },
+        {
+          "number": 9,
+          "prompt": "Correct the ONE wrong word: The best design was chose by the pupils.",
+          "answer": "chosen",
+          "reason": "Replace chose with chosen. A passive uses the past participle, not the past simple form.",
+          "cluster": "u9_passive_core"
+        },
+        {
+          "number": 10,
+          "prompt": "Correct the ONE wrong word. Use the present continuous passive: The new tablets are been checked now.",
+          "answer": "being",
+          "reason": "Replace been with being to make the requested present continuous passive: are being checked.",
+          "cluster": "u9_passive_extension"
+        },
+        {
+          "number": 11,
+          "prompt": "All visitor photographs ____________________ (delete) after the project ends. Use must in the passive.",
+          "answer": "must be deleted",
+          "reason": "Must is followed by be + past participle. The photographs receive the action.",
+          "cluster": "u9_passive_extension"
+        },
+        {
+          "number": 12,
+          "prompt": "Visitors should ____________________ (give) clear instructions. Use the passive.",
+          "answer": "be given",
+          "reason": "After should, use be + past participle. Visitors receive the instructions.",
+          "cluster": "u9_passive_extension"
+        },
+        {
+          "number": 13,
+          "prompt": "The repair is complete, and the printer is ready ____________________ (collect). Use a passive infinitive.",
+          "answer": "to be collected",
+          "reason": "The printer receives the action. The passive infinitive after ready is to be collected.",
+          "cluster": "u9_passive_extension"
+        },
+        {
+          "number": 14,
+          "prompt": "Amir hopes ____________________ (select) for the robotics team. Use a passive infinitive.",
+          "answer": "to be selected",
+          "reason": "Amir receives the action of selection. Hopes takes the infinitive to be selected.",
+          "cluster": "u9_passive_extension"
+        },
+        {
+          "number": 15,
+          "prompt": "Mina dislikes ____________________ (interrupt) while she tests her program. Use a passive gerund.",
+          "answer": "being interrupted",
+          "reason": "Dislikes takes a gerund. Mina receives the interruptions, so use being interrupted.",
+          "cluster": "u9_passive_extension"
+        },
+        {
+          "number": 16,
+          "prompt": "Lea enjoys ____________________ (ask) to test new apps. Use a passive gerund.",
+          "answer": "being asked",
+          "reason": "Enjoys takes a gerund. Someone asks Lea, so use being asked.",
+          "cluster": "u9_passive_extension"
+        },
+        {
+          "number": 17,
+          "prompt": "Rewrite in the passive. Begin with The school website. Keep all the information.\nPupils update the school website every Friday.",
+          "answer": "The school website is updated by pupils every Friday.",
+          "reason": "The present simple passive is is updated. Retain the pupils as the agent and the regular time.",
+          "cluster": "u9_passive_core",
+          "alternatives": [
+            "The school website is updated every Friday by pupils."
+          ]
+        },
+        {
+          "number": 18,
+          "prompt": "Rewrite in the passive. Begin with The broken scanner. Keep all the information.\nA technician repaired the broken scanner yesterday.",
+          "answer": "The broken scanner was repaired by a technician yesterday.",
+          "reason": "The past simple passive is was repaired. Retain the technician and yesterday.",
+          "cluster": "u9_passive_core",
+          "alternatives": [
+            "The broken scanner was repaired yesterday by a technician."
+          ]
+        },
+        {
+          "number": 19,
+          "prompt": "Rewrite in the passive. Begin with The sensors. Keep all the information.\nThe team will have tested the sensors by Friday.",
+          "answer": "The sensors will have been tested by the team by Friday.",
+          "reason": "Keep the future perfect meaning with will have been tested. Retain the team and the deadline.",
+          "cluster": "u9_passive_core",
+          "alternatives": [
+            "The sensors will have been tested by Friday by the team."
+          ]
+        },
+        {
+          "number": 20,
+          "prompt": "Rewrite using enjoys being. Keep the meaning.\nSomeone asks Sara for help with computer problems, and she likes this.",
+          "answer": "Sara enjoys being asked for help with computer problems.",
+          "reason": "Enjoys keeps the meaning of likes. Sara receives the request, so use the passive gerund being asked.",
+          "cluster": "u9_passive_extension"
+        }
+      ],
+      "vocabulary": [
+        {
+          "number": 1,
+          "week": 1,
+          "word": "device",
+          "meaning": "装置；设备",
+          "kind": "word",
+          "example": "This device measures how much water the plants receive.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 2,
+          "week": 1,
+          "word": "gadget",
+          "meaning": "小巧实用的装置",
+          "kind": "word",
+          "example": "The small gadget clips onto a bag and lights up in the dark.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 3,
+          "week": 1,
+          "word": "laptop",
+          "meaning": "笔记本电脑",
+          "kind": "word",
+          "example": "Nisha used a laptop to arrange the book titles in a list.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 4,
+          "week": 1,
+          "word": "tablet",
+          "meaning": "平板电脑",
+          "kind": "word",
+          "example": "The guide showed us a map on her tablet.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 5,
+          "week": 1,
+          "word": "battery",
+          "meaning": "电池",
+          "kind": "word",
+          "example": "The battery has enough power for the whole demonstration.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 6,
+          "week": 1,
+          "word": "microchip",
+          "meaning": "微芯片",
+          "kind": "word",
+          "example": "A microchip inside the card stores a small amount of information.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 7,
+          "week": 1,
+          "word": "remote control",
+          "meaning": "遥控器",
+          "kind": "phrase",
+          "example": "Use the remote control to lower the volume.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 8,
+          "week": 1,
+          "word": "USB stick",
+          "meaning": "U盘",
+          "kind": "phrase",
+          "example": "The teacher saved a copy of the presentation on a USB stick.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 9,
+          "week": 1,
+          "word": "password",
+          "meaning": "密码",
+          "kind": "word",
+          "example": "Choose a password that other people cannot easily guess.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 10,
+          "week": 1,
+          "word": "install",
+          "meaning": "安装",
+          "kind": "word",
+          "example": "Ask permission before you install a program on the school computer.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 11,
+          "week": 2,
+          "word": "crash",
+          "meaning": "（电脑或程序）崩溃",
+          "kind": "word",
+          "example": "Save your work regularly in case the computer crashes.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 12,
+          "week": 2,
+          "word": "develop",
+          "meaning": "开发；研制",
+          "kind": "word",
+          "example": "The team plans to develop a device that sorts used bottles.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 13,
+          "week": 2,
+          "word": "engineer",
+          "meaning": "工程师",
+          "kind": "word",
+          "example": "An engineer explained why the model needed a wider base.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 14,
+          "week": 2,
+          "word": "research",
+          "meaning": "研究",
+          "kind": "word",
+          "example": "Our research helped us compare the cost of two designs.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 15,
+          "week": 2,
+          "word": "experiment",
+          "meaning": "做实验；试验",
+          "kind": "word",
+          "example": "We experimented with different materials for the outer cover.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 16,
+          "week": 2,
+          "word": "progress",
+          "meaning": "进展；进步",
+          "kind": "word",
+          "example": "The project made good progress after we divided the tasks.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 17,
+          "week": 2,
+          "word": "laboratory",
+          "meaning": "实验室",
+          "kind": "word",
+          "example": "The new sensor was tested in a laboratory.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 18,
+          "week": 2,
+          "word": "surveillance",
+          "meaning": "监视；监控",
+          "kind": "word",
+          "example": "Surveillance cameras record activity near the entrance.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 111
+        },
+        {
+          "number": 19,
+          "week": 2,
+          "word": "evidence",
+          "meaning": "证据",
+          "kind": "word",
+          "example": "The repair team used the test results as evidence of the fault.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 111
+        },
+        {
+          "number": 20,
+          "week": 2,
+          "word": "prevent",
+          "meaning": "防止；阻止",
+          "kind": "word",
+          "example": "A padded case can help prevent damage to a tablet.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 111
+        },
+        {
+          "number": 21,
+          "week": 3,
+          "word": "software",
+          "meaning": "软件",
+          "kind": "word",
+          "example": "The same drawing software is installed on all six computers.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 116
+        },
+        {
+          "number": 22,
+          "week": 3,
+          "word": "data",
+          "meaning": "数据；资料",
+          "kind": "word",
+          "example": "We used the data from our survey to make a chart.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 116
+        },
+        {
+          "number": 23,
+          "week": 3,
+          "word": "interactive",
+          "meaning": "互动的",
+          "kind": "word",
+          "example": "The museum has an interactive display that visitors can control.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 114
+        },
+        {
+          "number": 24,
+          "week": 3,
+          "word": "solar-powered",
+          "meaning": "太阳能驱动的",
+          "kind": "word",
+          "example": "The solar-powered lamp stores energy during the day.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 114
+        },
+        {
+          "number": 25,
+          "week": 3,
+          "word": "headphones",
+          "meaning": "头戴式耳机",
+          "kind": "word",
+          "example": "I listened through headphones so that the recording would not disturb others.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 115
+        },
+        {
+          "number": 26,
+          "week": 3,
+          "word": "headset",
+          "meaning": "耳麦；带麦克风的耳机",
+          "kind": "word",
+          "example": "A headset lets the volunteer listen and speak during an online call.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 115
+        },
+        {
+          "number": 27,
+          "week": 3,
+          "word": "communicate with",
+          "meaning": "与……交流",
+          "kind": "phrase",
+          "example": "We communicate with the other group through a shared notice board.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 116
+        },
+        {
+          "number": 28,
+          "week": 3,
+          "word": "rely on",
+          "meaning": "依靠；依赖",
+          "kind": "phrase",
+          "example": "Do not rely on one copy of an important document.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 116
+        },
+        {
+          "number": 29,
+          "week": 3,
+          "word": "concerned about",
+          "meaning": "对……担忧",
+          "kind": "phrase",
+          "example": "The pupils were concerned about the amount of electronic waste.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 116
+        },
+        {
+          "number": 30,
+          "week": 3,
+          "word": "lead to",
+          "meaning": "导致；引起",
+          "kind": "phrase",
+          "example": "A loose connection can lead to problems with the sound.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 116
+        },
+        {
+          "number": 31,
+          "week": 4,
+          "word": "log in",
+          "meaning": "登录",
+          "kind": "phrasal verb",
+          "example": "Log in with the account your teacher has given you.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 112
+        },
+        {
+          "number": 32,
+          "week": 4,
+          "word": "set off",
+          "meaning": "触发（警报）",
+          "kind": "phrasal verb",
+          "example": "Smoke from the burnt toast set off the kitchen alarm.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 111
+        },
+        {
+          "number": 33,
+          "week": 4,
+          "word": "put in",
+          "meaning": "安装（设备）",
+          "kind": "phrasal verb",
+          "example": "The school plans to put in new lights above the worktables.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 111
+        },
+        {
+          "number": 34,
+          "week": 4,
+          "word": "try out",
+          "meaning": "试用；测试",
+          "kind": "phrasal verb",
+          "example": "Visitors can try out the drawing app before deciding to buy it.",
+          "provenance": "book vocabulary/context",
+          "printed_page": 114
+        },
+        {
+          "number": 35,
+          "week": 4,
+          "word": "back up",
+          "meaning": "备份",
+          "kind": "phrasal verb",
+          "example": "Back up the finished project before making more changes.",
+          "provenance": "original topic extension",
+          "printed_page": null
+        },
+        {
+          "number": 36,
+          "week": 4,
+          "word": "plug in",
+          "meaning": "接通电源；插上插头",
+          "kind": "phrasal verb",
+          "example": "The screen will not work until someone plugs in the cable.",
+          "provenance": "original topic extension",
+          "printed_page": null
+        },
+        {
+          "number": 37,
+          "week": 4,
+          "word": "switch on",
+          "meaning": "打开（电器）",
+          "kind": "phrasal verb",
+          "example": "Switch on the microphone before you begin the sound test.",
+          "provenance": "original topic extension",
+          "printed_page": null
+        },
+        {
+          "number": 38,
+          "week": 4,
+          "word": "shut down",
+          "meaning": "关闭（电脑或系统）",
+          "kind": "phrasal verb",
+          "example": "Save your files before you shut down the computer.",
+          "provenance": "original topic extension",
+          "printed_page": null
+        },
+        {
+          "number": 39,
+          "week": 4,
+          "word": "on the same wavelength",
+          "meaning": "想法一致；有共识",
+          "kind": "idiom",
+          "example": "We were on the same wavelength and quickly agreed on a design.",
+          "provenance": "original topic extension",
+          "printed_page": null
+        },
+        {
+          "number": 40,
+          "week": 4,
+          "word": "get one's wires crossed",
+          "meaning": "发生误会；理解有偏差",
+          "kind": "idiom",
+          "example": "We got our wires crossed: I meant Friday, but you thought I meant Thursday.",
+          "provenance": "original topic extension",
+          "printed_page": null
+        }
+      ],
+      "email": {
+        "number": 1,
+        "sender": "Nisha",
+        "title": "Choosing a device for a book swap",
+        "prompt": "I'm helping to organise a book swap at school. I can borrow either a tablet or a laptop to make posters and keep a list of books. Which should I choose, and why? What should I do before our first meeting?",
+        "instruction": "In about 80 words, write an email to Nisha.",
+        "incoming_greeting": "Hi,",
+        "incoming_signoff": "Nisha",
+        "model": "Hi Nisha,\n\nI'd choose the laptop because its keyboard will make the book list easier to update. You can compare poster designs on a larger screen.\n\nBefore our first meeting, check that the laptop has the programs you need. Make a list with columns for book titles and owners, then save a backup copy. Borrowing equipment will keep the project cheap. We could make signs together. I can help you test the printer after class on Thursday.\n\nSee you,\nSam",
+        "model_word_count": 80,
+        "planning": [
+          "Choose one device.",
+          "Explain how it meets the two project needs.",
+          "Suggest a realistic action before the first meeting."
+        ],
+        "teaching_points": [
+          "Either a tablet or a laptop is acceptable if the reasons match the task.",
+          "Answer the device choice, the reasons and the preparation request. Keep a friendly email tone.",
+          "Use a greeting and a left-aligned sign-off. The model gives a possible response, not the only answer."
+        ],
+        "unit": 9,
+        "genre": "informal email giving advice",
+        "curriculum_adaptation": "Original approximately 80-word email adapting the Unit9 equipment-comparison and reason-giving aims. It is not the textbook writing exercise."
+      },
+      "essays": [
+        {
+          "number": 2,
+          "title": "A Useful Invention for Our School",
+          "prompt": "Your class is discussing useful inventions. In about 120 words, write an essay about an invention you would like your school to have. You must use the notes below.",
+          "notes": [
+            "What would your invention be?",
+            "Where would it be used?",
+            "Who would use it?",
+            "How would it work?",
+            "Why would it help your school?"
+          ],
+          "planning": [
+            "Introduce one clear invention and its location.",
+            "Name the users and explain the main action in simple steps.",
+            "Explain its practical benefit with a relevant example or limitation."
+          ],
+          "model": "I would like our school to have an automatic light controller. It would be installed in classrooms, where lights are sometimes left on after everyone has gone home.\n\nTeachers and pupils would use it. A sensor would detect whether anyone was in the room. If the classroom stayed empty for ten minutes, the lights would switch off. A wall button would let teachers turn them on whenever necessary.\n\nThis invention would save electricity and remind us to use energy responsibly. Our science club could compare the school's electricity use before and after installation. However, the device would need regular checks. I would test it in one classroom first, so that any problems could be corrected before it was used elsewhere.",
+          "model_word_count": 120,
+          "teaching_points": [
+            "An imagined invention is acceptable. Judge clarity and relevance rather than technical sophistication.",
+            "Use would to describe an imagined design; use the passive only where it helps explain the location or process.",
+            "Develop all five notes. Accept different sensible inventions and do not require a particular device or technical vocabulary."
+          ],
+          "checklist": [
+            "I have answered all five guiding questions.",
+            "I have explained how the invention works and why it is useful.",
+            "I have grouped my ideas into clear paragraphs.",
+            "I have checked verb forms, spelling and punctuation."
+          ],
+          "unit": 9,
+          "genre": "guided explanatory essay",
+          "curriculum_adaptation": "Original approximately 120-word guided essay adapting Unit9 technology, equipment choices and explaining reasons. The textbook Unit9 writing pages teach sentence transformation, so this is a requested format adaptation, not a reproduction."
+        }
+      ],
+      "writing_planning": {
+        "title": "Writing - Planning your answer",
+        "instruction": "Plan a short reply for the email and clear paragraphs for the essay.",
+        "point_reason_detail": [
+          "Point: give your choice or introduce your invention.",
+          "Reason: explain how it meets a need.",
+          "Detail: add a useful action, example or result."
+        ],
+        "short_point": "I would choose a laptop.",
+        "developed_point": "I would choose a laptop because its keyboard makes a long book list easier to update. We can use it to design the posters too.",
+        "checklist": [
+          "Email: answer every request and give relevant reasons.",
+          "Email: include a friendly greeting and sign-off; aim for about 80 words.",
+          "Essay: use all five guiding questions and group related ideas.",
+          "Essay: write about 120 words; check links, verb forms and punctuation."
+        ],
+        "footer_note": "Use an email greeting and sign-off only for Task 1. Task 2 is an essay.",
+        "tasks": [
+          {
+            "number": 1,
+            "format": "Email",
+            "target_words": 80,
+            "order": "Greeting → choice and reasons → preparation → sign-off"
+          },
+          {
+            "number": 2,
+            "format": "Essay",
+            "target_words": 120,
+            "order": "Invention and place → users and operation → benefits"
+          }
+        ]
+      },
+      "metadata": {
+        "month": "May",
+        "year": 2027,
+        "units": [
+          9
+        ],
+        "expected_pdf_pages": 46,
+        "grammar_art_keys": [
+          "u9_passive_core",
+          "u9_passive_extension"
+        ],
+        "source_notes": "source_notes.json",
+        "provenance": "Original teaching explanations, practice, examples and writing models aligned to Unit9. May is a pacing choice; Units10 and11 remain in the Form3 scheme of work.",
+        "builder_changes": [
+          "Render exactly two whole-page grammar note assets using the supplied keys.",
+          "Keep 20 grammar questions and four vocabulary weeks of ten items. Retain kind metadata internally but display no PV/ID/phrase labels or legend.",
+          "Writing planning page20; email page21; one essay task page22; plain ruled continuation page23. Do not duplicate the essay task or bubble map on the continuation.",
+          "The incoming email body is email.prompt only. Add its greeting and left-aligned sign-off separately; print the instruction as the exact single line provided.",
+          "The essays array contains exactly one essay with number2 and five complete WH questions. Do not reuse April wording about two essays.",
+          "Update answer keys and models to this file; display model word counts consistently with the documented counting method."
+        ]
+      },
+      "teacher_aid": {
+        "grammar_transformations_acceptance": "For Questions17-20, also accept grammatical rewrites that use the required form and preserve the meaning. Questions17-19 require the original agent and time. Accept normal changes in adverb position and sentence-final punctuation.",
+        "grammar_coverage": "Core notes cover passive focus, simple present/past, future, present/past/future perfect and by/with. Supported extension notes cover continuous, modal, infinitive and gerund passives. Past perfect is supported by textbookp113 E7; future perfect byp113 F4. The two-page division is our teaching arrangement.",
+        "vocabulary_classification": "Classification is internal metadata only. Prepositional verb combinations such as communicate with and rely on are phrases, not labelled as phrasal verbs. The two idioms are explicitly taught extensions, not claimed as literal textbook vocabulary.",
+        "source_links": [
+          "https://online.anyflip.com/kdisn/llop/files/basic-html/page114.html",
+          "https://online.anyflip.com/kdisn/llop/files/basic-html/page118.html",
+          "https://dictionary.cambridge.org/dictionary/english/on-the-same-wavelength",
+          "https://dictionary.cambridge.org/dictionary/english/get-wires-crossed"
+        ],
+        "word_count_method": "Whitespace-separated words; contractions and hyphenated words count as one. Email count includes the greeting and sign-off; essay count excludes the title.",
+        "scope_note": "The researched KPM-authored Form3 SoW covers textbook Units1-11. Unit9 is not the final Form3 unit. No claim is made that this custom monthly packet is an official 2027 examination paper."
+      }
+    }
+  },
+  "page_index": [
+    {
+      "page": 1,
+      "title": "PART 1",
+      "section": "Reading Part 1"
+    },
+    {
+      "page": 2,
+      "title": "PART 1",
+      "section": "Reading Part 1"
+    },
+    {
+      "page": 3,
+      "title": "PART 1",
+      "section": "Reading Part 1"
+    },
+    {
+      "page": 4,
+      "title": "PART 1",
+      "section": "Reading Part 1"
+    },
+    {
+      "page": 5,
+      "title": "PART 1",
+      "section": "Reading Part 1"
+    },
+    {
+      "page": 6,
+      "title": "PART 1",
+      "section": "Reading Part 1"
+    },
+    {
+      "page": 7,
+      "title": "PART 2",
+      "section": "Reading Part 2"
+    },
+    {
+      "page": 8,
+      "title": "PART 3",
+      "section": "PART 3"
+    },
+    {
+      "page": 9,
+      "title": "Reading Part 3 - Fact file",
+      "section": "Reading Part 3 - Fact file"
+    },
+    {
+      "page": 10,
+      "title": "PART 4",
+      "section": "PART 4"
+    },
+    {
+      "page": 11,
+      "title": "Reading Part 4 - Questions",
+      "section": "Reading Part 4 - Questions"
+    },
+    {
+      "page": 12,
+      "title": "PART 5",
+      "section": "Reading Part 5"
+    },
+    {
+      "page": 13,
+      "title": "Reading Part 5 - Sentences A-H",
+      "section": "Reading Part 5 - Sentences A-H"
+    },
+    {
+      "page": 14,
+      "title": "PART 5",
+      "section": "Reading Part 5"
+    },
+    {
+      "page": 15,
+      "title": "Reading Part 5 - Sentences A-H",
+      "section": "Reading Part 5 - Sentences A-H"
+    },
+    {
+      "page": 16,
+      "title": "",
+      "section": "Grammar notes"
+    },
+    {
+      "page": 17,
+      "title": "",
+      "section": "Grammar notes"
+    },
+    {
+      "page": 18,
+      "title": "Grammar practice",
+      "section": "Grammar practice"
+    },
+    {
+      "page": 19,
+      "title": "",
+      "section": "Grammar practice continued"
+    },
+    {
+      "page": 20,
+      "title": "Writing - Planning your answer",
+      "section": "Writing"
+    },
+    {
+      "page": 21,
+      "title": "QUESTION 1 - Email Writing",
+      "section": "Writing"
+    },
+    {
+      "page": 22,
+      "title": "QUESTION 2 - Essay Writing",
+      "section": "Writing"
+    },
+    {
+      "page": 23,
+      "title": "",
+      "section": "Writing continuation - Question 2"
+    },
+    {
+      "page": 24,
+      "title": "Listening - PART 1",
+      "section": "Listening Part 1"
+    },
+    {
+      "page": 25,
+      "title": "Listening",
+      "section": "Listening Part 1"
+    },
+    {
+      "page": 26,
+      "title": "Listening",
+      "section": "Listening Part 2"
+    },
+    {
+      "page": 27,
+      "title": "Listening",
+      "section": "Listening Part 3"
+    },
+    {
+      "page": 28,
+      "title": "Listening",
+      "section": "Listening Part 4"
+    },
+    {
+      "page": 29,
+      "title": "Listening",
+      "section": "Listening Part 5"
+    },
+    {
+      "page": 30,
+      "title": "Vocabulary and spelling",
+      "section": "Vocabulary"
+    },
+    {
+      "page": 31,
+      "title": "PART 1 - Answers and explanations",
+      "section": "Answers"
+    },
+    {
+      "page": 32,
+      "title": "PART 1 - Answers and explanations",
+      "section": "Answers"
+    },
+    {
+      "page": 33,
+      "title": "PART 2 - Answers",
+      "section": "Answers"
+    },
+    {
+      "page": 34,
+      "title": "PART 3 - Answers",
+      "section": "Answers"
+    },
+    {
+      "page": 35,
+      "title": "Grammar practice - Answers",
+      "section": "Answers"
+    },
+    {
+      "page": 36,
+      "title": "Grammar practice - Answers",
+      "section": "Answers"
+    },
+    {
+      "page": 37,
+      "title": "Writing models",
+      "section": "Answers"
+    },
+    {
+      "page": 38,
+      "title": "Listening - Answers and explanations",
+      "section": "Answers"
+    },
+    {
+      "page": 39,
+      "title": "Listening - Answers and explanations",
+      "section": "Answers"
+    },
+    {
+      "page": 40,
+      "title": "Listening - Answers and explanations",
+      "section": "Answers"
+    },
+    {
+      "page": 41,
+      "title": "Listening - PART 1 transcript",
+      "section": "Transcripts"
+    },
+    {
+      "page": 42,
+      "title": "Listening transcript",
+      "section": "Transcripts"
+    },
+    {
+      "page": 43,
+      "title": "Listening - PART 2 transcript",
+      "section": "Transcripts"
+    },
+    {
+      "page": 44,
+      "title": "Listening - PART 3 transcript",
+      "section": "Transcripts"
+    },
+    {
+      "page": 45,
+      "title": "Listening - PART 4 transcript",
+      "section": "Transcripts"
+    },
+    {
+      "page": 46,
+      "title": "Listening - PART 5 transcript",
+      "section": "Transcripts"
+    }
+  ],
+  "page_signatures": [
+    {
+      "pixel_sha256": "5d91ad5faf3a05cba7b5da9592276085a422a82e3d4d932753a58c49fdcfb9d0",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "part 1 read each text. choose the best answer a, b or c. 1. what should a visitor expect from an appointment? a a diagnosis and advice, with any new parts paid for separately. b a completed repair, provided the device is brought with its charger. c a place to leave the device until a volunteer has finished repairing it. 2. what does jin want mira to do? a add the diagram to yesterday's copy, then send it for the labels to be corrected. b change the title in the shared version before adding the diagram. c add the diagram to the current shared version without changing the title.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "abf2184e66769d8f5ba106c262b09b109973fa72f5d915eb15194a8f414153b4",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "3. which plan meets all of sara's requirements? a animation at 10.00, then coding at 10.45. b animation at 10.00, then coding at 11.00. c coding at 10.45, then sound editing at 11.30. 4. which change is aisha asking ben to make first? a reduce the amount of text so each caption can be read more quickly. b add background sound before checking how long the captions remain visible. c adjust the display time while keeping the approved caption text.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "e1e5e020eb7d871678caafa8c292262ba0345c5e11f22941ec22efe586b81bcd",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "5. which donation meets the collection conditions? a a charger without a phone, clearly labelled with the device it fits. b a working tablet whose owner expects volunteers to delete its personal files. c a phone battery removed from its device and labelled with the model name. 6. what does the note tell the laptop's owner? a the laptop is being kept until the owner approves the additional storage cost. b the necessary repair is finished, while the extra improvement needs a new price agreement. c the storage improvement has been completed without affecting the owner's files.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "d53a2febe71cc882ecc25744bd5713e34774fcbffe7c5198853f1302456d8e63",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "7. what lesson does the writer draw from the experience? a the team should repeat its original trial more often before showing the robot. b a successful result should be checked under a wider range of conditions. c an exhibition floor should be changed to match the surface used for testing. 8. which course is suitable for leo? a first steps b digital studio c create together",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "93ef03ad3d47d9260f0e8fb04d581b49ec3e4da2a6aa07878420239c6abe3d52",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "9. what must the reviewer remember after practising on the bus? a reconnect later so that the completed work becomes visible to the teacher. b repeat the exercises online so that the app can calculate a score. c remain connected during the exercises if the teacher needs to receive the results. 10. why are pupils asked to keep their receipts? a to confirm that the scanner accepted a book when they returned it. b to check that newly borrowed books have been removed from their accounts. c to help staff investigate a possible error in a borrowing record.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "c1e06408b3efd775b7cd863dd86c5cda891f95eb5d7346dd683f4f460ccdfda4",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "11. why should the club keep both versions of the poster? a one preserves the ability to make changes; the other supplies the printer with the finished layout. b one is sent to the printer; the other is kept only until the first printed copy has arrived. c one records the original details; the other should be edited directly whenever the meeting changes. 12. which team best meets the showcase requirements? a a team with a purchased model that demonstrates several useful functions reliably. b a team with its own useful model, an identified weakness and a plan to investigate it. c a team with its own complex model that presents its successes without discussing remaining faults.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "2dda6495b64da0d924fafc158a6043c63600b6d00efe0483b8125a025e24684f",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "part 2 replace each numbered, underlined error with one correct word. change only that word. example 0: she play every day. answer: plays old machines, new questions our technology club organised a small exhibition about tools used before smartphones became common. the first machines (13) was displayed beside photographs that had been (14) take in local offices many years earlier. short labels were written (15) from club members so visitors could understand how each object had been used. we did not want the exhibition to become a row of unfamiliar objects. visitors could (16) compares an old address book with a contact list on a screen. some information (17) were easier to find digitally, but the paper book could be opened without a charged battery. we asked people to think about both advantages and disadvantages. each pair checked (18) they display before the doors opened. my partner brought (19) a old calculator that still worked. when a visitor explained how similar machines had been used in her shop, we listened (20) careful. her story showed us why a simple object could once have seemed surprising. by the end of the afternoon, we enjoyed (21) explain the differences between the objects rather than just naming them. several visitors asked whether older equipment can be (22) reuse instead of thrown away. we added their questions to a board for our next club meeting. the exhibition had made us curious about the choices behind the technology we use every day. 13 14 15 16 17 18 19 20 21 22",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "22b8358e2630b397634fd8aac59be1857edfcbde704dad00504374e09325aca9",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "part 3 read the text and complete the fact file. a map more people could use a local museum invited our design club to improve its visitor map. the existing version was colourful, but its small labels were difficult to read. a phone app had been suggested, yet some visitors did not carry smartphones. the museum wanted a guide that could be used without a screen. our group began by watching where visitors stopped and asked staff for directions, rather than immediately choosing a piece of equipment. we borrowed a plan of the building from the reception desk. before producing anything, we invited two visitors with limited sight to describe how they found their way around unfamiliar places. their advice helped us reduce the map to the main rooms and routes. our first model was made from cardboard, which was cheap enough to cut up and change. raised arrows showed the direction of travel, while different textures marked entrances and stairways. the first trial lasted six minutes. one participant followed an arrow that seemed to lead straight through a wall. we had placed two rooms too close together, so the entrance between them was difficult to distinguish. moving them apart on the map solved the problem. this taught us that a map did not need to copy every distance exactly in order to give useful directions. it needed to make important choices clear. once the layout had been improved, a local college helped us produce stronger copies using a three-dimensional printer. each copy had an orange band along the edge nearest the user, making it easier to start with the map facing the right way. large-print sheets were provided alongside the maps for people who wanted written room names. visitors could collect both from the museum's front lobby. we checked the raised shapes after printing because even a small rough edge could make them uncomfortable to touch. during the first month, visitors returned completed feedback cards to a box beside the exit. the museum's education officer reviewed the suggestions with us each friday. a useful suggestion led us to add a symbol for the lift. the project was not finished when the printer stopped: we still needed to discover whether our design helped the people who would use it.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "8a3db9bccb169d072324ec7c940a27548443f1cce2990e23393f449b5dd708f1",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "complete the fact file. use no more than three words and/or a number from the text. a map more people could use answer source of the building layout used at the start 23. number of people consulted about navigating with reduced vision 24. inexpensive material used for the version that could easily be altered 25. features indicating which way a person should move 26. length of the initial practical test 27. institution that helped manufacture more durable versions 28. coloured feature helping a visitor position the guide correctly 29. extra resources offering room names in larger lettering 30. place where visitors could obtain the guides and written resources 31. staff member who considered users' suggestions with the club 32.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "a03f8466c05aaaea0b50e0d3b58e4a3b4284da32596c26cb10888a074163dc9c",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "part 4 read the article and answer questions 33-42. the score we checked nadia had volunteered to operate the electronic scoreboard at her school's charity quiz. a large screen near the entrance showed each team's running total as scores arrived from the activity stations. her cousin played for the green team, which was close behind the leaders. nadia enjoyed seeing the figures appear instantly. a teacher reminded her, however, that the screen showed provisional results until the judges had checked every score card. near the end, the blue team suddenly gained twelve points and moved well ahead. a few supporters began to celebrate. nadia felt uneasy because she remembered entering that team's latest result only a short time earlier. two helpers had been allowed to add scores from separate tables. when she opened the entry history, she saw the same task number listed twice for the blue team. the two records had been submitted less than a minute apart. nadia could have removed one entry immediately, but she was not certain which record was wrong. she placed a notice saying 'results being checked' beside the screen and took the original paper cards to the chief judge. he compared them with the entry history and confirmed that a result had been counted twice. the score was corrected only after he had signed the record. nadia's cousin asked whether the green team was now winning, but she said the other teams' records still needed checking. some pupils were impatient with the delay. nadia explained that fast information was not always reliable information. the chief judge thanked her for keeping the original cards instead of treating the screen as proof. before the final totals were announced, the two helpers agreed to divide the remaining cards into separate numbered piles. a coloured sticker on each completed card would show that its score had already been entered. this simple change made their responsibilities easier to follow. the green team eventually finished second. nadia was disappointed for her cousin, but she was relieved that the result could be explained. afterwards, the teacher asked what she would change next time. she suggested rehearsing with both helpers before the event, including a deliberately repeated card, to find out how their procedure handled mistakes. she had learnt that useful technology depended on careful people as well as a quick display.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "6f1f02f52713105d4a44fcb5b2270820497013e23a575eef3ec36cb13a6ee0e4",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "complete the sentences or answer the questions. use no more than five words and/or a number from the text. 33. where could spectators see the teams' changing totals? 34. what did nadia examine to investigate the unexpected increase? 35. what original evidence was used to verify the digital records? 36. the disputed score was changed after had signed the record. 37. how were unprocessed results divided between the two helpers? 38. each processed card would carry to prevent its result being entered again. 39. what final position did nadia's cousin's team achieve? 40. for a future practice session, nadia proposed using to test the checking procedure. find one word in the article for each meaning below. meaning word 41. temporary and not yet final 42. trusted to be accurate or dependable",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "d312612eb219d95b3181d088b4d1ad287f485d9fc40f005252a281b10ea451d5",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "part 5 choose from sentences a-h to fill gaps 43-48. there are two extra sentences. the message that needed more our class was sharing an online magazine with pupils at another school. i volunteered to draw the cover. after seeing my first sketch, my partner, mei, sent a short message: 'perhaps something simpler?' i thought she disliked everything i had done. (43) ____________________ before replying, i asked whether we could talk after class. i wanted to understand what she meant instead of sending an angry answer. during the call, mei explained that the cover would often appear as a small image on a phone. she liked the idea, but the tiny details would be difficult to see. (44) ____________________ i had been judging the drawing at its full size on my computer. we agreed to test a version with fewer details before choosing between them. i sent both versions to three classmates without telling them which one i preferred. i asked what they noticed first and what they thought the magazine was about. (45) ____________________ their answers showed that the simpler version communicated the topic more clearly, although they liked the colours in the first. i combined those colours with the simpler design. this time, i explained the changes in my message instead of attaching the picture alone. (46) ____________________ mei could then comment on the decisions i had made, rather than guessing why the cover looked different. a week later, mei sent me an article and asked for feedback. i spotted a section that seemed confusing. (47) ____________________ i mentioned the part i understood, identified where i lost track and asked what she wanted readers to learn. she explained her idea, and we worked on a clearer order together. our magazine was ready by the deadline. i still preferred talking when a comment might be misunderstood, but i no longer expected every short message to contain the whole story. (48) ____________________ the screen had carried our words; asking questions had helped us understand each other.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "b55ef6a71587cb690d51c465cf9c849f644f3de965a644e2ebb9676925bb9509",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "sentences a-h a the problem was how the image would be viewed, rather than the subject i had chosen. b i chose the version that received the most votes and sent it on without making any changes. c with no explanation of her reasons, i had supplied a negative explanation of my own. d i wanted to understand each cover's message, rather than find out which one people liked best. e i included what our classmates had noticed and how that had influenced the new version. f remembering my own reaction, i chose to describe the difficulty rather than dismiss her work. g i had learnt to check the meaning behind a comment before deciding how to respond. h her explanation persuaded me to abandon the topic and start with a completely different subject.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "fd9a1cc884397633fdd3c148634d585ae1c09625ff33b76eb750b5ddd7b69e93",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "part 5 choose from sentences a-h to fill gaps 49-54. there are two extra sentences. a shortcut we had to test our school eco-club wanted a quicker way to count the reusable bottles pupils brought each day. i found a program that could identify objects in photographs and suggested trying it. it recognised every bottle in the first picture i uploaded. (49) ____________________ i was ready to recommend it before my friend asked what else had been in that picture. we tried again with bottles of different shapes placed among lunch boxes and pencil cases. the program missed two bottles and counted a tall container that was not one. (50) ____________________ the first photograph had shown a small, tidy arrangement very different from an ordinary school table. i began changing the way we photographed the objects, hoping to improve the results. my friend suggested keeping a written count beside each photograph. (51) ____________________ without it, we would be judging success by whether the number on the screen looked reasonable, not by whether it was correct. clearer photographs helped, but arranging every item took longer than counting by hand. (52) ____________________ a method that appeared fast at one stage might still create more work overall. we timed the whole process, including setting up the table, taking the photograph and checking the result. at our next meeting, i presented the unsuccessful trials as well as the successful one. i expected the group to reject the idea completely. (53) ____________________ members suggested trying it on a smaller collection where the objects could stay in fixed positions. that would let us investigate a different use without pretending our original plan had worked. we continued counting the daily bottles ourselves while a small team explored the new possibility. i no longer felt that a useful project had to end with a clever program doing everything. (54) ____________________ our tests had shown us where help was possible and where a simple method still suited the task better.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "0b962f3e6eb6c86792b1e4257fd617c175fc0ca1ea1e41acbb2fd88317fba54b",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "sentences a-h a we needed an independent result to compare with whatever the software produced. b the extra preparation made us question whether we were measuring speed in the right way. c that early success had made me treat one easy example as proof of a much wider ability. d instead, they saw the failures as information that could help them choose a more suitable task. e we had changed the conditions, revealing weaknesses that the neat first arrangement had hidden. f understanding the limits of a tool could be as valuable as finding a new use for it. g the mistakes showed that the software had stopped working after its first successful attempt. h the group decided to replace the daily hand count and use the program on all the bottles.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "1d3dc35a27023bf472a9574933f66c8ff65e18f5d681f84cf23c5df2bd6fc4bf",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "a5ca35991eb0cc759db88db53271bbab1a091fbe1b26e4ab7298036f45f11d7e",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "56a0247893e72355a4702926597801a1952a1f705da0f99927136a7aec1e9899",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "grammar practice complete the sentences with the correct forms of the words in brackets, or follow the instruction. 1. the library's tablets ____________________ (check) every friday. use the present simple passive. 2. the first sample ____________________ (print) yesterday. use the past simple passive. 3. the new sensors ____________________ (deliver) next monday. use will in the passive. 4. the files ____________________ (save) already. use the present perfect passive. 5. complete with by or with: the school robot was built ____________________ a team of pupils. 6. complete with by or with: the dusty keys were cleaned ____________________ a small brush. 7. the alarm sensors ____________________ (test) now. use the present continuous passive. 8. the app ____________________ (update) before i arrived. use the past perfect passive. 9. correct the one wrong word: the best design was chose by the pupils. 10. correct the one wrong word. use the present continuous passive: the new tablets are been checked now.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "85c15fa81916b92df33ea8365364005b6eb653bb267960cd6c9a962327f18dbe",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "11. all visitor photographs ____________________ (delete) after the project ends. use must in the passive. 12. visitors should ____________________ (give) clear instructions. use the passive. 13. the repair is complete, and the printer is ready ____________________ (collect). use a passive infinitive. 14. amir hopes ____________________ (select) for the robotics team. use a passive infinitive. 15. mina dislikes ____________________ (interrupt) while she tests her program. use a passive gerund. 16. lea enjoys ____________________ (ask) to test new apps. use a passive gerund. 17. rewrite in the passive. begin with the school website. keep all the information. pupils update the school website every friday. 18. rewrite in the passive. begin with the broken scanner. keep all the information. a technician repaired the broken scanner yesterday. 19. rewrite in the passive. begin with the sensors. keep all the information. the team will have tested the sensors by friday. 20. rewrite using enjoys being. keep the meaning. someone asks sara for help with computer problems, and she likes this.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "20ef809095335562d2396ad1c4f844a9a76eb8e5f6192b10c9a091ece900b05a",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "writing - planning your answer plan your ideas before writing your email and essay. build a paragraph point: give a relevant idea or suggestion. develop: explain what happened or why it matters. detail: add an action, reason or example. compare these two ways of developing an idea: a short point: the instructions were difficult to follow. a developed point: the instructions were difficult to follow because each step had several unfamiliar words. a diagram helped me see which button to press first. before you write email: answer all the questions and explain your suggestions. essay: use the five question bubbles to organise your ideas. link ideas using because, so, before or if when suitable. check that pronouns, verb forms and punctuation are clear. use a greeting and a sign-off for your email. write your essay in paragraphs.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "e59a49cbee7e5430206e115ef1af66b4a3717f2211ad2bb42050df25cefa45b8",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "question 1 - email writing read the email from your friend, nisha. hi, i'm helping to organise a book swap at school. i can borrow either a tablet or a laptop to make posters and keep a list of books. which should i choose, and why? what should i do before our first meeting? nisha in about 80 words, write an email to nisha.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "0929c6ac6c265158b4b1c4469243ba6eed22e94ae18127518a4d86caa458a2c8",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "question 2 - essay writing your class is discussing useful inventions. in about 120 words, write an essay about an invention you would like your school to have. you must use the notes below. what would your invention be? where would it be used? who would use it? how would it work? why would it help your school? a useful invention for our school write your essay in about 120 words.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "4b474fefec1590eb090ef742120a60cd0c3b125ac00eeef4b320834e44bdc30d",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "b353e19410bd994866e709644b1fb71494155bc4173a03cd63993734ac1855d8",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening - part 1 you will hear six short conversations, including an example. for questions 1-5, circle the correct answer, a, b or c. you will hear each conversation twice. example. what will aisha do at the technology fair? demonstrate a robot a design a poster b record a video c (example) 1. which device will aisha borrow for her design project? a laptop a a tablet b an e-reader c 2. how will ben take his video to the club meeting? on a usb drive a on his laptop b on his phone c",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "45cfe69d2ec9eafee61b771fe4008004a5df2daf27588fdf69cb79c94a0a7052",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening 3. which model will aisha build for the class display? a bridge a a robot arm b traffic lights c 4. which item will ben return to the shop? a keyboard a a headset b a speaker c 5. what will aisha do with her photographs first? make a backup a edit the colours b print the photographs c",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "065b23f1127faa04e287eb1cc3808a08b9cf7fc43023eb29f26d895c042efeff",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening part 2 | questions 6-10 listen to aisha telling ben about technology week at school. what problem did the pupils notice on each day? for questions 6-10, write a letter a-h beside each day. use each letter only once. there are two extra letters. you will hear the conversation twice. example 0. monday answer: b day problem 6. tuesday 7. wednesday 8. thursday 9. friday 10. saturday a feedback came from too few different users. b the original picture lacked detail. c there was not enough equipment to share. d the information was out of date. e the internet connection kept failing. f the text was difficult to read. g the room was booked for too little time. h the instructions were too advanced.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "538e7cf054fe9dafa2ced39e4340b7d8a64a6c9c1205ad719c55a87d1f1e2dab",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening part 3 | questions 11-15 listen to ben telling aisha about a bottle handle he designed. for questions 11-15, circle the correct answer, a, b or c. you will hear the conversation twice. example 0. where was ben's handle printed? a at a science centre b at his school c at his home 11. what first convinced ben that a handle would be useful? a his grandfather wanted a brighter-looking bottle. b his grandfather had difficulty holding the bottle. c his grandfather needed a smaller bottle to carry. 12. what did ben learn from testing the first handle? a the bottle's measurements needed to be more exact. b the plastic needed to bend more easily. c the space for the user's hand needed checking. 13. what made his grandfather's later feedback more useful? a trying the handle during his usual activities b hearing about the work that had gone into the design c comparing pictures of the different versions 14. why will ben alter just one feature in the next version? a to shorten the wait for another printing session b to identify the effect of that particular change c to keep the design looking close to the first model 15. how does ben now decide whether a design is successful? a by considering how neat the finished object looks b by checking how quickly the object can be printed c by observing whether it helps the person using it",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "6efbc4c2cf0a5144d473a9ada54dc93761e216601f7b2da0b4f7ae8e516e75e7",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening part 4 | questions 16-20 you will hear a student asking about a school robot challenge. complete questions 16-20. write no more than three words and/or a number for each answer. you will hear the conversation twice. school robot challenge month of the challenge june category ben will enter 16. number of pupils in ben's team 17. object the robot must carry 18. day ben's team will practise 19. room for the practice session 20.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "f6220958f262e59b830e85cbe9bc6388935e94fbd0c1fe0ca0700d6cd2c8b199",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening part 5 | questions 21-25 you will hear a teacher explaining a smart-garden trial. complete questions 21-25. write no more than three words and/or a number for each answer. you will hear the announcement twice. school smart-garden trial place where the plants will be kept greenhouse length of the trial 21. what the sensor will measure 22. when to record readings each morning 23. where each group will enter its results 24. first action after noticing an unusual reading 25.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "87284743132a6f743b0c15c4f40169e6c19e5641e519c7f4cec043c5b5b6e2af",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "vocabulary and spelling 40 words and expressions - 10 each week week 1 no. english meaning 1 device 装置；设备 2 gadget 小巧实用的装置 3 laptop 笔记本电脑 4 tablet 平板电脑 5 battery 电池 6 microchip 微芯片 7 remote control 遥控器 8 usb stick u盘 9 password 密码 10 install 安装 week 2 no. english meaning 11 crash （电脑或程序）崩溃 12 develop 开发；研制 13 engineer 工程师 14 research 研究 15 experiment 做实验；试验 16 progress 进展；进步 17 laboratory 实验室 18 surveillance 监视；监控 19 evidence 证据 20 prevent 防止；阻止 week 3 no. english meaning 21 software 软件 22 data 数据；资料 23 interactive 互动的 24 solar-powered 太阳能驱动的 25 headphones 头戴式耳机 26 headset 耳麦； 带麦克风的耳机 27 communicate with 与……交流 28 rely on 依靠；依赖 29 concerned about 对……担忧 30 lead to 导致；引起 week 4 no. english meaning 31 log in 登录 32 set off 触发（警报） 33 put in 安装（设备） 34 try out 试用；测试 35 back up 备份 36 plug in 接通电源；插上插头 37 switch on 打开（电器） 38 shut down 关闭（电脑或系统） 39 on the same wavelength 想法一致；有共识 40 get one's wires crossed 发生误会； 理解有偏差",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "1c2f764758e309a0e15de337f1bebfdfde3cc959014632e95f26787d49a9f9b3",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "part 1 - answers and explanations 1. a a diagnosis and advice, with any new parts paid for separately. volunteers examine the device with its owner and explain possible repairs. a repair is not guaranteed, parts cost extra, and devices must not be left at the hall. 2. c add the diagram to the current shared version without changing the title. the shared version contains jin's latest corrections. mira should add the diagram there, leave the title unchanged and send its link before lunch. 3. b animation at 10.00, then coding at 11.00. animation finishes at 10.45, allowing fifteen minutes to reach coding at 11.00, which ends at 11.45. a allows no transfer time; c allows no transfer time and finishes after noon. 4. c adjust the display time while keeping the approved caption text. aisha wants each existing caption displayed for longer, with its wording unchanged. music should be added only after she has checked the timing. 5. a a charger without a phone, clearly labelled with the device it fits. a charger may be donated on its own if its compatible device is identified. personal files must be removed before donation, and loose batteries are not accepted. 6. b the necessary repair is finished, while the extra improvement needs a new price agreement. the repaired laptop can be collected now. the optional upgrade was not installed because it exceeded the approved budget and needs a separate quotation.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "1ec65ee21e00dffd4b15f6bd7d119518cdaa2927a3b68388f44802ad892767b0",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "part 1 - answers and explanations 7. b a successful result should be checked under a wider range of conditions. the robot worked on plain tiles but failed on a patterned floor. testing more conditions exposed a problem that repeating the same classroom trial could miss. 8. c create together create together accepts beginners, runs on tuesday and supplies computers. first steps requires his own laptop; digital studio runs on a day he cannot attend. 9. a reconnect later so that the completed work becomes visible to the teacher. exercises and scores work offline once downloaded, but results are sent to the teacher only after reconnection. the work does not have to be repeated or completed while online. 10. c to help staff investigate a possible error in a borrowing record. the receipt helps staff check an item that is still shown on an account after being returned. returns continue at the desk, and the receipt is not permission to borrow. 11. a one preserves the ability to make changes; the other supplies the printer with the finished layout. the editable project is retained for future changes, while the pdf is supplied for printing. the project must remain available, and later changes are made there before a new pdf is exported. 12. b a team with its own useful model, an identified weakness and a plan to investigate it. the showcase accepts imperfect student-made models if teams explain a limitation and a future test. bought models are excluded, and a high number of features does not replace that explanation.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "791903fc0e90f2c012e0d150ad86c602d1aa4c2a46cda44a64bdb6b722b8d974",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "part 2 - answers old machines, new questions no. correction reason 13 was > were machines is plural, so the past passive needs were displayed. 14 take > taken had been is followed by the past participle taken in the passive. 15 from > by by introduces the agent who performed the action: club members. from cannot introduce the writer of these labels in this passive construction. 16 compares > compare the modal could is followed by the base form compare. 17 were > was information is an uncountable singular noun, so it takes was. 18 they > their the possessive determiner their is needed before display. 19 a > an old begins with a vowel sound, so the article must be an. 20 careful > carefully the adverb carefully describes how the pupils listened. 21 explain > explaining enjoyed is followed by an -ing form. 22 reuse > reused the modal passive uses can be followed by a past participle: reused.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "8da1b17854f38c41b117f9e1d73c1fdb50749e9e646ac6f88d5b7eeb8f533c6e",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "part 3 - answers 23. reception desk / the reception desk 24. two / two visitors / 2 / 2 visitors 25. cardboard 26. raised arrows 27. six minutes / 6 minutes 28. local college / a local college 29. orange band / an orange band 30. large-print sheets 31. front lobby / the front lobby 32. education officer / the education officer part 4 - answers 33. near the entrance 34. the entry history / entry history 35. the original paper cards / original paper cards / paper cards 36. the chief judge 37. into separate numbered piles / separate numbered piles 38. a coloured sticker 39. second / 2nd 40. a deliberately repeated card 41. provisional 42. reliable part 5 - answers 43. c 44. a 45. d 46. e 47. f 48. g 49. c 50. e 51. a 52. b 53. d 54. f",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "60d2f90d6d3f1e10b03697cd1f3ac1e81f8af5653366882db85418fb615fe30f",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "grammar practice - answers 1. are checked tablets is plural. a regular passive action uses are + past participle. 2. was printed sample is singular. a completed action yesterday uses was + past participle. 3. will be delivered the sensors receive the future action. use will be + past participle. 4. have been saved files is plural, so use have been + past participle for the completed result. 5. by the team performs the action. by introduces the makers of the robot. 6. with the brush is the tool used for cleaning, so use with. 7. are being tested the tests are in progress now. plural sensors takes are being + past participle. 8. had been updated the update was complete before a later past event. use had been + past participle. 9. chosen replace chose with chosen. a passive uses the past participle, not the past simple form. 10. being replace been with being to make the requested present continuous passive: are being checked.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "ad541e36b5c5a7603d6572e9a8f58cfbba43cbbc2356d2671b804ac6f84be723",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "grammar practice - answers 11. must be deleted must is followed by be + past participle. the photographs receive the action. 12. be given after should, use be + past participle. visitors receive the instructions. 13. to be collected the printer receives the action. the passive infinitive after ready is to be collected. 14. to be selected amir receives the action of selection. hopes takes the infinitive to be selected. 15. being interrupted dislikes takes a gerund. mina receives the interruptions, so use being interrupted. 16. being asked enjoys takes a gerund. someone asks lea, so use being asked. 17. the school website is updated by pupils every friday. / the school website is updated every friday by pupils. the present simple passive is is updated. retain the pupils as the agent and the regular time. 18. the broken scanner was repaired by a technician yesterday. / the broken scanner was repaired yesterday by a technician. the past simple passive is was repaired. retain the technician and yesterday. 19. the sensors will have been tested by the team by friday. / the sensors will have been tested by friday by the team. keep the future perfect meaning with will have been tested. retain the team and the deadline. 20. sara enjoys being asked for help with computer problems. enjoys keeps the meaning of likes. sara receives the request, so use the passive gerund being asked. questions 17-20: accept other correct rewrites that preserve the meaning and use the required structure.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "bea6ba2f554a0df65f7d8ba105fdf9c8aa74b305d7b57dc600f19a469f0512b2",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "writing models email 1: choosing a device for a book swap hi nisha, i'd choose the laptop because its keyboard will make the book list easier to update. you can compare poster designs on a larger screen. before our first meeting, check that the laptop has the programs you need. make a list with columns for book titles and owners, then save a backup copy. borrowing equipment will keep the project cheap. we could make signs together. i can help you test the printer after class on thursday. see you, sam (80 words) essay 2: a useful invention for our school i would like our school to have an automatic light controller. it would be installed in classrooms, where lights are sometimes left on after everyone has gone home. teachers and pupils would use it. a sensor would detect whether anyone was in the room. if the classroom stayed empty for ten minutes, the lights would switch off. a wall button would let teachers turn them on whenever necessary. this invention would save electricity and remind us to use energy responsibly. our science club could compare the school's electricity use before and after installation. however, the device would need regular checks. i would test it in one classroom first, so that any problems could be corrected before it was used elsewhere. (120 words) these are sample responses. accept relevant ideas, clear organisation and accurate language.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "b4a1300d53b5c8c25dc48a88c8d1c4e7d63999764b197641f6602216c3a4d231",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening - answers and explanations 1. b aisha wants to draw directly on a screen with a pen. ben offers a tablet with that feature, and she agrees to borrow it; her laptop is heavy and the e-reader is for reading. 2. a the file is on ben's laptop, but he will copy it to aisha's usb drive and use the meeting-room computer. he will not carry the laptop or play the video from his phone. 3. c the bridge and robot arm have already been chosen by other pupils. aisha decides to make a model showing how crossing signals change, which means traffic lights. 4. b ben received a headset with the wrong connector and will take it back. the keyboard is a gift he is keeping; the speaker has not arrived. 5. a aisha wants to adjust the colours before printing, but first agrees to save a second copy of the original photographs on her external drive. 6. h the guide assumed knowledge of computer terms that the beginners did not have, so its instructions were too advanced. 7. e the videos worked locally, but the pupils repeatedly went offline while uploading them. the connection was the problem. 8. d the concert details came from an old calendar and described a date that had already passed. 9. f tiny pale lettering on a light background forced visitors to move closer or ask for help reading it.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "ecbf3ea168bc2607b3d403cb2cf9ecec4c9fd935e8758df3daf9c124513f9753",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening - answers and explanations 10. a only club members familiar with the design tried the app. feedback from new users was still needed. 11. b ben noticed his grandfather wrapping a cloth around the bottle to get a firmer hold. the bottle already held the amount of water he wanted; decoration had been ben's earlier idea. 12. c the handle fitted the bottle as planned, but ben's grandfather could barely get his fingers through the gap. measuring the bottle was not enough; the user's hand also had to fit comfortably. 13. a his grandfather first admired the project after seeing pictures of its stages. after using the handle in the garden, he identified a practical problem: it caught on the bag he carried. 14. b changing both the width and angle together would make it unclear which change improved comfort. ben will change the angle alone so he can interpret the result. 15. c ben initially judged the handle by its appearance on screen. he now wants to see whether his grandfather finds it useful in everyday life, rather than judging its finish or printing speed. 16. delivery / delivery robot ben chooses the delivery category, in which a robot carries an object. the racing category is mentioned as another choice. 17. 3 / three ben has a team of three. a fourth pupil is allowed by the rules, but his team does not need one. 18. tennis ball / a tennis ball the teacher specifies a tennis ball. a small box was used in a previous challenge and is no longer the required object.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "cdb4088a0b359093c983ed73232765dfbfbc4f97ed03d2bcf424facb29a516e0",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening - answers and explanations 19. thursday wednesday's session clashes with ben's club. he accepts the thursday session instead. 20. science lab / the science lab / science laboratory the practice has moved to the science lab. the hall will be used for the challenge itself. 21. 2 weeks / two weeks the trial lasts two weeks. the teacher mentions a month only as a possible longer study in the future. 22. soil moisture / moisture / moisture in soil the sensor measures soil moisture, meaning how wet the soil is. air temperature is not the measurement used in this trial. 23. before watering readings must be taken before watering each morning, so pupils record the condition that determines whether water is needed. 24. shared spreadsheet / a shared spreadsheet pupils will enter readings in the shared spreadsheet. they may take paper notes while standing beside the plants, but these are not the final record. 25. check again / check them again / repeat the measurement / take another reading the teacher tells pupils to check again if a number is very different from previous readings. they should not delete it simply because it is unexpected.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "0c51c433f9ad3a75c11c7b7b3a93b64484fc17318d845a014f1379c04d6ed8dd",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening - part 1 transcript example ben: are you demonstrating your robot at the fair, aisha? aisha: my partner knows the controls better, so he's doing that. i offered to make a poster, but the art club has already finished one. ben: what job have you taken, then? aisha: i'll move between the stalls with the school's camera and record short interviews. we can use them in a video for pupils who can't come. question 1 aisha: i need to sketch some ideas on the train tomorrow. my laptop works, but it would make my bag rather heavy. ben: what about that little device you read novels on? aisha: it's easy to carry, but i can't draw on it. i'd like to make changes directly on a screen, rather than use a mouse. ben: my tablet comes with a pen. you can borrow it. aisha: that sounds right for what i need. i'll collect it this evening. question 2 aisha: is your video ready for the club meeting? ben: yes, it's saved on my laptop. i was going to take the whole machine, although it's quite heavy. aisha: there's a computer in the meeting room. why not take my usb drive and put the video on that? ben: would playing it from my phone be easier? aisha: we'd need a different cable. my drive works with the computer there. ben: all right. i'll copy the file before i leave.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "e8b5d7a446a8e2a2792c747cfa39ffe47202302484e4c7322a66bb0e27c7edfb",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening transcript question 3 ben: have you picked something for the technology display? i saw a great model bridge online. aisha: sara is building one. i thought of a robot arm, but our group would then have two very similar exhibits. ben: could you show how something near our school works? aisha: yes. the signals outside the gate could be interesting. i'll make the red, amber and green lights change in the proper order. ben: then visitors could press a button to ask to cross. aisha: exactly. that's the model i'll build. question 4 aisha: did all the things you ordered for your computer arrive? ben: the speaker is coming tomorrow. the keyboard arrived this morning, and my sister will be pleased with it. aisha: isn't it for you? ben: no, it's her birthday present. i also got a headset for our online club meetings, but its connector doesn't fit my computer. aisha: will you buy an adapter? ben: the shop has the version i need, so i'll take this one back and exchange it. question 5 aisha: i've chosen the photographs for our display. shall i adjust the colours now? ben: before changing anything, have you saved another copy of the originals? aisha: they're all in one folder on this computer. i was planning to print the best six once i'd edited them. ben: keep that plan, but put a second copy on your external drive first. then you can go back to the originals if you need to. aisha: you're right. i'll do that before opening the editing program.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "301eef5a0b467068fea14b7cf562d34600a54c722a34c219e8e5b91fb2e67123",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening - part 2 transcript ben: did technology week give your class many problems to solve? aisha: yes. on monday we tried to enlarge an old team photograph. the editing program worked, but the tiny original had hardly any detail. making it bigger just made the faces less clear. ben: what happened on tuesday? aisha: we followed a guide to making a website. the writer expected readers to know several computer terms already. we were beginners, so even the first step needed an explanation from our teacher. ben: and wednesday? aisha: we were sending our finished videos to the school website. they played perfectly on our computers, but every time a file was halfway through sending, we went offline. it took several attempts to get them all there. ben: was thursday's digital noticeboard better? aisha: it looked excellent. then someone pointed out that the concert date had already passed. we'd taken the details from an older version of the school calendar. ben: what did you discover on friday? aisha: our information screen had all the correct details, but visitors kept moving closer and asking what it said. we'd used tiny pale letters on a light background. it looked stylish on our own computer, but it wasn't useful from a distance. ben: did you finish testing the school app on saturday? aisha: we thought so. all four people who tried it knew the design because they were in our club. they found everything quickly, but that didn't tell us whether a new pupil could use it. our teacher asked us to find people who hadn't helped make it.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "edced29385968fb65d58a73a84df7d74ee75cc6f224fd88c3a75a8660a76dde0",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening - part 3 transcript example aisha: did you use your school's three-dimensional printer to make the handle? ben: we drew the design on the school computers, but a local science centre printed it for us on saturday. i took it home to try afterwards. questions 11-15 aisha: why did you choose a bottle handle? ben: i'd seen colourful decorations for bottles online and thought of making one. grandad likes his bottle because it holds enough water for an afternoon in the garden. but after watering the plants, he'd wrap a cloth round it to get a firmer hold. that made me think a handle would help more than decoration. aisha: did your first one work? ben: it fitted the bottle neatly. i'd measured that twice. but grandad could barely get his fingers through the gap. on my screen, the shape had looked fine. we made the opening wider, even though i thought the original looked tidier. aisha: was he happy to tell you what needed improving? ben: at first he just said it was clever. i'd shown him pictures of all the stages, and he was impressed by the work. i left it with him for a day. after using it outside, he mentioned that the handle kept catching on his gardening bag. that was something i hadn't noticed at my desk. aisha: what will you change next? ben: we only get one printing session a week, so i wanted to change the width and the angle together. my teacher asked how i'd know which change made it more comfortable. so i'll keep the width as it is and alter the angle first. then grandad can compare them. aisha: it sounds as though making it is only part of the job. ben: definitely. i used to judge it by how good the model looked on screen. now i'm more interested in whether grandad reaches for it when he goes outside. if it makes the bottle easier for him to use, that's a better result than something tidy that stays in a cupboard.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "28dba07bc198654b662bbdabb8af41530e7e4440327668a2cc32d00efc30f625",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening - part 4 transcript ben: could i ask about the robot challenge in june? my friends and i would like to enter. teacher: of course. there are two categories. in racing, the robot follows a marked route as quickly as possible. in delivery, it carries an object to the far end without dropping it. ben: we've made something that moves steadily rather than quickly. delivery would suit it better. teacher: fine. how many of you are working on it? you can have up to four pupils in a team. ben: there are three of us. i can work on the wheels, and the others will build and test the holder. i don't think we need a fourth person. teacher: that sounds sensible. make sure the holder fits a tennis ball. it must stay on the robot throughout the route. ben: i thought we had to carry a small box. teacher: that was last year's object. this time we're using a tennis ball, which will be harder to keep still. you'll get a chance to try the route before the event. ben: when can we do that? teacher: there's a practice on wednesday after school, or you can come on thursday. ben: i have a club on wednesday, so we'll take thursday. is the practice in the hall? teacher: the challenge itself will be. for practice, come to the science lab. we've moved the trial route there because the hall is being used for rehearsals. ben: i'll tell the others. we'll bring our robot then.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "pixel_sha256": "8b19f5d004891a04412f302c15f767ee4189a7189edd61c0cd8d4e08a1397345",
+      "pixel_size": [
+        745,
+        1009
+      ],
+      "text": "listening - part 5 transcript teacher: next week we will begin our smart-garden trial in the greenhouse. you'll compare two groups of plants. one group will be watered after checking a sensor; the other will follow our usual watering routine. teacher: the trial will last two weeks. we might carry out a longer study of a month later, but for now we need a short trial that every group can complete. teacher: the sensor measures soil moisture. in other words, it tells us how wet the soil is. it doesn't measure the temperature of the air. keep the plants in similar light so that the comparison is fair. teacher: take and record your readings before watering each morning. if you measure just afterwards, you'll mainly see the effect of the water you've just added. we want to know what the plants need first. teacher: each group will put its results in our shared spreadsheet. you may jot numbers on paper while you're beside the plants, but enter them in the spreadsheet during the lesson. that way, everyone can compare the same record. teacher: if a reading is very different from yesterday's, check again. make sure the sensor is in the right position and take another reading. an unexpected number may be real, or the equipment may have been moved. don't remove it just because it looks unusual; keep a note of what you found and discuss it with me.",
+      "size": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    }
+  ],
+  "scope": "Exact content/body-pixel preservation baseline; footer excluded at y807."
+}

@@ -40,17 +40,8 @@ def main():
         bs=body_baselines(pn,size,top);gaps=[b-a for a,b in zip(bs,bs[1:])]
         check(bool(gaps) and min(gaps)>=minimum-.25,'body leading retained',{'page':pn,'minimum':minimum,'actual':min(gaps) if gaps else None})
 
-    check(len(d)==46,'46-page packet')
-    expected_groups=[
-      ('Reading Part 1',None,list(range(1,7))),('Reading Part 2',None,[7]),('PART 3',None,[8]),
-      ('Reading Part 3 - Fact file',None,[9]),('PART 4',None,[10]),('Reading Part 4 - Questions',None,[11]),
-      ('Reading Part 5',None,[12,14]),('Reading Part 5 - Sentences A-H',None,[13,15]),
-      ('Grammar notes',None,[16,17]),('Grammar practice',None,[18]),('Grammar practice continued',None,[19]),
-      (None,'Writing - Planning your answer',[20]),(None,'QUESTION 1 - Email Writing',[21]),(None,'QUESTION 2 - Essay Writing',[22]),
-      ('Writing continuation - Question 2',None,[23]),
-      ('Listening Part 1',None,[24,25]),('Listening Part 2',None,[26]),('Listening Part 3',None,[27]),('Listening Part 4',None,[28]),('Listening Part 5',None,[29]),
-      ('Vocabulary',None,[30]),(None,'PART 1 - Answers and explanations',[31,32]),(None,'PART 2 - Answers',[33]),(None,'PART 3 - Answers',[34]),
-      (None,'Grammar practice - Answers',[35,36]),(None,'Writing models',[37]),(None,'Listening - Answers and explanations',[38,39,40]),('Transcripts',None,list(range(41,47)))]
+    check(len(d)==contract['scope']['expected_pages']==56,'56-page packet')
+    expected_groups=[(g.get('section'),g.get('title'),g['pages']) for g in contract['verification_page_groups']]
     for section,title,want in expected_groups:check(pages(section,title)==want,'section page flow',[section,title,pages(section,title),want])
     for pn in range(1,len(d)+1):
         ss=spans(pn);foot=[s for s in ss if s['bbox'][1]>800]
@@ -108,7 +99,7 @@ def main():
         if images:
             b=images[0]['bbox'];check(close(b,(50,31,545,773.5),.5),'grammar infographic rectangle',[pn,b])
         check(d[pn-1].get_text().strip()==str(pn),'no added header on grammar art',pn)
-    for pn in pages(section='Grammar practice')+pages(section='Grammar practice continued'):check(not rects(pn),'open grammar practice layout',pn)
+    for pn in [p['page'] for p in index if p['section'].startswith('Grammar practice')]:check(not rects(pn),'open grammar practice layout',pn)
 
     ep=one(title='QUESTION 1 - Email Writing')
     rect_check(ep,(44,100,551,255),'email incoming box')

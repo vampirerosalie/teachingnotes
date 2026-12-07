@@ -1,0 +1,40 @@
+{
+  "id": "18bILPuX63NGkoKDYrSaCz_cnZ_Sx1Obe",
+  "title": "Form_3_English_May_2027_Unit_9.pdf",
+  "mime_type": "application/pdf",
+  "size": "34717923",
+  "url": "https://drive.google.com/file/d/18bILPuX63NGkoKDYrSaCz_cnZ_Sx1Obe/view?usp=drivesdk",
+  "display_url": "https://drive.google.com/file/d/18bILPuX63NGkoKDYrSaCz_cnZ_Sx1Obe/view?usp=drivesdk",
+  "file_or_folder": "file",
+  "created_time": null,
+  "modified_time": null,
+  "parent_ids": [
+    "1g-Nu_DJAKkKaKIgzFsD0e5hnzXHbRRpd"
+  ],
+  "drive_id": null,
+  "current_user_can_share": null,
+  "has_augmented_permissions": null,
+  "shared": null,
+  "permissions": [
+    {
+      "type": "anyone",
+      "role": "reader",
+      "emailAddress": null,
+      "domain": null,
+      "displayName": null,
+      "allowFileDiscovery": false
+    },
+    {
+      "type": "user",
+      "role": "owner",
+      "emailAddress": null,
+      "domain": null,
+      "displayName": null,
+      "allowFileDiscovery": null
+    }
+  ],
+  "source_visibility_status": "permission_metadata_available",
+  "md5_checksum": "4e5f8d60fa551ded85522117ec4ccfa5",
+  "sha256_checksum": "e5d85729b7939aedf6682d1416699915ce4393e6945df8d5ff27673ed3334579",
+  "verified": true
+}

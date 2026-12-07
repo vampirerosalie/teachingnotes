@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "pdf": "Form_3_English_May_2027_Unit_9.pdf",
+  "pdf_sha256": "33039f367bb0f19de1a71bad6a0094eb57b92d9c448a68f9b646ab35c75adac5",
+  "total_pages": 56,
+  "scope": "Visual layout preservation review of the 46 retained pages; the ten new pages are reviewed separately by the parent agent.",
+  "reviewed_pages": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,22,23,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,47,48,49,50,51,52,53,54,55,56],
+  "method": {
+    "primary_renderer": "Poppler pdftoppm -scale-to 1500",
+    "contact_sheet_count": 8,
+    "contact_sheet_pages": [[1,2,3,4,5,6],[7,8,9,10,11,12],[13,14,15,16,17,22],[23,27,28,29,30,31],[32,33,34,35,36,37],[38,39,40,41,42,43],[47,48,49,50,51,52],[53,54,55,56]],
+    "contact_sheet_directory": "revision_render/retained_contacts",
+    "full_page_pages": [11,28,29,30,37],
+    "second_renderer": {
+      "engine": "PyMuPDF",
+      "page": 37,
+      "scale": 1.8,
+      "image": "revision_render/vocab37-pymupdf.png",
+      "finding": "Chinese vocabulary text displays correctly, remains readable, and is not clipped in both renderers."
+    }
+  },
+  "findings": [
+    "No observed layout regression, overlapping page elements, cropped prompt content, or footer collisions across the 46 retained pages.",
+    "Reading Part 1 retains integrated text-and-illustration prompts and separated questions/options. Correction, fact-file, reading, and gapped-text pages retain their bounded boxes and spacious layout.",
+    "Page 11 retains mixed sentence-completion and question forms, clear spacing for Q35-Q40, and no paragraph-location hints for Q41-Q42.",
+    "Pages 16-17 retain their existing grammar layouts; pages 22-23 retain adequate answer blanks and rewrite lines.",
+    "Page 28 has Nisha aligned left, an incoming email box, the instruction 'In about 80 words, write an email to Nisha.', and a generous full-width ruled response area.",
+    "Page 29 retains a central essay topic and five complete WH-question bubbles without overlap. Page 30 is a plain ruled continuation with 24 rows and the page footer.",
+    "Listening pages 31-36 retain separated choice boxes, clearly associated A/B/C labels, matching columns, and usable form-row spacing.",
+    "Vocabulary page 37 contains four weekly tables and 40 entries. English and Chinese are readable; the final idiom translation wraps inside its cell. No (PV) or (ID) tags are visible.",
+    "Retained answer pages 38-43 and 47-50, and transcripts 51-56, remain within the page body with no footer collisions. Bottom whitespace on shorter answer/transcript pages is intentional rather than evidence of clipping.",
+    "Centered page footers match the reviewed pages' new positions. The PAGE labels on contact sheets are review annotations, not PDF content."
+  ],
+  "blocking_issues": [],
+  "limitations": [
+    "Contact sheets were used to inspect every retained page for layout and gross clipping; this report does not claim fresh word-by-word or semantic review of every old question and answer.",
+    "Full-page inspection was additionally performed on pages 11, 28, 29, 30, and 37 only.",
+    "The separate original-to-revised body-pixel identity comparison is the revision verifier's responsibility; this report complements that check and does not assert its result.",
+    "New pages 18-21, 24-26, and 44-46 are excluded from this review.",
+    "Audio was not reviewed."
+  ]
+}

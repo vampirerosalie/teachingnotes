@@ -1,0 +1,189 @@
+{
+  "status": "passed",
+  "pdf_sha256": "e5d85729b7939aedf6682d1416699915ce4393e6945df8d5ff27673ed3334579",
+  "checked_at_utc": "2026-12-07T09:10:32.868199+00:00",
+  "scope": "Only March omitted/partial grammar integrated in May; no claim that every January-May audit gap is now closed.",
+  "coverage_map": [
+    {
+      "audit_point": "will: polite request question",
+      "note": "future_time_forms / Requests and threats",
+      "questions": [
+        27
+      ],
+      "closure": "Explicit explanation plus sentence construction."
+    },
+    {
+      "audit_point": "will: threats",
+      "note": "future_time_forms / Requests and threats",
+      "questions": [
+        28
+      ],
+      "closure": "Explicit explanation plus function recognition; does not endorse threatening behaviour."
+    },
+    {
+      "audit_point": "Present simple for future timetables",
+      "note": "future_choices / Timetables; Questions and negatives",
+      "questions": [
+        21,
+        22
+      ],
+      "closure": "Affirmative, question and short-answer practice."
+    },
+    {
+      "audit_point": "Present continuous for fixed future arrangements",
+      "note": "future_choices / Fixed arrangements; Questions and negatives",
+      "questions": [
+        23,
+        24
+      ],
+      "closure": "Meaning, negative, question and short-answer practice."
+    },
+    {
+      "audit_point": "might/could for uncertain future predictions",
+      "note": "future_choices / Uncertain predictions",
+      "questions": [
+        25,
+        26
+      ],
+      "closure": "Both modals explicitly taught and produced."
+    },
+    {
+      "audit_point": "Future continuous: will be + ing for an ongoing future action/arrangement",
+      "note": "future_time_forms / In progress then; Ask and answer",
+      "questions": [
+        29,
+        30
+      ],
+      "closure": "Both ongoing and expected-arrangement meanings illustrated; targeted ongoing-action form practice."
+    },
+    {
+      "audit_point": "Future perfect: will have + participle, completed by a future time",
+      "note": "future_time_forms / Finished by then; Ask and answer",
+      "questions": [
+        31,
+        32
+      ],
+      "closure": "Meaning, affirmative and question/short-answer practice."
+    },
+    {
+      "audit_point": "Future-form negatives, questions and short answers",
+      "note": "future_choices / Questions and negatives; future_time_forms / Ask and answer and reminder",
+      "questions": [
+        22,
+        23,
+        24,
+        29,
+        30,
+        32,
+        43,
+        44
+      ],
+      "closure": "Explicit forms and targeted practice across present simple/continuous, will, future continuous/perfect and be going to. This is representative form coverage, not every form combination."
+    },
+    {
+      "audit_point": "when replacing if for general truths",
+      "note": "conditions_unless / General rules: if or when",
+      "questions": [
+        39
+      ],
+      "closure": "Exact equivalent examples and general-rule construction with explanatory key."
+    },
+    {
+      "audit_point": "could as a first-conditional possible result",
+      "note": "conditions_unless / Real future possibilities",
+      "questions": [
+        40
+      ],
+      "closure": "Both form and function are explicitly taught and produced."
+    },
+    {
+      "audit_point": "Second conditional: unlikely/unreal present or future situation",
+      "note": "imagined_situations / The second conditional and form reminder; conditions_unless / Possible or imagined?",
+      "questions": [
+        33,
+        35,
+        36,
+        41,
+        42
+      ],
+      "closure": "Meaning, forms, negative result and first/second contrast."
+    },
+    {
+      "audit_point": "Second conditional advice: If I were you",
+      "note": "imagined_situations / Giving advice",
+      "questions": [
+        34
+      ],
+      "closure": "Explicit advice frame and meaningful advice rewrite."
+    },
+    {
+      "audit_point": "Second conditional result alternatives could/might",
+      "note": "imagined_situations / Ability or possibility",
+      "questions": [
+        35,
+        36
+      ],
+      "closure": "Both alternatives taught and produced, with ability versus uncertainty explanations."
+    },
+    {
+      "audit_point": "unless = if not, including transformations",
+      "note": "conditions_unless / Unless means if not",
+      "questions": [
+        37,
+        38
+      ],
+      "closure": "Meaning-preserving rewrite and correction of a reversed condition."
+    }
+  ],
+  "original_20_questions": "identical",
+  "added_numbers": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "printed_note_pages": [
+    18,
+    19,
+    20,
+    21
+  ],
+  "printed_practice_pages": [
+    24,
+    25,
+    26
+  ],
+  "printed_answer_pages": [
+    44,
+    45,
+    46
+  ],
+  "independent_review": "independent_grammar_revision.json",
+  "accepted_variants": "Standard contractions; grammatical meaning-preserving variants. Q34 my/the/your files with consistent viewpoint; Q40 we/they.",
+  "remaining_limits": [
+    "This closes the 14 March rows classified missing, incidental_only or practice_only, with representative teaching and practice; it does not claim to test every affirmative/negative/question combination separately.",
+    "Already-covered March grammar is reinforced only where needed for contrast. Fine practice gaps within rows classified explained_and_practised, such as every separate will prediction/future-fact use, are not a new omission claim.",
+    "Other months' audit findings are outside this March-to-May supplement. Existing May passive content and every reading/listening/vocabulary/writing item must remain intact.",
+    "Final image text must be visually checked against these source notes. A generated image is not evidence of coverage until its actual printed text is verified."
+  ]
+}

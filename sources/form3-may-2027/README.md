@@ -1,6 +1,8 @@
 # Form 3 English — May 2027
 
-Original teaching materials aligned with **Close-Up B1 Unit 9: High-Tech World**, printed pages 109–120. This 46-page packet follows the approved January–April mother layout and uses one email task and one essay task.
+Original teaching materials aligned with **Close-Up B1 Unit 9: High-Tech World**, printed pages 109–120. This 56-page packet follows the approved January–April mother layout and uses one email task and one essay task.
+
+May retains its one-unit main topic. At the user’s request, four grammar lessons and 24 matching questions integrate omissions identified in the March resource; learner pages do not label them by original month or unit. This revision does not change the earlier monthly packets or claim that every gap identified elsewhere is closed.
 
 May covers one unit by deliberate pacing. January covered Units 1–2, February 3–4, March 5–6 and April 7–8. The researched KPM-authored Form 3 Scheme of Work covers Units 1–11: **Units 10 and 11 remain after May**. This is a custom monthly sequence, not an official national monthly timetable or an official 2027 examination paper. See [source_notes.json](source_notes.json) for textbook links, the public SoW mirror and adaptation notes.
 
@@ -9,13 +11,16 @@ May covers one unit by deliberate pacing. January covered Units 1–2, February 
 | Pages | Material |
 |---|---|
 | 1–15 | Reading Parts 1–5, Questions 1–54: 12 integrated illustrated prompts, boxed passages, a fact file, mixed direct questions and inline blanks, and two gapped texts with separate A–H option pages |
-| 16–17 | Two illustrated passive-voice lessons with English examples and Chinese explanations |
-| 18–19 | Twenty grammar practice questions |
-| 20–23 | Planning; one email of about 80 words; one essay of about 120 words with five complete WH-question bubbles; one plain full-page ruled continuation |
-| 24–29 | Twenty-five listening questions across five parts, with examples |
-| 30 | Forty bilingual vocabulary entries, ten per week, including eight phrasal verbs and two idioms |
-| 31–40 | Reading and grammar answers, writing models, and listening answers/explanations |
-| 41–46 | Complete listening transcripts |
+| 16–21 | Six illustrated grammar lessons: two passive-voice pages plus future forms and conditionals |
+| 22–26 | Forty-four grammar questions; added Questions 21–44 are on pages 24–26 |
+| 27–30 | Planning; one 80-word email; one 120-word essay with five WH bubbles; plain ruled continuation |
+| 31–36 | Twenty-five listening questions across five parts |
+| 37 | Forty bilingual vocabulary entries, including eight phrasal verbs and two idioms |
+| 38–41 | Reading answers |
+| 42–46 | Grammar answers; added Questions 21–44 are on pages 44–46 |
+| 47 | Email and essay models |
+| 48–50 | Listening answers and explanations |
+| 51–56 | Complete listening transcripts |
 
 The model email contains 80 words including its greeting and sign-off. The model essay contains 120 words excluding its title. Contractions and hyphenated words count as one. Vocabulary classifications remain internal metadata; `(PV)`, `(ID)` and classification legends are not printed.
 
@@ -34,7 +39,7 @@ The textbook's Unit 9 writing section teaches sentence transformation. The email
 Use Python with `reportlab`, `pymupdf` and `pillow`. The builder expects licensed Windows **Times New Roman** files (`times.ttf`, `timesbd.ttf`, `timesi.ttf`, `timesbi.ttf`) and **SimSun** (`simsun.ttc`) in `C:/Windows/Fonts`. Fonts are not redistributed and must not silently be substituted.
 
 1. Download the exact delivered May PDF identified by `delivery.json`, once publication is final, and place it beside these sources as `Form_3_English_May_2027_Unit_9.pdf`. The SHA-256 must match `asset_manifest.json`.
-2. Check the PDF and its 15 production images without writing any image files:
+2. Check the PDF and its 19 production images without writing any image files:
 
    ```powershell
    python -X utf8 restore_assets.py --check-only
@@ -55,7 +60,9 @@ Use Python with `reportlab`, `pymupdf` and `pillow`. The builder expects license
    pdftoppm -scale-to 1500 -png Form_3_English_May_2027_Unit_9.pdf render/page
    ```
 
-5. Check questions against answers and scripts independently. Rebuilds may change the complete PDF hash because creation metadata changes. Refresh the manifest and delivery checks for any new artifact; do not alter an old manifest merely to bypass the exact-PDF check.
+5. Check questions against answers and scripts independently. For this revision, original-page pixel preservation is checked by `audit/revision_verifier.py`, and `audit/grammar_revision_render_delta.json` binds the final two reminder edits to the reviewed predecessor.
+
+Rebuilds may change the complete PDF hash because creation metadata changes. Refresh the manifest and delivery checks for any new artifact; do not alter an old manifest merely to bypass the exact-PDF check.
 
 `build_pdf.py` writes the PDF, `page_index.json` and `layout_log.json`; the two verifier scripts write their check reports. Preserve the downloaded canonical PDF separately if needed before rebuilding, because the builder uses the same output filename.
 

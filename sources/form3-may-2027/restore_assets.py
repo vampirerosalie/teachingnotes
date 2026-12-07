@@ -24,10 +24,12 @@ DEFAULT_PDF = BASE / "Form_3_English_May_2027_Unit_9.pdf"
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pdf", type=Path, default=DEFAULT_PDF)
+    parser.add_argument("--manifest", type=Path, default=BASE / "asset_manifest.json",
+                        help="Use a saved revision manifest only with its exact bound PDF.")
     parser.add_argument("--check-only", action="store_true",
                         help="Verify the PDF and all image pixels without writing files.")
     args = parser.parse_args()
-    manifest = json.loads((BASE / "asset_manifest.json").read_text(encoding="utf-8"))
+    manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
     pdf_path = args.pdf.expanduser().resolve()
     raw = pdf_path.read_bytes()
     actual_hash = hashlib.sha256(raw).hexdigest()
@@ -39,16 +41,21 @@ def main():
         )
 
     entries = manifest["assets"]
-    if len(entries) != 15:
-        raise SystemExit("May requires 15 illustrations: 12 prompts, 2 grammar pages and 1 listening atlas.")
+    original = actual_hash == "7510f032aef489873feb557c18a9628913a34b646ae296e5bc8c68a805d1f214"
+    expected_images = 15 if original else manifest.get("image_count")
+    expected_pages = 46 if original else manifest.get("pages")
+    if (expected_images, expected_pages) not in ((15, 46), (19, 56)):
+        raise SystemExit("Manifest does not identify an audited May revision (46/15 or 56/19 pages/images).")
+    if len(entries) != expected_images:
+        raise SystemExit(f"Manifest requires {expected_images} image assets, found {len(entries)}.")
     names = [entry["file"] for entry in entries]
     if len(set(names)) != len(names) or any(Path(name).name != name for name in names):
         raise SystemExit("Invalid or duplicate asset filenames in the manifest.")
 
     verified = []
     with fitz.open(stream=raw, filetype="pdf") as document:
-        if document.page_count != 46:
-            raise SystemExit("Expected the 46-page May packet.")
+        if document.page_count != expected_pages:
+            raise SystemExit(f"Expected the {expected_pages}-page May revision bound by the manifest.")
         for entry in entries:
             data = document.extract_image(entry["xref"])["image"]
             image = Image.open(io.BytesIO(data)).convert("RGB")

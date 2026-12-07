@@ -67,7 +67,7 @@ for q,h in zip(qs,heights):
 
 tail_page('', 'Grammar practice continued')
 t=28
-qs=G['grammar_practice'][10:]
+qs=G['grammar_practice'][10:20]
 heights=[]
 for q in qs:
     h=paragraph(str(q['number'])+'. '+q['prompt'],44,0,507,12.8,18,draw=False)
@@ -79,6 +79,25 @@ for q,h in zip(qs,heights):
     if q['number']>=17:
         tail_line(64,t+ph+26,487);tail_line(64,t+ph+59,487)
     t+=h+gap
+
+# Additional grammar uses the same open worksheet layout, with eight items per
+# page. Extra rules are supplied only for responses that require whole sentences.
+for chunk in range(3):
+    tail_page('Grammar practice', 'Grammar practice extension')
+    t=tail_instruction('Complete each sentence or follow the instruction. Write full sentences only when asked.')+17
+    qs=G['grammar_practice'][20+chunk*8:28+chunk*8]
+    if len(qs)!=8:raise ValueError('Expected eight additional grammar items per page')
+    heights=[]
+    for q in qs:
+        ph=paragraph(str(q['number'])+'. '+q['prompt'],44,0,507,12.8,18,draw=False)
+        heights.append(ph+q.get('answer_lines',0)*31)
+    gap=(778-t-sum(heights))/7
+    if gap<16:raise ValueError('Additional grammar practice needs more space, not smaller text')
+    for q,h in zip(qs,heights):
+        ph=paragraph(str(q['number'])+'. '+q['prompt'],44,t,507,12.8,18)
+        for j in range(q.get('answer_lines',0)):
+            tail_line(64,t+ph+25+j*31,487)
+        t+=h+gap
 
 # May: one email in the February box/ruled layout, one essay with WH bubbles.
 tail_page('Writing - Planning your answer','Writing')
@@ -303,6 +322,13 @@ for chunk in range(2):
         t=answer_block(q['number'],ans,q['reason'],t,12.3,11.8)
     if chunk==1:
         paragraph('Questions 17-20: accept other correct rewrites that preserve the meaning and use the required structure.',44,t,507,11.5,16,'TNR-I')
+
+for chunk in range(3):
+    tail_page('Grammar practice - Answers','Answers');t=74
+    for q in G['grammar_practice'][20+chunk*8:28+chunk*8]:
+        ans=q['answer']
+        if q.get('alternatives'):ans+=' / '+' / '.join(q['alternatives'])
+        t=answer_block(q['number'],ans,q['reason'],t,12.3,11.8)
 
 tail_page('Writing models','Answers');t=76
 t+=paragraph('Email 1: '+email['title'],44,t,507,13,18,'TNR-B')+12

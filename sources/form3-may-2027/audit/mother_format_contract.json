@@ -1,6 +1,6 @@
 {
   "document": "May 2027 Form 3 English mother-template contract",
-  "status": "May specification; final checks recorded separately against the May PDF SHA256.",
+  "status": "Revised May specification: four additional grammar lessons,24 additional questions and explained keys. Final passes bind the revised PDF hash.",
   "scope": {
     "month": "May",
     "year": 2027,
@@ -10,13 +10,17 @@
     "unit_titles": [
       "High-Tech World"
     ],
-    "grammar_note_pages": 2,
-    "expected_pages": 46,
+    "grammar_note_pages": 6,
+    "expected_pages": 56,
     "grammar_clusters": [
       "Passive voice: tenses, by and with",
-      "Passive continuous, modal, infinitive and gerund forms"
+      "Passive continuous, modal, infinitive and gerund forms",
+      "Future timetables, arrangements and uncertain predictions",
+      "Future continuous/perfect and future requests",
+      "Second conditional and advice",
+      "Unless and conditional contrasts"
     ],
-    "source_of_extension": "One unit this month. Email and guided essay are original applications of the technology theme, not copied textbook exercises."
+    "source_of_extension": "The user explicitly requested the March grammar omissions be integrated into May without printing original unit/month labels. May unit allocation, reading,writing,listening and vocabulary remain unchanged."
   },
   "authority": {
     "primary_format": "Approved January Units 1–2 and February Units 3–4 V6 as restored in active March format modules",
@@ -27,7 +31,8 @@
       "One plain ruled continuation page after the essay",
       "No paragraph-location hints in Q41-42",
       "Generous line and item spacing",
-      "40 vocabulary items including phrasal verbs and idioms, without ID/PV labels"
+      "40 vocabulary items including phrasal verbs and idioms, without ID/PV labels",
+      "Integrate omitted March grammar in May Grammar, with matched practice and keys, without original unit/month labels."
     ],
     "source_warning": "No historical check result is treated as a pass for May."
   },
@@ -85,7 +90,7 @@
       "part4": 10,
       "part5": 12
     },
-    "grammar": 20,
+    "grammar": 44,
     "vocabulary": 40,
     "weeks": 4,
     "per_week": 10,
@@ -134,91 +139,91 @@
     {
       "pages": [
         16,
-        17
+        21
       ],
       "section": "Grammar illustrated notes"
     },
     {
       "pages": [
-        18,
-        19
+        22,
+        26
       ],
       "section": "Grammar practice"
     },
     {
       "pages": [
-        20,
-        20
+        27,
+        27
       ],
       "section": "Writing planning"
     },
     {
       "pages": [
-        21,
-        21
+        28,
+        28
       ],
       "section": "Email"
     },
     {
       "pages": [
-        22,
-        22
-      ],
-      "section": "Essay with question bubbles"
-    },
-    {
-      "pages": [
-        23,
-        23
-      ],
-      "section": "Plain ruled essay continuation"
-    },
-    {
-      "pages": [
-        24,
+        29,
         29
       ],
-      "section": "Listening questions"
+      "section": "Essay with question bubbles"
     },
     {
       "pages": [
         30,
         30
       ],
-      "section": "Vocabulary"
+      "section": "Plain ruled essay continuation"
     },
     {
       "pages": [
         31,
-        34
-      ],
-      "section": "Reading answers"
-    },
-    {
-      "pages": [
-        35,
         36
       ],
-      "section": "Grammar answers"
+      "section": "Listening questions"
     },
     {
       "pages": [
         37,
         37
       ],
-      "section": "Email and essay models"
+      "section": "Vocabulary"
     },
     {
       "pages": [
         38,
-        40
+        41
+      ],
+      "section": "Reading answers"
+    },
+    {
+      "pages": [
+        42,
+        46
+      ],
+      "section": "Grammar answers"
+    },
+    {
+      "pages": [
+        47,
+        47
+      ],
+      "section": "Email and essay models"
+    },
+    {
+      "pages": [
+        48,
+        50
       ],
       "section": "Listening answers"
     },
     {
       "pages": [
-        41,
-        46
+        51,
+        56
       ],
       "section": "Listening transcripts"
     }
@@ -264,7 +269,7 @@
         "Check every integrated word, number, date, price, participant name and sign-off",
         "Email sign-off is on the left"
       ],
-      "assets": "New April prompt_01.png through prompt_12.png; no reused March semantic artwork"
+      "assets": "Retain exact approved May prompt_01.png through prompt_12.png; no reading-image changes in this revision."
     },
     "reading_part2": {
       "page": 7,
@@ -531,9 +536,9 @@
     "grammar_notes": {
       "pages": [
         16,
-        19
+        21
       ],
-      "count": 4,
+      "count": 6,
       "layout": "Whole-page illustrated lesson: scene/banner + four panels with embedded English teaching text and Chinese explanation boxes",
       "art_rectangle": [
         50,
@@ -547,7 +552,7 @@
         1536
       ],
       "content_tests": [
-        "All four selected grammar clusters covered accurately",
+        "Both original passive lessons and all four added future/conditional lessons covered accurately; inspect actual artwork,not only source JSON.",
         "Examples natural and unambiguous",
         "Chinese translation faithful",
         "Text, examples and labels must be visible inside artwork",
@@ -556,13 +561,16 @@
     },
     "grammar_practice": {
       "pages": [
-        20,
-        21
+        22,
+        26
       ],
-      "count": 20,
+      "count": 44,
       "split": [
         10,
-        10
+        10,
+        8,
+        8,
+        8
       ],
       "font": 12.8,
       "leading": 18,
@@ -594,21 +602,49 @@
         "line_width": 487
       },
       "content_tests": [
-        "Cover all four April grammar clusters fairly rather than reusing March future forms",
+        "Retain original20passive items;24additional questions must intentionally practise added future/conditional lessons.",
         "Unique intended form or accepted alternatives explicitly keyed",
         "No forced grammar form where context supports a competing answer",
         "Grammar examples, exercises, keys and explanations use same rule"
-      ]
+      ],
+      "added_pages": {
+        "pages": [
+          24,
+          25,
+          26
+        ],
+        "question_ranges": [
+          [
+            21,
+            28
+          ],
+          [
+            29,
+            36
+          ],
+          [
+            37,
+            44
+          ]
+        ],
+        "font": 12.8,
+        "leading": 18,
+        "minimum_inter_item_gap": 14,
+        "transformation_lines": "Two writing rules when response requires a complete sentence; no shrinking."
+      }
     },
     "writing": {
       "pages": [
-        22,
-        26
+        27,
+        30
       ],
       "task_count": 2,
-      "word_target": "about 120 words",
+      "word_target": {
+        "email": "about80words",
+        "essay": "about120words"
+      },
       "planning": {
-        "page": 22,
+        "page": 27,
         "point_reason_detail_box": [
           44,
           109,
@@ -622,13 +658,12 @@
           282
         ],
         "checklist": "all five questions; logical paragraphs; suitable links; pronouns/verb forms/punctuation",
-        "example": "Replace March club noticeboard example with relevant April example without altering box geometry"
+        "example": "Existing May paragraph-development example is preserved exactly; unchanged boxes and typography."
       },
       "essay_pages": [
-        23,
-        25
+        29
       ],
-      "prompt_rule": "A clear situational essay task followed by 'You must use the notes below' or equivalent; no email salutation/sign-off. No claim this exact five-bubble count is officially mandated.",
+      "prompt_rule": "One email with the exact80word instruction and one situational120word essay with five WH bubbles; preserve approved content.",
       "map": {
         "central_topic": "Clear task-specific essay topic",
         "notes": "Exactly five COMPLETE WH questions ending in question marks, not noun phrases",
@@ -686,8 +721,7 @@
         "minimum_line_spacing": 28
       },
       "continuation_pages": [
-        24,
-        26
+        30
       ],
       "continuation": {
         "outer_rectangle": [
@@ -701,19 +735,40 @@
         "content": "ruled rows plus page number only; no added title/instruction/activity"
       },
       "models": {
-        "page": 40,
+        "page": 47,
         "count": 2,
         "body_font": 12.5,
         "leading": 18,
-        "word_count": "Recompute actual count; about120, not stale119/117",
-        "coverage": "Each model must answer ALL five specific WH questions",
+        "word_count": {
+          "email": 80,
+          "essay": 120
+        },
+        "coverage": "Email model answers all email questions; essay model answers all five specific WH prompts.",
         "note": "Models are sample responses, accept relevant alternatives"
+      },
+      "email": {
+        "page": 28,
+        "incoming_box": [
+          44,
+          100,
+          507,
+          155
+        ],
+        "response_box": [
+          44,
+          327,
+          507,
+          455
+        ],
+        "response_rows": 15,
+        "instruction": "In about 80 words, write an email to Nisha.",
+        "greeting_signoff": "Left aligned."
       }
     },
     "listening": {
       "pages": [
-        27,
-        32
+        31,
+        36
       ],
       "questions": 25,
       "parts": 5,
@@ -721,8 +776,8 @@
       "repeats": "Each recording twice as in approved structure; script and announced instructions must agree",
       "part1": {
         "pages": [
-          27,
-          28
+          31,
+          32
         ],
         "items": "example plus Q1–5, three rows/page",
         "row_interval": 214,
@@ -746,10 +801,10 @@
           "caption_leading": 14
         },
         "letters": "A/B/C below their respective boxes, example key visibly labeled",
-        "art": "Use new individually audited choice illustrations; existing March atlas crop coordinates are not transferable"
+        "art": "Retain the exact approved May atlas pixels and its measured crop boundaries."
       },
       "part2": {
-        "page": 29,
+        "page": 33,
         "questions": [
           6,
           10
@@ -765,10 +820,10 @@
         "right_row_interval": 48,
         "left_blank_width": 75,
         "answer_rule": "Use each letter once; example consumes one option, leaving two extras for five questions",
-        "content_warning": "DAY/PROBLEM and Tuesday–Saturday are March context, not immutable template headings"
+        "content_warning": "Retain approved May category headings and script; mother geometry does not mandate another month context."
       },
       "part3": {
-        "page": 30,
+        "page": 34,
         "questions": [
           11,
           15
@@ -780,8 +835,8 @@
       },
       "parts4_5": {
         "pages": [
-          31,
-          32
+          35,
+          36
         ],
         "questions": [
           [
@@ -817,7 +872,7 @@
       ]
     },
     "vocabulary": {
-      "page": 33,
+      "page": 37,
       "count": 40,
       "weeks": 4,
       "items_per_week": 10,
@@ -845,107 +900,337 @@
         "phrasal verbs",
         "idioms"
       ],
-      "approved_march_distribution": {
-        "words": 22,
-        "phrases": 6,
-        "phrasal_verbs": 8,
-        "idioms": 4
-      },
-      "distribution_authority": "40 and inclusion of PV/ID are user requirements. 8PV+4ID is approved March baseline to retain unless April content warrants an explicit adjustment.",
-      "labels": "PV and ID labels plus legend",
+      "distribution_authority": "40items including8phrasalverbs and2idioms are the unchanged May source distribution.",
+      "labels": "No (PV), (ID),classification labels or legend printed.",
       "chinese_wrap": "Wrap before/after semicolon or parenthesis when needed, then by actual glyph width. Render with both primary and second PDF engines to catch clipping.",
       "content_tests": [
         "Exactly ten items/week",
         "No duplicates/padded variants",
         "Natural accurate Chinese meanings in context",
         "No invented phrasal-verb or idiom classification"
-      ]
+      ],
+      "approved_may_distribution": {
+        "phrasal_verbs": 8,
+        "idioms": 2
+      }
     },
     "answers": {
       "pages": [
-        34,
-        43
+        38,
+        50
       ],
       "part1": "two pages, six letter+answer+explanation blocks/page",
       "part2": "one rectangular correction table: No./original > correction/Reason",
       "parts3_4_5": "one concise page with separate headings; include accepted alternatives within limits",
-      "grammar": "two pages, ten explained answers/page",
-      "essays": "one page, two complete sample models and actual word counts",
+      "grammar": "Five explained-answer pages:10/10/8/8/8items; original20answers unchanged.",
+      "essays": "One page with one80word email model and one120word essay model.",
       "listening": "three pages, 9/9/7 answers with explanations",
       "typography": "generally12–12.5pt body,17–18pt leading; answer headings bold",
-      "rule": "Regenerate all keys from April content. Never copy March keys or validate merely by key presence."
+      "rule": "Retain original May keys; independently solve all24added grammar items and proof printed explanations."
     },
     "transcripts": {
       "pages": [
-        44,
-        49
+        51,
+        56
       ],
       "split": "Part1 example+Q1–2 on first, Q3–5 on second; Parts2–5 one page each",
       "font": 12.5,
       "leading": 18,
       "utterance_gap": 7,
       "speaker_labels": "clear inline speaker names",
-      "rule": "Must match April script and eventual published audio; old March selected recording does not establish April voice identities"
+      "rule": "Retain the complete approved May scripts exactly. No May audio generated or verified by this grammar revision."
     }
   },
   "ten_check_gate": [
     {
       "n": 1,
       "name": "Reference structure and section flow",
-      "evidence": "49-page dynamic index; all section counts; all page footers; compare geometry to mother contract"
+      "evidence": "56-page final index;6notes,5practice pages,5grammar-key pages; all original46page bodies preserved except footer renumbering."
     },
     {
       "n": 2,
       "name": "Integrated visual prompt text and illustrations",
-      "evidence": "Proofread all12 full Part1 images and all4 grammar images word-by-word; check listening picture choices independently"
+      "evidence": "Proofread every added grammar page word-by-word; preserve original15imageassets and verify19assets total."
     },
     {
       "n": 3,
       "name": "Boxes and response affordances",
-      "evidence": "Correct passage/option/example/form boxes; numbered answer cells; inline blanks; fiveWHmaps and both continuation pages"
+      "evidence": "Existing reading/listening/writing response areas pixel-preserved; added grammar blanks and rewrite lines generous."
     },
     {
       "n": 4,
       "name": "Numbering and completeness",
-      "evidence": "Reading1–54,grammar1–20,listening1–25,40vocab10/week,2essaymodels,alltranscripts"
+      "evidence": "Reading1-54 unchanged;grammar1-44;listening1-25 unchanged;40vocabulary;oneemail+oneessay;complete transcripts."
     },
     {
       "n": 5,
       "name": "Difficulty, distractors and paraphrase",
-      "evidence": "Independent read of everyPart1 key/distractor; Part3/4prompt-to-passage paraphrase audit; Part5both-sidecoherence and no lexical giveaways"
+      "evidence": "Original reading/listening unchanged; added grammar items require meaningful contrasts without ambiguous forced answers."
     },
     {
       "n": 6,
       "name": "Typography, spacing and available writing space",
-      "evidence": "No shrink-to-fit; Part4gaps andPart5leading; tablecells andallresponseareas; fontembedding"
+      "evidence": "No shrink-to-fit; added practice12.8pt/18ptleading andspacious gaps; unchanged mother geometry."
     },
     {
       "n": 7,
       "name": "Question-to-answer correctness",
-      "evidence": "Every key checked in passage/script; wordlimits, alternatives, grammarcontext, vocabmeanings; bothmodels cover5prompts with actualcounts"
+      "evidence": "Independently solve all24added grammar questions; confirm allowed alternatives and note-example-rule consistency."
     },
     {
       "n": 8,
       "name": "Final PDF renders and glyph geometry",
-      "evidence": "Reopen exact finalhash; inspect EVERY49page at readable scale; secondrenderer for representativeCJK/complexpages; actualglyphbbox not onlyallocatedParagraph rectangles"
+      "evidence": "Inspect all56actualpage renders; added illustrationtext proofreading plussecondrenderer on changed/CJK pages."
     },
     {
       "n": 9,
       "name": "Audio/script integrity if audio produced",
-      "evidence": "Use independently approvedvoicechoice; full decode; duration; repeats/pauses/numbers/script alignment; no unverified claims about priorvoicegenerator"
+      "evidence": "Not applicable to this grammar revision: no MP3generated; listening sources preserved exactly."
     },
     {
       "n": 10,
       "name": "Cloud delivery and reproducibility",
-      "evidence": "Same intendedapprovedfiles only; Drive metadata/public exacthashes/catalog; sourceassetsrestorable; report onlycheckedfacts, no inheritedpassflags"
+      "evidence": "SameMayDriveID updated; GitHub library exactnewhash,cache and source; preserve allothermonths;19imageassets restorable."
     }
   ],
   "implementation_warnings": [
-    "Active format modules directly create pages. build_pdf.py start(), longtext(), sprite() are dormant legacy helpers and can reintroduce wrong header/style if reused.",
-    "Use dynamic page-index lookups for April49 rather than March47 positions; vocab33/model40 etc.",
-    "March verify_revision.py is a historical change-comparison test, not an April verifier.",
-    "Old asset_manifest.json and PDF hash belong to March and cannot certify April assets.",
-    "Layout_log.json misses raster text and actual glyph overhang; manual render review remains required.",
-    "Selected March audio is external user-selected file21:40; historical Kokoro settings cannot be asserted as its provenance or reused as exact voice identity."
+    "Active format modules create pages; do not use dormant legacy helpers that add headers or change style.",
+    "Final revised56page index is authoritative; historical46/49page reports do not certify this revision.",
+    "audit/revision_verifier.py binds original46page bodies and exact original content to the newPDF.",
+    "Manifest must carry current PDF hash,pages56,image_count19; legacy46/15restore is accepted only for the exact originalPDF SHA.",
+    "Layout logs do not proof raster text; readable-scale visual review remains mandatory.",
+    "No audio production or voice provenance is implied by this grammar-only update."
+  ],
+  "verification_page_groups": [
+    {
+      "section": "Reading Part 1",
+      "title": null,
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "section": "Reading Part 2",
+      "title": null,
+      "pages": [
+        7
+      ]
+    },
+    {
+      "section": "PART 3",
+      "title": null,
+      "pages": [
+        8
+      ]
+    },
+    {
+      "section": "Reading Part 3 - Fact file",
+      "title": null,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "section": "PART 4",
+      "title": null,
+      "pages": [
+        10
+      ]
+    },
+    {
+      "section": "Reading Part 4 - Questions",
+      "title": null,
+      "pages": [
+        11
+      ]
+    },
+    {
+      "section": "Reading Part 5",
+      "title": null,
+      "pages": [
+        12,
+        14
+      ]
+    },
+    {
+      "section": "Reading Part 5 - Sentences A-H",
+      "title": null,
+      "pages": [
+        13,
+        15
+      ]
+    },
+    {
+      "section": "Grammar notes",
+      "title": null,
+      "pages": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "section": "Grammar practice",
+      "title": null,
+      "pages": [
+        22
+      ]
+    },
+    {
+      "section": "Grammar practice continued",
+      "title": null,
+      "pages": [
+        23
+      ]
+    },
+    {
+      "section": "Grammar practice extension",
+      "title": null,
+      "pages": [
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "section": null,
+      "title": "Writing - Planning your answer",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "section": null,
+      "title": "QUESTION 1 - Email Writing",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "section": null,
+      "title": "QUESTION 2 - Essay Writing",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "section": "Writing continuation - Question 2",
+      "title": null,
+      "pages": [
+        30
+      ]
+    },
+    {
+      "section": "Listening Part 1",
+      "title": null,
+      "pages": [
+        31,
+        32
+      ]
+    },
+    {
+      "section": "Listening Part 2",
+      "title": null,
+      "pages": [
+        33
+      ]
+    },
+    {
+      "section": "Listening Part 3",
+      "title": null,
+      "pages": [
+        34
+      ]
+    },
+    {
+      "section": "Listening Part 4",
+      "title": null,
+      "pages": [
+        35
+      ]
+    },
+    {
+      "section": "Listening Part 5",
+      "title": null,
+      "pages": [
+        36
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "title": null,
+      "pages": [
+        37
+      ]
+    },
+    {
+      "section": null,
+      "title": "PART 1 - Answers and explanations",
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "section": null,
+      "title": "PART 2 - Answers",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "section": null,
+      "title": "PART 3 - Answers",
+      "pages": [
+        41
+      ]
+    },
+    {
+      "section": null,
+      "title": "Grammar practice - Answers",
+      "pages": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ]
+    },
+    {
+      "section": null,
+      "title": "Writing models",
+      "pages": [
+        47
+      ]
+    },
+    {
+      "section": null,
+      "title": "Listening - Answers and explanations",
+      "pages": [
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "section": "Transcripts",
+      "title": null,
+      "pages": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ]
+    }
   ]
 }

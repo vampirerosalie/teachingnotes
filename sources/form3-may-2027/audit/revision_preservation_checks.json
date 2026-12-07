@@ -1,0 +1,212 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-12-07T09:09:03.982620+00:00",
+  "pdf_sha256": "e5d85729b7939aedf6682d1416699915ce4393e6945df8d5ff27673ed3334579",
+  "baseline_pdf_sha256": "7510f032aef489873feb557c18a9628913a34b646ae296e5bc8c68a805d1f214",
+  "pages": 56,
+  "checks": 286,
+  "errors": [],
+  "original_page_map": [
+    {
+      "original_page": 1,
+      "revised_page": 1
+    },
+    {
+      "original_page": 2,
+      "revised_page": 2
+    },
+    {
+      "original_page": 3,
+      "revised_page": 3
+    },
+    {
+      "original_page": 4,
+      "revised_page": 4
+    },
+    {
+      "original_page": 5,
+      "revised_page": 5
+    },
+    {
+      "original_page": 6,
+      "revised_page": 6
+    },
+    {
+      "original_page": 7,
+      "revised_page": 7
+    },
+    {
+      "original_page": 8,
+      "revised_page": 8
+    },
+    {
+      "original_page": 9,
+      "revised_page": 9
+    },
+    {
+      "original_page": 10,
+      "revised_page": 10
+    },
+    {
+      "original_page": 11,
+      "revised_page": 11
+    },
+    {
+      "original_page": 12,
+      "revised_page": 12
+    },
+    {
+      "original_page": 13,
+      "revised_page": 13
+    },
+    {
+      "original_page": 14,
+      "revised_page": 14
+    },
+    {
+      "original_page": 15,
+      "revised_page": 15
+    },
+    {
+      "original_page": 16,
+      "revised_page": 16
+    },
+    {
+      "original_page": 17,
+      "revised_page": 17
+    },
+    {
+      "original_page": 18,
+      "revised_page": 22
+    },
+    {
+      "original_page": 19,
+      "revised_page": 23
+    },
+    {
+      "original_page": 20,
+      "revised_page": 27
+    },
+    {
+      "original_page": 21,
+      "revised_page": 28
+    },
+    {
+      "original_page": 22,
+      "revised_page": 29
+    },
+    {
+      "original_page": 23,
+      "revised_page": 30
+    },
+    {
+      "original_page": 24,
+      "revised_page": 31
+    },
+    {
+      "original_page": 25,
+      "revised_page": 32
+    },
+    {
+      "original_page": 26,
+      "revised_page": 33
+    },
+    {
+      "original_page": 27,
+      "revised_page": 34
+    },
+    {
+      "original_page": 28,
+      "revised_page": 35
+    },
+    {
+      "original_page": 29,
+      "revised_page": 36
+    },
+    {
+      "original_page": 30,
+      "revised_page": 37
+    },
+    {
+      "original_page": 31,
+      "revised_page": 38
+    },
+    {
+      "original_page": 32,
+      "revised_page": 39
+    },
+    {
+      "original_page": 33,
+      "revised_page": 40
+    },
+    {
+      "original_page": 34,
+      "revised_page": 41
+    },
+    {
+      "original_page": 35,
+      "revised_page": 42
+    },
+    {
+      "original_page": 36,
+      "revised_page": 43
+    },
+    {
+      "original_page": 37,
+      "revised_page": 47
+    },
+    {
+      "original_page": 38,
+      "revised_page": 48
+    },
+    {
+      "original_page": 39,
+      "revised_page": 49
+    },
+    {
+      "original_page": 40,
+      "revised_page": 50
+    },
+    {
+      "original_page": 41,
+      "revised_page": 51
+    },
+    {
+      "original_page": 42,
+      "revised_page": 52
+    },
+    {
+      "original_page": 43,
+      "revised_page": 53
+    },
+    {
+      "original_page": 44,
+      "revised_page": 54
+    },
+    {
+      "original_page": 45,
+      "revised_page": 55
+    },
+    {
+      "original_page": 46,
+      "revised_page": 56
+    }
+  ],
+  "added_grammar_notes": [
+    18,
+    19,
+    20,
+    21
+  ],
+  "added_practice": [
+    24,
+    25,
+    26
+  ],
+  "added_answers": [
+    44,
+    45,
+    46
+  ],
+  "scope": "Source preservation, exact 90dpi body-pixel equality excluding only footer, printed prompt/key/explanation checks and added-page geometry. Semantic grammar correctness and raster-note proofreading require separate human review."
+}
