@@ -1,0 +1,12 @@
+{
+  "pdf_sha256": "7510f032aef489873feb557c18a9628913a34b646ae296e5bc8c68a805d1f214",
+  "checked_at_utc": "2026-12-07T07:46:26.477520+00:00",
+  "source_snapshot_sha256": {
+    "reading.json": "b1f5c2931fe1a25467af7fb8c4b06276c4d080b1bb56d88523b9c844252738c1",
+    "grammar_writing.json": "855b0825bedd3a5b8736b45d3f0452cc21ca8b3362c9b946359ee47f6db6ff41",
+    "listening.json": "188ad00dfead5f184e9d933c06f7ae475eb737509d993eb554d80ee10221a031"
+  },
+  "checks": 213,
+  "missing": [],
+  "scope": "Printed answers, currently allowed alternatives, explanation text and models match source. Does not detect extra stale alternatives, image text, semantic answer correctness or layout."
+}

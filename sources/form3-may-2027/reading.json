@@ -1,0 +1,682 @@
+{
+  "part1": [
+    {
+      "number": 1,
+      "stimulus": {
+        "kind": "notice",
+        "title": "COMMUNITY DEVICE CLINIC",
+        "lines": [
+          "Saturday, 9 a.m.–noon. Volunteers will examine small devices with their owners and explain possible repairs. Replacement parts are charged separately.",
+          "Book a time online and bring the device with its charger. If it cannot be repaired during your appointment, you may be advised to visit a repair shop. Please do not leave items at the hall."
+        ]
+      },
+      "question": "What should a visitor expect from an appointment?",
+      "options": [
+        "A diagnosis and advice, with any new parts paid for separately.",
+        "A completed repair, provided the device is brought with its charger.",
+        "A place to leave the device until a volunteer has finished repairing it."
+      ],
+      "answer": "A",
+      "reason": "Volunteers examine the device with its owner and explain possible repairs. A repair is not guaranteed, parts cost extra, and devices must not be left at the hall."
+    },
+    {
+      "number": 2,
+      "stimulus": {
+        "kind": "chat",
+        "title": "SCIENCE PRESENTATION",
+        "lines": [
+          "Mira: I downloaded our slides yesterday. Shall I add the final diagram to my copy?",
+          "Jin: I corrected two labels this morning. Use the shared version instead, or those corrections will be lost.",
+          "Mira: Should I change the title too?",
+          "Jin: Leave it for now. Add the diagram and send me the link before lunch."
+        ]
+      },
+      "question": "What does Jin want Mira to do?",
+      "options": [
+        "Add the diagram to yesterday's copy, then send it for the labels to be corrected.",
+        "Change the title in the shared version before adding the diagram.",
+        "Add the diagram to the current shared version without changing the title."
+      ],
+      "answer": "C",
+      "reason": "The shared version contains Jin's latest corrections. Mira should add the diagram there, leave the title unchanged and send its link before lunch."
+    },
+    {
+      "number": 3,
+      "stimulus": {
+        "kind": "timetable",
+        "title": "DIGITAL LAB: TASTER SESSIONS",
+        "lines": [
+          "Each session lasts 45 minutes. Allow 15 minutes to move between rooms. Sara is free from 10 a.m. to noon and wants to try two activities."
+        ],
+        "headers": [
+          "Activity",
+          "Start times"
+        ],
+        "rows": [
+          [
+            "Animation",
+            "10.00 / 11.15"
+          ],
+          [
+            "Coding",
+            "10.45 / 11.00"
+          ],
+          [
+            "Sound editing",
+            "9.30 / 11.30"
+          ]
+        ]
+      },
+      "question": "Which plan meets all of Sara's requirements?",
+      "options": [
+        "Animation at 10.00, then coding at 10.45.",
+        "Animation at 10.00, then coding at 11.00.",
+        "Coding at 10.45, then sound editing at 11.30."
+      ],
+      "answer": "B",
+      "reason": "Animation finishes at 10.45, allowing fifteen minutes to reach coding at 11.00, which ends at 11.45. A allows no transfer time; C allows no transfer time and finishes after noon."
+    },
+    {
+      "number": 4,
+      "stimulus": {
+        "kind": "email",
+        "title": "FROM: AISHA  |  TO: BEN",
+        "lines": [
+          "Hi Ben,",
+          "The captions match our video, but viewers have to read them too quickly. Keep the wording we agreed on and let each caption stay on screen longer. Please send me that version before we add music, so I can check the timing without distractions.",
+          "Thanks,",
+          "Aisha"
+        ]
+      },
+      "question": "Which change is Aisha asking Ben to make first?",
+      "options": [
+        "Reduce the amount of text so each caption can be read more quickly.",
+        "Add background sound before checking how long the captions remain visible.",
+        "Adjust the display time while keeping the approved caption text."
+      ],
+      "answer": "C",
+      "reason": "Aisha wants each existing caption displayed for longer, with its wording unchanged. Music should be added only after she has checked the timing."
+    },
+    {
+      "number": 5,
+      "stimulus": {
+        "kind": "poster",
+        "title": "OLD DEVICES, NEW POSSIBILITIES",
+        "lines": [
+          "Our collection accepts phones and tablets, including ones that no longer work. We cannot accept loose batteries.",
+          "Ask an adult to remove personal files before donation. Chargers may be donated on their own; label which device they fit. Volunteers will sort the equipment on Friday, then send it to an approved recycling centre."
+        ]
+      },
+      "question": "Which donation meets the collection conditions?",
+      "options": [
+        "A charger without a phone, clearly labelled with the device it fits.",
+        "A working tablet whose owner expects volunteers to delete its personal files.",
+        "A phone battery removed from its device and labelled with the model name."
+      ],
+      "answer": "A",
+      "reason": "A charger may be donated on its own if its compatible device is identified. Personal files must be removed before donation, and loose batteries are not accepted."
+    },
+    {
+      "number": 6,
+      "stimulus": {
+        "kind": "service_note",
+        "title": "LAPTOP REPAIR: COLLECTION NOTE",
+        "lines": [
+          "Your laptop is ready. Bring this note when you collect it.",
+          "The charging fault has been repaired and tested. We have not installed the optional storage upgrade because it would exceed the amount you approved. Your original files remain on the laptop. If you still want the upgrade, contact us for a separate quotation."
+        ]
+      },
+      "question": "What does the note tell the laptop's owner?",
+      "options": [
+        "The laptop is being kept until the owner approves the additional storage cost.",
+        "The necessary repair is finished, while the extra improvement needs a new price agreement.",
+        "The storage improvement has been completed without affecting the owner's files."
+      ],
+      "answer": "B",
+      "reason": "The repaired laptop can be collected now. The optional upgrade was not installed because it exceeded the approved budget and needs a separate quotation."
+    },
+    {
+      "number": 7,
+      "stimulus": {
+        "kind": "journal",
+        "title": "OUR ROBOT TEST",
+        "lines": [
+          "Our robot crossed the classroom without difficulty. At the exhibition, it stopped at the first dark stripe on the floor. We had only tested it on plain tiles. Once we included several floor patterns in our tests, we found the problem. Next time, a successful trial will be the start of our checking, not the end."
+        ]
+      },
+      "question": "What lesson does the writer draw from the experience?",
+      "options": [
+        "The team should repeat its original trial more often before showing the robot.",
+        "A successful result should be checked under a wider range of conditions.",
+        "An exhibition floor should be changed to match the surface used for testing."
+      ],
+      "answer": "B",
+      "reason": "The robot worked on plain tiles but failed on a patterned floor. Testing more conditions exposed a problem that repeating the same classroom trial could miss."
+    },
+    {
+      "number": 8,
+      "stimulus": {
+        "kind": "course_list",
+        "title": "AFTER-SCHOOL DIGITAL COURSES",
+        "lines": [
+          "Leo is a beginner. He can attend only on Tuesday and needs to borrow a computer."
+        ],
+        "headers": [
+          "Course",
+          "Day",
+          "Details"
+        ],
+        "rows": [
+          [
+            "First Steps",
+            "Tuesday",
+            "Beginners; bring a laptop"
+          ],
+          [
+            "Create Together",
+            "Tuesday",
+            "Beginners; computers supplied"
+          ],
+          [
+            "Digital Studio",
+            "Thursday",
+            "Beginners; computers supplied"
+          ]
+        ]
+      },
+      "question": "Which course is suitable for Leo?",
+      "options": [
+        "First Steps",
+        "Digital Studio",
+        "Create Together"
+      ],
+      "answer": "C",
+      "reason": "Create Together accepts beginners, runs on Tuesday and supplies computers. First Steps requires his own laptop; Digital Studio runs on a day he cannot attend."
+    },
+    {
+      "number": 9,
+      "stimulus": {
+        "kind": "review",
+        "title": "REVIEW: WORD TRAIL APP",
+        "lines": [
+          "I download the week's exercises at school and practise on the bus without using mobile data. My scores appear straight away, but my teacher cannot see them until I connect again. The app suits my journey, although I have to remember that completing an exercise is not the same as sending the result."
+        ]
+      },
+      "question": "What must the reviewer remember after practising on the bus?",
+      "options": [
+        "Reconnect later so that the completed work becomes visible to the teacher.",
+        "Repeat the exercises online so that the app can calculate a score.",
+        "Remain connected during the exercises if the teacher needs to receive the results."
+      ],
+      "answer": "A",
+      "reason": "Exercises and scores work offline once downloaded, but results are sent to the teacher only after reconnection. The work does not have to be repeated or completed while online."
+    },
+    {
+      "number": 10,
+      "stimulus": {
+        "kind": "message",
+        "title": "FROM THE SCHOOL LIBRARIAN",
+        "lines": [
+          "The new self-service scanner is being tested this week. You may use it to borrow books, but please return books at the desk as usual.",
+          "Keep your printed receipt until Friday. If an item appears on your account after you have brought it back, show the receipt to a member of staff so we can check the record."
+        ]
+      },
+      "question": "Why are pupils asked to keep their receipts?",
+      "options": [
+        "To confirm that the scanner accepted a book when they returned it.",
+        "To check that newly borrowed books have been removed from their accounts.",
+        "To help staff investigate a possible error in a borrowing record."
+      ],
+      "answer": "C",
+      "reason": "The receipt helps staff check an item that is still shown on an account after being returned. Returns continue at the desk, and the receipt is not permission to borrow."
+    },
+    {
+      "number": 11,
+      "stimulus": {
+        "kind": "instructions",
+        "title": "SAVE YOUR CLUB POSTER",
+        "lines": [
+          "Keep a copy in the editable project format before exporting the finished poster as a PDF. Send only the PDF to the printer.",
+          "If the meeting details change later, update the saved project and export a new PDF. The exported file is for printing; it does not replace your working copy."
+        ]
+      },
+      "question": "Why should the club keep both versions of the poster?",
+      "options": [
+        "One preserves the ability to make changes; the other supplies the printer with the finished layout.",
+        "One is sent to the printer; the other is kept only until the first printed copy has arrived.",
+        "One records the original details; the other should be edited directly whenever the meeting changes."
+      ],
+      "answer": "A",
+      "reason": "The editable project is retained for future changes, while the PDF is supplied for printing. The project must remain available, and later changes are made there before a new PDF is exported."
+    },
+    {
+      "number": 12,
+      "stimulus": {
+        "kind": "announcement",
+        "title": "STUDENT INVENTION SHOWCASE",
+        "lines": [
+          "Shortlisted teams will demonstrate their models to visitors next month. Selection is based on how clearly a model addresses a need, not on how many features it contains.",
+          "Models do not have to work perfectly yet. Teams must explain one limitation and describe the next test they plan to carry out. Commercially bought models cannot be entered."
+        ]
+      },
+      "question": "Which team best meets the showcase requirements?",
+      "options": [
+        "A team with a purchased model that demonstrates several useful functions reliably.",
+        "A team with its own useful model, an identified weakness and a plan to investigate it.",
+        "A team with its own complex model that presents its successes without discussing remaining faults."
+      ],
+      "answer": "B",
+      "reason": "The showcase accepts imperfect student-made models if teams explain a limitation and a future test. Bought models are excluded, and a high number of features does not replace that explanation."
+    }
+  ],
+  "part2": {
+    "title": "Old Machines, New Questions",
+    "paragraphs": [
+      "Our technology club organised a small exhibition about tools used before smartphones became common. The first machines [[13|was]] displayed beside photographs that had been [[14|take]] in local offices many years earlier. Short labels were written [[15|from]] club members so visitors could understand how each object had been used.",
+      "We did not want the exhibition to become a row of unfamiliar objects. Visitors could [[16|compares]] an old address book with a contact list on a screen. Some information [[17|were]] easier to find digitally, but the paper book could be opened without a charged battery. We asked people to think about both advantages and disadvantages.",
+      "Each pair checked [[18|they]] display before the doors opened. My partner brought [[19|a]] old calculator that still worked. When a visitor explained how similar machines had been used in her shop, we listened [[20|careful]]. Her story showed us why a simple object could once have seemed surprising.",
+      "By the end of the afternoon, we enjoyed [[21|explain]] the differences between the objects rather than just naming them. Several visitors asked whether older equipment can be [[22|reuse]] instead of thrown away. We added their questions to a board for our next club meeting. The exhibition had made us curious about the choices behind the technology we use every day."
+    ],
+    "answers": [
+      {
+        "number": 13,
+        "correction": "were",
+        "reason": "Machines is plural, so the past passive needs were displayed."
+      },
+      {
+        "number": 14,
+        "correction": "taken",
+        "reason": "Had been is followed by the past participle taken in the passive."
+      },
+      {
+        "number": 15,
+        "correction": "by",
+        "reason": "By introduces the agent who performed the action: club members. From cannot introduce the writer of these labels in this passive construction."
+      },
+      {
+        "number": 16,
+        "correction": "compare",
+        "reason": "The modal could is followed by the base form compare."
+      },
+      {
+        "number": 17,
+        "correction": "was",
+        "reason": "Information is an uncountable singular noun, so it takes was."
+      },
+      {
+        "number": 18,
+        "correction": "their",
+        "reason": "The possessive determiner their is needed before display."
+      },
+      {
+        "number": 19,
+        "correction": "an",
+        "reason": "Old begins with a vowel sound, so the article must be an."
+      },
+      {
+        "number": 20,
+        "correction": "carefully",
+        "reason": "The adverb carefully describes how the pupils listened."
+      },
+      {
+        "number": 21,
+        "correction": "explaining",
+        "reason": "Enjoyed is followed by an -ing form."
+      },
+      {
+        "number": 22,
+        "correction": "reused",
+        "reason": "The modal passive uses can be followed by a past participle: reused."
+      }
+    ]
+  },
+  "part3": {
+    "title": "A Map More People Could Use",
+    "paragraphs": [
+      "A local museum invited our design club to improve its visitor map. The existing version was colourful, but its small labels were difficult to read. A phone app had been suggested, yet some visitors did not carry smartphones. The museum wanted a guide that could be used without a screen. Our group began by watching where visitors stopped and asked staff for directions, rather than immediately choosing a piece of equipment.",
+      "We borrowed a plan of the building from the reception desk. Before producing anything, we invited two visitors with limited sight to describe how they found their way around unfamiliar places. Their advice helped us reduce the map to the main rooms and routes. Our first model was made from cardboard, which was cheap enough to cut up and change. Raised arrows showed the direction of travel, while different textures marked entrances and stairways.",
+      "The first trial lasted six minutes. One participant followed an arrow that seemed to lead straight through a wall. We had placed two rooms too close together, so the entrance between them was difficult to distinguish. Moving them apart on the map solved the problem. This taught us that a map did not need to copy every distance exactly in order to give useful directions. It needed to make important choices clear.",
+      "Once the layout had been improved, a local college helped us produce stronger copies using a three-dimensional printer. Each copy had an orange band along the edge nearest the user, making it easier to start with the map facing the right way. Large-print sheets were provided alongside the maps for people who wanted written room names. Visitors could collect both from the museum's front lobby. We checked the raised shapes after printing because even a small rough edge could make them uncomfortable to touch.",
+      "During the first month, visitors returned completed feedback cards to a box beside the exit. The museum's education officer reviewed the suggestions with us each Friday. A useful suggestion led us to add a symbol for the lift. The project was not finished when the printer stopped: we still needed to discover whether our design helped the people who would use it."
+    ],
+    "questions": [
+      {
+        "number": 23,
+        "prompt": "Source of the building layout used at the start",
+        "answer": "reception desk",
+        "alternatives": [
+          "the reception desk"
+        ],
+        "reason": "The club borrowed the building plan from the reception desk."
+      },
+      {
+        "number": 24,
+        "prompt": "Number of people consulted about navigating with reduced vision",
+        "answer": "two",
+        "alternatives": [
+          "two visitors",
+          "2",
+          "2 visitors"
+        ],
+        "reason": "Two visitors with limited sight advised the club before anything was produced."
+      },
+      {
+        "number": 25,
+        "prompt": "Inexpensive material used for the version that could easily be altered",
+        "answer": "cardboard",
+        "reason": "The first model was cardboard because it was cheap enough to cut up and change."
+      },
+      {
+        "number": 26,
+        "prompt": "Features indicating which way a person should move",
+        "answer": "raised arrows",
+        "reason": "Raised arrows showed travel direction; textures identified entrances and stairways."
+      },
+      {
+        "number": 27,
+        "prompt": "Length of the initial practical test",
+        "answer": "six minutes",
+        "reason": "The first trial lasted six minutes.",
+        "alternatives": [
+          "6 minutes"
+        ]
+      },
+      {
+        "number": 28,
+        "prompt": "Institution that helped manufacture more durable versions",
+        "answer": "local college",
+        "alternatives": [
+          "a local college"
+        ],
+        "reason": "A local college helped produce stronger printed copies after the layout was improved."
+      },
+      {
+        "number": 29,
+        "prompt": "Coloured feature helping a visitor position the guide correctly",
+        "answer": "orange band",
+        "alternatives": [
+          "an orange band"
+        ],
+        "reason": "The orange band belonged at the edge nearest the user, indicating the correct orientation."
+      },
+      {
+        "number": 30,
+        "prompt": "Extra resources offering room names in larger lettering",
+        "answer": "large-print sheets",
+        "reason": "Large-print sheets accompanied the maps for visitors who wanted written names."
+      },
+      {
+        "number": 31,
+        "prompt": "Place where visitors could obtain the guides and written resources",
+        "answer": "front lobby",
+        "alternatives": [
+          "the front lobby"
+        ],
+        "reason": "Both the maps and large-print sheets could be collected from the front lobby."
+      },
+      {
+        "number": 32,
+        "prompt": "Staff member who considered users' suggestions with the club",
+        "answer": "education officer",
+        "alternatives": [
+          "the education officer"
+        ],
+        "reason": "The education officer reviewed feedback with the club each Friday."
+      }
+    ]
+  },
+  "part4": {
+    "title": "The Score We Checked",
+    "paragraphs": [
+      "Nadia had volunteered to operate the electronic scoreboard at her school's charity quiz. A large screen near the entrance showed each team's running total as scores arrived from the activity stations. Her cousin played for the Green Team, which was close behind the leaders. Nadia enjoyed seeing the figures appear instantly. A teacher reminded her, however, that the screen showed provisional results until the judges had checked every score card.",
+      "Near the end, the Blue Team suddenly gained twelve points and moved well ahead. A few supporters began to celebrate. Nadia felt uneasy because she remembered entering that team's latest result only a short time earlier. Two helpers had been allowed to add scores from separate tables. When she opened the entry history, she saw the same task number listed twice for the Blue Team. The two records had been submitted less than a minute apart.",
+      "Nadia could have removed one entry immediately, but she was not certain which record was wrong. She placed a notice saying 'Results being checked' beside the screen and took the original paper cards to the chief judge. He compared them with the entry history and confirmed that a result had been counted twice. The score was corrected only after he had signed the record. Nadia's cousin asked whether the Green Team was now winning, but she said the other teams' records still needed checking.",
+      "Some pupils were impatient with the delay. Nadia explained that fast information was not always reliable information. The chief judge thanked her for keeping the original cards instead of treating the screen as proof. Before the final totals were announced, the two helpers agreed to divide the remaining cards into separate numbered piles. A coloured sticker on each completed card would show that its score had already been entered. This simple change made their responsibilities easier to follow.",
+      "The Green Team eventually finished second. Nadia was disappointed for her cousin, but she was relieved that the result could be explained. Afterwards, the teacher asked what she would change next time. She suggested rehearsing with both helpers before the event, including a deliberately repeated card, to find out how their procedure handled mistakes. She had learnt that useful technology depended on careful people as well as a quick display."
+    ],
+    "questions": [
+      {
+        "number": 33,
+        "kind": "question",
+        "prompt": "Where could spectators see the teams' changing totals?",
+        "answer": "near the entrance",
+        "reason": "The large scoreboard screen was near the entrance."
+      },
+      {
+        "number": 34,
+        "kind": "question",
+        "prompt": "What did Nadia examine to investigate the unexpected increase?",
+        "answer": "the entry history",
+        "alternatives": [
+          "entry history"
+        ],
+        "reason": "She opened the entry history and discovered two records for the same task number."
+      },
+      {
+        "number": 35,
+        "kind": "question",
+        "prompt": "What original evidence was used to verify the digital records?",
+        "answer": "the original paper cards",
+        "alternatives": [
+          "original paper cards",
+          "paper cards"
+        ],
+        "reason": "Nadia took the original paper cards to the chief judge, who compared them with the entry history."
+      },
+      {
+        "number": 36,
+        "kind": "blank",
+        "prompt": "The disputed score was changed after _____ had signed the record.",
+        "answer": "the chief judge",
+        "alternatives": [],
+        "reason": "The chief judge confirmed the duplicate and signed before the score was corrected."
+      },
+      {
+        "number": 37,
+        "kind": "question",
+        "prompt": "How were unprocessed results divided between the two helpers?",
+        "answer": "into separate numbered piles",
+        "alternatives": [
+          "separate numbered piles"
+        ],
+        "reason": "The remaining cards were divided into separate numbered piles to clarify responsibility."
+      },
+      {
+        "number": 38,
+        "kind": "blank",
+        "prompt": "Each processed card would carry _____ to prevent its result being entered again.",
+        "answer": "a coloured sticker",
+        "alternatives": [],
+        "reason": "The sticker indicated that a completed card's score had already been entered."
+      },
+      {
+        "number": 39,
+        "kind": "question",
+        "prompt": "What final position did Nadia's cousin's team achieve?",
+        "answer": "second",
+        "reason": "The Green Team, which included Nadia's cousin, finished second.",
+        "alternatives": [
+          "2nd"
+        ]
+      },
+      {
+        "number": 40,
+        "kind": "blank",
+        "prompt": "For a future practice session, Nadia proposed using _____ to test the checking procedure.",
+        "answer": "a deliberately repeated card",
+        "alternatives": [],
+        "reason": "She suggested a rehearsal including a deliberately repeated card so they could test how mistakes were handled."
+      },
+      {
+        "number": 41,
+        "kind": "vocabulary",
+        "prompt": "Find a word that means temporary and not yet final.",
+        "answer": "provisional",
+        "reason": "The displayed results were provisional until the judges checked all the score cards."
+      },
+      {
+        "number": 42,
+        "kind": "vocabulary",
+        "prompt": "Find a word that means trusted to be accurate or dependable.",
+        "answer": "reliable",
+        "reason": "Nadia contrasts fast information with reliable information while explaining the checks."
+      }
+    ]
+  },
+  "part5": [
+    {
+      "title": "The Message That Needed More",
+      "paragraphs": [
+        "Our class was sharing an online magazine with pupils at another school. I volunteered to draw the cover. After seeing my first sketch, my partner, Mei, sent a short message: 'Perhaps something simpler?' I thought she disliked everything I had done. [[43]] Before replying, I asked whether we could talk after class. I wanted to understand what she meant instead of sending an angry answer.",
+        "During the call, Mei explained that the cover would often appear as a small image on a phone. She liked the idea, but the tiny details would be difficult to see. [[44]] I had been judging the drawing at its full size on my computer. We agreed to test a version with fewer details before choosing between them.",
+        "I sent both versions to three classmates without telling them which one I preferred. I asked what they noticed first and what they thought the magazine was about. [[45]] Their answers showed that the simpler version communicated the topic more clearly, although they liked the colours in the first.",
+        "I combined those colours with the simpler design. This time, I explained the changes in my message instead of attaching the picture alone. [[46]] Mei could then comment on the decisions I had made, rather than guessing why the cover looked different.",
+        "A week later, Mei sent me an article and asked for feedback. I spotted a section that seemed confusing. [[47]] I mentioned the part I understood, identified where I lost track and asked what she wanted readers to learn. She explained her idea, and we worked on a clearer order together.",
+        "Our magazine was ready by the deadline. I still preferred talking when a comment might be misunderstood, but I no longer expected every short message to contain the whole story. [[48]] The screen had carried our words; asking questions had helped us understand each other."
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "The problem was how the image would be viewed, rather than the subject I had chosen."
+        },
+        {
+          "letter": "B",
+          "text": "I chose the version that received the most votes and sent it on without making any changes."
+        },
+        {
+          "letter": "C",
+          "text": "With no explanation of her reasons, I had supplied a negative explanation of my own."
+        },
+        {
+          "letter": "D",
+          "text": "I wanted to understand each cover's message, rather than find out which one people liked best."
+        },
+        {
+          "letter": "E",
+          "text": "I included what our classmates had noticed and how that had influenced the new version."
+        },
+        {
+          "letter": "F",
+          "text": "Remembering my own reaction, I chose to describe the difficulty rather than dismiss her work."
+        },
+        {
+          "letter": "G",
+          "text": "I had learnt to check the meaning behind a comment before deciding how to respond."
+        },
+        {
+          "letter": "H",
+          "text": "Her explanation persuaded me to abandon the topic and start with a completely different subject."
+        }
+      ],
+      "answers": [
+        {
+          "number": 43,
+          "letter": "C",
+          "reason": "Mei's brief request lacks a reason, and the writer assumes rejection. C explains that assumption and the decision to ask for clarification instead of replying angrily."
+        },
+        {
+          "number": 44,
+          "letter": "A",
+          "reason": "Mei likes the idea but worries about tiny details on a phone. A contrasts viewing conditions with subject choice; the writer then recognises having viewed the image at full size. H wrongly changes the subject."
+        },
+        {
+          "number": 45,
+          "letter": "D",
+          "reason": "The classmates are asked what they notice and understand, not which image they prefer. D explains this method. B introduces an unsupported vote and says the chosen version was sent unchanged, contradicting the next paragraph, where the writer combines elements from both designs."
+        },
+        {
+          "number": 46,
+          "letter": "E",
+          "reason": "The writer explains changes in the accompanying message. E gives the evidence and reasoning included, enabling Mei to discuss the decisions without guessing."
+        },
+        {
+          "number": 47,
+          "letter": "F",
+          "reason": "The writer is now giving feedback and remembers the earlier hurt reaction. F explains the careful, specific response described immediately afterwards."
+        },
+        {
+          "number": 48,
+          "letter": "G",
+          "reason": "The conclusion contrasts assuming a complete meaning from a short message with asking questions. G states that lesson and leads to the final distinction between carrying words and understanding people."
+        }
+      ]
+    },
+    {
+      "title": "A Shortcut We Had to Test",
+      "paragraphs": [
+        "Our school eco-club wanted a quicker way to count the reusable bottles pupils brought each day. I found a program that could identify objects in photographs and suggested trying it. It recognised every bottle in the first picture I uploaded. [[49]] I was ready to recommend it before my friend asked what else had been in that picture.",
+        "We tried again with bottles of different shapes placed among lunch boxes and pencil cases. The program missed two bottles and counted a tall container that was not one. [[50]] The first photograph had shown a small, tidy arrangement very different from an ordinary school table.",
+        "I began changing the way we photographed the objects, hoping to improve the results. My friend suggested keeping a written count beside each photograph. [[51]] Without it, we would be judging success by whether the number on the screen looked reasonable, not by whether it was correct.",
+        "Clearer photographs helped, but arranging every item took longer than counting by hand. [[52]] A method that appeared fast at one stage might still create more work overall. We timed the whole process, including setting up the table, taking the photograph and checking the result.",
+        "At our next meeting, I presented the unsuccessful trials as well as the successful one. I expected the group to reject the idea completely. [[53]] Members suggested trying it on a smaller collection where the objects could stay in fixed positions. That would let us investigate a different use without pretending our original plan had worked.",
+        "We continued counting the daily bottles ourselves while a small team explored the new possibility. I no longer felt that a useful project had to end with a clever program doing everything. [[54]] Our tests had shown us where help was possible and where a simple method still suited the task better."
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "We needed an independent result to compare with whatever the software produced."
+        },
+        {
+          "letter": "B",
+          "text": "The extra preparation made us question whether we were measuring speed in the right way."
+        },
+        {
+          "letter": "C",
+          "text": "That early success had made me treat one easy example as proof of a much wider ability."
+        },
+        {
+          "letter": "D",
+          "text": "Instead, they saw the failures as information that could help them choose a more suitable task."
+        },
+        {
+          "letter": "E",
+          "text": "We had changed the conditions, revealing weaknesses that the neat first arrangement had hidden."
+        },
+        {
+          "letter": "F",
+          "text": "Understanding the limits of a tool could be as valuable as finding a new use for it."
+        },
+        {
+          "letter": "G",
+          "text": "The mistakes showed that the software had stopped working after its first successful attempt."
+        },
+        {
+          "letter": "H",
+          "text": "The group decided to replace the daily hand count and use the program on all the bottles."
+        }
+      ],
+      "answers": [
+        {
+          "number": 49,
+          "letter": "C",
+          "reason": "One successful photograph makes the writer ready to recommend the tool. C explains this premature generalisation, which the friend's question then challenges."
+        },
+        {
+          "number": 50,
+          "letter": "E",
+          "reason": "The second test includes varied shapes and other objects, exposing errors absent from the tidy first picture. E explains the effect of changed conditions; G incorrectly claims that the software stopped working."
+        },
+        {
+          "number": 51,
+          "letter": "A",
+          "reason": "The friend's written count supplies a known correct value. A explains its purpose, while the following sentence contrasts an actual check with judging whether a displayed number merely looks plausible."
+        },
+        {
+          "number": 52,
+          "letter": "B",
+          "reason": "Preparing a clearer photograph takes longer than hand counting. B introduces the need to assess total time, developed in the next two sentences. H claims a decision to replace hand counting that contradicts the final paragraph."
+        },
+        {
+          "number": 53,
+          "letter": "D",
+          "reason": "The writer expects outright rejection, but the members propose a smaller, fixed collection instead. D explains that response and links the evidence from failed trials to a better-matched task."
+        },
+        {
+          "number": 54,
+          "letter": "F",
+          "reason": "The club keeps the simple daily counting method while investigating another use. F captures the value of understanding limits, which the final sentence explains."
+        }
+      ]
+    }
+  ]
+}

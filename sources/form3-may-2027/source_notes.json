@@ -1,0 +1,526 @@
+{
+  "scope": {
+    "month": "May 2027",
+    "decision": "Unit 9 only, by deliberate monthly pacing",
+    "unit": 9,
+    "title": "High-Tech World",
+    "printed_pages": "109-120",
+    "digital_page_offset": 1,
+    "not_the_last_form3_unit": true,
+    "remaining_after_unit9": [
+      {
+        "unit": 10,
+        "title": "That's Entertainment",
+        "printed_pages": "121-132"
+      },
+      {
+        "unit": 11,
+        "title": "Lessons to Learn",
+        "printed_pages": "135-146"
+      }
+    ],
+    "annual_scope_evidence": "KPM-authored Form3 Scheme of Work p8 states Units1-11; it includes actual textbook Unit10 and Unit11 lesson cycles. BookUnit12 exists but is outside that document's stated coverage. Do not describe Unit9 as the last unit.",
+    "year_note": "Existing textbook/SoW alignment verified on7December2026; this is a custom May2027 resource, not a claim of newly issued official2027 requirements."
+  },
+  "sources": {
+    "contents": "https://online.anyflip.com/kdisn/llop/files/basic-html/page4.html",
+    "contents_skills": "https://online.anyflip.com/kdisn/llop/files/basic-html/page5.html",
+    "sow": "https://alia.samsulzamzuri.com/wp-content/uploads/2024/08/SOW-Form-3.pdf",
+    "sow_host_note": "KPM-authored source hosted on a public mirror, not an official ministry domain.",
+    "sow_scope_page": 8,
+    "sow_unit9_pages": "107-115, Lessons82-90",
+    "sow_unit10_pages": "117-125",
+    "sow_unit11_pages": "127-135"
+  },
+  "unit9_alignment": {
+    "reading": {
+      "pages": [
+        110,
+        111
+      ],
+      "focus": "Technology/surveillance; distinguish stated facts from inference, identify relevant paragraphs and recognise paraphrase.",
+      "urls": [
+        "https://online.anyflip.com/kdisn/llop/files/basic-html/page111.html",
+        "https://online.anyflip.com/kdisn/llop/files/basic-html/page112.html"
+      ]
+    },
+    "vocabulary": {
+      "pages": [
+        112,
+        116
+      ],
+      "focus": "Devices and technical processes; prepositions used with communication, dependence, concern and outcomes.",
+      "urls": [
+        "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html",
+        "https://online.anyflip.com/kdisn/llop/files/basic-html/page117.html"
+      ]
+    },
+    "grammar_core": {
+      "page": 113,
+      "focus": [
+        "Passive be + past participle in appropriate tenses",
+        "Active object becomes passive subject",
+        "Use by for an agent and with for a tool/material"
+      ],
+      "url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page114.html"
+    },
+    "grammar_extension": {
+      "page": 117,
+      "focus": [
+        "Modal + be + past participle",
+        "Passive infinitive to be + past participle",
+        "Passive gerund being + past participle"
+      ],
+      "url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page118.html"
+    },
+    "listening": {
+      "page": 114,
+      "focus": "Technology exhibition interview; main ideas/details, check uncertain answers on second listening.",
+      "url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page115.html"
+    },
+    "speaking": {
+      "page": 115,
+      "focus": "Discuss equipment choices, compare options and agree on a reasoned final decision.",
+      "url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page116.html"
+    },
+    "writing": {
+      "pages": [
+        118,
+        119
+      ],
+      "focus": "Sentence transformation, collocations, preserving meaning and checking word limits. The book does not prescribe an80-word email and120-word essay in this unit.",
+      "urls": [
+        "https://online.anyflip.com/kdisn/llop/files/basic-html/page119.html",
+        "https://online.anyflip.com/kdisn/llop/files/basic-html/page120.html"
+      ]
+    },
+    "adaptation_note": "The requested email and essay apply the unit's technology/decision-making aims in the user's approved writing formats. Do not copy textbook passages or call this a literal reproduction of the unit writing task."
+  },
+  "vocabulary_candidates": [
+    {
+      "number": 1,
+      "week": 1,
+      "word": "device",
+      "meaning": "装置；设备",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 2,
+      "week": 1,
+      "word": "gadget",
+      "meaning": "小巧实用的装置",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 3,
+      "week": 1,
+      "word": "laptop",
+      "meaning": "笔记本电脑",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 4,
+      "week": 1,
+      "word": "tablet",
+      "meaning": "平板电脑",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 5,
+      "week": 1,
+      "word": "battery",
+      "meaning": "电池",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 6,
+      "week": 1,
+      "word": "microchip",
+      "meaning": "微芯片",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 7,
+      "week": 1,
+      "word": "remote control",
+      "meaning": "遥控器",
+      "kind": "phrase",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 8,
+      "week": 1,
+      "word": "USB stick",
+      "meaning": "U盘",
+      "kind": "phrase",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 9,
+      "week": 1,
+      "word": "password",
+      "meaning": "密码",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 10,
+      "week": 1,
+      "word": "install",
+      "meaning": "安装",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 11,
+      "week": 2,
+      "word": "crash",
+      "meaning": "（电脑或程序）崩溃",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 12,
+      "week": 2,
+      "word": "develop",
+      "meaning": "开发；研制",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 13,
+      "week": 2,
+      "word": "engineer",
+      "meaning": "工程师",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 14,
+      "week": 2,
+      "word": "research",
+      "meaning": "研究",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 15,
+      "week": 2,
+      "word": "experiment",
+      "meaning": "做实验；试验",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 16,
+      "week": 2,
+      "word": "progress",
+      "meaning": "进展；进步",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 17,
+      "week": 2,
+      "word": "laboratory",
+      "meaning": "实验室",
+      "kind": "word",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 18,
+      "week": 2,
+      "word": "surveillance",
+      "meaning": "监视；监控",
+      "kind": "word",
+      "printed_page": 111,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page112.html"
+    },
+    {
+      "number": 19,
+      "week": 2,
+      "word": "evidence",
+      "meaning": "证据",
+      "kind": "word",
+      "printed_page": 111,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page112.html"
+    },
+    {
+      "number": 20,
+      "week": 2,
+      "word": "prevent",
+      "meaning": "防止；阻止",
+      "kind": "word",
+      "printed_page": 111,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page112.html"
+    },
+    {
+      "number": 21,
+      "week": 3,
+      "word": "software",
+      "meaning": "软件",
+      "kind": "word",
+      "printed_page": 116,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page117.html"
+    },
+    {
+      "number": 22,
+      "week": 3,
+      "word": "data",
+      "meaning": "数据；资料",
+      "kind": "word",
+      "printed_page": 116,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page117.html"
+    },
+    {
+      "number": 23,
+      "week": 3,
+      "word": "interactive",
+      "meaning": "互动的",
+      "kind": "word",
+      "printed_page": 114,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page115.html"
+    },
+    {
+      "number": 24,
+      "week": 3,
+      "word": "solar-powered",
+      "meaning": "太阳能驱动的",
+      "kind": "word",
+      "printed_page": 114,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page115.html"
+    },
+    {
+      "number": 25,
+      "week": 3,
+      "word": "headphones",
+      "meaning": "头戴式耳机",
+      "kind": "word",
+      "printed_page": 115,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page116.html"
+    },
+    {
+      "number": 26,
+      "week": 3,
+      "word": "headset",
+      "meaning": "耳麦；带麦克风的耳机",
+      "kind": "word",
+      "printed_page": 115,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page116.html"
+    },
+    {
+      "number": 27,
+      "week": 3,
+      "word": "communicate with",
+      "meaning": "与……交流",
+      "kind": "phrase",
+      "printed_page": 116,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page117.html"
+    },
+    {
+      "number": 28,
+      "week": 3,
+      "word": "rely on",
+      "meaning": "依靠；依赖",
+      "kind": "phrase",
+      "printed_page": 116,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page117.html"
+    },
+    {
+      "number": 29,
+      "week": 3,
+      "word": "concerned about",
+      "meaning": "对……担忧",
+      "kind": "phrase",
+      "printed_page": 116,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page117.html"
+    },
+    {
+      "number": 30,
+      "week": 3,
+      "word": "lead to",
+      "meaning": "导致；引起",
+      "kind": "phrase",
+      "printed_page": 116,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page117.html"
+    },
+    {
+      "number": 31,
+      "week": 4,
+      "word": "log in",
+      "meaning": "登录",
+      "kind": "phrasal verb",
+      "printed_page": 112,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page113.html"
+    },
+    {
+      "number": 32,
+      "week": 4,
+      "word": "set off",
+      "meaning": "触发（警报）",
+      "kind": "phrasal verb",
+      "printed_page": 111,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page112.html"
+    },
+    {
+      "number": 33,
+      "week": 4,
+      "word": "put in",
+      "meaning": "安装（设备）",
+      "kind": "phrasal verb",
+      "printed_page": 111,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page112.html"
+    },
+    {
+      "number": 34,
+      "week": 4,
+      "word": "try out",
+      "meaning": "试用；测试",
+      "kind": "phrasal verb",
+      "printed_page": 114,
+      "provenance": "book vocabulary/context",
+      "source_url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page115.html"
+    },
+    {
+      "number": 35,
+      "week": 4,
+      "word": "back up",
+      "meaning": "备份",
+      "kind": "phrasal verb",
+      "printed_page": null,
+      "provenance": "original topic extension",
+      "source_url": null
+    },
+    {
+      "number": 36,
+      "week": 4,
+      "word": "plug in",
+      "meaning": "接通电源；插上插头",
+      "kind": "phrasal verb",
+      "printed_page": null,
+      "provenance": "original topic extension",
+      "source_url": null
+    },
+    {
+      "number": 37,
+      "week": 4,
+      "word": "switch on",
+      "meaning": "打开（电器）",
+      "kind": "phrasal verb",
+      "printed_page": null,
+      "provenance": "original topic extension",
+      "source_url": null
+    },
+    {
+      "number": 38,
+      "week": 4,
+      "word": "shut down",
+      "meaning": "关闭（电脑或系统）",
+      "kind": "phrasal verb",
+      "printed_page": null,
+      "provenance": "original topic extension",
+      "source_url": null
+    },
+    {
+      "number": 39,
+      "week": 4,
+      "word": "on the same wavelength",
+      "meaning": "想法一致；有共识",
+      "kind": "idiom",
+      "printed_page": null,
+      "provenance": "original topic extension",
+      "source_url": null
+    },
+    {
+      "number": 40,
+      "week": 4,
+      "word": "get one's wires crossed",
+      "meaning": "发生误会；理解有偏差",
+      "kind": "idiom",
+      "printed_page": null,
+      "provenance": "original topic extension",
+      "source_url": null
+    }
+  ],
+  "vocabulary_notes": [
+    "40entries; ten per week. All kind fields remain internal metadata, with no visible PV/ID labels or classification legend.",
+    "Laboratory is the full form of lab on p112. Solar-powered and interactive come from p114; data/software from p116.",
+    "Communicate with, rely on and lead to are prepositional verbs/phrases, not labelled phrasal verbs.",
+    "The last two idioms are explicitly taught topic extensions; do not use them as unexplained answer clues. They are not claimed to be vocabulary taught in Unit9."
+  ],
+  "idiom_sources": {
+    "on the same wavelength": "https://dictionary.cambridge.org/dictionary/english/on-the-same-wavelength",
+    "get one's wires crossed": "https://dictionary.cambridge.org/dictionary/english/get-wires-crossed"
+  },
+  "brief_plan": {
+    "grammar": "Two illustrated four-panel pages: passive core/tenses/by-with, then continuous passives and modal/infinitive/gerund passives. Twenty varied exercises with explicit answer constraints.",
+    "email": "About80words: recommend a tablet or laptop to a friend organising a school book swap; explain the choice and suggest preparation before a first meeting. Friendly greeting and left-aligned sign-off, no essay bubble map.",
+    "essay": "About120words: A Useful Invention for Our School. Five full WH questions cover invention, location, users, operation and benefit; a spacious task page and continuation page.",
+    "reading_contexts": [
+      "School equipment lending",
+      "Accessible audio information",
+      "Repair versus replacement",
+      "Museum demonstration",
+      "Community digital help",
+      "A simple invention tested by pupils"
+    ],
+    "variety_rule": "Avoid repeating April's delayed-adventure, rescue, photography-workshop, sewing-club and backstage-sound stories. Use different purposes, protagonists and conflicts.",
+    "format": "Approved mother page design; Times New Roman; full-size integrated stimulus artwork; clear answer spaces and teacher explanations."
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "scope": "Author review of May 2027 Unit 9 listening content only. This is not a claim that the final PDF or MP3 has been visually or aurally checked.",
+  "status": "Content ready for parent integration and independent review; final PDF layout and generated illustrations still require inspection.",
+  "schema": "Matches tmp/april2027/listening.json: Part1 example and 5 dialogues; Part2 matching with example, 5 labels, 8 options; Part3 example and 5 MCQs; Parts4/5 five form-completion items each.",
+  "checks": [
+    {
+      "name": "Coverage and numbering",
+      "result": "PASS",
+      "evidence": "All 25 item numbers appear exactly once, in blocks 1–5,6–10,11–15,16–20,21–25. Each part includes an example."
+    },
+    {
+      "name": "Single supported answers",
+      "result": "PASS",
+      "evidence": "Each item has an answer and explanation linked to a particular event, decision, or instruction in the script. No answer relies on outside technology knowledge."
+    },
+    {
+      "name": "Part1 decision distinctions",
+      "result": "PASS",
+      "evidence": "Q1 needed function; Q2 final transport medium; Q3 chosen model; Q4 exchange versus gift/unreceived order; Q5 first action rather than later editing/printing. All three choices have contextual roles."
+    },
+    {
+      "name": "Part2 matching economy",
+      "result": "PASS",
+      "evidence": "Example B; questions H,E,D,F,A. Each letter used once. C and G unused. The six problems differ: original image, prior knowledge, connectivity, currency, readability, tester diversity."
+    },
+    {
+      "name": "Part3 paraphrase and distractors",
+      "result": "PASS",
+      "evidence": "Q11 'earlier generations spoke' paraphrases jokes/words/voice changes. Q12 permission supersedes clarity and recognised subject. Q13 removing expressive pauses paraphrases emotional damage from over-editing. Q14 misinterpretation of the old mill explains notes. Q15 judgement about changes paraphrases limits of automation. Q11 revised to make both history and editing plausible competing interests."
+    },
+    {
+      "name": "Form-completion word limits",
+      "result": "PASS",
+      "evidence": "All ten canonical answers and alternatives contain no more than three words and/or a number. All canonical answers occur in the script or equivalent spoken number form. No item requires combining remote facts into an unspoken phrase."
+    },
+    {
+      "name": "Meaningful competing details",
+      "result": "PASS",
+      "evidence": "P4 separates team maximum4 from actual3, oldbox from newtennisball, Wednesdayoffer from acceptedThursday, finalhall from practicesciencelab. P5 separates2weektrial from futuremonth, beforewatering fromafter, temporarypaper fromsharedspreadsheet."
+    },
+    {
+      "name": "Age and unit alignment",
+      "result": "PASS",
+      "evidence": "Technology through everyday choices, digital publishing, audio preservation, robot transport, and sensors. Technical terms such as soil moisture are explained within the recording. No assumed programming or engineering expertise."
+    },
+    {
+      "name": "Internal consistency",
+      "result": "PASS",
+      "evidence": "Consistent Ben/Aisha identities; project and room titles match forms; no paragraph clues; no additional unexplained characters. June robot challenge is intentionally a future event within May materials."
+    },
+    {
+      "name": "Template-fit measurement",
+      "result": "PASS (calculated)",
+      "evidence": "ReportLab using actual Windows Times New Roman, mother font12.5/leading17: Part3 every option remains1line, questionblocks81pt each,15.75pt inter-questiongap, within mother786pt bottom. Not a substitute for rendered inspection."
+    }
+  ],
+  "answer_keys": {
+    "part1": [
+      "B",
+      "A",
+      "C",
+      "B",
+      "A"
+    ],
+    "part2": [
+      "H",
+      "E",
+      "D",
+      "F",
+      "A"
+    ],
+    "part3": [
+      "B",
+      "C",
+      "A",
+      "B",
+      "C"
+    ],
+    "part4": [
+      "delivery",
+      "3",
+      "tennis ball",
+      "Thursday",
+      "science lab"
+    ],
+    "part5": [
+      "2 weeks",
+      "soil moisture",
+      "before watering",
+      "shared spreadsheet",
+      "check again"
+    ]
+  },
+  "part3_distractor_audit": [
+    {
+      "number": 11,
+      "A": "History is already available in written sources; not the distinct attraction of recordings.",
+      "B": "Correct: voices, words and remembered emotion.",
+      "C": "Initial expectation to learn tools, superseded by interest in voices."
+    },
+    {
+      "number": 12,
+      "A": "Ben's initial criterion, insufficient for publishing.",
+      "B": "The baker was familiar locally, but recognition was insufficient.",
+      "C": "Correct: agreement to public use must be confirmed."
+    },
+    {
+      "number": 13,
+      "A": "Correct: over-editing removed expressive pauses/breaths.",
+      "B": "No low-volume issue is reported.",
+      "C": "The problem arose in sound editing, before the separate written-note discussion."
+    },
+    {
+      "number": 14,
+      "A": "Notes added context about a closed place; did not replace missing audio.",
+      "B": "Correct: users thought a historic place could still be visited.",
+      "C": "Visitors ask questions about the recording; no preference for reading is stated."
+    },
+    {
+      "number": 15,
+      "A": "Uniformity conflicts with retaining the individual speaker's voice.",
+      "B": "The work improves access/context as well as repairing audio.",
+      "C": "Correct: the editor must evaluate each change's effect on meaning."
+    }
+  ],
+  "production_notes": [
+    "Root must generate and inspect an18-cell atlas from listening_image_brief.json. Picture captions are separate PDF text, as mother.",
+    "Root must visually inspect all six listening question pages, three answer pages and six transcript pages after integration.",
+    "No MP3 has been generated; do not mark audio complete from the existence of scripts.",
+    "Keep approved February/March MP3 files unchanged."
+  ]
+}

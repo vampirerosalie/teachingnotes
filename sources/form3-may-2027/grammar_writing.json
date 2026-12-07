@@ -1,0 +1,831 @@
+{
+  "grammar_notes": [
+    {
+      "unit": 9,
+      "asset_key": "u9_passive_core",
+      "title": "Passive voice: focus on the action",
+      "form": "Passive: subject + be in the correct tense + past participle",
+      "reminder": "Choose be to match the time and subject. Keep the past participle: build - built; choose - chosen.",
+      "reminder_chinese": "be 要配合时态和主语；主要动词用过去分词。",
+      "sections": [
+        {
+          "heading": "Change the focus",
+          "rule": "Use the passive when the action or its receiver matters more than who does it.",
+          "chinese": "强调动作或动作的承受者时，可用被动语态。",
+          "examples": [
+            {
+              "text": "Technicians repair these tablets.",
+              "note": "Active: technicians do the action."
+            },
+            {
+              "text": "These tablets are repaired by technicians.",
+              "note": "Passive: the tablets receive the action."
+            }
+          ]
+        },
+        {
+          "heading": "Present, past and future",
+          "rule": "Use am/is/are, was/were or will be + past participle to match the time.",
+          "chinese": "现在用 am/is/are；过去用 was/were；将来用 will be，再接过去分词。",
+          "examples": [
+            {
+              "text": "The badges are printed every Monday.",
+              "note": "A regular present action."
+            },
+            {
+              "text": "The first robot was tested yesterday.",
+              "note": "A completed past action."
+            },
+            {
+              "text": "The screen will be replaced tomorrow.",
+              "note": "A future action."
+            }
+          ]
+        },
+        {
+          "heading": "Perfect forms",
+          "rule": "Use has/have been, had been or will have been + past participle.",
+          "chinese": "完成时的被动语态：has/have been、had been 或 will have been，再接过去分词。",
+          "examples": [
+            {
+              "text": "The files have already been saved.",
+              "note": "A completed result now."
+            },
+            {
+              "text": "The files had been saved before the laptop crashed.",
+              "note": "Complete before a past event."
+            },
+            {
+              "text": "The files will have been saved by noon.",
+              "note": "Complete by a future time."
+            }
+          ]
+        },
+        {
+          "heading": "By or with?",
+          "rule": "Use by for the person or thing doing the action. Use with for a tool or material.",
+          "chinese": "by 引出动作的执行者；with 引出工具或材料。",
+          "examples": [
+            {
+              "text": "The model was built by Sara.",
+              "note": "Sara is the maker."
+            },
+            {
+              "text": "The screen was cleaned with a soft cloth.",
+              "note": "The cloth is the tool."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 9,
+      "asset_key": "u9_passive_extension",
+      "title": "More passive forms",
+      "form": "Ongoing: be + being + past participle | Modal: modal + be + past participle",
+      "reminder": "After a modal, keep be: can be repaired. Compare these passive patterns: needs to be charged; enjoys being taught.",
+      "reminder_chinese": "情态动词后用 be；比较：needs to be charged、enjoys being taught。",
+      "sections": [
+        {
+          "heading": "An action in progress",
+          "rule": "Use am/is/are being for an action happening now; use was/were being for an action in progress in the past.",
+          "chinese": "现在正被……用 am/is/are being；过去当时正被……用 was/were being。",
+          "examples": [
+            {
+              "text": "The batteries are being checked now.",
+              "note": "The checks are in progress."
+            },
+            {
+              "text": "The app was being updated when I arrived.",
+              "note": "The update was in progress then."
+            }
+          ]
+        },
+        {
+          "heading": "Passives after modals",
+          "rule": "Use can, must or should + be + past participle. Keep the modal meaning.",
+          "chinese": "情态动词后接 be + 过去分词，保留原来的语气。",
+          "examples": [
+            {
+              "text": "Passwords must be kept private.",
+              "note": "A requirement."
+            },
+            {
+              "text": "The cable can be replaced.",
+              "note": "A possibility."
+            }
+          ]
+        },
+        {
+          "heading": "Passive infinitives",
+          "rule": "Use to be + past participle where a passive infinitive is needed.",
+          "chinese": "被动不定式的结构是 to be + 过去分词。",
+          "examples": [
+            {
+              "text": "This device needs to be charged.",
+              "note": "The device receives the action."
+            },
+            {
+              "text": "The club hopes to be invited.",
+              "note": "Someone may invite the club."
+            }
+          ]
+        },
+        {
+          "heading": "Passive gerunds",
+          "rule": "Use being + past participle after verbs such as enjoy or dislike.",
+          "chinese": "enjoy、dislike 等后面可用 being + 过去分词。",
+          "examples": [
+            {
+              "text": "The pupils enjoy being taught in small groups.",
+              "note": "Someone teaches the pupils."
+            },
+            {
+              "text": "Tom dislikes being filmed.",
+              "note": "Someone films Tom."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "grammar_practice": [
+    {
+      "number": 1,
+      "prompt": "The library's tablets ____________________ (check) every Friday. Use the present simple passive.",
+      "answer": "are checked",
+      "reason": "Tablets is plural. A regular passive action uses are + past participle.",
+      "cluster": "u9_passive_core"
+    },
+    {
+      "number": 2,
+      "prompt": "The first sample ____________________ (print) yesterday. Use the past simple passive.",
+      "answer": "was printed",
+      "reason": "Sample is singular. A completed action yesterday uses was + past participle.",
+      "cluster": "u9_passive_core"
+    },
+    {
+      "number": 3,
+      "prompt": "The new sensors ____________________ (deliver) next Monday. Use will in the passive.",
+      "answer": "will be delivered",
+      "reason": "The sensors receive the future action. Use will be + past participle.",
+      "cluster": "u9_passive_core"
+    },
+    {
+      "number": 4,
+      "prompt": "The files ____________________ (save) already. Use the present perfect passive.",
+      "answer": "have been saved",
+      "reason": "Files is plural, so use have been + past participle for the completed result.",
+      "cluster": "u9_passive_core"
+    },
+    {
+      "number": 5,
+      "prompt": "Complete with by or with: The school robot was built ____________________ a team of pupils.",
+      "answer": "by",
+      "reason": "The team performs the action. By introduces the makers of the robot.",
+      "cluster": "u9_passive_core"
+    },
+    {
+      "number": 6,
+      "prompt": "Complete with by or with: The dusty keys were cleaned ____________________ a small brush.",
+      "answer": "with",
+      "reason": "The brush is the tool used for cleaning, so use with.",
+      "cluster": "u9_passive_core"
+    },
+    {
+      "number": 7,
+      "prompt": "The alarm sensors ____________________ (test) now. Use the present continuous passive.",
+      "answer": "are being tested",
+      "reason": "The tests are in progress now. Plural sensors takes are being + past participle.",
+      "cluster": "u9_passive_extension"
+    },
+    {
+      "number": 8,
+      "prompt": "The app ____________________ (update) before I arrived. Use the past perfect passive.",
+      "answer": "had been updated",
+      "reason": "The update was complete before a later past event. Use had been + past participle.",
+      "cluster": "u9_passive_core"
+    },
+    {
+      "number": 9,
+      "prompt": "Correct the ONE wrong word: The best design was chose by the pupils.",
+      "answer": "chosen",
+      "reason": "Replace chose with chosen. A passive uses the past participle, not the past simple form.",
+      "cluster": "u9_passive_core"
+    },
+    {
+      "number": 10,
+      "prompt": "Correct the ONE wrong word. Use the present continuous passive: The new tablets are been checked now.",
+      "answer": "being",
+      "reason": "Replace been with being to make the requested present continuous passive: are being checked.",
+      "cluster": "u9_passive_extension"
+    },
+    {
+      "number": 11,
+      "prompt": "All visitor photographs ____________________ (delete) after the project ends. Use must in the passive.",
+      "answer": "must be deleted",
+      "reason": "Must is followed by be + past participle. The photographs receive the action.",
+      "cluster": "u9_passive_extension"
+    },
+    {
+      "number": 12,
+      "prompt": "Visitors should ____________________ (give) clear instructions. Use the passive.",
+      "answer": "be given",
+      "reason": "After should, use be + past participle. Visitors receive the instructions.",
+      "cluster": "u9_passive_extension"
+    },
+    {
+      "number": 13,
+      "prompt": "The repair is complete, and the printer is ready ____________________ (collect). Use a passive infinitive.",
+      "answer": "to be collected",
+      "reason": "The printer receives the action. The passive infinitive after ready is to be collected.",
+      "cluster": "u9_passive_extension"
+    },
+    {
+      "number": 14,
+      "prompt": "Amir hopes ____________________ (select) for the robotics team. Use a passive infinitive.",
+      "answer": "to be selected",
+      "reason": "Amir receives the action of selection. Hopes takes the infinitive to be selected.",
+      "cluster": "u9_passive_extension"
+    },
+    {
+      "number": 15,
+      "prompt": "Mina dislikes ____________________ (interrupt) while she tests her program. Use a passive gerund.",
+      "answer": "being interrupted",
+      "reason": "Dislikes takes a gerund. Mina receives the interruptions, so use being interrupted.",
+      "cluster": "u9_passive_extension"
+    },
+    {
+      "number": 16,
+      "prompt": "Lea enjoys ____________________ (ask) to test new apps. Use a passive gerund.",
+      "answer": "being asked",
+      "reason": "Enjoys takes a gerund. Someone asks Lea, so use being asked.",
+      "cluster": "u9_passive_extension"
+    },
+    {
+      "number": 17,
+      "prompt": "Rewrite in the passive. Begin with The school website. Keep all the information.\nPupils update the school website every Friday.",
+      "answer": "The school website is updated by pupils every Friday.",
+      "reason": "The present simple passive is is updated. Retain the pupils as the agent and the regular time.",
+      "cluster": "u9_passive_core",
+      "alternatives": [
+        "The school website is updated every Friday by pupils."
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "Rewrite in the passive. Begin with The broken scanner. Keep all the information.\nA technician repaired the broken scanner yesterday.",
+      "answer": "The broken scanner was repaired by a technician yesterday.",
+      "reason": "The past simple passive is was repaired. Retain the technician and yesterday.",
+      "cluster": "u9_passive_core",
+      "alternatives": [
+        "The broken scanner was repaired yesterday by a technician."
+      ]
+    },
+    {
+      "number": 19,
+      "prompt": "Rewrite in the passive. Begin with The sensors. Keep all the information.\nThe team will have tested the sensors by Friday.",
+      "answer": "The sensors will have been tested by the team by Friday.",
+      "reason": "Keep the future perfect meaning with will have been tested. Retain the team and the deadline.",
+      "cluster": "u9_passive_core",
+      "alternatives": [
+        "The sensors will have been tested by Friday by the team."
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "Rewrite using enjoys being. Keep the meaning.\nSomeone asks Sara for help with computer problems, and she likes this.",
+      "answer": "Sara enjoys being asked for help with computer problems.",
+      "reason": "Enjoys keeps the meaning of likes. Sara receives the request, so use the passive gerund being asked.",
+      "cluster": "u9_passive_extension"
+    }
+  ],
+  "vocabulary": [
+    {
+      "number": 1,
+      "week": 1,
+      "word": "device",
+      "meaning": "装置；设备",
+      "kind": "word",
+      "example": "This device measures how much water the plants receive.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 2,
+      "week": 1,
+      "word": "gadget",
+      "meaning": "小巧实用的装置",
+      "kind": "word",
+      "example": "The small gadget clips onto a bag and lights up in the dark.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 3,
+      "week": 1,
+      "word": "laptop",
+      "meaning": "笔记本电脑",
+      "kind": "word",
+      "example": "Nisha used a laptop to arrange the book titles in a list.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 4,
+      "week": 1,
+      "word": "tablet",
+      "meaning": "平板电脑",
+      "kind": "word",
+      "example": "The guide showed us a map on her tablet.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 5,
+      "week": 1,
+      "word": "battery",
+      "meaning": "电池",
+      "kind": "word",
+      "example": "The battery has enough power for the whole demonstration.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 6,
+      "week": 1,
+      "word": "microchip",
+      "meaning": "微芯片",
+      "kind": "word",
+      "example": "A microchip inside the card stores a small amount of information.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 7,
+      "week": 1,
+      "word": "remote control",
+      "meaning": "遥控器",
+      "kind": "phrase",
+      "example": "Use the remote control to lower the volume.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 8,
+      "week": 1,
+      "word": "USB stick",
+      "meaning": "U盘",
+      "kind": "phrase",
+      "example": "The teacher saved a copy of the presentation on a USB stick.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 9,
+      "week": 1,
+      "word": "password",
+      "meaning": "密码",
+      "kind": "word",
+      "example": "Choose a password that other people cannot easily guess.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 10,
+      "week": 1,
+      "word": "install",
+      "meaning": "安装",
+      "kind": "word",
+      "example": "Ask permission before you install a program on the school computer.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 11,
+      "week": 2,
+      "word": "crash",
+      "meaning": "（电脑或程序）崩溃",
+      "kind": "word",
+      "example": "Save your work regularly in case the computer crashes.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 12,
+      "week": 2,
+      "word": "develop",
+      "meaning": "开发；研制",
+      "kind": "word",
+      "example": "The team plans to develop a device that sorts used bottles.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 13,
+      "week": 2,
+      "word": "engineer",
+      "meaning": "工程师",
+      "kind": "word",
+      "example": "An engineer explained why the model needed a wider base.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 14,
+      "week": 2,
+      "word": "research",
+      "meaning": "研究",
+      "kind": "word",
+      "example": "Our research helped us compare the cost of two designs.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 15,
+      "week": 2,
+      "word": "experiment",
+      "meaning": "做实验；试验",
+      "kind": "word",
+      "example": "We experimented with different materials for the outer cover.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 16,
+      "week": 2,
+      "word": "progress",
+      "meaning": "进展；进步",
+      "kind": "word",
+      "example": "The project made good progress after we divided the tasks.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 17,
+      "week": 2,
+      "word": "laboratory",
+      "meaning": "实验室",
+      "kind": "word",
+      "example": "The new sensor was tested in a laboratory.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 18,
+      "week": 2,
+      "word": "surveillance",
+      "meaning": "监视；监控",
+      "kind": "word",
+      "example": "Surveillance cameras record activity near the entrance.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 111
+    },
+    {
+      "number": 19,
+      "week": 2,
+      "word": "evidence",
+      "meaning": "证据",
+      "kind": "word",
+      "example": "The repair team used the test results as evidence of the fault.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 111
+    },
+    {
+      "number": 20,
+      "week": 2,
+      "word": "prevent",
+      "meaning": "防止；阻止",
+      "kind": "word",
+      "example": "A padded case can help prevent damage to a tablet.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 111
+    },
+    {
+      "number": 21,
+      "week": 3,
+      "word": "software",
+      "meaning": "软件",
+      "kind": "word",
+      "example": "The same drawing software is installed on all six computers.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 116
+    },
+    {
+      "number": 22,
+      "week": 3,
+      "word": "data",
+      "meaning": "数据；资料",
+      "kind": "word",
+      "example": "We used the data from our survey to make a chart.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 116
+    },
+    {
+      "number": 23,
+      "week": 3,
+      "word": "interactive",
+      "meaning": "互动的",
+      "kind": "word",
+      "example": "The museum has an interactive display that visitors can control.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 114
+    },
+    {
+      "number": 24,
+      "week": 3,
+      "word": "solar-powered",
+      "meaning": "太阳能驱动的",
+      "kind": "word",
+      "example": "The solar-powered lamp stores energy during the day.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 114
+    },
+    {
+      "number": 25,
+      "week": 3,
+      "word": "headphones",
+      "meaning": "头戴式耳机",
+      "kind": "word",
+      "example": "I listened through headphones so that the recording would not disturb others.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 115
+    },
+    {
+      "number": 26,
+      "week": 3,
+      "word": "headset",
+      "meaning": "耳麦；带麦克风的耳机",
+      "kind": "word",
+      "example": "A headset lets the volunteer listen and speak during an online call.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 115
+    },
+    {
+      "number": 27,
+      "week": 3,
+      "word": "communicate with",
+      "meaning": "与……交流",
+      "kind": "phrase",
+      "example": "We communicate with the other group through a shared notice board.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 116
+    },
+    {
+      "number": 28,
+      "week": 3,
+      "word": "rely on",
+      "meaning": "依靠；依赖",
+      "kind": "phrase",
+      "example": "Do not rely on one copy of an important document.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 116
+    },
+    {
+      "number": 29,
+      "week": 3,
+      "word": "concerned about",
+      "meaning": "对……担忧",
+      "kind": "phrase",
+      "example": "The pupils were concerned about the amount of electronic waste.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 116
+    },
+    {
+      "number": 30,
+      "week": 3,
+      "word": "lead to",
+      "meaning": "导致；引起",
+      "kind": "phrase",
+      "example": "A loose connection can lead to problems with the sound.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 116
+    },
+    {
+      "number": 31,
+      "week": 4,
+      "word": "log in",
+      "meaning": "登录",
+      "kind": "phrasal verb",
+      "example": "Log in with the account your teacher has given you.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 112
+    },
+    {
+      "number": 32,
+      "week": 4,
+      "word": "set off",
+      "meaning": "触发（警报）",
+      "kind": "phrasal verb",
+      "example": "Smoke from the burnt toast set off the kitchen alarm.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 111
+    },
+    {
+      "number": 33,
+      "week": 4,
+      "word": "put in",
+      "meaning": "安装（设备）",
+      "kind": "phrasal verb",
+      "example": "The school plans to put in new lights above the worktables.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 111
+    },
+    {
+      "number": 34,
+      "week": 4,
+      "word": "try out",
+      "meaning": "试用；测试",
+      "kind": "phrasal verb",
+      "example": "Visitors can try out the drawing app before deciding to buy it.",
+      "provenance": "book vocabulary/context",
+      "printed_page": 114
+    },
+    {
+      "number": 35,
+      "week": 4,
+      "word": "back up",
+      "meaning": "备份",
+      "kind": "phrasal verb",
+      "example": "Back up the finished project before making more changes.",
+      "provenance": "original topic extension",
+      "printed_page": null
+    },
+    {
+      "number": 36,
+      "week": 4,
+      "word": "plug in",
+      "meaning": "接通电源；插上插头",
+      "kind": "phrasal verb",
+      "example": "The screen will not work until someone plugs in the cable.",
+      "provenance": "original topic extension",
+      "printed_page": null
+    },
+    {
+      "number": 37,
+      "week": 4,
+      "word": "switch on",
+      "meaning": "打开（电器）",
+      "kind": "phrasal verb",
+      "example": "Switch on the microphone before you begin the sound test.",
+      "provenance": "original topic extension",
+      "printed_page": null
+    },
+    {
+      "number": 38,
+      "week": 4,
+      "word": "shut down",
+      "meaning": "关闭（电脑或系统）",
+      "kind": "phrasal verb",
+      "example": "Save your files before you shut down the computer.",
+      "provenance": "original topic extension",
+      "printed_page": null
+    },
+    {
+      "number": 39,
+      "week": 4,
+      "word": "on the same wavelength",
+      "meaning": "想法一致；有共识",
+      "kind": "idiom",
+      "example": "We were on the same wavelength and quickly agreed on a design.",
+      "provenance": "original topic extension",
+      "printed_page": null
+    },
+    {
+      "number": 40,
+      "week": 4,
+      "word": "get one's wires crossed",
+      "meaning": "发生误会；理解有偏差",
+      "kind": "idiom",
+      "example": "We got our wires crossed: I meant Friday, but you thought I meant Thursday.",
+      "provenance": "original topic extension",
+      "printed_page": null
+    }
+  ],
+  "email": {
+    "number": 1,
+    "sender": "Nisha",
+    "title": "Choosing a device for a book swap",
+    "prompt": "I'm helping to organise a book swap at school. I can borrow either a tablet or a laptop to make posters and keep a list of books. Which should I choose, and why? What should I do before our first meeting?",
+    "instruction": "In about 80 words, write an email to Nisha.",
+    "incoming_greeting": "Hi,",
+    "incoming_signoff": "Nisha",
+    "model": "Hi Nisha,\n\nI'd choose the laptop because its keyboard will make the book list easier to update. You can compare poster designs on a larger screen.\n\nBefore our first meeting, check that the laptop has the programs you need. Make a list with columns for book titles and owners, then save a backup copy. Borrowing equipment will keep the project cheap. We could make signs together. I can help you test the printer after class on Thursday.\n\nSee you,\nSam",
+    "model_word_count": 80,
+    "planning": [
+      "Choose one device.",
+      "Explain how it meets the two project needs.",
+      "Suggest a realistic action before the first meeting."
+    ],
+    "teaching_points": [
+      "Either a tablet or a laptop is acceptable if the reasons match the task.",
+      "Answer the device choice, the reasons and the preparation request. Keep a friendly email tone.",
+      "Use a greeting and a left-aligned sign-off. The model gives a possible response, not the only answer."
+    ],
+    "unit": 9,
+    "genre": "informal email giving advice",
+    "curriculum_adaptation": "Original approximately 80-word email adapting the Unit9 equipment-comparison and reason-giving aims. It is not the textbook writing exercise."
+  },
+  "essays": [
+    {
+      "number": 2,
+      "title": "A Useful Invention for Our School",
+      "prompt": "Your class is discussing useful inventions. In about 120 words, write an essay about an invention you would like your school to have. You must use the notes below.",
+      "notes": [
+        "What would your invention be?",
+        "Where would it be used?",
+        "Who would use it?",
+        "How would it work?",
+        "Why would it help your school?"
+      ],
+      "planning": [
+        "Introduce one clear invention and its location.",
+        "Name the users and explain the main action in simple steps.",
+        "Explain its practical benefit with a relevant example or limitation."
+      ],
+      "model": "I would like our school to have an automatic light controller. It would be installed in classrooms, where lights are sometimes left on after everyone has gone home.\n\nTeachers and pupils would use it. A sensor would detect whether anyone was in the room. If the classroom stayed empty for ten minutes, the lights would switch off. A wall button would let teachers turn them on whenever necessary.\n\nThis invention would save electricity and remind us to use energy responsibly. Our science club could compare the school's electricity use before and after installation. However, the device would need regular checks. I would test it in one classroom first, so that any problems could be corrected before it was used elsewhere.",
+      "model_word_count": 120,
+      "teaching_points": [
+        "An imagined invention is acceptable. Judge clarity and relevance rather than technical sophistication.",
+        "Use would to describe an imagined design; use the passive only where it helps explain the location or process.",
+        "Develop all five notes. Accept different sensible inventions and do not require a particular device or technical vocabulary."
+      ],
+      "checklist": [
+        "I have answered all five guiding questions.",
+        "I have explained how the invention works and why it is useful.",
+        "I have grouped my ideas into clear paragraphs.",
+        "I have checked verb forms, spelling and punctuation."
+      ],
+      "unit": 9,
+      "genre": "guided explanatory essay",
+      "curriculum_adaptation": "Original approximately 120-word guided essay adapting Unit9 technology, equipment choices and explaining reasons. The textbook Unit9 writing pages teach sentence transformation, so this is a requested format adaptation, not a reproduction."
+    }
+  ],
+  "writing_planning": {
+    "title": "Writing - Planning your answer",
+    "instruction": "Plan a short reply for the email and clear paragraphs for the essay.",
+    "point_reason_detail": [
+      "Point: give your choice or introduce your invention.",
+      "Reason: explain how it meets a need.",
+      "Detail: add a useful action, example or result."
+    ],
+    "short_point": "I would choose a laptop.",
+    "developed_point": "I would choose a laptop because its keyboard makes a long book list easier to update. We can use it to design the posters too.",
+    "checklist": [
+      "Email: answer every request and give relevant reasons.",
+      "Email: include a friendly greeting and sign-off; aim for about 80 words.",
+      "Essay: use all five guiding questions and group related ideas.",
+      "Essay: write about 120 words; check links, verb forms and punctuation."
+    ],
+    "footer_note": "Use an email greeting and sign-off only for Task 1. Task 2 is an essay.",
+    "tasks": [
+      {
+        "number": 1,
+        "format": "Email",
+        "target_words": 80,
+        "order": "Greeting → choice and reasons → preparation → sign-off"
+      },
+      {
+        "number": 2,
+        "format": "Essay",
+        "target_words": 120,
+        "order": "Invention and place → users and operation → benefits"
+      }
+    ]
+  },
+  "metadata": {
+    "month": "May",
+    "year": 2027,
+    "units": [
+      9
+    ],
+    "expected_pdf_pages": 46,
+    "grammar_art_keys": [
+      "u9_passive_core",
+      "u9_passive_extension"
+    ],
+    "source_notes": "source_notes.json",
+    "provenance": "Original teaching explanations, practice, examples and writing models aligned to Unit9. May is a pacing choice; Units10 and11 remain in the Form3 scheme of work.",
+    "builder_changes": [
+      "Render exactly two whole-page grammar note assets using the supplied keys.",
+      "Keep 20 grammar questions and four vocabulary weeks of ten items. Retain kind metadata internally but display no PV/ID/phrase labels or legend.",
+      "Writing planning page20; email page21; one essay task page22; plain ruled continuation page23. Do not duplicate the essay task or bubble map on the continuation.",
+      "The incoming email body is email.prompt only. Add its greeting and left-aligned sign-off separately; print the instruction as the exact single line provided.",
+      "The essays array contains exactly one essay with number2 and five complete WH questions. Do not reuse April wording about two essays.",
+      "Update answer keys and models to this file; display model word counts consistently with the documented counting method."
+    ]
+  },
+  "teacher_aid": {
+    "grammar_transformations_acceptance": "For Questions17-20, also accept grammatical rewrites that use the required form and preserve the meaning. Questions17-19 require the original agent and time. Accept normal changes in adverb position and sentence-final punctuation.",
+    "grammar_coverage": "Core notes cover passive focus, simple present/past, future, present/past/future perfect and by/with. Supported extension notes cover continuous, modal, infinitive and gerund passives. Past perfect is supported by textbookp113 E7; future perfect byp113 F4. The two-page division is our teaching arrangement.",
+    "vocabulary_classification": "Classification is internal metadata only. Prepositional verb combinations such as communicate with and rely on are phrases, not labelled as phrasal verbs. The two idioms are explicitly taught extensions, not claimed as literal textbook vocabulary.",
+    "source_links": [
+      "https://online.anyflip.com/kdisn/llop/files/basic-html/page114.html",
+      "https://online.anyflip.com/kdisn/llop/files/basic-html/page118.html",
+      "https://dictionary.cambridge.org/dictionary/english/on-the-same-wavelength",
+      "https://dictionary.cambridge.org/dictionary/english/get-wires-crossed"
+    ],
+    "word_count_method": "Whitespace-separated words; contractions and hyphenated words count as one. Email count includes the greeting and sign-off; essay count excludes the title.",
+    "scope_note": "The researched KPM-authored Form3 SoW covers textbook Units1-11. Unit9 is not the final Form3 unit. No claim is made that this custom monthly packet is an official 2027 examination paper."
+  }
+}

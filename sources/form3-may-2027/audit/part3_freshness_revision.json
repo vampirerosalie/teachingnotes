@@ -1,0 +1,172 @@
+{
+  "scope": "Replace May Listening Part3 only to avoid recycling April's local recordings/library/consent scenario.",
+  "status": "Authored; independent research-agent review requested. No image changes. Other parts must remain semantically identical.",
+  "scenario": "A 3D-printed handle helps Ben's grandfather hold a reusable water bottle. Practical benefit, hand-space measurements, everyday user testing, one-variable changes, and function versus appearance.",
+  "fresh_part3": {
+    "instruction": "Listen to Ben telling Aisha about a bottle handle he designed. For Questions 11-15, circle the correct answer, A, B or C. You will hear the conversation twice.",
+    "example": {
+      "question": "Where was Ben's handle printed?",
+      "options": [
+        "At a science centre",
+        "At his school",
+        "At his home"
+      ],
+      "answer": "A",
+      "dialogue": [
+        {
+          "speaker": "Aisha",
+          "text": "Did you use your school's three-dimensional printer to make the handle?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "We drew the design on the school computers, but a local science centre printed it for us on Saturday. I took it home to try afterwards."
+        }
+      ]
+    },
+    "items": [
+      {
+        "number": 11,
+        "question": "What first convinced Ben that a handle would be useful?",
+        "options": [
+          "His grandfather wanted a brighter-looking bottle.",
+          "His grandfather had difficulty holding the bottle.",
+          "His grandfather needed a smaller bottle to carry."
+        ],
+        "answer": "B",
+        "reason": "Ben noticed his grandfather wrapping a cloth around the bottle to get a firmer hold. The bottle already held the amount of water he wanted; decoration had been Ben's earlier idea."
+      },
+      {
+        "number": 12,
+        "question": "What did Ben learn from testing the first handle?",
+        "options": [
+          "The bottle's measurements needed to be more exact.",
+          "The plastic needed to bend more easily.",
+          "The space for the user's hand needed checking."
+        ],
+        "answer": "C",
+        "reason": "The handle fitted the bottle as planned, but Ben's grandfather could barely get his fingers through the gap. Measuring the bottle was not enough; the user's hand also had to fit comfortably."
+      },
+      {
+        "number": 13,
+        "question": "What made his grandfather's later feedback more useful?",
+        "options": [
+          "Trying the handle during his usual activities",
+          "Hearing about the work that had gone into the design",
+          "Comparing pictures of the different versions"
+        ],
+        "answer": "A",
+        "reason": "His grandfather first admired the project after seeing pictures of its stages. After using the handle in the garden, he identified a practical problem: it caught on the bag he carried."
+      },
+      {
+        "number": 14,
+        "question": "Why will Ben alter just one feature in the next version?",
+        "options": [
+          "To shorten the wait for another printing session",
+          "To identify the effect of that particular change",
+          "To keep the design looking close to the first model"
+        ],
+        "answer": "B",
+        "reason": "Changing both the width and angle together would make it unclear which change improved comfort. Ben will change the angle alone so he can interpret the result."
+      },
+      {
+        "number": 15,
+        "question": "How does Ben now decide whether a design is successful?",
+        "options": [
+          "By considering how neat the finished object looks",
+          "By checking how quickly the object can be printed",
+          "By observing whether it helps the person using it"
+        ],
+        "answer": "C",
+        "reason": "Ben initially judged the handle by its appearance on screen. He now wants to see whether his grandfather finds it useful in everyday life, rather than judging its finish or printing speed."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "Aisha",
+        "text": "Why did you choose a bottle handle?"
+      },
+      {
+        "speaker": "Ben",
+        "text": "I'd seen colourful decorations for bottles online and thought of making one. Grandad likes his bottle because it holds enough water for an afternoon in the garden. But after watering the plants, he'd wrap a cloth round it to get a firmer hold. That made me think a handle would help more than decoration."
+      },
+      {
+        "speaker": "Aisha",
+        "text": "Did your first one work?"
+      },
+      {
+        "speaker": "Ben",
+        "text": "It fitted the bottle neatly. I'd measured that twice. But Grandad could barely get his fingers through the gap. On my screen, the shape had looked fine. We made the opening wider, even though I thought the original looked tidier."
+      },
+      {
+        "speaker": "Aisha",
+        "text": "Was he happy to tell you what needed improving?"
+      },
+      {
+        "speaker": "Ben",
+        "text": "At first he just said it was clever. I'd shown him pictures of all the stages, and he was impressed by the work. I left it with him for a day. After using it outside, he mentioned that the handle kept catching on his gardening bag. That was something I hadn't noticed at my desk."
+      },
+      {
+        "speaker": "Aisha",
+        "text": "What will you change next?"
+      },
+      {
+        "speaker": "Ben",
+        "text": "We only get one printing session a week, so I wanted to change the width and the angle together. My teacher asked how I'd know which change made it more comfortable. So I'll keep the width as it is and alter the angle first. Then Grandad can compare them."
+      },
+      {
+        "speaker": "Aisha",
+        "text": "It sounds as though making it is only part of the job."
+      },
+      {
+        "speaker": "Ben",
+        "text": "Definitely. I used to judge it by how good the model looked on screen. Now I'm more interested in whether Grandad reaches for it when he goes outside. If it makes the bottle easier for him to use, that's a better result than something tidy that stays in a cupboard."
+      }
+    ]
+  },
+  "keys": [
+    "B",
+    "C",
+    "A",
+    "B",
+    "C"
+  ],
+  "checks": [
+    "Same example +5MCQ +dialogue schema asmother",
+    "ExampleanswerA andQ11–15keysBCABC retained",
+    "No archive/library/recording/consent narrative",
+    "Alloptions refer to plausible project aims, criteria or activities",
+    "Correct answers use firmhold→difficultyholding, fingersgap→userspace, gardenbag→normaluse, onevariable→identifyeffect, reachesforit→helpsuser"
+  ],
+  "pending": [
+    "Independent reviewer validates unique answers and paraphrase",
+    "Rebuild finalPDF"
+  ],
+  "other_parts_before": {
+    "part1": "513a334d994bcfd956c400faae4d2b389e89097f0fc674f3d6bd537ad67668c2",
+    "part2": "49c77aa68a2cb1817579a3b8b753a71e78fba78bb3e8cc04bc5e050ecfa77f12",
+    "part4": "f78b2bff68ca7349051ba252a67fee894dc6a96cbfa53e5d8be1659f3caa67d0",
+    "part5": "62158b8ee2350ef3ae9c7e3238bed50c6759e4e72e2d1cf19ffbd338a8367763"
+  },
+  "other_parts_after": {
+    "part1": "513a334d994bcfd956c400faae4d2b389e89097f0fc674f3d6bd537ad67668c2",
+    "part2": "49c77aa68a2cb1817579a3b8b753a71e78fba78bb3e8cc04bc5e050ecfa77f12",
+    "part4": "f78b2bff68ca7349051ba252a67fee894dc6a96cbfa53e5d8be1659f3caa67d0",
+    "part5": "62158b8ee2350ef3ae9c7e3238bed50c6759e4e72e2d1cf19ffbd338a8367763"
+  },
+  "layout_measurement": {
+    "font": "Times New Roman",
+    "size": 12.5,
+    "question_top": 318,
+    "heights": [
+      81,
+      81,
+      81,
+      81,
+      81
+    ],
+    "gap": 15.75,
+    "all_options_single_line": true
+  },
+  "spoken_word_count_including_example": 323,
+  "listening_sha256": "188ad00dfead5f184e9d933c06f7ae475eb737509d993eb554d80ee10221a031"
+}

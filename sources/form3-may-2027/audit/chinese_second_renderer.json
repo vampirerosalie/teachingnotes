@@ -1,0 +1,8 @@
+{
+  "pdf_sha256": "7510f032aef489873feb557c18a9628913a34b646ae296e5bc8c68a805d1f214",
+  "page": 30,
+  "renderer": "MuPDF 160dpi",
+  "image_sha256": "2bd4a40cb48e65e4557391b02c4b5c7ffc62abe107228c1a4eb173d0db6fe754",
+  "status": "pass",
+  "method": "Direct visual inspection of all40 entries; simplified-Chinese meanings are readable, complete, within cells; compared with Poppler review. All fonts embedded in PDF."
+}

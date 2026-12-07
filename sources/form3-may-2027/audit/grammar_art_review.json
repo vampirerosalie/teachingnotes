@@ -1,0 +1,40 @@
+{
+  "reviewer": "may_reading",
+  "status": "pass",
+  "method": "Manually read every title, formula, English rule/example/note and Chinese explanation/reminder in both source raster assets and final-page16/17renders.",
+  "pdf_sha256_at_review": "a6041d00841c4ec93a9c62ee6ea4b8d7604a0536ebd1ad5f901f0eaacad503cd",
+  "assets": [
+    {
+      "key": "u9_passive_core",
+      "file": "assets/grammar_u9_passive_core.png",
+      "sha256": "ef71e5bcaea207c468a70939fc1a435f87143a6872d0c2148a15d0372b66c4f9",
+      "dimensions": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "key": "u9_passive_extension",
+      "file": "assets/grammar_u9_passive_extension.png",
+      "sha256": "dd6fc8cfb53671b220792fcc06edc8cfaa9da4082cd553f4cd10063154b9182c",
+      "dimensions": [
+        1024,
+        1536
+      ]
+    }
+  ],
+  "checks": {
+    "core_active_to_passive": "Technicians repair these tablets -> These tablets are repaired by technicians: correct.",
+    "core_tenses": "Present/past/future simple and present/past/future perfect example forms correct; time clues agree.",
+    "by_with": "Sara as agent and cloth as instrument correct in both languages.",
+    "continuous": "are being checked now and was being updated when I arrived correctly illustrate ongoing actions.",
+    "modal": "must be kept and can be replaced correct.",
+    "infinitive": "needs to be charged and hopes to be invited correct.",
+    "gerund": "enjoy being taught and dislikes being filmed correct.",
+    "new_reminder": "Compare these passive patterns: needs to be charged; enjoys being taught. Exact revised English and corresponding Chinese are present, without the earlier absolute claim.",
+    "legibility": "Four panels on each page, clear borders and examples, no clipping or text/art collision observed at finalpage size.",
+    "illustrations": "Relevant school-technology scenes; no extra limbs or obvious malformed body parts observed."
+  },
+  "unresolved_findings": [],
+  "lineage_note": "If later changes affect only listening pages, retain these page-specific results only after pixel/hash comparison establishes16/17unchanged."
+}

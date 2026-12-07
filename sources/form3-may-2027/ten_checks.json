@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "pdf_sha256": "7510f032aef489873feb557c18a9628913a34b646ae296e5bc8c68a805d1f214",
+  "checked_at_utc": "2026-12-07T07:47:26.861477+00:00",
+  "review_rounds": [
+    {
+      "round": "01",
+      "area": "Textbook and pacing",
+      "evidence": "source_notes.json",
+      "finding": "Unit9 pages109-120; May one-unit pacing; 10/11 remain. Original practice distinguished from textbook content.",
+      "status": "pass"
+    },
+    {
+      "round": "02",
+      "area": "Approved mother format",
+      "evidence": "audit/mother_format_contract.json",
+      "finding": "Page structures, box placement, inline blanks, option pages and response spacing mapped to approved February/April format.",
+      "status": "pass"
+    },
+    {
+      "round": "03",
+      "area": "Reading difficulty and uniqueness",
+      "evidence": "audit/independent_reading.json",
+      "finding": "54 items reviewed; distractors revised; Parts3/4 paraphrase checked; Parts5 gaps reconstructed with eight options.",
+      "status": "pass"
+    },
+    {
+      "round": "04",
+      "area": "Grammar and vocabulary",
+      "evidence": "audit/independent_grammar.json",
+      "finding": "20 grammar items;40 vocabulary including8 phrasal verbs and2 idioms; meanings and alternatives reviewed; PV/ID labels absent.",
+      "status": "pass"
+    },
+    {
+      "round": "05",
+      "area": "Writing requirements",
+      "evidence": "audit/visual_pages16_23_30.json",
+      "finding": "One80-word email; one120-word essay; five complete WH bubbles; left email signoff, wide ruled response and plain continuation.",
+      "status": "pass"
+    },
+    {
+      "round": "06",
+      "area": "Listening questions against script",
+      "evidence": "audit/independent_listening.json",
+      "finding": "All25 keys checked with transcript; final Part3 reviewed independently; image choice atlas inspected.",
+      "status": "pass"
+    },
+    {
+      "round": "07",
+      "area": "Integrated artwork proofreading",
+      "evidence": "audit/grammar_art_review.json",
+      "finding": "12 short-text prompts proofread against briefs;2 bilingual grammar images and18 listening illustrations checked.",
+      "status": "pass"
+    },
+    {
+      "round": "08",
+      "area": "Actual printed answers",
+      "evidence": "audit/printed_answer_checks.json",
+      "finding": "213 checks bind final printed keys, explanations, accepted alternatives and models to reviewed sources.",
+      "status": "pass"
+    },
+    {
+      "round": "09",
+      "area": "PDF geometry and fonts",
+      "evidence": "format_checks.json",
+      "finding": "1373 source/PDF integrity checks plus478 geometry checks; no text overlap, cropped text, missing embedded fonts or incorrect numbering.",
+      "status": "pass"
+    },
+    {
+      "round": "10",
+      "area": "Complete rendered-page review",
+      "evidence": "audit/final_render_manifest.json",
+      "finding": "All46 actual Poppler pages reviewed among three reviewers, changed pages rechecked; Chinese vocabulary additionally inspected using MuPDF.",
+      "status": "pass"
+    }
+  ],
+  "scope": "Ten distinct review rounds with recorded evidence, not ten claims of an identical whole-document reread. Audio is not generated or audited.",
+  "source_sha256": {
+    "reading.json": "b1f5c2931fe1a25467af7fb8c4b06276c4d080b1bb56d88523b9c844252738c1",
+    "grammar_writing.json": "855b0825bedd3a5b8736b45d3f0452cc21ca8b3362c9b946359ee47f6db6ff41",
+    "listening.json": "188ad00dfead5f184e9d933c06f7ae475eb737509d993eb554d80ee10221a031"
+  }
+}

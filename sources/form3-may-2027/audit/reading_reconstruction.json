@@ -1,0 +1,34 @@
+{
+  "reading_sha256": "b1f5c2931fe1a25467af7fb8c4b06276c4d080b1bb56d88523b9c844252738c1",
+  "corrected_part2": [
+    "Our technology club organised a small exhibition about tools used before smartphones became common. The first machines were displayed beside photographs that had been taken in local offices many years earlier. Short labels were written by club members so visitors could understand how each object had been used.",
+    "We did not want the exhibition to become a row of unfamiliar objects. Visitors could compare an old address book with a contact list on a screen. Some information was easier to find digitally, but the paper book could be opened without a charged battery. We asked people to think about both advantages and disadvantages.",
+    "Each pair checked their display before the doors opened. My partner brought an old calculator that still worked. When a visitor explained how similar machines had been used in her shop, we listened carefully. Her story showed us why a simple object could once have seemed surprising.",
+    "By the end of the afternoon, we enjoyed explaining the differences between the objects rather than just naming them. Several visitors asked whether older equipment can be reused instead of thrown away. We added their questions to a board for our next club meeting. The exhibition had made us curious about the choices behind the technology we use every day."
+  ],
+  "completed_part5": [
+    {
+      "title": "The Message That Needed More",
+      "paragraphs": [
+        "Our class was sharing an online magazine with pupils at another school. I volunteered to draw the cover. After seeing my first sketch, my partner, Mei, sent a short message: 'Perhaps something simpler?' I thought she disliked everything I had done. With no explanation of her reasons, I had supplied a negative explanation of my own. Before replying, I asked whether we could talk after class. I wanted to understand what she meant instead of sending an angry answer.",
+        "During the call, Mei explained that the cover would often appear as a small image on a phone. She liked the idea, but the tiny details would be difficult to see. The problem was how the image would be viewed, rather than the subject I had chosen. I had been judging the drawing at its full size on my computer. We agreed to test a version with fewer details before choosing between them.",
+        "I sent both versions to three classmates without telling them which one I preferred. I asked what they noticed first and what they thought the magazine was about. I wanted to understand each cover's message, rather than find out which one people liked best. Their answers showed that the simpler version communicated the topic more clearly, although they liked the colours in the first.",
+        "I combined those colours with the simpler design. This time, I explained the changes in my message instead of attaching the picture alone. I included what our classmates had noticed and how that had influenced the new version. Mei could then comment on the decisions I had made, rather than guessing why the cover looked different.",
+        "A week later, Mei sent me an article and asked for feedback. I spotted a section that seemed confusing. Remembering my own reaction, I chose to describe the difficulty rather than dismiss her work. I mentioned the part I understood, identified where I lost track and asked what she wanted readers to learn. She explained her idea, and we worked on a clearer order together.",
+        "Our magazine was ready by the deadline. I still preferred talking when a comment might be misunderstood, but I no longer expected every short message to contain the whole story. I had learnt to check the meaning behind a comment before deciding how to respond. The screen had carried our words; asking questions had helped us understand each other."
+      ]
+    },
+    {
+      "title": "A Shortcut We Had to Test",
+      "paragraphs": [
+        "Our school eco-club wanted a quicker way to count the reusable bottles pupils brought each day. I found a program that could identify objects in photographs and suggested trying it. It recognised every bottle in the first picture I uploaded. That early success had made me treat one easy example as proof of a much wider ability. I was ready to recommend it before my friend asked what else had been in that picture.",
+        "We tried again with bottles of different shapes placed among lunch boxes and pencil cases. The program missed two bottles and counted a tall container that was not one. We had changed the conditions, revealing weaknesses that the neat first arrangement had hidden. The first photograph had shown a small, tidy arrangement very different from an ordinary school table.",
+        "I began changing the way we photographed the objects, hoping to improve the results. My friend suggested keeping a written count beside each photograph. We needed an independent result to compare with whatever the software produced. Without it, we would be judging success by whether the number on the screen looked reasonable, not by whether it was correct.",
+        "Clearer photographs helped, but arranging every item took longer than counting by hand. The extra preparation made us question whether we were measuring speed in the right way. A method that appeared fast at one stage might still create more work overall. We timed the whole process, including setting up the table, taking the photograph and checking the result.",
+        "At our next meeting, I presented the unsuccessful trials as well as the successful one. I expected the group to reject the idea completely. Instead, they saw the failures as information that could help them choose a more suitable task. Members suggested trying it on a smaller collection where the objects could stay in fixed positions. That would let us investigate a different use without pretending our original plan had worked.",
+        "We continued counting the daily bottles ourselves while a small team explored the new possibility. I no longer felt that a useful project had to end with a clever program doing everything. Understanding the limits of a tool could be as valuable as finding a new use for it. Our tests had shown us where help was possible and where a simple method still suited the task better."
+      ]
+    }
+  ],
+  "verification": "54sequentialitems; Part1stimuli matchimagebriefs; allcanonicalP3/P4answers withinwordlimitsandverbatimintext; allgapsreconstructed"
+}

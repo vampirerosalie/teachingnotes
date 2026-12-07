@@ -1,0 +1,157 @@
+{
+  "grammar_notes": [
+    {
+      "unit": 9,
+      "asset_key": "u9_passive_core",
+      "title": "Passive voice: focus on the action",
+      "form": "Passive: subject + be in the correct tense + past participle",
+      "reminder": "Choose be to match the time and subject. Keep the past participle: build - built; choose - chosen.",
+      "reminder_chinese": "be 要配合时态和主语；主要动词用过去分词。",
+      "sections": [
+        {
+          "heading": "Change the focus",
+          "rule": "Use the passive when the action or its receiver matters more than who does it.",
+          "chinese": "强调动作或动作的承受者时，可用被动语态。",
+          "examples": [
+            {
+              "text": "Technicians repair these tablets.",
+              "note": "Active: technicians do the action."
+            },
+            {
+              "text": "These tablets are repaired by technicians.",
+              "note": "Passive: the tablets receive the action."
+            }
+          ]
+        },
+        {
+          "heading": "Present, past and future",
+          "rule": "Use am/is/are, was/were or will be + past participle to match the time.",
+          "chinese": "现在用 am/is/are；过去用 was/were；将来用 will be，再接过去分词。",
+          "examples": [
+            {
+              "text": "The badges are printed every Monday.",
+              "note": "A regular present action."
+            },
+            {
+              "text": "The first robot was tested yesterday.",
+              "note": "A completed past action."
+            },
+            {
+              "text": "The screen will be replaced tomorrow.",
+              "note": "A future action."
+            }
+          ]
+        },
+        {
+          "heading": "Perfect forms",
+          "rule": "Use has/have been, had been or will have been + past participle.",
+          "chinese": "完成时的被动语态：has/have been、had been 或 will have been，再接过去分词。",
+          "examples": [
+            {
+              "text": "The files have already been saved.",
+              "note": "A completed result now."
+            },
+            {
+              "text": "The files had been saved before the laptop crashed.",
+              "note": "Complete before a past event."
+            },
+            {
+              "text": "The files will have been saved by noon.",
+              "note": "Complete by a future time."
+            }
+          ]
+        },
+        {
+          "heading": "By or with?",
+          "rule": "Use by for the person or thing doing the action. Use with for a tool or material.",
+          "chinese": "by 引出动作的执行者；with 引出工具或材料。",
+          "examples": [
+            {
+              "text": "The model was built by Sara.",
+              "note": "Sara is the maker."
+            },
+            {
+              "text": "The screen was cleaned with a soft cloth.",
+              "note": "The cloth is the tool."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": 9,
+      "asset_key": "u9_passive_extension",
+      "title": "More passive forms",
+      "form": "Ongoing: be + being + past participle | Modal: modal + be + past participle",
+      "reminder": "After a modal, keep be: can be repaired. Compare these passive patterns: needs to be charged; enjoys being taught.",
+      "reminder_chinese": "情态动词后用 be；比较：needs to be charged、enjoys being taught。",
+      "sections": [
+        {
+          "heading": "An action in progress",
+          "rule": "Use am/is/are being for an action happening now; use was/were being for an action in progress in the past.",
+          "chinese": "现在正被……用 am/is/are being；过去当时正被……用 was/were being。",
+          "examples": [
+            {
+              "text": "The batteries are being checked now.",
+              "note": "The checks are in progress."
+            },
+            {
+              "text": "The app was being updated when I arrived.",
+              "note": "The update was in progress then."
+            }
+          ]
+        },
+        {
+          "heading": "Passives after modals",
+          "rule": "Use can, must or should + be + past participle. Keep the modal meaning.",
+          "chinese": "情态动词后接 be + 过去分词，保留原来的语气。",
+          "examples": [
+            {
+              "text": "Passwords must be kept private.",
+              "note": "A requirement."
+            },
+            {
+              "text": "The cable can be replaced.",
+              "note": "A possibility."
+            }
+          ]
+        },
+        {
+          "heading": "Passive infinitives",
+          "rule": "Use to be + past participle where a passive infinitive is needed.",
+          "chinese": "被动不定式的结构是 to be + 过去分词。",
+          "examples": [
+            {
+              "text": "This device needs to be charged.",
+              "note": "The device receives the action."
+            },
+            {
+              "text": "The club hopes to be invited.",
+              "note": "Someone may invite the club."
+            }
+          ]
+        },
+        {
+          "heading": "Passive gerunds",
+          "rule": "Use being + past participle after verbs such as enjoy or dislike.",
+          "chinese": "enjoy、dislike 等后面可用 being + 过去分词。",
+          "examples": [
+            {
+              "text": "The pupils enjoy being taught in small groups.",
+              "note": "Someone teaches the pupils."
+            },
+            {
+              "text": "Tom dislikes being filmed.",
+              "note": "Someone films Tom."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "illustration_brief": "Match the approved April whole-page illustrated mother: four panels per page, integrated English rule/example text and concise Chinese explanation boxes. Two pages only. Use original school technology scenes, accurate anatomy, no external logos. Exact supplied text must be proofread; no extra labels or grammar forms.",
+  "source_links": [
+    "https://online.anyflip.com/kdisn/llop/files/basic-html/page114.html",
+    "https://online.anyflip.com/kdisn/llop/files/basic-html/page118.html"
+  ]
+}

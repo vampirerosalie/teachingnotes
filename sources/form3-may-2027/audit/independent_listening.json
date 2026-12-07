@@ -1,0 +1,337 @@
+{
+  "scope": "Independent source-content review of May2027 listening: 25 scored questions, five examples, all scripts, keys, reasons and stated limits. No audio-engine or rendered-layout claim.",
+  "source_file": "tmp/may2027/listening.json",
+  "sha256_before": "645d174511dd653ba5edcfb8c7f94cd336013c615809e04c431cb25b29b10bd7",
+  "status": "passed_after_independent_review_of_fresh_part3",
+  "unchanged_verified": [
+    "Current Parts1/2/4/5 retain the reviewed scripts and answers; Q23/Q25 clarified prompts remain",
+    "Part1 contains the same18 picture-option captions",
+    "New Part3 has been reviewed independently in full, including its new example and reasons"
+  ],
+  "counts": {
+    "scored_questions": 25,
+    "examples": 5,
+    "part1_scored": 5,
+    "part2_scored": 5,
+    "part3_scored": 5,
+    "part4_scored": 5,
+    "part5_scored": 5,
+    "matching_used_including_example": 6,
+    "matching_extras": 2
+  },
+  "item_review": [
+    {
+      "number": 1,
+      "answer": "B",
+      "result": "pass",
+      "evidence": "Draw directly with a pen; agrees to borrow the offered tablet. Laptop weight and reading-only device are plausible rejected alternatives."
+    },
+    {
+      "number": 2,
+      "answer": "A",
+      "result": "pass",
+      "evidence": "File starts on laptop, but final arrangement is to copy it onto the offered USB drive; phone would require another cable."
+    },
+    {
+      "number": 3,
+      "answer": "C",
+      "result": "pass",
+      "evidence": "Final chosen model changes red, amber and green signals and permits visitors to request a crossing."
+    },
+    {
+      "number": 4,
+      "answer": "B",
+      "result": "pass",
+      "evidence": "The headset connector is wrong, so he will exchange it. Keyboard is a gift; speaker has not arrived."
+    },
+    {
+      "number": 5,
+      "answer": "A",
+      "result": "pass",
+      "evidence": "Saving a second original copy happens before opening the editing program; printing remains later."
+    },
+    {
+      "number": 6,
+      "answer": "H",
+      "result": "pass",
+      "evidence": "The website guide assumes computer terms the beginners do not know."
+    },
+    {
+      "number": 7,
+      "answer": "E",
+      "result": "pass",
+      "evidence": "Files play locally but uploads repeatedly stop when the computers go offline."
+    },
+    {
+      "number": 8,
+      "answer": "D",
+      "result": "pass",
+      "evidence": "The displayed concert date came from an old calendar and has already passed."
+    },
+    {
+      "number": 9,
+      "answer": "F",
+      "result": "pass",
+      "evidence": "Tiny pale text makes visitors move closer or ask what it says."
+    },
+    {
+      "number": 10,
+      "answer": "A",
+      "result": "pass",
+      "evidence": "All testers helped make the app, leaving unfamiliar users unrepresented."
+    },
+    {
+      "number": 11,
+      "answer": "B",
+      "result": "pass",
+      "evidence": "Grandad needs a cloth for a firmer hold; this indicates a grip problem. Bottle capacity is adequate and decoration was only an initial idea."
+    },
+    {
+      "number": 12,
+      "answer": "C",
+      "result": "pass",
+      "evidence": "The handle fits the bottle, but fingers barely fit through the opening. User hand space, not more precise bottle measurement or plastic flexibility, needs checking."
+    },
+    {
+      "number": 13,
+      "answer": "A",
+      "result": "pass",
+      "evidence": "Pictures first produce general praise. Use outdoors exposes the handle catching on a gardening bag, supplying actionable feedback."
+    },
+    {
+      "number": 14,
+      "answer": "B",
+      "result": "pass",
+      "evidence": "Changing width and angle together would hide which causes the improvement. Altering the angle alone isolates its effect."
+    },
+    {
+      "number": 15,
+      "answer": "C",
+      "result": "pass",
+      "evidence": "Ben now watches whether Grandad actually uses the handle and finds the bottle easier to hold, rather than judging appearance or production speed."
+    },
+    {
+      "number": 16,
+      "answer": "delivery",
+      "result": "pass",
+      "evidence": "Ben explicitly chooses delivery for his steady rather than fast robot."
+    },
+    {
+      "number": 17,
+      "answer": "3",
+      "result": "pass",
+      "evidence": "His actual team has three pupils; four is only the allowed maximum."
+    },
+    {
+      "number": 18,
+      "answer": "tennis ball",
+      "result": "pass",
+      "evidence": "The teacher confirms this year uses a tennis ball; the box was last year."
+    },
+    {
+      "number": 19,
+      "answer": "Thursday",
+      "result": "pass",
+      "evidence": "Ben rejects Wednesday because of a club and accepts Thursday."
+    },
+    {
+      "number": 20,
+      "answer": "science lab",
+      "result": "pass",
+      "evidence": "The practice route is moved to the science lab; the actual challenge uses the hall."
+    },
+    {
+      "number": 21,
+      "answer": "2 weeks",
+      "result": "pass",
+      "evidence": "Two-week trial is current; a month is only a possible future study."
+    },
+    {
+      "number": 22,
+      "answer": "soil moisture",
+      "result": "pass",
+      "evidence": "The measured property is how wet the soil is, not air temperature."
+    },
+    {
+      "number": 23,
+      "answer": "before watering",
+      "result": "pass",
+      "evidence": "Readings are recorded each morning before water is added; revised prompt removes the alternate general-time answer."
+    },
+    {
+      "number": 24,
+      "answer": "shared spreadsheet",
+      "result": "pass",
+      "evidence": "Paper may be a temporary note, but results go into the shared spreadsheet."
+    },
+    {
+      "number": 25,
+      "answer": "check again",
+      "result": "pass",
+      "evidence": "The first action is to check again/take another reading; retaining notes and consulting the teacher follow."
+    }
+  ],
+  "part3_paraphrase_review": {
+    "11": "Grandad needs a cloth for a firmer hold; this indicates a grip problem. Bottle capacity is adequate and decoration was only an initial idea.",
+    "12": "The handle fits the bottle, but fingers barely fit through the opening. User hand space, not more precise bottle measurement or plastic flexibility, needs checking.",
+    "13": "Pictures first produce general praise. Use outdoors exposes the handle catching on a gardening bag, supplying actionable feedback.",
+    "14": "Changing width and angle together would hide which causes the improvement. Altering the angle alone isolates its effect.",
+    "15": "Ben now watches whether Grandad actually uses the handle and finds the bottle easier to hold, rather than judging appearance or production speed."
+  },
+  "word_limit_review": [
+    {
+      "question": 16,
+      "answer": "delivery",
+      "word_count": 1,
+      "alternatives_checked": [
+        "delivery robot"
+      ]
+    },
+    {
+      "question": 17,
+      "answer": "3",
+      "word_count": 1,
+      "alternatives_checked": [
+        "three"
+      ]
+    },
+    {
+      "question": 18,
+      "answer": "tennis ball",
+      "word_count": 2,
+      "alternatives_checked": [
+        "a tennis ball"
+      ]
+    },
+    {
+      "question": 19,
+      "answer": "Thursday",
+      "word_count": 1,
+      "alternatives_checked": []
+    },
+    {
+      "question": 20,
+      "answer": "science lab",
+      "word_count": 2,
+      "alternatives_checked": [
+        "the science lab",
+        "science laboratory"
+      ]
+    },
+    {
+      "question": 21,
+      "answer": "2 weeks",
+      "word_count": 2,
+      "alternatives_checked": [
+        "two weeks"
+      ]
+    },
+    {
+      "question": 22,
+      "answer": "soil moisture",
+      "word_count": 2,
+      "alternatives_checked": [
+        "moisture",
+        "moisture in soil"
+      ]
+    },
+    {
+      "question": 23,
+      "answer": "before watering",
+      "word_count": 2,
+      "alternatives_checked": []
+    },
+    {
+      "question": 24,
+      "answer": "shared spreadsheet",
+      "word_count": 2,
+      "alternatives_checked": [
+        "a shared spreadsheet"
+      ]
+    },
+    {
+      "question": 25,
+      "answer": "check again",
+      "word_count": 2,
+      "alternatives_checked": [
+        "check them again",
+        "repeat the measurement",
+        "take another reading"
+      ]
+    }
+  ],
+  "instructions_review": {
+    "result": "pass",
+    "notes": "Each part states twice-heard playback, task action and correct question span. Part2 eight letters accommodate one example plus five scored answers and two extras. Parts4/5 specify up to three words and/or a number. Q23 and25 now identify the requested information precisely."
+  },
+  "curriculum_alignment": {
+    "result": "pass",
+    "notes": "Technology devices, digital creation, equipment choices, privacy/permission, robots and sensor-based records are coherent original Unit9 technology applications. This is not a claim that these are textbook passages or an official exam."
+  },
+  "remaining_material_defects": [],
+  "pending_parent": [
+    "Audio text/order/playback and voice QA"
+  ],
+  "sha256_current": "188ad00dfead5f184e9d933c06f7ae475eb737509d993eb554d80ee10221a031",
+  "previous_sha256_after": "0b8273fe395d4e95dc9f897476e341ab41eacddd563f5e83038f528a5c26c06d",
+  "earlier_review_changes": [
+    {
+      "field": "part3.items[number=15].options",
+      "before": [
+        "They are most useful when they make every recording sound alike.",
+        "They should be used only when the original is badly damaged.",
+        "They work best when people decide carefully what to change."
+      ],
+      "after": [
+        "They are valuable mainly for giving recordings a professional finish.",
+        "They are worth learning mainly because they speed up the group's work.",
+        "They work best when people decide carefully what to change."
+      ],
+      "reason": "Remove obviously over-restrictive alternatives. Both new distractors reflect priorities mentioned or implied in the conversation, while the final view remains human judgement."
+    },
+    {
+      "field": "part3.items[number=15].reason",
+      "before": "Ben now sees editing as a choice about what helps listeners and what should remain. This calls for human judgement, not identical sound or restricting all work to damaged recordings.",
+      "after": "Ben now asks whether an edit helps listeners understand the story or removes something important. A polished finish was his earlier priority, and speed is mentioned but is not his main concern. The final view is that people must judge which changes are useful."
+    },
+    {
+      "field": "part5.items[number=23].prompt",
+      "before": "When readings must be recorded",
+      "after": "When to record readings each morning",
+      "reason": "The old question also admitted 'each morning'. The revised question supplies that time frame and asks for the remaining relation to watering."
+    },
+    {
+      "field": "part5.items[number=25].prompt",
+      "before": "What pupils should do with unusual readings",
+      "after": "First action after noticing an unusual reading",
+      "reason": "The old question also admitted making a note or discussing the result. The revised question asks for the first action, which is to check again."
+    }
+  ],
+  "earlier_review_changes_note": "The old Part3 Q15 options/reason were subsequently superseded by the complete bottle-handle Part3 replacement. Q23/Q25 clarifications remain current.",
+  "part3_fresh_review": {
+    "topic": "A student designs, tests and improves a three-dimensionally printed bottle handle for his grandfather.",
+    "example_answer": "A",
+    "keys": [
+      "B",
+      "C",
+      "A",
+      "B",
+      "C"
+    ],
+    "spoken_words_including_example": 323,
+    "ambiguity": "No competing correct option identified.",
+    "distractors": "Earlier decoration/appearance choices, adequate bottle capacity, precise bottle measurements, generic praise, pictures, printing frequency and finish give plausible misreadings. No absurd or blanket-negative option needed.",
+    "curriculum": "User-centred technological design and evaluation are suitable original Unit9 applications.",
+    "result": "pass"
+  },
+  "rendered_pages_review": {
+    "pdf_sha256": "7510f032aef489873feb557c18a9628913a34b646ae296e5bc8c68a805d1f214",
+    "report": "audit/independent_visual_24_46.json",
+    "result": "pass",
+    "fresh_part3_pages": [
+      27,
+      39,
+      44
+    ]
+  }
+}

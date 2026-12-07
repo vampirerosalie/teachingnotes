@@ -1,0 +1,6498 @@
+[
+  {
+    "page": 1,
+    "x": 42,
+    "top": 28,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 1"
+  },
+  {
+    "page": 1,
+    "x": 42,
+    "top": 55,
+    "w": 511.28,
+    "h": 17,
+    "text": "Read each text. Choose the best answer A, B or C."
+  },
+  {
+    "page": 1,
+    "x": 42,
+    "top": 318.46,
+    "w": 511.28,
+    "h": 17,
+    "text": "1. What should a visitor expect from an appointment?"
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 344.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  A diagnosis and advice, with any new parts paid for separately."
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 364.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  A completed repair, provided the device is brought with its charger."
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 384.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  A place to leave the device until a volunteer has finished repairing it."
+  },
+  {
+    "page": 1,
+    "x": 42,
+    "top": 683.46,
+    "w": 511.28,
+    "h": 17,
+    "text": "2. What does Jin want Mira to do?"
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 709.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Add the diagram to yesterday's copy, then send it for the labels to be corrected."
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 729.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Change the title in the shared version before adding the diagram."
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 749.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Add the diagram to the current shared version without changing the title."
+  },
+  {
+    "page": 2,
+    "x": 42,
+    "top": 274.46,
+    "w": 511.28,
+    "h": 17,
+    "text": "3. Which plan meets all of Sara's requirements?"
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 300.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Animation at 10.00, then coding at 10.45."
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 320.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Animation at 10.00, then coding at 11.00."
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 340.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Coding at 10.45, then sound editing at 11.30."
+  },
+  {
+    "page": 2,
+    "x": 42,
+    "top": 639.46,
+    "w": 511.28,
+    "h": 17,
+    "text": "4. Which change is Aisha asking Ben to make first?"
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 665.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Reduce the amount of text so each caption can be read more quickly."
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 685.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Add background sound before checking how long the captions remain visible."
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 705.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Adjust the display time while keeping the approved caption text."
+  },
+  {
+    "page": 3,
+    "x": 42,
+    "top": 274.46,
+    "w": 511.28,
+    "h": 17,
+    "text": "5. Which donation meets the collection conditions?"
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 300.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  A charger without a phone, clearly labelled with the device it fits."
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 320.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  A working tablet whose owner expects volunteers to delete its personal files."
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 340.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  A phone battery removed from its device and labelled with the model name."
+  },
+  {
+    "page": 3,
+    "x": 42,
+    "top": 639.46,
+    "w": 511.28,
+    "h": 17,
+    "text": "6. What does the note tell the laptop's owner?"
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 665.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  The laptop is being kept until the owner approves the additional storage cost."
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 685.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  The necessary repair is finished, while the extra improvement needs a new price agreement."
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 705.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  The storage improvement has been completed without affecting the owner's files."
+  },
+  {
+    "page": 4,
+    "x": 42,
+    "top": 274.46,
+    "w": 511.28,
+    "h": 17,
+    "text": "7. What lesson does the writer draw from the experience?"
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 300.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  The team should repeat its original trial more often before showing the robot."
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 320.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  A successful result should be checked under a wider range of conditions."
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 340.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  An exhibition floor should be changed to match the surface used for testing."
+  },
+  {
+    "page": 4,
+    "x": 42,
+    "top": 639.46,
+    "w": 511.28,
+    "h": 17,
+    "text": "8. Which course is suitable for Leo?"
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 665.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  First Steps"
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 685.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Digital Studio"
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 705.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Create Together"
+  },
+  {
+    "page": 5,
+    "x": 42,
+    "top": 274.46,
+    "w": 511.28,
+    "h": 17,
+    "text": "9. What must the reviewer remember after practising on the bus?"
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 300.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Reconnect later so that the completed work becomes visible to the teacher."
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 320.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Repeat the exercises online so that the app can calculate a score."
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 340.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Remain connected during the exercises if the teacher needs to receive the results."
+  },
+  {
+    "page": 5,
+    "x": 42,
+    "top": 639.46,
+    "w": 511.28,
+    "h": 17,
+    "text": "10. Why are pupils asked to keep their receipts?"
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 665.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  To confirm that the scanner accepted a book when they returned it."
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 685.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  To check that newly borrowed books have been removed from their accounts."
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 705.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  To help staff investigate a possible error in a borrowing record."
+  },
+  {
+    "page": 6,
+    "x": 42,
+    "top": 274.46,
+    "w": 511.28,
+    "h": 17,
+    "text": "11. Why should the club keep both versions of the poster?"
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 300.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  One preserves the ability to make changes; the other supplies the printer with the finished layout."
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 320.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  One is sent to the printer; the other is kept only until the first printed copy has arrived."
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 340.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  One records the original details; the other should be edited directly whenever the meeting changes."
+  },
+  {
+    "page": 6,
+    "x": 42,
+    "top": 639.46,
+    "w": 511.28,
+    "h": 17,
+    "text": "12. Which team best meets the showcase requirements?"
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 665.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  A team with a purchased model that demonstrates several useful functions reliably."
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 685.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  A team with its own useful model, an identified weakness and a plan to investigate it."
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 705.46,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  A team with its own complex model that presents its successes without discussing remaining faults."
+  },
+  {
+    "page": 7,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 2"
+  },
+  {
+    "page": 7,
+    "x": 42,
+    "top": 58,
+    "w": 511.28,
+    "h": 17,
+    "text": "Replace each numbered, underlined error with one correct word. Change only that word."
+  },
+  {
+    "page": 7,
+    "x": 42,
+    "top": 84,
+    "w": 511.28,
+    "h": 17,
+    "text": "Example 0: She play every day.  Answer: plays"
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 127,
+    "w": 485.28,
+    "h": 19,
+    "text": "Old Machines, New Questions"
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 151,
+    "w": 485.28,
+    "h": 82.12,
+    "text": "Our technology club organised a small exhibition about tools used before smartphones became common. The first machines [[13|was]] displayed beside photographs that had been [[14|take]] in local offices many years earlier. Short labels were written [[15|from]] club members so visitors could understand how each object had been used."
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 240.12,
+    "w": 485.28,
+    "h": 82.12,
+    "text": "We did not want the exhibition to become a row of unfamiliar objects. Visitors could [[16|compares]] an old address book with a contact list on a screen. Some information [[17|were]] easier to find digitally, but the paper book could be opened without a charged battery. We asked people to think about both advantages and disadvantages."
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 329.24,
+    "w": 485.28,
+    "h": 82.12,
+    "text": "Each pair checked [[18|they]] display before the doors opened. My partner brought [[19|a]] old calculator that still worked. When a visitor explained how similar machines had been used in her shop, we listened [[20|careful]]. Her story showed us why a simple object could once have seemed surprising."
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 418.35,
+    "w": 485.28,
+    "h": 102.65,
+    "text": "By the end of the afternoon, we enjoyed [[21|explain]] the differences between the objects rather than just naming them. Several visitors asked whether older equipment can be [[22|reuse]] instead of thrown away. We added their questions to a board for our next club meeting. The exhibition had made us curious about the choices behind the technology we use every day."
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 562,
+    "w": 22,
+    "h": 17,
+    "text": "13"
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 592,
+    "w": 22,
+    "h": 17,
+    "text": "14"
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 622,
+    "w": 22,
+    "h": 17,
+    "text": "15"
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 652,
+    "w": 22,
+    "h": 17,
+    "text": "16"
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 682,
+    "w": 22,
+    "h": 17,
+    "text": "17"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 562,
+    "w": 22,
+    "h": 17,
+    "text": "18"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 592,
+    "w": 22,
+    "h": 17,
+    "text": "19"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 622,
+    "w": 22,
+    "h": 17,
+    "text": "20"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 652,
+    "w": 22,
+    "h": 17,
+    "text": "21"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 682,
+    "w": 22,
+    "h": 17,
+    "text": "22"
+  },
+  {
+    "page": 8,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 3"
+  },
+  {
+    "page": 8,
+    "x": 42,
+    "top": 58,
+    "w": 511.28,
+    "h": 17,
+    "text": "Read the text and complete the fact file."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 102,
+    "w": 485.28,
+    "h": 19,
+    "text": "A Map More People Could Use"
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 126,
+    "w": 485.28,
+    "h": 110.0,
+    "text": "A local museum invited our design club to improve its visitor map. The existing version was colourful, but its small labels were difficult to read. A phone app had been suggested, yet some visitors did not carry smartphones. The museum wanted a guide that could be used without a screen. Our group began by watching where visitors stopped and asked staff for directions, rather than immediately choosing a piece of equipment."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 250.0,
+    "w": 485.28,
+    "h": 132.0,
+    "text": "We borrowed a plan of the building from the reception desk. Before producing anything, we invited two visitors with limited sight to describe how they found their way around unfamiliar places. Their advice helped us reduce the map to the main rooms and routes. Our first model was made from cardboard, which was cheap enough to cut up and change. Raised arrows showed the direction of travel, while different textures marked entrances and stairways."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 396.0,
+    "w": 485.28,
+    "h": 110.0,
+    "text": "The first trial lasted six minutes. One participant followed an arrow that seemed to lead straight through a wall. We had placed two rooms too close together, so the entrance between them was difficult to distinguish. Moving them apart on the map solved the problem. This taught us that a map did not need to copy every distance exactly in order to give useful directions. It needed to make important choices clear."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 520.0,
+    "w": 485.28,
+    "h": 132.0,
+    "text": "Once the layout had been improved, a local college helped us produce stronger copies using a three-dimensional printer. Each copy had an orange band along the edge nearest the user, making it easier to start with the map facing the right way. Large-print sheets were provided alongside the maps for people who wanted written room names. Visitors could collect both from the museum's front lobby. We checked the raised shapes after printing because even a small rough edge could make them uncomfortable to touch."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 666.0,
+    "w": 485.28,
+    "h": 88.0,
+    "text": "During the first month, visitors returned completed feedback cards to a box beside the exit. The museum's education officer reviewed the suggestions with us each Friday. A useful suggestion led us to add a symbol for the lift. The project was not finished when the printer stopped: we still needed to discover whether our design helped the people who would use it."
+  },
+  {
+    "page": 9,
+    "x": 43,
+    "top": 30,
+    "w": 509,
+    "h": 17,
+    "text": "Complete the fact file. Use no more than three words and/or a number from the text."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 70,
+    "w": 265,
+    "h": 16,
+    "text": "A Map More People Could Use"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 70,
+    "w": 216,
+    "h": 16,
+    "text": "Answer"
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 101,
+    "w": 265,
+    "h": 17,
+    "text": "Source of the building layout used at the start"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 101,
+    "w": 216,
+    "h": 17,
+    "text": "23."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 161,
+    "w": 265,
+    "h": 34,
+    "text": "Number of people consulted about navigating with reduced vision"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 161,
+    "w": 216,
+    "h": 17,
+    "text": "24."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 221,
+    "w": 265,
+    "h": 34,
+    "text": "Inexpensive material used for the version that could easily be altered"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 221,
+    "w": 216,
+    "h": 17,
+    "text": "25."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 281,
+    "w": 265,
+    "h": 17,
+    "text": "Features indicating which way a person should move"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 281,
+    "w": 216,
+    "h": 17,
+    "text": "26."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 341,
+    "w": 265,
+    "h": 17,
+    "text": "Length of the initial practical test"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 341,
+    "w": 216,
+    "h": 17,
+    "text": "27."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 401,
+    "w": 265,
+    "h": 34,
+    "text": "Institution that helped manufacture more durable versions"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 401,
+    "w": 216,
+    "h": 17,
+    "text": "28."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 461,
+    "w": 265,
+    "h": 34,
+    "text": "Coloured feature helping a visitor position the guide correctly"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 461,
+    "w": 216,
+    "h": 17,
+    "text": "29."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 521,
+    "w": 265,
+    "h": 34,
+    "text": "Extra resources offering room names in larger lettering"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 521,
+    "w": 216,
+    "h": 17,
+    "text": "30."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 581,
+    "w": 265,
+    "h": 34,
+    "text": "Place where visitors could obtain the guides and written resources"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 581,
+    "w": 216,
+    "h": 17,
+    "text": "31."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 641,
+    "w": 265,
+    "h": 34,
+    "text": "Staff member who considered users' suggestions with the club"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 641,
+    "w": 216,
+    "h": 17,
+    "text": "32."
+  },
+  {
+    "page": 10,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 4"
+  },
+  {
+    "page": 10,
+    "x": 42,
+    "top": 58,
+    "w": 511.28,
+    "h": 17,
+    "text": "Read the article and answer Questions 33-42."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 100,
+    "w": 485.28,
+    "h": 19,
+    "text": "The Score We Checked"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 124,
+    "w": 485.28,
+    "h": 109.63,
+    "text": "Nadia had volunteered to operate the electronic scoreboard at her school's charity quiz. A large screen near the entrance showed each team's running total as scores arrived from the activity stations. Her cousin played for the Green Team, which was close behind the leaders. Nadia enjoyed seeing the figures appear instantly. A teacher reminded her, however, that the screen showed provisional results until the judges had checked every score card."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 247.63,
+    "w": 485.28,
+    "h": 109.63,
+    "text": "Near the end, the Blue Team suddenly gained twelve points and moved well ahead. A few supporters began to celebrate. Nadia felt uneasy because she remembered entering that team's latest result only a short time earlier. Two helpers had been allowed to add scores from separate tables. When she opened the entry history, she saw the same task number listed twice for the Blue Team. The two records had been submitted less than a minute apart."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 371.26,
+    "w": 485.28,
+    "h": 131.56,
+    "text": "Nadia could have removed one entry immediately, but she was not certain which record was wrong. She placed a notice saying 'Results being checked' beside the screen and took the original paper cards to the chief judge. He compared them with the entry history and confirmed that a result had been counted twice. The score was corrected only after he had signed the record. Nadia's cousin asked whether the Green Team was now winning, but she said the other teams' records still needed checking."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 516.81,
+    "w": 485.28,
+    "h": 131.56,
+    "text": "Some pupils were impatient with the delay. Nadia explained that fast information was not always reliable information. The chief judge thanked her for keeping the original cards instead of treating the screen as proof. Before the final totals were announced, the two helpers agreed to divide the remaining cards into separate numbered piles. A coloured sticker on each completed card would show that its score had already been entered. This simple change made their responsibilities easier to follow."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 662.37,
+    "w": 485.28,
+    "h": 109.63,
+    "text": "The Green Team eventually finished second. Nadia was disappointed for her cousin, but she was relieved that the result could be explained. Afterwards, the teacher asked what she would change next time. She suggested rehearsing with both helpers before the event, including a deliberately repeated card, to find out how their procedure handled mistakes. She had learnt that useful technology depended on careful people as well as a quick display."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 29,
+    "w": 507,
+    "h": 17,
+    "text": "Complete the sentences or answer the questions."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 46,
+    "w": 507,
+    "h": 17,
+    "text": "Use no more than five words and/or a number from the text."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 82,
+    "w": 507,
+    "h": 18,
+    "text": "33. Where could spectators see the teams' changing totals?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 147,
+    "w": 507,
+    "h": 18,
+    "text": "34. What did Nadia examine to investigate the unexpected increase?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 212,
+    "w": 507,
+    "h": 18,
+    "text": "35. What original evidence was used to verify the digital records?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 295,
+    "w": 507,
+    "h": 38.0,
+    "text": "36. The disputed score was changed after _____ had signed the record."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 342,
+    "w": 507,
+    "h": 18,
+    "text": "37. How were unprocessed results divided between the two helpers?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 425,
+    "w": 507,
+    "h": 38.0,
+    "text": "38. Each processed card would carry _____ to prevent its result being entered again."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 472,
+    "w": 507,
+    "h": 18,
+    "text": "39. What final position did Nadia's cousin's team achieve?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 555,
+    "w": 507,
+    "h": 38.0,
+    "text": "40. For a future practice session, Nadia proposed using _____ to test the checking procedure."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 635,
+    "w": 507,
+    "h": 17,
+    "text": "Find one word in the article for each meaning below."
+  },
+  {
+    "page": 11,
+    "x": 49,
+    "top": 673,
+    "w": 336,
+    "h": 16,
+    "text": "Meaning"
+  },
+  {
+    "page": 11,
+    "x": 395,
+    "top": 673,
+    "w": 151,
+    "h": 16,
+    "text": "Word"
+  },
+  {
+    "page": 11,
+    "x": 49,
+    "top": 695,
+    "w": 336,
+    "h": 17,
+    "text": "41. temporary and not yet final"
+  },
+  {
+    "page": 11,
+    "x": 395,
+    "top": 695,
+    "w": 151,
+    "h": 0,
+    "text": ""
+  },
+  {
+    "page": 11,
+    "x": 49,
+    "top": 739,
+    "w": 336,
+    "h": 17,
+    "text": "42. trusted to be accurate or dependable"
+  },
+  {
+    "page": 11,
+    "x": 395,
+    "top": 739,
+    "w": 151,
+    "h": 0,
+    "text": ""
+  },
+  {
+    "page": 12,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 5"
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 60,
+    "w": 507,
+    "h": 17,
+    "text": "Choose from sentences A-H to fill gaps 43-48. There are two extra sentences."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 96,
+    "w": 507,
+    "h": 21,
+    "text": "The Message That Needed More"
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 130,
+    "w": 507,
+    "h": 121.88,
+    "text": "Our class was sharing an online magazine with pupils at another school. I volunteered to draw the cover. After seeing my first sketch, my partner, Mei, sent a short message: 'Perhaps something simpler?' I thought she disliked everything I had done. [[43]] Before replying, I asked whether we could talk after class. I wanted to understand what she meant instead of sending an angry answer."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 264.88,
+    "w": 507,
+    "h": 97.5,
+    "text": "During the call, Mei explained that the cover would often appear as a small image on a phone. She liked the idea, but the tiny details would be difficult to see. [[44]] I had been judging the drawing at its full size on my computer. We agreed to test a version with fewer details before choosing between them."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 375.38,
+    "w": 507,
+    "h": 97.5,
+    "text": "I sent both versions to three classmates without telling them which one I preferred. I asked what they noticed first and what they thought the magazine was about. [[45]] Their answers showed that the simpler version communicated the topic more clearly, although they liked the colours in the first."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 485.88,
+    "w": 507,
+    "h": 73.12,
+    "text": "I combined those colours with the simpler design. This time, I explained the changes in my message instead of attaching the picture alone. [[46]] Mei could then comment on the decisions I had made, rather than guessing why the cover looked different."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 572.0,
+    "w": 507,
+    "h": 97.5,
+    "text": "A week later, Mei sent me an article and asked for feedback. I spotted a section that seemed confusing. [[47]] I mentioned the part I understood, identified where I lost track and asked what she wanted readers to learn. She explained her idea, and we worked on a clearer order together."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 682.5,
+    "w": 507,
+    "h": 97.5,
+    "text": "Our magazine was ready by the deadline. I still preferred talking when a comment might be misunderstood, but I no longer expected every short message to contain the whole story. [[48]] The screen had carried our words; asking questions had helped us understand each other."
+  },
+  {
+    "page": 13,
+    "x": 44,
+    "top": 30,
+    "w": 507,
+    "h": 17,
+    "text": "Sentences A-H"
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 75,
+    "w": 20,
+    "h": 18,
+    "text": "A"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 75,
+    "w": 456,
+    "h": 18,
+    "text": "The problem was how the image would be viewed, rather than the subject I had chosen."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 124,
+    "w": 20,
+    "h": 18,
+    "text": "B"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 124,
+    "w": 456,
+    "h": 36,
+    "text": "I chose the version that received the most votes and sent it on without making any changes."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 173,
+    "w": 20,
+    "h": 18,
+    "text": "C"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 173,
+    "w": 456,
+    "h": 18,
+    "text": "With no explanation of her reasons, I had supplied a negative explanation of my own."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 222,
+    "w": 20,
+    "h": 18,
+    "text": "D"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 222,
+    "w": 456,
+    "h": 36,
+    "text": "I wanted to understand each cover's message, rather than find out which one people liked best."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 271,
+    "w": 20,
+    "h": 18,
+    "text": "E"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 271,
+    "w": 456,
+    "h": 36,
+    "text": "I included what our classmates had noticed and how that had influenced the new version."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 320,
+    "w": 20,
+    "h": 18,
+    "text": "F"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 320,
+    "w": 456,
+    "h": 36,
+    "text": "Remembering my own reaction, I chose to describe the difficulty rather than dismiss her work."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 369,
+    "w": 20,
+    "h": 18,
+    "text": "G"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 369,
+    "w": 456,
+    "h": 18,
+    "text": "I had learnt to check the meaning behind a comment before deciding how to respond."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 418,
+    "w": 20,
+    "h": 18,
+    "text": "H"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 418,
+    "w": 456,
+    "h": 36,
+    "text": "Her explanation persuaded me to abandon the topic and start with a completely different subject."
+  },
+  {
+    "page": 14,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 5"
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 60,
+    "w": 507,
+    "h": 17,
+    "text": "Choose from sentences A-H to fill gaps 49-54. There are two extra sentences."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 96,
+    "w": 507,
+    "h": 21,
+    "text": "A Shortcut We Had to Test"
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 130,
+    "w": 507,
+    "h": 97.5,
+    "text": "Our school eco-club wanted a quicker way to count the reusable bottles pupils brought each day. I found a program that could identify objects in photographs and suggested trying it. It recognised every bottle in the first picture I uploaded. [[49]] I was ready to recommend it before my friend asked what else had been in that picture."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 240.5,
+    "w": 507,
+    "h": 97.5,
+    "text": "We tried again with bottles of different shapes placed among lunch boxes and pencil cases. The program missed two bottles and counted a tall container that was not one. [[50]] The first photograph had shown a small, tidy arrangement very different from an ordinary school table."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 351.0,
+    "w": 507,
+    "h": 97.5,
+    "text": "I began changing the way we photographed the objects, hoping to improve the results. My friend suggested keeping a written count beside each photograph. [[51]] Without it, we would be judging success by whether the number on the screen looked reasonable, not by whether it was correct."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 461.5,
+    "w": 507,
+    "h": 97.5,
+    "text": "Clearer photographs helped, but arranging every item took longer than counting by hand. [[52]] A method that appeared fast at one stage might still create more work overall. We timed the whole process, including setting up the table, taking the photograph and checking the result."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 572.0,
+    "w": 507,
+    "h": 97.5,
+    "text": "At our next meeting, I presented the unsuccessful trials as well as the successful one. I expected the group to reject the idea completely. [[53]] Members suggested trying it on a smaller collection where the objects could stay in fixed positions. That would let us investigate a different use without pretending our original plan had worked."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 682.5,
+    "w": 507,
+    "h": 97.5,
+    "text": "We continued counting the daily bottles ourselves while a small team explored the new possibility. I no longer felt that a useful project had to end with a clever program doing everything. [[54]] Our tests had shown us where help was possible and where a simple method still suited the task better."
+  },
+  {
+    "page": 15,
+    "x": 44,
+    "top": 30,
+    "w": 507,
+    "h": 17,
+    "text": "Sentences A-H"
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 75,
+    "w": 20,
+    "h": 18,
+    "text": "A"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 75,
+    "w": 456,
+    "h": 18,
+    "text": "We needed an independent result to compare with whatever the software produced."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 124,
+    "w": 20,
+    "h": 18,
+    "text": "B"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 124,
+    "w": 456,
+    "h": 36,
+    "text": "The extra preparation made us question whether we were measuring speed in the right way."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 173,
+    "w": 20,
+    "h": 18,
+    "text": "C"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 173,
+    "w": 456,
+    "h": 36,
+    "text": "That early success had made me treat one easy example as proof of a much wider ability."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 222,
+    "w": 20,
+    "h": 18,
+    "text": "D"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 222,
+    "w": 456,
+    "h": 36,
+    "text": "Instead, they saw the failures as information that could help them choose a more suitable task."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 271,
+    "w": 20,
+    "h": 18,
+    "text": "E"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 271,
+    "w": 456,
+    "h": 36,
+    "text": "We had changed the conditions, revealing weaknesses that the neat first arrangement had hidden."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 320,
+    "w": 20,
+    "h": 18,
+    "text": "F"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 320,
+    "w": 456,
+    "h": 18,
+    "text": "Understanding the limits of a tool could be as valuable as finding a new use for it."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 369,
+    "w": 20,
+    "h": 18,
+    "text": "G"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 369,
+    "w": 456,
+    "h": 36,
+    "text": "The mistakes showed that the software had stopped working after its first successful attempt."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 418,
+    "w": 20,
+    "h": 18,
+    "text": "H"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 418,
+    "w": 456,
+    "h": 36,
+    "text": "The group decided to replace the daily hand count and use the program on all the bottles."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Grammar practice"
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 69,
+    "w": 507,
+    "h": 32,
+    "text": "Complete the sentences with the correct forms of the words in brackets, or follow the instruction."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 118,
+    "w": 507,
+    "h": 36,
+    "text": "1. The library's tablets ____________________ (check) every Friday. Use the present simple passive."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 196.0,
+    "w": 507,
+    "h": 18,
+    "text": "2. The first sample ____________________ (print) yesterday. Use the past simple passive."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 256.0,
+    "w": 507,
+    "h": 18,
+    "text": "3. The new sensors ____________________ (deliver) next Monday. Use will in the passive."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 316.0,
+    "w": 507,
+    "h": 18,
+    "text": "4. The files ____________________ (save) already. Use the present perfect passive."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 376.0,
+    "w": 507,
+    "h": 18,
+    "text": "5. Complete with by or with: The school robot was built ____________________ a team of pupils."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 436.0,
+    "w": 507,
+    "h": 18,
+    "text": "6. Complete with by or with: The dusty keys were cleaned ____________________ a small brush."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 496.0,
+    "w": 507,
+    "h": 18,
+    "text": "7. The alarm sensors ____________________ (test) now. Use the present continuous passive."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 556.0,
+    "w": 507,
+    "h": 18,
+    "text": "8. The app ____________________ (update) before I arrived. Use the past perfect passive."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 616.0,
+    "w": 507,
+    "h": 18,
+    "text": "9. Correct the ONE wrong word: The best design was chose by the pupils."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 705.0,
+    "w": 507,
+    "h": 36,
+    "text": "10. Correct the ONE wrong word. Use the present continuous passive: The new tablets are been checked now."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 28,
+    "w": 507,
+    "h": 36,
+    "text": "11. All visitor photographs ____________________ (delete) after the project ends. Use must in the passive."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 84.0,
+    "w": 507,
+    "h": 18,
+    "text": "12. Visitors should ____________________ (give) clear instructions. Use the passive."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 122.0,
+    "w": 507,
+    "h": 36,
+    "text": "13. The repair is complete, and the printer is ready ____________________ (collect). Use a passive infinitive."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 178.0,
+    "w": 507,
+    "h": 18,
+    "text": "14. Amir hopes ____________________ (select) for the robotics team. Use a passive infinitive."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 216.0,
+    "w": 507,
+    "h": 36,
+    "text": "15. Mina dislikes ____________________ (interrupt) while she tests her program. Use a passive gerund."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 272.0,
+    "w": 507,
+    "h": 18,
+    "text": "16. Lea enjoys ____________________ (ask) to test new apps. Use a passive gerund."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 310.0,
+    "w": 507,
+    "h": 36,
+    "text": "17. Rewrite in the passive. Begin with The school website. Keep all the information.\nPupils update the school website every Friday."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 432.0,
+    "w": 507,
+    "h": 36,
+    "text": "18. Rewrite in the passive. Begin with The broken scanner. Keep all the information.\nA technician repaired the broken scanner yesterday."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 554.0,
+    "w": 507,
+    "h": 36,
+    "text": "19. Rewrite in the passive. Begin with The sensors. Keep all the information.\nThe team will have tested the sensors by Friday."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 676.0,
+    "w": 507,
+    "h": 36,
+    "text": "20. Rewrite using enjoys being. Keep the meaning.\nSomeone asks Sara for help with computer problems, and she likes this."
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Writing - Planning your answer"
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 69,
+    "w": 507,
+    "h": 16,
+    "text": "Plan your ideas before writing your email and essay."
+  },
+  {
+    "page": 20,
+    "x": 56,
+    "top": 121,
+    "w": 483,
+    "h": 19,
+    "text": "Build a paragraph"
+  },
+  {
+    "page": 20,
+    "x": 56,
+    "top": 151,
+    "w": 483,
+    "h": 19,
+    "text": "Point: give a relevant idea or suggestion."
+  },
+  {
+    "page": 20,
+    "x": 56,
+    "top": 182,
+    "w": 483,
+    "h": 19,
+    "text": "Develop: explain what happened or why it matters."
+  },
+  {
+    "page": 20,
+    "x": 56,
+    "top": 213,
+    "w": 483,
+    "h": 19,
+    "text": "Detail: add an action, reason or example."
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 279,
+    "w": 507,
+    "h": 19,
+    "text": "Compare these two ways of developing an idea:"
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 316,
+    "w": 507,
+    "h": 20,
+    "text": "A short point: The instructions were difficult to follow."
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 354,
+    "w": 507,
+    "h": 44,
+    "text": "A developed point: The instructions were difficult to follow because each step had several unfamiliar words. A diagram helped me see which button to press first."
+  },
+  {
+    "page": 20,
+    "x": 57,
+    "top": 456,
+    "w": 480,
+    "h": 19,
+    "text": "Before you write"
+  },
+  {
+    "page": 20,
+    "x": 57,
+    "top": 494,
+    "w": 480,
+    "h": 20,
+    "text": "Email: answer all the questions and explain your suggestions."
+  },
+  {
+    "page": 20,
+    "x": 57,
+    "top": 536,
+    "w": 480,
+    "h": 20,
+    "text": "Essay: use the five question bubbles to organise your ideas."
+  },
+  {
+    "page": 20,
+    "x": 57,
+    "top": 578,
+    "w": 480,
+    "h": 20,
+    "text": "Link ideas using because, so, before or if when suitable."
+  },
+  {
+    "page": 20,
+    "x": 57,
+    "top": 620,
+    "w": 480,
+    "h": 20,
+    "text": "Check that pronouns, verb forms and punctuation are clear."
+  },
+  {
+    "page": 20,
+    "x": 57,
+    "top": 669,
+    "w": 480,
+    "h": 18,
+    "text": "Use a greeting and a sign-off for your email. Write your essay in paragraphs."
+  },
+  {
+    "page": 21,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "QUESTION 1 - Email Writing"
+  },
+  {
+    "page": 21,
+    "x": 44,
+    "top": 69,
+    "w": 507,
+    "h": 16,
+    "text": "Read the email from your friend, Nisha."
+  },
+  {
+    "page": 21,
+    "x": 58,
+    "top": 114,
+    "w": 479,
+    "h": 19,
+    "text": "Hi,"
+  },
+  {
+    "page": 21,
+    "x": 58,
+    "top": 143,
+    "w": 479,
+    "h": 60,
+    "text": "I'm helping to organise a book swap at school. I can borrow either a tablet or a laptop to make posters and keep a list of books. Which should I choose, and why? What should I do before our first meeting?"
+  },
+  {
+    "page": 21,
+    "x": 58,
+    "top": 216,
+    "w": 479,
+    "h": 19,
+    "text": "Nisha"
+  },
+  {
+    "page": 21,
+    "x": 44,
+    "top": 273,
+    "w": 507,
+    "h": 16,
+    "text": "In about 80 words, write an email to Nisha."
+  },
+  {
+    "page": 22,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "QUESTION 2 - Essay Writing"
+  },
+  {
+    "page": 22,
+    "x": 44,
+    "top": 70,
+    "w": 507,
+    "h": 32,
+    "text": "Your class is discussing useful inventions. In about 120 words, write an essay about an invention you would like your school to have. You must use the notes below."
+  },
+  {
+    "page": 22,
+    "x": 212.5,
+    "top": 142.25,
+    "w": 170,
+    "h": 17.5,
+    "text": "What would your invention be?"
+  },
+  {
+    "page": 22,
+    "x": 58.0,
+    "top": 230.25,
+    "w": 142,
+    "h": 17.5,
+    "text": "Where would it be used?"
+  },
+  {
+    "page": 22,
+    "x": 395.0,
+    "top": 230.25,
+    "w": 142,
+    "h": 17.5,
+    "text": "Who would use it?"
+  },
+  {
+    "page": 22,
+    "x": 58.0,
+    "top": 359.25,
+    "w": 142,
+    "h": 17.5,
+    "text": "How would it work?"
+  },
+  {
+    "page": 22,
+    "x": 395.0,
+    "top": 350.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "Why would it help your school?"
+  },
+  {
+    "page": 22,
+    "x": 231.5,
+    "top": 253.5,
+    "w": 132,
+    "h": 35.0,
+    "text": "A Useful Invention for Our School"
+  },
+  {
+    "page": 22,
+    "x": 44,
+    "top": 424,
+    "w": 507,
+    "h": 18,
+    "text": "Write your essay in about 120 words."
+  },
+  {
+    "page": 24,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 1"
+  },
+  {
+    "page": 24,
+    "x": 44,
+    "top": 65,
+    "w": 507,
+    "h": 32,
+    "text": "You will hear six short conversations, including an example. For Questions 1-5, circle the correct answer, A, B or C. You will hear each conversation twice."
+  },
+  {
+    "page": 24,
+    "x": 43,
+    "top": 106,
+    "w": 503,
+    "h": 17,
+    "text": "Example. What will Aisha do at the technology fair?"
+  },
+  {
+    "page": 24,
+    "x": 48,
+    "top": 257,
+    "w": 151,
+    "h": 14,
+    "text": "Demonstrate a robot"
+  },
+  {
+    "page": 24,
+    "x": 43,
+    "top": 283,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 24,
+    "x": 219,
+    "top": 257,
+    "w": 151,
+    "h": 14,
+    "text": "Design a poster"
+  },
+  {
+    "page": 24,
+    "x": 214,
+    "top": 283,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 24,
+    "x": 390,
+    "top": 257,
+    "w": 151,
+    "h": 14,
+    "text": "Record a video"
+  },
+  {
+    "page": 24,
+    "x": 385,
+    "top": 283,
+    "w": 161,
+    "h": 16,
+    "text": "C (example)"
+  },
+  {
+    "page": 24,
+    "x": 43,
+    "top": 320,
+    "w": 503,
+    "h": 17,
+    "text": "1. Which device will Aisha borrow for her design project?"
+  },
+  {
+    "page": 24,
+    "x": 48,
+    "top": 471,
+    "w": 151,
+    "h": 14,
+    "text": "A laptop"
+  },
+  {
+    "page": 24,
+    "x": 43,
+    "top": 497,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 24,
+    "x": 219,
+    "top": 471,
+    "w": 151,
+    "h": 14,
+    "text": "A tablet"
+  },
+  {
+    "page": 24,
+    "x": 214,
+    "top": 497,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 24,
+    "x": 390,
+    "top": 471,
+    "w": 151,
+    "h": 14,
+    "text": "An e-reader"
+  },
+  {
+    "page": 24,
+    "x": 385,
+    "top": 497,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 24,
+    "x": 43,
+    "top": 534,
+    "w": 503,
+    "h": 17,
+    "text": "2. How will Ben take his video to the club meeting?"
+  },
+  {
+    "page": 24,
+    "x": 48,
+    "top": 685,
+    "w": 151,
+    "h": 14,
+    "text": "On a USB drive"
+  },
+  {
+    "page": 24,
+    "x": 43,
+    "top": 711,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 24,
+    "x": 219,
+    "top": 685,
+    "w": 151,
+    "h": 14,
+    "text": "On his laptop"
+  },
+  {
+    "page": 24,
+    "x": 214,
+    "top": 711,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 24,
+    "x": 390,
+    "top": 685,
+    "w": 151,
+    "h": 14,
+    "text": "On his phone"
+  },
+  {
+    "page": 24,
+    "x": 385,
+    "top": 711,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 25,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening"
+  },
+  {
+    "page": 25,
+    "x": 43,
+    "top": 72,
+    "w": 503,
+    "h": 17,
+    "text": "3. Which model will Aisha build for the class display?"
+  },
+  {
+    "page": 25,
+    "x": 48,
+    "top": 223,
+    "w": 151,
+    "h": 14,
+    "text": "A bridge"
+  },
+  {
+    "page": 25,
+    "x": 43,
+    "top": 249,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 25,
+    "x": 219,
+    "top": 223,
+    "w": 151,
+    "h": 14,
+    "text": "A robot arm"
+  },
+  {
+    "page": 25,
+    "x": 214,
+    "top": 249,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 25,
+    "x": 390,
+    "top": 223,
+    "w": 151,
+    "h": 14,
+    "text": "Traffic lights"
+  },
+  {
+    "page": 25,
+    "x": 385,
+    "top": 249,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 25,
+    "x": 43,
+    "top": 286,
+    "w": 503,
+    "h": 17,
+    "text": "4. Which item will Ben return to the shop?"
+  },
+  {
+    "page": 25,
+    "x": 48,
+    "top": 437,
+    "w": 151,
+    "h": 14,
+    "text": "A keyboard"
+  },
+  {
+    "page": 25,
+    "x": 43,
+    "top": 463,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 25,
+    "x": 219,
+    "top": 437,
+    "w": 151,
+    "h": 14,
+    "text": "A headset"
+  },
+  {
+    "page": 25,
+    "x": 214,
+    "top": 463,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 25,
+    "x": 390,
+    "top": 437,
+    "w": 151,
+    "h": 14,
+    "text": "A speaker"
+  },
+  {
+    "page": 25,
+    "x": 385,
+    "top": 463,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 25,
+    "x": 43,
+    "top": 500,
+    "w": 503,
+    "h": 17,
+    "text": "5. What will Aisha do with her photographs first?"
+  },
+  {
+    "page": 25,
+    "x": 48,
+    "top": 651,
+    "w": 151,
+    "h": 14,
+    "text": "Make a backup"
+  },
+  {
+    "page": 25,
+    "x": 43,
+    "top": 677,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 25,
+    "x": 219,
+    "top": 651,
+    "w": 151,
+    "h": 14,
+    "text": "Edit the colours"
+  },
+  {
+    "page": 25,
+    "x": 214,
+    "top": 677,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 25,
+    "x": 390,
+    "top": 651,
+    "w": 151,
+    "h": 14,
+    "text": "Print the photographs"
+  },
+  {
+    "page": 25,
+    "x": 385,
+    "top": 677,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 22,
+    "text": "Listening"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 88,
+    "w": 507,
+    "h": 18,
+    "text": "PART 2   |   QUESTIONS 6-10"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 120,
+    "w": 507,
+    "h": 48,
+    "text": "Listen to Aisha telling Ben about Technology Week at school. What problem did the pupils notice on each day? For Questions 6-10, write a letter A-H beside each day. Use each letter only once. There are two extra letters. You will hear the conversation twice."
+  },
+  {
+    "page": 26,
+    "x": 56,
+    "top": 203,
+    "w": 480,
+    "h": 16,
+    "text": "EXAMPLE"
+  },
+  {
+    "page": 26,
+    "x": 56,
+    "top": 229,
+    "w": 250,
+    "h": 17,
+    "text": "0. Monday"
+  },
+  {
+    "page": 26,
+    "x": 327,
+    "top": 229,
+    "w": 200,
+    "h": 17,
+    "text": "Answer: B"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 303,
+    "w": 220,
+    "h": 17,
+    "text": "DAY"
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 303,
+    "w": 230,
+    "h": 17,
+    "text": "PROBLEM"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 343,
+    "w": 115,
+    "h": 17,
+    "text": "6. Tuesday"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 408,
+    "w": 115,
+    "h": 17,
+    "text": "7. Wednesday"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 473,
+    "w": 115,
+    "h": 17,
+    "text": "8. Thursday"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 538,
+    "w": 115,
+    "h": 17,
+    "text": "9. Friday"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 603,
+    "w": 115,
+    "h": 17,
+    "text": "10. Saturday"
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 343,
+    "w": 20,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 343,
+    "w": 207,
+    "h": 34,
+    "text": "Feedback came from too few different users."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 391,
+    "w": 20,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 391,
+    "w": 207,
+    "h": 17,
+    "text": "The original picture lacked detail."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 439,
+    "w": 20,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 439,
+    "w": 207,
+    "h": 34,
+    "text": "There was not enough equipment to share."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 487,
+    "w": 20,
+    "h": 17,
+    "text": "D"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 487,
+    "w": 207,
+    "h": 17,
+    "text": "The information was out of date."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 535,
+    "w": 20,
+    "h": 17,
+    "text": "E"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 535,
+    "w": 207,
+    "h": 17,
+    "text": "The internet connection kept failing."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 583,
+    "w": 20,
+    "h": 17,
+    "text": "F"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 583,
+    "w": 207,
+    "h": 17,
+    "text": "The text was difficult to read."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 631,
+    "w": 20,
+    "h": 17,
+    "text": "G"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 631,
+    "w": 207,
+    "h": 17,
+    "text": "The room was booked for too little time."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 679,
+    "w": 20,
+    "h": 17,
+    "text": "H"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 679,
+    "w": 207,
+    "h": 17,
+    "text": "The instructions were too advanced."
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 22,
+    "text": "Listening"
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 88,
+    "w": 507,
+    "h": 18,
+    "text": "PART 3   |   QUESTIONS 11-15"
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 120,
+    "w": 507,
+    "h": 32,
+    "text": "Listen to Ben telling Aisha about a bottle handle he designed. For Questions 11-15, circle the correct answer, A, B or C. You will hear the conversation twice."
+  },
+  {
+    "page": 27,
+    "x": 56,
+    "top": 183,
+    "w": 480,
+    "h": 17,
+    "text": "EXAMPLE"
+  },
+  {
+    "page": 27,
+    "x": 56,
+    "top": 206,
+    "w": 481,
+    "h": 17,
+    "text": "0. Where was Ben's handle printed?"
+  },
+  {
+    "page": 27,
+    "x": 73,
+    "top": 229,
+    "w": 20,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 95,
+    "top": 229,
+    "w": 440,
+    "h": 17,
+    "text": "At a science centre"
+  },
+  {
+    "page": 27,
+    "x": 73,
+    "top": 247,
+    "w": 20,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 95,
+    "top": 247,
+    "w": 440,
+    "h": 17,
+    "text": "At his school"
+  },
+  {
+    "page": 27,
+    "x": 73,
+    "top": 265,
+    "w": 20,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 95,
+    "top": 265,
+    "w": 440,
+    "h": 17,
+    "text": "At his home"
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 318,
+    "w": 507,
+    "h": 17,
+    "text": "11. What first convinced Ben that a handle would be useful?"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 342,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 342,
+    "w": 468,
+    "h": 17,
+    "text": "His grandfather wanted a brighter-looking bottle."
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 361,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 361,
+    "w": 468,
+    "h": 17,
+    "text": "His grandfather had difficulty holding the bottle."
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 380,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 380,
+    "w": 468,
+    "h": 17,
+    "text": "His grandfather needed a smaller bottle to carry."
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 414.75,
+    "w": 507,
+    "h": 17,
+    "text": "12. What did Ben learn from testing the first handle?"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 438.75,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 438.75,
+    "w": 468,
+    "h": 17,
+    "text": "The bottle's measurements needed to be more exact."
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 457.75,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 457.75,
+    "w": 468,
+    "h": 17,
+    "text": "The plastic needed to bend more easily."
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 476.75,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 476.75,
+    "w": 468,
+    "h": 17,
+    "text": "The space for the user's hand needed checking."
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 511.5,
+    "w": 507,
+    "h": 17,
+    "text": "13. What made his grandfather's later feedback more useful?"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 535.5,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 535.5,
+    "w": 468,
+    "h": 17,
+    "text": "Trying the handle during his usual activities"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 554.5,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 554.5,
+    "w": 468,
+    "h": 17,
+    "text": "Hearing about the work that had gone into the design"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 573.5,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 573.5,
+    "w": 468,
+    "h": 17,
+    "text": "Comparing pictures of the different versions"
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 608.25,
+    "w": 507,
+    "h": 17,
+    "text": "14. Why will Ben alter just one feature in the next version?"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 632.25,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 632.25,
+    "w": 468,
+    "h": 17,
+    "text": "To shorten the wait for another printing session"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 651.25,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 651.25,
+    "w": 468,
+    "h": 17,
+    "text": "To identify the effect of that particular change"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 670.25,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 670.25,
+    "w": 468,
+    "h": 17,
+    "text": "To keep the design looking close to the first model"
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 705.0,
+    "w": 507,
+    "h": 17,
+    "text": "15. How does Ben now decide whether a design is successful?"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 729.0,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 729.0,
+    "w": 468,
+    "h": 17,
+    "text": "By considering how neat the finished object looks"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 748.0,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 748.0,
+    "w": 468,
+    "h": 17,
+    "text": "By checking how quickly the object can be printed"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 767.0,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 767.0,
+    "w": 468,
+    "h": 17,
+    "text": "By observing whether it helps the person using it"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 22,
+    "text": "Listening"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 88,
+    "w": 507,
+    "h": 18,
+    "text": "PART 4   |   QUESTIONS 16-20"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 120,
+    "w": 507,
+    "h": 48,
+    "text": "You will hear a student asking about a school robot challenge. Complete Questions 16-20. Write no more than three words and/or a number for each answer. You will hear the conversation twice."
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 203,
+    "w": 473,
+    "h": 19,
+    "text": "School Robot Challenge"
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 251,
+    "w": 194,
+    "h": 18,
+    "text": "Month of the challenge"
+  },
+  {
+    "page": 28,
+    "x": 283,
+    "top": 251,
+    "w": 250,
+    "h": 18,
+    "text": "June"
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 312,
+    "w": 194,
+    "h": 18,
+    "text": "Category Ben will enter"
+  },
+  {
+    "page": 28,
+    "x": 272,
+    "top": 323,
+    "w": 27,
+    "h": 18,
+    "text": "16."
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 373,
+    "w": 194,
+    "h": 18,
+    "text": "Number of pupils in Ben's team"
+  },
+  {
+    "page": 28,
+    "x": 272,
+    "top": 384,
+    "w": 27,
+    "h": 18,
+    "text": "17."
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 434,
+    "w": 194,
+    "h": 18,
+    "text": "Object the robot must carry"
+  },
+  {
+    "page": 28,
+    "x": 272,
+    "top": 445,
+    "w": 27,
+    "h": 18,
+    "text": "18."
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 495,
+    "w": 194,
+    "h": 18,
+    "text": "Day Ben's team will practise"
+  },
+  {
+    "page": 28,
+    "x": 272,
+    "top": 506,
+    "w": 27,
+    "h": 18,
+    "text": "19."
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 556,
+    "w": 194,
+    "h": 18,
+    "text": "Room for the practice session"
+  },
+  {
+    "page": 28,
+    "x": 272,
+    "top": 567,
+    "w": 27,
+    "h": 18,
+    "text": "20."
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 22,
+    "text": "Listening"
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 88,
+    "w": 507,
+    "h": 18,
+    "text": "PART 5   |   QUESTIONS 21-25"
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 120,
+    "w": 507,
+    "h": 48,
+    "text": "You will hear a teacher explaining a smart-garden trial. Complete Questions 21-25. Write no more than three words and/or a number for each answer. You will hear the announcement twice."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 203,
+    "w": 473,
+    "h": 19,
+    "text": "School Smart-garden Trial"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 251,
+    "w": 194,
+    "h": 18,
+    "text": "Place where the plants will be kept"
+  },
+  {
+    "page": 29,
+    "x": 283,
+    "top": 251,
+    "w": 250,
+    "h": 18,
+    "text": "greenhouse"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 312,
+    "w": 194,
+    "h": 18,
+    "text": "Length of the trial"
+  },
+  {
+    "page": 29,
+    "x": 272,
+    "top": 323,
+    "w": 27,
+    "h": 18,
+    "text": "21."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 373,
+    "w": 194,
+    "h": 18,
+    "text": "What the sensor will measure"
+  },
+  {
+    "page": 29,
+    "x": 272,
+    "top": 384,
+    "w": 27,
+    "h": 18,
+    "text": "22."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 434,
+    "w": 194,
+    "h": 18,
+    "text": "When to record readings each morning"
+  },
+  {
+    "page": 29,
+    "x": 272,
+    "top": 445,
+    "w": 27,
+    "h": 18,
+    "text": "23."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 495,
+    "w": 194,
+    "h": 18,
+    "text": "Where each group will enter its results"
+  },
+  {
+    "page": 29,
+    "x": 272,
+    "top": 506,
+    "w": 27,
+    "h": 18,
+    "text": "24."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 556,
+    "w": 194,
+    "h": 36,
+    "text": "First action after noticing an unusual reading"
+  },
+  {
+    "page": 29,
+    "x": 272,
+    "top": 567,
+    "w": 27,
+    "h": 18,
+    "text": "25."
+  },
+  {
+    "page": 30,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Vocabulary and spelling"
+  },
+  {
+    "page": 30,
+    "x": 43,
+    "top": 66,
+    "w": 509,
+    "h": 16,
+    "text": "40 words and expressions - 10 each week"
+  },
+  {
+    "page": 30,
+    "x": 43.0,
+    "top": 115,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 1"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 146,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 146,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 146,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 172.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "1"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 172.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "device"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 172.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "装置；设备"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 199.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "2"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 199.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "gadget"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 199.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "小巧实用的装置"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 226.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "3"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 226.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "laptop"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 226.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "笔记本电脑"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 253.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "4"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 253.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "tablet"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 253.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "平板电脑"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 280.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "5"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 280.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "battery"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 280.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "电池"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 307.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "6"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 307.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "microchip"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 307.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "微芯片"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 334.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "7"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 334.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "remote control"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 334.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "遥控器"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 361.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "8"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 361.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "USB stick"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 361.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "U盘"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 388.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "9"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 388.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "password"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 388.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "密码"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 415.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "10"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 415.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "install"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 415.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "安装"
+  },
+  {
+    "page": 30,
+    "x": 303.64,
+    "top": 115,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 2"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 146,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 146,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 146,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 172.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "11"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 172.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "crash"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 172.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "（电脑或程序）崩溃"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 199.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "12"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 199.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "develop"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 199.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "开发；研制"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 226.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "13"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 226.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "engineer"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 226.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "工程师"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 253.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "14"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 253.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "research"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 253.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "研究"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 280.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "15"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 280.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "experiment"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 280.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "做实验；试验"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 307.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "16"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 307.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "progress"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 307.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "进展；进步"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 334.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "17"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 334.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "laboratory"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 334.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "实验室"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 361.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "18"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 361.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "surveillance"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 361.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "监视；监控"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 388.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "19"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 388.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "evidence"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 388.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "证据"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 415.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "20"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 415.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "prevent"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 415.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "防止；阻止"
+  },
+  {
+    "page": 30,
+    "x": 43.0,
+    "top": 448,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 3"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 479,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 479,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 479,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 505.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "21"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 505.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "software"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 505.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "软件"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 532.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "22"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 532.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "data"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 532.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "数据；资料"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 559.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "23"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 559.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "interactive"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 559.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "互动的"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 586.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "24"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 586.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "solar-powered"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 586.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "太阳能驱动的"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 613.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "25"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 613.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "headphones"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 613.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "头戴式耳机"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 640.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "26"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 640.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "headset"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 634.8,
+    "w": 86.64,
+    "h": 21.4,
+    "text": "耳麦；\n带麦克风的耳机"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 667.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "27"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 667.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "communicate with"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 667.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "与……交流"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 694.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "28"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 694.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "rely on"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 694.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "依靠；依赖"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 721.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "29"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 721.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "concerned about"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 721.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "对……担忧"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 748.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "30"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 748.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "lead to"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 748.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "导致；引起"
+  },
+  {
+    "page": 30,
+    "x": 303.64,
+    "top": 448,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 4"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 479,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 479,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 479,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 505.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "31"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 505.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "log in"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 505.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "登录"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 532.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "32"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 532.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "set off"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 532.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "触发（警报）"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 559.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "33"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 559.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "put in"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 559.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "安装（设备）"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 586.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "34"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 586.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "try out"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 586.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "试用；测试"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 613.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "35"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 613.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "back up"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 613.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "备份"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 640.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "36"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 640.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "plug in"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 640.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "接通电源；插上插头"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 667.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "37"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 667.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "switch on"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 667.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "打开（电器）"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 694.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "38"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 694.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "shut down"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 694.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "关闭（电脑或系统）"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 721.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "39"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 721.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "on the same wavelength"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 721.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "想法一致；有共识"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 748.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "40"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 748.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "get one's wires crossed"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 742.8,
+    "w": 86.64,
+    "h": 21.4,
+    "text": "发生误会；\n理解有偏差"
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "PART 1 - Answers and explanations"
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 80,
+    "w": 507,
+    "h": 18,
+    "text": "1. A  A diagnosis and advice, with any new parts paid for separately."
+  },
+  {
+    "page": 31,
+    "x": 56,
+    "top": 104,
+    "w": 495,
+    "h": 34,
+    "text": "Volunteers examine the device with its owner and explain possible repairs. A repair is not guaranteed, parts cost extra, and devices must not be left at the hall."
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 155,
+    "w": 507,
+    "h": 18,
+    "text": "2. C  Add the diagram to the current shared version without changing the title."
+  },
+  {
+    "page": 31,
+    "x": 56,
+    "top": 179,
+    "w": 495,
+    "h": 34,
+    "text": "The shared version contains Jin's latest corrections. Mira should add the diagram there, leave the title unchanged and send its link before lunch."
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 230,
+    "w": 507,
+    "h": 18,
+    "text": "3. B  Animation at 10.00, then coding at 11.00."
+  },
+  {
+    "page": 31,
+    "x": 56,
+    "top": 254,
+    "w": 495,
+    "h": 34,
+    "text": "Animation finishes at 10.45, allowing fifteen minutes to reach coding at 11.00, which ends at 11.45. A allows no transfer time; C allows no transfer time and finishes after noon."
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 305,
+    "w": 507,
+    "h": 18,
+    "text": "4. C  Adjust the display time while keeping the approved caption text."
+  },
+  {
+    "page": 31,
+    "x": 56,
+    "top": 329,
+    "w": 495,
+    "h": 34,
+    "text": "Aisha wants each existing caption displayed for longer, with its wording unchanged. Music should be added only after she has checked the timing."
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 380,
+    "w": 507,
+    "h": 18,
+    "text": "5. A  A charger without a phone, clearly labelled with the device it fits."
+  },
+  {
+    "page": 31,
+    "x": 56,
+    "top": 404,
+    "w": 495,
+    "h": 34,
+    "text": "A charger may be donated on its own if its compatible device is identified. Personal files must be removed before donation, and loose batteries are not accepted."
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 455,
+    "w": 507,
+    "h": 36,
+    "text": "6. B  The necessary repair is finished, while the extra improvement needs a new price agreement."
+  },
+  {
+    "page": 31,
+    "x": 56,
+    "top": 497,
+    "w": 495,
+    "h": 34,
+    "text": "The repaired laptop can be collected now. The optional upgrade was not installed because it exceeded the approved budget and needs a separate quotation."
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "PART 1 - Answers and explanations"
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 80,
+    "w": 507,
+    "h": 18,
+    "text": "7. B  A successful result should be checked under a wider range of conditions."
+  },
+  {
+    "page": 32,
+    "x": 56,
+    "top": 104,
+    "w": 495,
+    "h": 34,
+    "text": "The robot worked on plain tiles but failed on a patterned floor. Testing more conditions exposed a problem that repeating the same classroom trial could miss."
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 155,
+    "w": 507,
+    "h": 18,
+    "text": "8. C  Create Together"
+  },
+  {
+    "page": 32,
+    "x": 56,
+    "top": 179,
+    "w": 495,
+    "h": 34,
+    "text": "Create Together accepts beginners, runs on Tuesday and supplies computers. First Steps requires his own laptop; Digital Studio runs on a day he cannot attend."
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 230,
+    "w": 507,
+    "h": 18,
+    "text": "9. A  Reconnect later so that the completed work becomes visible to the teacher."
+  },
+  {
+    "page": 32,
+    "x": 56,
+    "top": 254,
+    "w": 495,
+    "h": 34,
+    "text": "Exercises and scores work offline once downloaded, but results are sent to the teacher only after reconnection. The work does not have to be repeated or completed while online."
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 305,
+    "w": 507,
+    "h": 18,
+    "text": "10. C  To help staff investigate a possible error in a borrowing record."
+  },
+  {
+    "page": 32,
+    "x": 56,
+    "top": 329,
+    "w": 495,
+    "h": 34,
+    "text": "The receipt helps staff check an item that is still shown on an account after being returned. Returns continue at the desk, and the receipt is not permission to borrow."
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 380,
+    "w": 507,
+    "h": 36,
+    "text": "11. A  One preserves the ability to make changes; the other supplies the printer with the finished layout."
+  },
+  {
+    "page": 32,
+    "x": 56,
+    "top": 422,
+    "w": 495,
+    "h": 34,
+    "text": "The editable project is retained for future changes, while the PDF is supplied for printing. The project must remain available, and later changes are made there before a new PDF is exported."
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 473,
+    "w": 507,
+    "h": 18,
+    "text": "12. B  A team with its own useful model, an identified weakness and a plan to investigate it."
+  },
+  {
+    "page": 32,
+    "x": 56,
+    "top": 497,
+    "w": 495,
+    "h": 34,
+    "text": "The showcase accepts imperfect student-made models if teams explain a limitation and a future test. Bought models are excluded, and a high number of features does not replace that explanation."
+  },
+  {
+    "page": 33,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "PART 2 - Answers"
+  },
+  {
+    "page": 33,
+    "x": 44,
+    "top": 69,
+    "w": 507,
+    "h": 17,
+    "text": "Old Machines, New Questions"
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 103,
+    "w": 20,
+    "h": 14,
+    "text": "No."
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 103,
+    "w": 112,
+    "h": 14,
+    "text": "Correction"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 103,
+    "w": 339,
+    "h": 14,
+    "text": "Reason"
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 129,
+    "w": 20,
+    "h": 14,
+    "text": "13"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 129,
+    "w": 112,
+    "h": 14,
+    "text": "was > were"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 129,
+    "w": 339,
+    "h": 14,
+    "text": "Machines is plural, so the past passive needs were displayed."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 155,
+    "w": 20,
+    "h": 14,
+    "text": "14"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 155,
+    "w": 112,
+    "h": 14,
+    "text": "take > taken"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 155,
+    "w": 339,
+    "h": 14,
+    "text": "Had been is followed by the past participle taken in the passive."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 181,
+    "w": 20,
+    "h": 14,
+    "text": "15"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 181,
+    "w": 112,
+    "h": 14,
+    "text": "from > by"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 181,
+    "w": 339,
+    "h": 28,
+    "text": "By introduces the agent who performed the action: club members. From cannot introduce the writer of these labels in this passive construction."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 221,
+    "w": 20,
+    "h": 14,
+    "text": "16"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 221,
+    "w": 112,
+    "h": 14,
+    "text": "compares > compare"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 221,
+    "w": 339,
+    "h": 14,
+    "text": "The modal could is followed by the base form compare."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 247,
+    "w": 20,
+    "h": 14,
+    "text": "17"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 247,
+    "w": 112,
+    "h": 14,
+    "text": "were > was"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 247,
+    "w": 339,
+    "h": 14,
+    "text": "Information is an uncountable singular noun, so it takes was."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 273,
+    "w": 20,
+    "h": 14,
+    "text": "18"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 273,
+    "w": 112,
+    "h": 14,
+    "text": "they > their"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 273,
+    "w": 339,
+    "h": 14,
+    "text": "The possessive determiner their is needed before display."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 299,
+    "w": 20,
+    "h": 14,
+    "text": "19"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 299,
+    "w": 112,
+    "h": 14,
+    "text": "a > an"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 299,
+    "w": 339,
+    "h": 14,
+    "text": "Old begins with a vowel sound, so the article must be an."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 325,
+    "w": 20,
+    "h": 14,
+    "text": "20"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 325,
+    "w": 112,
+    "h": 14,
+    "text": "careful > carefully"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 325,
+    "w": 339,
+    "h": 14,
+    "text": "The adverb carefully describes how the pupils listened."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 351,
+    "w": 20,
+    "h": 14,
+    "text": "21"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 351,
+    "w": 112,
+    "h": 14,
+    "text": "explain > explaining"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 351,
+    "w": 339,
+    "h": 14,
+    "text": "Enjoyed is followed by an -ing form."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 377,
+    "w": 20,
+    "h": 14,
+    "text": "22"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 377,
+    "w": 112,
+    "h": 14,
+    "text": "reuse > reused"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 377,
+    "w": 339,
+    "h": 14,
+    "text": "The modal passive uses can be followed by a past participle: reused."
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "PART 3 - Answers"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 70,
+    "w": 507,
+    "h": 18,
+    "text": "23. reception desk / the reception desk"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 90,
+    "w": 507,
+    "h": 18,
+    "text": "24. two / two visitors / 2 / 2 visitors"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 110,
+    "w": 507,
+    "h": 18,
+    "text": "25. cardboard"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 130,
+    "w": 507,
+    "h": 18,
+    "text": "26. raised arrows"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 150,
+    "w": 507,
+    "h": 18,
+    "text": "27. six minutes / 6 minutes"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 170,
+    "w": 507,
+    "h": 18,
+    "text": "28. local college / a local college"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 190,
+    "w": 507,
+    "h": 18,
+    "text": "29. orange band / an orange band"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 210,
+    "w": 507,
+    "h": 18,
+    "text": "30. large-print sheets"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 230,
+    "w": 507,
+    "h": 18,
+    "text": "31. front lobby / the front lobby"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 250,
+    "w": 507,
+    "h": 18,
+    "text": "32. education officer / the education officer"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 287,
+    "w": 507,
+    "h": 19,
+    "text": "PART 4 - Answers"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 316,
+    "w": 507,
+    "h": 18,
+    "text": "33. near the entrance"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 336,
+    "w": 507,
+    "h": 18,
+    "text": "34. the entry history / entry history"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 356,
+    "w": 507,
+    "h": 18,
+    "text": "35. the original paper cards / original paper cards / paper cards"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 376,
+    "w": 507,
+    "h": 18,
+    "text": "36. the chief judge"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 396,
+    "w": 507,
+    "h": 18,
+    "text": "37. into separate numbered piles / separate numbered piles"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 416,
+    "w": 507,
+    "h": 18,
+    "text": "38. a coloured sticker"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 436,
+    "w": 507,
+    "h": 18,
+    "text": "39. second / 2nd"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 456,
+    "w": 507,
+    "h": 18,
+    "text": "40. a deliberately repeated card"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 476,
+    "w": 507,
+    "h": 18,
+    "text": "41. provisional"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 496,
+    "w": 507,
+    "h": 18,
+    "text": "42. reliable"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 530,
+    "w": 507,
+    "h": 19,
+    "text": "PART 5 - Answers"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 559,
+    "w": 240,
+    "h": 18,
+    "text": "43. C"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 579,
+    "w": 240,
+    "h": 18,
+    "text": "44. A"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 599,
+    "w": 240,
+    "h": 18,
+    "text": "45. D"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 619,
+    "w": 240,
+    "h": 18,
+    "text": "46. E"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 639,
+    "w": 240,
+    "h": 18,
+    "text": "47. F"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 659,
+    "w": 240,
+    "h": 18,
+    "text": "48. G"
+  },
+  {
+    "page": 34,
+    "x": 298,
+    "top": 559,
+    "w": 240,
+    "h": 18,
+    "text": "49. C"
+  },
+  {
+    "page": 34,
+    "x": 298,
+    "top": 579,
+    "w": 240,
+    "h": 18,
+    "text": "50. E"
+  },
+  {
+    "page": 34,
+    "x": 298,
+    "top": 599,
+    "w": 240,
+    "h": 18,
+    "text": "51. A"
+  },
+  {
+    "page": 34,
+    "x": 298,
+    "top": 619,
+    "w": 240,
+    "h": 18,
+    "text": "52. B"
+  },
+  {
+    "page": 34,
+    "x": 298,
+    "top": 639,
+    "w": 240,
+    "h": 18,
+    "text": "53. D"
+  },
+  {
+    "page": 34,
+    "x": 298,
+    "top": 659,
+    "w": 240,
+    "h": 18,
+    "text": "54. F"
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Grammar practice - Answers"
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 74,
+    "w": 507,
+    "h": 18,
+    "text": "1. are checked"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 98,
+    "w": 495,
+    "h": 17,
+    "text": "Tablets is plural. A regular passive action uses are + past participle."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 132,
+    "w": 507,
+    "h": 18,
+    "text": "2. was printed"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 156,
+    "w": 495,
+    "h": 17,
+    "text": "Sample is singular. A completed action yesterday uses was + past participle."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 190,
+    "w": 507,
+    "h": 18,
+    "text": "3. will be delivered"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 214,
+    "w": 495,
+    "h": 17,
+    "text": "The sensors receive the future action. Use will be + past participle."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 248,
+    "w": 507,
+    "h": 18,
+    "text": "4. have been saved"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 272,
+    "w": 495,
+    "h": 17,
+    "text": "Files is plural, so use have been + past participle for the completed result."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 306,
+    "w": 507,
+    "h": 18,
+    "text": "5. by"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 330,
+    "w": 495,
+    "h": 17,
+    "text": "The team performs the action. By introduces the makers of the robot."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 364,
+    "w": 507,
+    "h": 18,
+    "text": "6. with"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 388,
+    "w": 495,
+    "h": 17,
+    "text": "The brush is the tool used for cleaning, so use with."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 422,
+    "w": 507,
+    "h": 18,
+    "text": "7. are being tested"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 446,
+    "w": 495,
+    "h": 17,
+    "text": "The tests are in progress now. Plural sensors takes are being + past participle."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 480,
+    "w": 507,
+    "h": 18,
+    "text": "8. had been updated"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 504,
+    "w": 495,
+    "h": 17,
+    "text": "The update was complete before a later past event. Use had been + past participle."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 538,
+    "w": 507,
+    "h": 18,
+    "text": "9. chosen"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 562,
+    "w": 495,
+    "h": 17,
+    "text": "Replace chose with chosen. A passive uses the past participle, not the past simple form."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 596,
+    "w": 507,
+    "h": 18,
+    "text": "10. being"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 620,
+    "w": 495,
+    "h": 17,
+    "text": "Replace been with being to make the requested present continuous passive: are being checked."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Grammar practice - Answers"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 74,
+    "w": 507,
+    "h": 18,
+    "text": "11. must be deleted"
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 98,
+    "w": 495,
+    "h": 17,
+    "text": "Must is followed by be + past participle. The photographs receive the action."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 132,
+    "w": 507,
+    "h": 18,
+    "text": "12. be given"
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 156,
+    "w": 495,
+    "h": 17,
+    "text": "After should, use be + past participle. Visitors receive the instructions."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 190,
+    "w": 507,
+    "h": 18,
+    "text": "13. to be collected"
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 214,
+    "w": 495,
+    "h": 17,
+    "text": "The printer receives the action. The passive infinitive after ready is to be collected."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 248,
+    "w": 507,
+    "h": 18,
+    "text": "14. to be selected"
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 272,
+    "w": 495,
+    "h": 17,
+    "text": "Amir receives the action of selection. Hopes takes the infinitive to be selected."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 306,
+    "w": 507,
+    "h": 18,
+    "text": "15. being interrupted"
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 330,
+    "w": 495,
+    "h": 17,
+    "text": "Dislikes takes a gerund. Mina receives the interruptions, so use being interrupted."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 364,
+    "w": 507,
+    "h": 18,
+    "text": "16. being asked"
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 388,
+    "w": 495,
+    "h": 17,
+    "text": "Enjoys takes a gerund. Someone asks Lea, so use being asked."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 422,
+    "w": 507,
+    "h": 36,
+    "text": "17. The school website is updated by pupils every Friday. / The school website is updated every Friday by pupils."
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 464,
+    "w": 495,
+    "h": 17,
+    "text": "The present simple passive is is updated. Retain the pupils as the agent and the regular time."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 498,
+    "w": 507,
+    "h": 36,
+    "text": "18. The broken scanner was repaired by a technician yesterday. / The broken scanner was repaired yesterday by a technician."
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 540,
+    "w": 495,
+    "h": 17,
+    "text": "The past simple passive is was repaired. Retain the technician and yesterday."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 574,
+    "w": 507,
+    "h": 36,
+    "text": "19. The sensors will have been tested by the team by Friday. / The sensors will have been tested by Friday by the team."
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 616,
+    "w": 495,
+    "h": 17,
+    "text": "Keep the future perfect meaning with will have been tested. Retain the team and the deadline."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 650,
+    "w": 507,
+    "h": 18,
+    "text": "20. Sara enjoys being asked for help with computer problems."
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 674,
+    "w": 495,
+    "h": 17,
+    "text": "Enjoys keeps the meaning of likes. Sara receives the request, so use the passive gerund being asked."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 708,
+    "w": 507,
+    "h": 16,
+    "text": "Questions 17-20: accept other correct rewrites that preserve the meaning and use the required structure."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Writing models"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 76,
+    "w": 507,
+    "h": 18,
+    "text": "Email 1: Choosing a device for a book swap"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 106,
+    "w": 507,
+    "h": 18,
+    "text": "Hi Nisha,"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 133,
+    "w": 507,
+    "h": 36,
+    "text": "I'd choose the laptop because its keyboard will make the book list easier to update. You can compare poster designs on a larger screen."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 178,
+    "w": 507,
+    "h": 54,
+    "text": "Before our first meeting, check that the laptop has the programs you need. Make a list with columns for book titles and owners, then save a backup copy. Borrowing equipment will keep the project cheap. We could make signs together. I can help you test the printer after class on Thursday."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 241,
+    "w": 507,
+    "h": 36,
+    "text": "See you,\nSam"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 286,
+    "w": 507,
+    "h": 15,
+    "text": "(80 words)"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 319,
+    "w": 507,
+    "h": 18,
+    "text": "Essay 2: A Useful Invention for Our School"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 349,
+    "w": 507,
+    "h": 36,
+    "text": "I would like our school to have an automatic light controller. It would be installed in classrooms, where lights are sometimes left on after everyone has gone home."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 394,
+    "w": 507,
+    "h": 54,
+    "text": "Teachers and pupils would use it. A sensor would detect whether anyone was in the room. If the classroom stayed empty for ten minutes, the lights would switch off. A wall button would let teachers turn them on whenever necessary."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 457,
+    "w": 507,
+    "h": 72,
+    "text": "This invention would save electricity and remind us to use energy responsibly. Our science club could compare the school's electricity use before and after installation. However, the device would need regular checks. I would test it in one classroom first, so that any problems could be corrected before it was used elsewhere."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 538,
+    "w": 507,
+    "h": 15,
+    "text": "(120 words)"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 571,
+    "w": 507,
+    "h": 16,
+    "text": "These are sample responses. Accept relevant ideas, clear organisation and accurate language."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 20,
+    "text": "Listening - Answers and explanations"
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 101,
+    "w": 507,
+    "h": 18,
+    "text": "1. B"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 125,
+    "w": 495,
+    "h": 34,
+    "text": "Aisha wants to draw directly on a screen with a pen. Ben offers a tablet with that feature, and she agrees to borrow it; her laptop is heavy and the e-reader is for reading."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 176,
+    "w": 507,
+    "h": 18,
+    "text": "2. A"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 200,
+    "w": 495,
+    "h": 34,
+    "text": "The file is on Ben's laptop, but he will copy it to Aisha's USB drive and use the meeting-room computer. He will not carry the laptop or play the video from his phone."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 251,
+    "w": 507,
+    "h": 18,
+    "text": "3. C"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 275,
+    "w": 495,
+    "h": 34,
+    "text": "The bridge and robot arm have already been chosen by other pupils. Aisha decides to make a model showing how crossing signals change, which means traffic lights."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 326,
+    "w": 507,
+    "h": 18,
+    "text": "4. B"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 350,
+    "w": 495,
+    "h": 34,
+    "text": "Ben received a headset with the wrong connector and will take it back. The keyboard is a gift he is keeping; the speaker has not arrived."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 401,
+    "w": 507,
+    "h": 18,
+    "text": "5. A"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 425,
+    "w": 495,
+    "h": 34,
+    "text": "Aisha wants to adjust the colours before printing, but first agrees to save a second copy of the original photographs on her external drive."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 476,
+    "w": 507,
+    "h": 18,
+    "text": "6. H"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 500,
+    "w": 495,
+    "h": 34,
+    "text": "The guide assumed knowledge of computer terms that the beginners did not have, so its instructions were too advanced."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 551,
+    "w": 507,
+    "h": 18,
+    "text": "7. E"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 575,
+    "w": 495,
+    "h": 34,
+    "text": "The videos worked locally, but the pupils repeatedly went offline while uploading them. The connection was the problem."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 626,
+    "w": 507,
+    "h": 18,
+    "text": "8. D"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 650,
+    "w": 495,
+    "h": 17,
+    "text": "The concert details came from an old calendar and described a date that had already passed."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 684,
+    "w": 507,
+    "h": 18,
+    "text": "9. F"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 708,
+    "w": 495,
+    "h": 17,
+    "text": "Tiny pale lettering on a light background forced visitors to move closer or ask for help reading it."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 20,
+    "text": "Listening - Answers and explanations"
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 101,
+    "w": 507,
+    "h": 18,
+    "text": "10. A"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 125,
+    "w": 495,
+    "h": 17,
+    "text": "Only club members familiar with the design tried the app. Feedback from new users was still needed."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 159,
+    "w": 507,
+    "h": 18,
+    "text": "11. B"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 183,
+    "w": 495,
+    "h": 34,
+    "text": "Ben noticed his grandfather wrapping a cloth around the bottle to get a firmer hold. The bottle already held the amount of water he wanted; decoration had been Ben's earlier idea."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 234,
+    "w": 507,
+    "h": 18,
+    "text": "12. C"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 258,
+    "w": 495,
+    "h": 34,
+    "text": "The handle fitted the bottle as planned, but Ben's grandfather could barely get his fingers through the gap. Measuring the bottle was not enough; the user's hand also had to fit comfortably."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 309,
+    "w": 507,
+    "h": 18,
+    "text": "13. A"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 333,
+    "w": 495,
+    "h": 34,
+    "text": "His grandfather first admired the project after seeing pictures of its stages. After using the handle in the garden, he identified a practical problem: it caught on the bag he carried."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 384,
+    "w": 507,
+    "h": 18,
+    "text": "14. B"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 408,
+    "w": 495,
+    "h": 34,
+    "text": "Changing both the width and angle together would make it unclear which change improved comfort. Ben will change the angle alone so he can interpret the result."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 459,
+    "w": 507,
+    "h": 18,
+    "text": "15. C"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 483,
+    "w": 495,
+    "h": 34,
+    "text": "Ben initially judged the handle by its appearance on screen. He now wants to see whether his grandfather finds it useful in everyday life, rather than judging its finish or printing speed."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 534,
+    "w": 507,
+    "h": 18,
+    "text": "16. delivery / delivery robot"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 558,
+    "w": 495,
+    "h": 34,
+    "text": "Ben chooses the delivery category, in which a robot carries an object. The racing category is mentioned as another choice."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 609,
+    "w": 507,
+    "h": 18,
+    "text": "17. 3 / three"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 633,
+    "w": 495,
+    "h": 17,
+    "text": "Ben has a team of three. A fourth pupil is allowed by the rules, but his team does not need one."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 667,
+    "w": 507,
+    "h": 18,
+    "text": "18. tennis ball / a tennis ball"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 691,
+    "w": 495,
+    "h": 34,
+    "text": "The teacher specifies a tennis ball. A small box was used in a previous challenge and is no longer the required object."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 20,
+    "text": "Listening - Answers and explanations"
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 101,
+    "w": 507,
+    "h": 18,
+    "text": "19. Thursday"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 125,
+    "w": 495,
+    "h": 17,
+    "text": "Wednesday's session clashes with Ben's club. He accepts the Thursday session instead."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 159,
+    "w": 507,
+    "h": 18,
+    "text": "20. science lab / the science lab / science laboratory"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 183,
+    "w": 495,
+    "h": 17,
+    "text": "The practice has moved to the science lab. The hall will be used for the challenge itself."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 217,
+    "w": 507,
+    "h": 18,
+    "text": "21. 2 weeks / two weeks"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 241,
+    "w": 495,
+    "h": 17,
+    "text": "The trial lasts two weeks. The teacher mentions a month only as a possible longer study in the future."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 275,
+    "w": 507,
+    "h": 18,
+    "text": "22. soil moisture / moisture / moisture in soil"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 299,
+    "w": 495,
+    "h": 34,
+    "text": "The sensor measures soil moisture, meaning how wet the soil is. Air temperature is not the measurement used in this trial."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 350,
+    "w": 507,
+    "h": 18,
+    "text": "23. before watering"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 374,
+    "w": 495,
+    "h": 34,
+    "text": "Readings must be taken before watering each morning, so pupils record the condition that determines whether water is needed."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 425,
+    "w": 507,
+    "h": 18,
+    "text": "24. shared spreadsheet / a shared spreadsheet"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 449,
+    "w": 495,
+    "h": 34,
+    "text": "Pupils will enter readings in the shared spreadsheet. They may take paper notes while standing beside the plants, but these are not the final record."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 500,
+    "w": 507,
+    "h": 18,
+    "text": "25. check again / check them again / repeat the measurement / take another reading"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 524,
+    "w": 495,
+    "h": 34,
+    "text": "The teacher tells pupils to check again if a number is very different from previous readings. They should not delete it simply because it is unexpected."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 1 transcript"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Example"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 104,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Are you demonstrating your robot at the fair, Aisha?"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 129,
+    "w": 507,
+    "h": 36,
+    "text": "Aisha: My partner knows the controls better, so he's doing that. I offered to make a poster, but the art club has already finished one."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 172,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: What job have you taken, then?"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 197,
+    "w": 507,
+    "h": 36,
+    "text": "Aisha: I'll move between the stalls with the school's camera and record short interviews. We can use them in a video for pupils who can't come."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 255,
+    "w": 507,
+    "h": 18,
+    "text": "Question 1"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 281,
+    "w": 507,
+    "h": 36,
+    "text": "Aisha: I need to sketch some ideas on the train tomorrow. My laptop works, but it would make my bag rather heavy."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 324,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: What about that little device you read novels on?"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 349,
+    "w": 507,
+    "h": 36,
+    "text": "Aisha: It's easy to carry, but I can't draw on it. I'd like to make changes directly on a screen, rather than use a mouse."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 392,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: My tablet comes with a pen. You can borrow it."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 417,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: That sounds right for what I need. I'll collect it this evening."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 457,
+    "w": 507,
+    "h": 18,
+    "text": "Question 2"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 483,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: Is your video ready for the club meeting?"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 508,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Yes, it's saved on my laptop. I was going to take the whole machine, although it's quite heavy."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 533,
+    "w": 507,
+    "h": 36,
+    "text": "Aisha: There's a computer in the meeting room. Why not take my USB drive and put the video on that?"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 576,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Would playing it from my phone be easier?"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 601,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: We'd need a different cable. My drive works with the computer there."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 626,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: All right. I'll copy the file before I leave."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening transcript"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Question 3"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 104,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Have you picked something for the technology display? I saw a great model bridge online."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 129,
+    "w": 507,
+    "h": 36,
+    "text": "Aisha: Sara is building one. I thought of a robot arm, but our group would then have two very similar exhibits."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 172,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Could you show how something near our school works?"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 197,
+    "w": 507,
+    "h": 36,
+    "text": "Aisha: Yes. The signals outside the gate could be interesting. I'll make the red, amber and green lights change in the proper order."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 240,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Then visitors could press a button to ask to cross."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 265,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: Exactly. That's the model I'll build."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 305,
+    "w": 507,
+    "h": 18,
+    "text": "Question 4"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 331,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: Did all the things you ordered for your computer arrive?"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 356,
+    "w": 507,
+    "h": 36,
+    "text": "Ben: The speaker is coming tomorrow. The keyboard arrived this morning, and my sister will be pleased with it."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 399,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: Isn't it for you?"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 424,
+    "w": 507,
+    "h": 36,
+    "text": "Ben: No, it's her birthday present. I also got a headset for our online club meetings, but its connector doesn't fit my computer."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 467,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: Will you buy an adapter?"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 492,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: The shop has the version I need, so I'll take this one back and exchange it."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 532,
+    "w": 507,
+    "h": 18,
+    "text": "Question 5"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 558,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: I've chosen the photographs for our display. Shall I adjust the colours now?"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 583,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Before changing anything, have you saved another copy of the originals?"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 608,
+    "w": 507,
+    "h": 36,
+    "text": "Aisha: They're all in one folder on this computer. I was planning to print the best six once I'd edited them."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 651,
+    "w": 507,
+    "h": 36,
+    "text": "Ben: Keep that plan, but put a second copy on your external drive first. Then you can go back to the originals if you need to."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 694,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: You're right. I'll do that before opening the editing program."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 2 transcript"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Did Technology Week give your class many problems to solve?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 103,
+    "w": 507,
+    "h": 36,
+    "text": "Aisha: Yes. On Monday we tried to enlarge an old team photograph. The editing program worked, but the tiny original had hardly any detail. Making it bigger just made the faces less clear."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 146,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: What happened on Tuesday?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 171,
+    "w": 507,
+    "h": 54,
+    "text": "Aisha: We followed a guide to making a website. The writer expected readers to know several computer terms already. We were beginners, so even the first step needed an explanation from our teacher."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 232,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: And Wednesday?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 257,
+    "w": 507,
+    "h": 54,
+    "text": "Aisha: We were sending our finished videos to the school website. They played perfectly on our computers, but every time a file was halfway through sending, we went offline. It took several attempts to get them all there."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 318,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Was Thursday's digital noticeboard better?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 343,
+    "w": 507,
+    "h": 36,
+    "text": "Aisha: It looked excellent. Then someone pointed out that the concert date had already passed. We'd taken the details from an older version of the school calendar."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 386,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: What did you discover on Friday?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 411,
+    "w": 507,
+    "h": 54,
+    "text": "Aisha: Our information screen had all the correct details, but visitors kept moving closer and asking what it said. We'd used tiny pale letters on a light background. It looked stylish on our own computer, but it wasn't useful from a distance."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 472,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Did you finish testing the school app on Saturday?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 497,
+    "w": 507,
+    "h": 54,
+    "text": "Aisha: We thought so. All four people who tried it knew the design because they were in our club. They found everything quickly, but that didn't tell us whether a new pupil could use it. Our teacher asked us to find people who hadn't helped make it."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 3 transcript"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Example"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 104,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: Did you use your school's three-dimensional printer to make the handle?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 129,
+    "w": 507,
+    "h": 36,
+    "text": "Ben: We drew the design on the school computers, but a local science centre printed it for us on Saturday. I took it home to try afterwards."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 182,
+    "w": 507,
+    "h": 18,
+    "text": "Questions 11-15"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 208,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: Why did you choose a bottle handle?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 233,
+    "w": 507,
+    "h": 72,
+    "text": "Ben: I'd seen colourful decorations for bottles online and thought of making one. Grandad likes his bottle because it holds enough water for an afternoon in the garden. But after watering the plants, he'd wrap a cloth round it to get a firmer hold. That made me think a handle would help more than decoration."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 312,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: Did your first one work?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 337,
+    "w": 507,
+    "h": 54,
+    "text": "Ben: It fitted the bottle neatly. I'd measured that twice. But Grandad could barely get his fingers through the gap. On my screen, the shape had looked fine. We made the opening wider, even though I thought the original looked tidier."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 398,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: Was he happy to tell you what needed improving?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 423,
+    "w": 507,
+    "h": 54,
+    "text": "Ben: At first he just said it was clever. I'd shown him pictures of all the stages, and he was impressed by the work. I left it with him for a day. After using it outside, he mentioned that the handle kept catching on his gardening bag. That was something I hadn't noticed at my desk."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 484,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: What will you change next?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 509,
+    "w": 507,
+    "h": 54,
+    "text": "Ben: We only get one printing session a week, so I wanted to change the width and the angle together. My teacher asked how I'd know which change made it more comfortable. So I'll keep the width as it is and alter the angle first. Then Grandad can compare them."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 570,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: It sounds as though making it is only part of the job."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 595,
+    "w": 507,
+    "h": 54,
+    "text": "Ben: Definitely. I used to judge it by how good the model looked on screen. Now I'm more interested in whether Grandad reaches for it when he goes outside. If it makes the bottle easier for him to use, that's a better result than something tidy that stays in a cupboard."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 4 transcript"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Could I ask about the robot challenge in June? My friends and I would like to enter."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 103,
+    "w": 507,
+    "h": 36,
+    "text": "Teacher: Of course. There are two categories. In racing, the robot follows a marked route as quickly as possible. In delivery, it carries an object to the far end without dropping it."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 146,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: We've made something that moves steadily rather than quickly. Delivery would suit it better."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 171,
+    "w": 507,
+    "h": 18,
+    "text": "Teacher: Fine. How many of you are working on it? You can have up to four pupils in a team."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 196,
+    "w": 507,
+    "h": 36,
+    "text": "Ben: There are three of us. I can work on the wheels, and the others will build and test the holder. I don't think we need a fourth person."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 239,
+    "w": 507,
+    "h": 36,
+    "text": "Teacher: That sounds sensible. Make sure the holder fits a tennis ball. It must stay on the robot throughout the route."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 282,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: I thought we had to carry a small box."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 307,
+    "w": 507,
+    "h": 36,
+    "text": "Teacher: That was last year's object. This time we're using a tennis ball, which will be harder to keep still. You'll get a chance to try the route before the event."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 350,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: When can we do that?"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 375,
+    "w": 507,
+    "h": 18,
+    "text": "Teacher: There's a practice on Wednesday after school, or you can come on Thursday."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 400,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: I have a club on Wednesday, so we'll take Thursday. Is the practice in the hall?"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 425,
+    "w": 507,
+    "h": 36,
+    "text": "Teacher: The challenge itself will be. For practice, come to the science lab. We've moved the trial route there because the hall is being used for rehearsals."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 468,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: I'll tell the others. We'll bring our robot then."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 5 transcript"
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 54,
+    "text": "Teacher: Next week we will begin our smart-garden trial in the greenhouse. You'll compare two groups of plants. One group will be watered after checking a sensor; the other will follow our usual watering routine."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 139,
+    "w": 507,
+    "h": 36,
+    "text": "Teacher: The trial will last two weeks. We might carry out a longer study of a month later, but for now we need a short trial that every group can complete."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 182,
+    "w": 507,
+    "h": 36,
+    "text": "Teacher: The sensor measures soil moisture. In other words, it tells us how wet the soil is. It doesn't measure the temperature of the air. Keep the plants in similar light so that the comparison is fair."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 225,
+    "w": 507,
+    "h": 54,
+    "text": "Teacher: Take and record your readings before watering each morning. If you measure just afterwards, you'll mainly see the effect of the water you've just added. We want to know what the plants need first."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 286,
+    "w": 507,
+    "h": 54,
+    "text": "Teacher: Each group will put its results in our shared spreadsheet. You may jot numbers on paper while you're beside the plants, but enter them in the spreadsheet during the lesson. That way, everyone can compare the same record."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 347,
+    "w": 507,
+    "h": 72,
+    "text": "Teacher: If a reading is very different from yesterday's, check again. Make sure the sensor is in the right position and take another reading. An unexpected number may be real, or the equipment may have been moved. Don't remove it just because it looks unusual; keep a note of what you found and discuss it with me."
+  }
+]

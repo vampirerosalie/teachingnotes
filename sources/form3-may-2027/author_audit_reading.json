@@ -1,0 +1,399 @@
+{
+  "scope": "May 2027 Form 3 English, Unit 9 High-Tech World. Original reading passages and tasks; this is an author/content audit, not a completed visual PDF inspection.",
+  "status": "author_checked_ready_for_independent_review",
+  "files": [
+    "reading.json",
+    "part1_image_briefs.json"
+  ],
+  "mother_contract": {
+    "reading_pages": 15,
+    "part1": "12 single-image integrated text prompts, two per page; item number and options typeset below each image. Q4 email greeting and sign-off must align left inside the image.",
+    "part2": "One boxed correction passage, example 0 outside, ten underlined single-word errors 13–22, two five-row answer tables.",
+    "part3": "Boxed article followed by a fact-file page. Ten prompts 23–32; answers at most three words and/or a number.",
+    "part4": "Boxed article; direct questions 33,34,35,37,39; genuine inline gaps 36,38,40; separate meaning/word table 41–42 with no paragraph hints. Answers at most five words.",
+    "part5": "Two separate gapped articles, six gaps each, followed individually by an A–H options page; two unused options per article. Full-page spacing preserved."
+  },
+  "automated_preflight": {
+    "json_parse": "passed",
+    "all_12_stimulus_fields_equal_image_brief_fields": true,
+    "article_word_counts_including_numbered_markers": {
+      "part2": 220,
+      "part3": 365,
+      "part4": 382,
+      "part5_first": 310,
+      "part5_second": 304
+    },
+    "part1_key_counts": {
+      "A": 4,
+      "B": 4,
+      "C": 4
+    },
+    "part1_key_sequence": "A C B C A B B C A C A B",
+    "part2_numbered_errors": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "part3_answer_word_counts": [
+      2,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "part4_answer_word_counts": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      3,
+      1,
+      4,
+      1,
+      1
+    ],
+    "part5_gap_numbers": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "times_new_roman_layout_simulation": {
+      "method": "ReportLab Paragraph.wrap, actual Windows Times New Roman fonts, same mother widths and explicit line-leading formula; does not replace rendering.",
+      "part2_body_size": 13,
+      "part2_required_leading": 20.5294,
+      "part3_body_size": 13,
+      "part3_required_leading": 21.9615,
+      "part4_body_size": 13,
+      "part4_required_leading": 21.8889,
+      "part5_body_size": 13,
+      "part5_first_required_leading": 24.375,
+      "part5_second_required_leading": 24.375,
+      "part5_minimum_allowed_leading": 23,
+      "longest_option_height": 36,
+      "option_height_limit": 38,
+      "part1_estimated_largest_block_at_2_5_to_1_asset_ratio": 310.51,
+      "part1_block_limit": 351,
+      "factfile_longest_prompt_height": 34,
+      "factfile_available_prompt_height": 46
+    }
+  },
+  "part1_distractor_review": [
+    {
+      "number": 1,
+      "key": "A",
+      "skill": "Distinguish an assessment service from guaranteed repair or a drop-off service.",
+      "B": "Owning the charger does not guarantee a completed repair; referral is explicitly possible.",
+      "C": "Visitors stay with the device, and items may not be left at the hall."
+    },
+    {
+      "number": 2,
+      "key": "C",
+      "skill": "Track the latest shared version and distinguish changes requested from changes deferred.",
+      "A": "Yesterday's copy lacks the corrected labels.",
+      "B": "Jin explicitly postpones changing the title."
+    },
+    {
+      "number": 3,
+      "key": "B",
+      "skill": "Combine availability, session duration and movement time.",
+      "A": "The two sessions touch at 10.45, leaving no fifteen-minute transfer.",
+      "C": "The two sessions touch at 11.30 and the final session ends after noon."
+    },
+    {
+      "number": 4,
+      "key": "C",
+      "skill": "Paraphrase a request about caption timing without confusing wording or music.",
+      "A": "Shortening the wording conflicts with keeping the agreed text.",
+      "B": "Adding music first reverses Aisha's requested sequence."
+    },
+    {
+      "number": 5,
+      "key": "A",
+      "skill": "Combine accepted equipment and preparation conditions.",
+      "B": "Personal data must be removed before donation, not by the collecting volunteers afterwards.",
+      "C": "A labelled loose battery is still excluded."
+    },
+    {
+      "number": 6,
+      "key": "B",
+      "skill": "Separate completed essential repair from unapproved optional work.",
+      "A": "The laptop is ready for collection now; approval of an upgrade is not a condition of release.",
+      "C": "The note says the storage upgrade was not installed."
+    },
+    {
+      "number": 7,
+      "key": "B",
+      "skill": "Infer why a test needs varied conditions.",
+      "A": "Repeating only the original conditions would not reveal the floor-pattern problem.",
+      "C": "The writer changes the tests, not the exhibition floor."
+    },
+    {
+      "number": 8,
+      "key": "C",
+      "skill": "Select a course meeting three personal requirements.",
+      "A": "The right day alone is insufficient because Leo has no computer to bring.",
+      "B": "Supplied equipment is insufficient because Thursday is unavailable."
+    },
+    {
+      "number": 9,
+      "key": "A",
+      "skill": "Distinguish local completion and scoring from online submission.",
+      "B": "Scores are already calculated offline; exercises do not need repeating.",
+      "C": "The pupil can reconnect later instead of remaining online during the exercises."
+    },
+    {
+      "number": 10,
+      "key": "C",
+      "skill": "Identify the purpose of keeping evidence during a system trial.",
+      "A": "The scanner is for borrowing, while returns still go to the desk.",
+      "B": "New loans should remain on an account until returned; the note concerns a returned item that remains listed."
+    },
+    {
+      "number": 11,
+      "key": "A",
+      "skill": "Infer the complementary purposes of editable and export formats.",
+      "B": "The project is kept for future amendments, not merely until printing occurs.",
+      "C": "Later details are changed in the editable project, not directly in the exported PDF."
+    },
+    {
+      "number": 12,
+      "key": "B",
+      "skill": "Match eligibility and reflection requirements instead of choosing maximum features.",
+      "A": "Commercially bought models are ineligible.",
+      "C": "Teams must discuss a limitation and a planned test; presenting only successes is insufficient."
+    }
+  ],
+  "part2_unique_corrections": [
+    {
+      "number": 13,
+      "original": "was",
+      "correct": "were",
+      "target": "Plural subject in past passive."
+    },
+    {
+      "number": 14,
+      "original": "take",
+      "correct": "taken",
+      "target": "Past participle in past perfect passive."
+    },
+    {
+      "number": 15,
+      "original": "from",
+      "correct": "by",
+      "target": "Passive agent preposition. The initial draft with was rejected because 'written with club members' could legitimately mean co-authorship."
+    },
+    {
+      "number": 16,
+      "original": "compares",
+      "correct": "compare",
+      "target": "Base verb after modal."
+    },
+    {
+      "number": 17,
+      "original": "were",
+      "correct": "was",
+      "target": "Uncountable singular information."
+    },
+    {
+      "number": 18,
+      "original": "they",
+      "correct": "their",
+      "target": "Possessive determiner."
+    },
+    {
+      "number": 19,
+      "original": "a",
+      "correct": "an",
+      "target": "Article before vowel sound."
+    },
+    {
+      "number": 20,
+      "original": "careful",
+      "correct": "carefully",
+      "target": "Adverb modifying listened."
+    },
+    {
+      "number": 21,
+      "original": "explain",
+      "correct": "explaining",
+      "target": "Gerund after enjoyed; revision grammar."
+    },
+    {
+      "number": 22,
+      "original": "reuse",
+      "correct": "reused",
+      "target": "Modal passive can be plus past participle."
+    }
+  ],
+  "part3_paraphrase_review": [
+    {
+      "number": 23,
+      "prompt_concept": "source of building layout",
+      "text_concept": "borrowed a plan from reception",
+      "answer": "reception desk"
+    },
+    {
+      "number": 24,
+      "prompt_concept": "navigating with reduced vision",
+      "text_concept": "limited sight; finding their way in unfamiliar places",
+      "answer": "two"
+    },
+    {
+      "number": 25,
+      "prompt_concept": "inexpensive, easily altered version",
+      "text_concept": "cheap enough to cut up and change",
+      "answer": "cardboard"
+    },
+    {
+      "number": 26,
+      "prompt_concept": "which way a person should move",
+      "text_concept": "direction of travel",
+      "answer": "raised arrows"
+    },
+    {
+      "number": 27,
+      "prompt_concept": "length of initial practical test",
+      "text_concept": "first trial lasted",
+      "answer": "six minutes"
+    },
+    {
+      "number": 28,
+      "prompt_concept": "manufacture durable versions",
+      "text_concept": "produce stronger copies",
+      "answer": "local college"
+    },
+    {
+      "number": 29,
+      "prompt_concept": "position correctly",
+      "text_concept": "start facing the right way",
+      "answer": "orange band"
+    },
+    {
+      "number": 30,
+      "prompt_concept": "larger lettering resources",
+      "text_concept": "large-print sheets with written names",
+      "answer": "large-print sheets"
+    },
+    {
+      "number": 31,
+      "prompt_concept": "obtain guides and written resources",
+      "text_concept": "collect both maps and accompanying sheets",
+      "answer": "front lobby"
+    },
+    {
+      "number": 32,
+      "prompt_concept": "consider users' suggestions",
+      "text_concept": "review feedback together",
+      "answer": "education officer"
+    }
+  ],
+  "part4_paraphrase_review": [
+    {
+      "number": 33,
+      "prompt_concept": "spectators see changing totals",
+      "text_concept": "large screen showing running total",
+      "answer": "near the entrance"
+    },
+    {
+      "number": 34,
+      "prompt_concept": "examine unexpected increase",
+      "text_concept": "opened history after sudden twelve-point gain",
+      "answer": "the entry history"
+    },
+    {
+      "number": 35,
+      "prompt_concept": "original evidence to verify digital records",
+      "text_concept": "judge compared paper cards with entry history",
+      "answer": "the original paper cards"
+    },
+    {
+      "number": 36,
+      "prompt_concept": "disputed score changed after signature",
+      "text_concept": "correction only after judge signed",
+      "answer": "the chief judge"
+    },
+    {
+      "number": 37,
+      "prompt_concept": "unprocessed results divided between helpers",
+      "text_concept": "remaining cards assigned in separate numbered piles",
+      "answer": "into separate numbered piles"
+    },
+    {
+      "number": 38,
+      "prompt_concept": "processed card marker prevents repeat entry",
+      "text_concept": "sticker shows score already entered",
+      "answer": "a coloured sticker"
+    },
+    {
+      "number": 39,
+      "prompt_concept": "cousin's final position",
+      "text_concept": "cousin belongs to Green Team; Green Team finished second",
+      "answer": "second"
+    },
+    {
+      "number": 40,
+      "prompt_concept": "future practice tests checking procedure",
+      "text_concept": "rehearsal includes deliberately repeated card to handle mistakes",
+      "answer": "a deliberately repeated card"
+    },
+    {
+      "number": 41,
+      "prompt_concept": "temporary and not yet final",
+      "answer": "provisional",
+      "paragraph_hint_present": false
+    },
+    {
+      "number": 42,
+      "prompt_concept": "trusted to be accurate or dependable",
+      "answer": "reliable",
+      "paragraph_hint_present": false
+    }
+  ],
+  "part5_cohesion_review": {
+    "first_keys": "43 C; 44 A; 45 D; 46 E; 47 F; 48 G",
+    "first_extra_B": "Locally relates to asking classmates, but contradicts the neutral questions actually used. The writer does not ask them to select the writer's favourite.",
+    "first_extra_H": "Locally relates to Mei's explanation, but incorrectly replaces the subject despite her liking the idea and requesting fewer details.",
+    "first_disambiguation": "43 interprets another person's vague message; 47 is giving specific feedback after recalling that experience; 48 summarises the completed learning. C, F and G therefore differ in event, role and narrative stage rather than merely repeated keywords.",
+    "second_keys": "49 C; 50 E; 51 A; 52 B; 53 D; 54 F",
+    "second_extra_G": "Locally relates to first/second tests, but mistakes caused by changed conditions do not mean the software stopped working.",
+    "second_extra_H": "Locally relates to speed, but ignores arrangement and checking time, contradicting the paragraph's point.",
+    "second_disambiguation": "49 concerns unjustified generalisation; 50 explains the changed test conditions; 51 needs an independent comparison; 52 measures whole-process time; 53 is the group's constructive response; 54 states the broader lesson. No option is chosen merely by an exclusive matching proper noun or number."
+  },
+  "revision_actions_during_self_audit": [
+    "Removed potentially valid 'with' as a passive-agent error; replaced it with unambiguously wrong 'from'.",
+    "Changed option order for Q7 and Q9 to remove an accidental repeating six-answer pattern while retaining four A, four B and four C keys.",
+    "Replaced Q10's weak permission/deadline distractor with a plausible confusion about borrowing versus returning records.",
+    "Verified Part1 image wording has not diverged from content JSON.",
+    "Checked all Part3/4 primary short answers can be copied from the article and respect the printed word limits."
+  ],
+  "pending_root_checks": [
+    "Actual generated prompt images: proof every word, table time and sign-off placement, plus output readability at final print size.",
+    "Full PDF build and rendered all-page visual review, including actual image aspect ratios and all answer/explanation pages.",
+    "Independent answer uniqueness review against reading.json, not merely this self-audit.",
+    "Confirm public artifact hash after publication; this audit does not assert a delivered PDF exists."
+  ],
+  "final_structural_validation": "passed: JSON/image text sync, numbering1–54, primary answer occurrences/wordlimits, unique6of8keys perPart5, A/B/Cbalance, mixedinlinegapcontract, no paragraphhints",
+  "reading_sha256": "66a4523fbbec970654b375359abb93dd6b1d9deaf90091f801c78b1a0e935a7a"
+}

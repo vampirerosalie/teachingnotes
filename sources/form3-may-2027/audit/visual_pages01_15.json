@@ -1,0 +1,166 @@
+{
+  "reviewer": "root",
+  "method": "Opened/read each full-size Poppler page 1-15. Part1 integrated image text compared with exact briefs; 13/14/15 individually checked after the first draft. Final only listening pages27/39/44 changed.",
+  "pdf_sha256": "7510f032aef489873feb557c18a9628913a34b646ae296e5bc8c68a805d1f214",
+  "status": "pass",
+  "pages": [
+    {
+      "page": 1,
+      "file_sha256": "675bc944fa0c407fca2d08d5d62b3c171a272c5eadca7ad0adc22502fe6e4535",
+      "pixel_sha256": "359c1c95f63473c11019471abbd120cc2ac9e1a392a51a85dcc1ef2dbcf683a6",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 2,
+      "file_sha256": "0b240b1ff8eb1832de809fe45367c5c24f0050afd273313ac93f8ea299af959a",
+      "pixel_sha256": "8f4736ba758eb26953f374aa9f0e4d4b07b70de263d9542c2bb45901e500f936",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 3,
+      "file_sha256": "2a06d9b26af1cdd0e16c8773a94bb63458ba21bc06ff409ff8137ac8360dd20b",
+      "pixel_sha256": "af31f3c0e103ee0cc47c3c7ee95d873d9d5f6f1847bd2a912fe958b05b367a3c",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 4,
+      "file_sha256": "95f873b6366f1dbd8882505d69833395ecaef015aaed897b2e026c96cb863ccc",
+      "pixel_sha256": "c835ea85f379e97af6b7b8b068d1f60e680021c9c7dc9b460985c4196cfbb6d7",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 5,
+      "file_sha256": "ad787e00e52736967e8f3b7cf45d9bdaad9eca68e281ceae7e1006ce488cf616",
+      "pixel_sha256": "581a4d67db47de9f3a9518af4f4af12fcba6a0b438199c2086bb58f835d0a507",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 6,
+      "file_sha256": "9b94230880ffcf90369ddb6778d618977e559533800aa5f0f26e50ed8000736a",
+      "pixel_sha256": "c98d5640834b522ac336f1eaf0971879592f9a526e6d2fe6842091606b347219",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 7,
+      "file_sha256": "f5dc44ae5b33703a8c3f8c97fb6f4239c8f2c78fb83b810f641674a6504bc9e5",
+      "pixel_sha256": "1f1fed7644854738a61ae968a287c7b0da1e9d5eedfeb6dbf3250948ffdbf112",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 8,
+      "file_sha256": "07816cd8d38f5cb52eede71c72cb5b0040204ab5a3f61635084c7517ecad39af",
+      "pixel_sha256": "20c327216e18d479b16f91e6c71c32670ece00ff2a3ca63d740f7d95ea350e45",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 9,
+      "file_sha256": "3e3e01a649ea5aced83a0c6d5f1f780b44b37b03a24017e2f46c8e3874e9750f",
+      "pixel_sha256": "efbf078433bf77fdbb692ec7c8103340e9c6b1fec6e753eaa8dc8cb80e1b413d",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 10,
+      "file_sha256": "6320e34f4ae8bb7ebcb984344021b06ec812c647f9cf0be6ee0331b2d97d1e83",
+      "pixel_sha256": "f7c63a0167ec7fd2249eb364ae6f3bcbc8c5e72d26aa3ab0712972c732937703",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 11,
+      "file_sha256": "3d4e7a9657a64b8784ab55e7bf9e46d9a8a015e884d8f04d106f7c15c10d3071",
+      "pixel_sha256": "5c3600e2c33e4d734d0a7096792d455355ba26d47de9cdf7c8df94e363deb18c",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 12,
+      "file_sha256": "a29edad25110b9f52e9e565d7b378b86e75f0cd4056e652c8709b2a14c1319f3",
+      "pixel_sha256": "3ab539c67d62669526bf176fec5b35a5c6b74b5ce4d91f2c4684949969408f70",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 13,
+      "file_sha256": "c95102f6b37101a4b437369d3fb5b7e571c0a20a8e61ec3e53d52c02c10f49ab",
+      "pixel_sha256": "a2d6fe4ae7b8786f101aab4f484b46d08e9877e7f09985bb47fab3ea5b413d08",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 14,
+      "file_sha256": "276483b4571cdd5b9734902729b326062d430531c812fa9027ccd33e4c6e156c",
+      "pixel_sha256": "a5f80d4fceb13e3a211c9a4360c774be7c1ffdba6942705e5db3d578012dfbb4",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    },
+    {
+      "page": 15,
+      "file_sha256": "e49a29064cae082774169a7097bb332c1e6cf0263454a7b23a194fd6c9f8d4eb",
+      "pixel_sha256": "829028e6d10496515ede33560d19e2b3e00b19a21834757e3a436f2ecf1a8dc6",
+      "size": [
+        1061,
+        1500
+      ],
+      "result": "pass"
+    }
+  ],
+  "findings": [
+    "All twelve short-text stimuli integrate text and image in the approved prompt form; no separately typeset substitute.",
+    "Reading2 retains box, underlined numbered errors, two answer tables.",
+    "Reading3 uses boxed passage and separate fact-file page.",
+    "Reading4 preserves mixed sentence completion/questions; Q41/42 do not reveal paragraph numbers.",
+    "Reading5 has two gapped texts and separate boxed A-H pages; actual extracted baseline gaps confirm paragraph separation.",
+    "No clipping, collisions, missing options or lost answer lines found."
+  ]
+}

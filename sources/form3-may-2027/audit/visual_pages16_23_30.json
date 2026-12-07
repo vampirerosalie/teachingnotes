@@ -1,0 +1,123 @@
+{
+  "reviewer": "may_reading",
+  "method": "Direct visual inspection of each of nine full-page Poppler PNGs at 1500px height via view_image; not text extraction alone. Source grammar assets independently inspected as well.",
+  "status": "pass_for_reviewed_pages",
+  "pdf_sha256_at_review": "a6041d00841c4ec93a9c62ee6ea4b8d7604a0536ebd1ad5f901f0eaacad503cd",
+  "pdf_pages_reviewed": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    30
+  ],
+  "page_findings": [
+    {
+      "page": 16,
+      "file": "render/page-16.png",
+      "png_sha256": "6b395752b8c133bb89be2d82e02fbb3b63bc33828b099820721f07b1963dc946",
+      "dimensions": [
+        1061,
+        1500
+      ],
+      "finding": "Core passive lesson: all English rules/examples and Chinese boxes proofread against source; correct forms; artwork/text remain within page; footer separate.",
+      "status": "pass"
+    },
+    {
+      "page": 17,
+      "file": "render/page-17.png",
+      "png_sha256": "f48c40ed2d6d7d5a77db763a5c0369bbd81ecee6750140ea182410db4f6abe91",
+      "dimensions": [
+        1061,
+        1500
+      ],
+      "finding": "Extension lesson: all four panels and Chinese translations correct. Revised Compare-these-passive-patterns reminder present in English and Chinese; no universal needs-to-be claim remains; no clipping.",
+      "status": "pass"
+    },
+    {
+      "page": 18,
+      "file": "render/page-18.png",
+      "png_sha256": "0d961b10e4f653b53b05209591d60647f2abefabf5ba344f8f99f7cca00f6cd3",
+      "dimensions": [
+        1061,
+        1500
+      ],
+      "finding": "Grammar1–10: numbering/order correct; long inline gaps; Q9/Q10 dedicated long lines; new Q10 present-continuous constraint visible; generous vertical separation.",
+      "status": "pass"
+    },
+    {
+      "page": 19,
+      "file": "render/page-19.png",
+      "png_sha256": "1277c5e40291b4c0bf1c8fc6c28034c4193b39b0dcfe1121bfd9b3bdbceab582",
+      "dimensions": [
+        1061,
+        1500
+      ],
+      "finding": "Grammar11–20: inline forms and all four rewrite prompts complete. Two long ruled lines per rewrite, no collisions with following questions; all text/lines safely above footer.",
+      "status": "pass"
+    },
+    {
+      "page": 20,
+      "file": "render/page-20.png",
+      "png_sha256": "4186f4ea8f9f6fddee0d62d11017314a0ffb9d9e726be75687f48001b2c14dd2",
+      "dimensions": [
+        1061,
+        1500
+      ],
+      "finding": "Planning page: readable boxes, full point/development/detail guidance, email-versus-essay guidance, generous margins. Examples explain idea development without giving essay content.",
+      "status": "pass"
+    },
+    {
+      "page": 21,
+      "file": "render/page-21.png",
+      "png_sha256": "ea56e6735002baa12d255af623560f30c99dc8e28606f84d87d2634432110884",
+      "dimensions": [
+        1061,
+        1500
+      ],
+      "finding": "Exactly one email task. Incoming Hi and Nisha left-aligned; full book-swap prompt inside box; exact about80words instruction. Large ruled response area fills lower page without collisions.",
+      "status": "pass"
+    },
+    {
+      "page": 22,
+      "file": "render/page-22.png",
+      "png_sha256": "01ed6256f45b78ac7de4de696cfa7d1dc4c3ae9cc61f8578aec7586a8cc9ce2f",
+      "dimensions": [
+        1061,
+        1500
+      ],
+      "finding": "Exactly one essay task. Central topic plus five complete WH-question bubbles; all five connections clear and no text crosses oval borders. About120word instruction and ruled answer area present.",
+      "status": "pass"
+    },
+    {
+      "page": 23,
+      "file": "render/page-23.png",
+      "png_sha256": "b7b94e74e704ebe2185af0f733652752622835335843278b6863003b84fbfea7",
+      "dimensions": [
+        1061,
+        1500
+      ],
+      "finding": "Immediately following essay page contains only full-page ruled writing area and page footer; no repeated task, title or bubble map; regular row spacing.",
+      "status": "pass"
+    },
+    {
+      "page": 30,
+      "file": "render/page-30.png",
+      "png_sha256": "0cfa93699bd3a62160e01ac13a4dc46c6d3b4d0b4fbac7378b702847d69c1fcb",
+      "dimensions": [
+        1061,
+        1500
+      ],
+      "finding": "All40vocabularyentries visible in four ten-item week tables. English and Chinese fit cells, including longer idioms and two-line meanings. No(PV),(ID),type suffix or legend. No missing character glyphs.",
+      "status": "pass"
+    }
+  ],
+  "limitations": [
+    "This record covers only pages16–23and30, not all46pages.",
+    "Root is revising ListeningPart3 separately. After any PDF rebuild, either verify these reviewed page pixels unchanged or re-render and inspect changed pages; do not silently substitute a new whole-PDF hash."
+  ],
+  "unresolved_findings": []
+}

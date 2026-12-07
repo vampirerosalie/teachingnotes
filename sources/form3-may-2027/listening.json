@@ -1,0 +1,662 @@
+{
+  "part1": {
+    "instruction": "You will hear six short conversations, including an example. For Questions 1-5, circle the correct answer, A, B or C. You will hear each conversation twice.",
+    "example": {
+      "question": "What will Aisha do at the technology fair?",
+      "options": [
+        "Demonstrate a robot",
+        "Design a poster",
+        "Record a video"
+      ],
+      "answer": "C",
+      "dialogue": [
+        {
+          "speaker": "Ben",
+          "text": "Are you demonstrating your robot at the fair, Aisha?"
+        },
+        {
+          "speaker": "Aisha",
+          "text": "My partner knows the controls better, so he's doing that. I offered to make a poster, but the art club has already finished one."
+        },
+        {
+          "speaker": "Ben",
+          "text": "What job have you taken, then?"
+        },
+        {
+          "speaker": "Aisha",
+          "text": "I'll move between the stalls with the school's camera and record short interviews. We can use them in a video for pupils who can't come."
+        }
+      ]
+    },
+    "items": [
+      {
+        "number": 1,
+        "question": "Which device will Aisha borrow for her design project?",
+        "options": [
+          "A laptop",
+          "A tablet",
+          "An e-reader"
+        ],
+        "answer": "B",
+        "reason": "Aisha wants to draw directly on a screen with a pen. Ben offers a tablet with that feature, and she agrees to borrow it; her laptop is heavy and the e-reader is for reading.",
+        "dialogue": [
+          {
+            "speaker": "Aisha",
+            "text": "I need to sketch some ideas on the train tomorrow. My laptop works, but it would make my bag rather heavy."
+          },
+          {
+            "speaker": "Ben",
+            "text": "What about that little device you read novels on?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "It's easy to carry, but I can't draw on it. I'd like to make changes directly on a screen, rather than use a mouse."
+          },
+          {
+            "speaker": "Ben",
+            "text": "My tablet comes with a pen. You can borrow it."
+          },
+          {
+            "speaker": "Aisha",
+            "text": "That sounds right for what I need. I'll collect it this evening."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "question": "How will Ben take his video to the club meeting?",
+        "options": [
+          "On a USB drive",
+          "On his laptop",
+          "On his phone"
+        ],
+        "answer": "A",
+        "reason": "The file is on Ben's laptop, but he will copy it to Aisha's USB drive and use the meeting-room computer. He will not carry the laptop or play the video from his phone.",
+        "dialogue": [
+          {
+            "speaker": "Aisha",
+            "text": "Is your video ready for the club meeting?"
+          },
+          {
+            "speaker": "Ben",
+            "text": "Yes, it's saved on my laptop. I was going to take the whole machine, although it's quite heavy."
+          },
+          {
+            "speaker": "Aisha",
+            "text": "There's a computer in the meeting room. Why not take my USB drive and put the video on that?"
+          },
+          {
+            "speaker": "Ben",
+            "text": "Would playing it from my phone be easier?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "We'd need a different cable. My drive works with the computer there."
+          },
+          {
+            "speaker": "Ben",
+            "text": "All right. I'll copy the file before I leave."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "question": "Which model will Aisha build for the class display?",
+        "options": [
+          "A bridge",
+          "A robot arm",
+          "Traffic lights"
+        ],
+        "answer": "C",
+        "reason": "The bridge and robot arm have already been chosen by other pupils. Aisha decides to make a model showing how crossing signals change, which means traffic lights.",
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "text": "Have you picked something for the technology display? I saw a great model bridge online."
+          },
+          {
+            "speaker": "Aisha",
+            "text": "Sara is building one. I thought of a robot arm, but our group would then have two very similar exhibits."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Could you show how something near our school works?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "Yes. The signals outside the gate could be interesting. I'll make the red, amber and green lights change in the proper order."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Then visitors could press a button to ask to cross."
+          },
+          {
+            "speaker": "Aisha",
+            "text": "Exactly. That's the model I'll build."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "question": "Which item will Ben return to the shop?",
+        "options": [
+          "A keyboard",
+          "A headset",
+          "A speaker"
+        ],
+        "answer": "B",
+        "reason": "Ben received a headset with the wrong connector and will take it back. The keyboard is a gift he is keeping; the speaker has not arrived.",
+        "dialogue": [
+          {
+            "speaker": "Aisha",
+            "text": "Did all the things you ordered for your computer arrive?"
+          },
+          {
+            "speaker": "Ben",
+            "text": "The speaker is coming tomorrow. The keyboard arrived this morning, and my sister will be pleased with it."
+          },
+          {
+            "speaker": "Aisha",
+            "text": "Isn't it for you?"
+          },
+          {
+            "speaker": "Ben",
+            "text": "No, it's her birthday present. I also got a headset for our online club meetings, but its connector doesn't fit my computer."
+          },
+          {
+            "speaker": "Aisha",
+            "text": "Will you buy an adapter?"
+          },
+          {
+            "speaker": "Ben",
+            "text": "The shop has the version I need, so I'll take this one back and exchange it."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "question": "What will Aisha do with her photographs first?",
+        "options": [
+          "Make a backup",
+          "Edit the colours",
+          "Print the photographs"
+        ],
+        "answer": "A",
+        "reason": "Aisha wants to adjust the colours before printing, but first agrees to save a second copy of the original photographs on her external drive.",
+        "dialogue": [
+          {
+            "speaker": "Aisha",
+            "text": "I've chosen the photographs for our display. Shall I adjust the colours now?"
+          },
+          {
+            "speaker": "Ben",
+            "text": "Before changing anything, have you saved another copy of the originals?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "They're all in one folder on this computer. I was planning to print the best six once I'd edited them."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Keep that plan, but put a second copy on your external drive first. Then you can go back to the originals if you need to."
+          },
+          {
+            "speaker": "Aisha",
+            "text": "You're right. I'll do that before opening the editing program."
+          }
+        ]
+      }
+    ]
+  },
+  "part2": {
+    "instruction": "Listen to Aisha telling Ben about Technology Week at school. What problem did the pupils notice on each day? For Questions 6-10, write a letter A-H beside each day. Use each letter only once. There are two extra letters. You will hear the conversation twice.",
+    "example": {
+      "label": "Monday",
+      "answer": "B"
+    },
+    "labels": [
+      {
+        "number": 6,
+        "label": "Tuesday"
+      },
+      {
+        "number": 7,
+        "label": "Wednesday"
+      },
+      {
+        "number": 8,
+        "label": "Thursday"
+      },
+      {
+        "number": 9,
+        "label": "Friday"
+      },
+      {
+        "number": 10,
+        "label": "Saturday"
+      }
+    ],
+    "options": [
+      {
+        "letter": "A",
+        "text": "Feedback came from too few different users."
+      },
+      {
+        "letter": "B",
+        "text": "The original picture lacked detail."
+      },
+      {
+        "letter": "C",
+        "text": "There was not enough equipment to share."
+      },
+      {
+        "letter": "D",
+        "text": "The information was out of date."
+      },
+      {
+        "letter": "E",
+        "text": "The internet connection kept failing."
+      },
+      {
+        "letter": "F",
+        "text": "The text was difficult to read."
+      },
+      {
+        "letter": "G",
+        "text": "The room was booked for too little time."
+      },
+      {
+        "letter": "H",
+        "text": "The instructions were too advanced."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "text": "Did Technology Week give your class many problems to solve?"
+      },
+      {
+        "speaker": "Aisha",
+        "text": "Yes. On Monday we tried to enlarge an old team photograph. The editing program worked, but the tiny original had hardly any detail. Making it bigger just made the faces less clear."
+      },
+      {
+        "speaker": "Ben",
+        "text": "What happened on Tuesday?"
+      },
+      {
+        "speaker": "Aisha",
+        "text": "We followed a guide to making a website. The writer expected readers to know several computer terms already. We were beginners, so even the first step needed an explanation from our teacher."
+      },
+      {
+        "speaker": "Ben",
+        "text": "And Wednesday?"
+      },
+      {
+        "speaker": "Aisha",
+        "text": "We were sending our finished videos to the school website. They played perfectly on our computers, but every time a file was halfway through sending, we went offline. It took several attempts to get them all there."
+      },
+      {
+        "speaker": "Ben",
+        "text": "Was Thursday's digital noticeboard better?"
+      },
+      {
+        "speaker": "Aisha",
+        "text": "It looked excellent. Then someone pointed out that the concert date had already passed. We'd taken the details from an older version of the school calendar."
+      },
+      {
+        "speaker": "Ben",
+        "text": "What did you discover on Friday?"
+      },
+      {
+        "speaker": "Aisha",
+        "text": "Our information screen had all the correct details, but visitors kept moving closer and asking what it said. We'd used tiny pale letters on a light background. It looked stylish on our own computer, but it wasn't useful from a distance."
+      },
+      {
+        "speaker": "Ben",
+        "text": "Did you finish testing the school app on Saturday?"
+      },
+      {
+        "speaker": "Aisha",
+        "text": "We thought so. All four people who tried it knew the design because they were in our club. They found everything quickly, but that didn't tell us whether a new pupil could use it. Our teacher asked us to find people who hadn't helped make it."
+      }
+    ],
+    "answers": [
+      {
+        "number": 6,
+        "answer": "H",
+        "reason": "The guide assumed knowledge of computer terms that the beginners did not have, so its instructions were too advanced."
+      },
+      {
+        "number": 7,
+        "answer": "E",
+        "reason": "The videos worked locally, but the pupils repeatedly went offline while uploading them. The connection was the problem."
+      },
+      {
+        "number": 8,
+        "answer": "D",
+        "reason": "The concert details came from an old calendar and described a date that had already passed."
+      },
+      {
+        "number": 9,
+        "answer": "F",
+        "reason": "Tiny pale lettering on a light background forced visitors to move closer or ask for help reading it."
+      },
+      {
+        "number": 10,
+        "answer": "A",
+        "reason": "Only club members familiar with the design tried the app. Feedback from new users was still needed."
+      }
+    ]
+  },
+  "part3": {
+    "instruction": "Listen to Ben telling Aisha about a bottle handle he designed. For Questions 11-15, circle the correct answer, A, B or C. You will hear the conversation twice.",
+    "example": {
+      "question": "Where was Ben's handle printed?",
+      "options": [
+        "At a science centre",
+        "At his school",
+        "At his home"
+      ],
+      "answer": "A",
+      "dialogue": [
+        {
+          "speaker": "Aisha",
+          "text": "Did you use your school's three-dimensional printer to make the handle?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "We drew the design on the school computers, but a local science centre printed it for us on Saturday. I took it home to try afterwards."
+        }
+      ]
+    },
+    "items": [
+      {
+        "number": 11,
+        "question": "What first convinced Ben that a handle would be useful?",
+        "options": [
+          "His grandfather wanted a brighter-looking bottle.",
+          "His grandfather had difficulty holding the bottle.",
+          "His grandfather needed a smaller bottle to carry."
+        ],
+        "answer": "B",
+        "reason": "Ben noticed his grandfather wrapping a cloth around the bottle to get a firmer hold. The bottle already held the amount of water he wanted; decoration had been Ben's earlier idea."
+      },
+      {
+        "number": 12,
+        "question": "What did Ben learn from testing the first handle?",
+        "options": [
+          "The bottle's measurements needed to be more exact.",
+          "The plastic needed to bend more easily.",
+          "The space for the user's hand needed checking."
+        ],
+        "answer": "C",
+        "reason": "The handle fitted the bottle as planned, but Ben's grandfather could barely get his fingers through the gap. Measuring the bottle was not enough; the user's hand also had to fit comfortably."
+      },
+      {
+        "number": 13,
+        "question": "What made his grandfather's later feedback more useful?",
+        "options": [
+          "Trying the handle during his usual activities",
+          "Hearing about the work that had gone into the design",
+          "Comparing pictures of the different versions"
+        ],
+        "answer": "A",
+        "reason": "His grandfather first admired the project after seeing pictures of its stages. After using the handle in the garden, he identified a practical problem: it caught on the bag he carried."
+      },
+      {
+        "number": 14,
+        "question": "Why will Ben alter just one feature in the next version?",
+        "options": [
+          "To shorten the wait for another printing session",
+          "To identify the effect of that particular change",
+          "To keep the design looking close to the first model"
+        ],
+        "answer": "B",
+        "reason": "Changing both the width and angle together would make it unclear which change improved comfort. Ben will change the angle alone so he can interpret the result."
+      },
+      {
+        "number": 15,
+        "question": "How does Ben now decide whether a design is successful?",
+        "options": [
+          "By considering how neat the finished object looks",
+          "By checking how quickly the object can be printed",
+          "By observing whether it helps the person using it"
+        ],
+        "answer": "C",
+        "reason": "Ben initially judged the handle by its appearance on screen. He now wants to see whether his grandfather finds it useful in everyday life, rather than judging its finish or printing speed."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "Aisha",
+        "text": "Why did you choose a bottle handle?"
+      },
+      {
+        "speaker": "Ben",
+        "text": "I'd seen colourful decorations for bottles online and thought of making one. Grandad likes his bottle because it holds enough water for an afternoon in the garden. But after watering the plants, he'd wrap a cloth round it to get a firmer hold. That made me think a handle would help more than decoration."
+      },
+      {
+        "speaker": "Aisha",
+        "text": "Did your first one work?"
+      },
+      {
+        "speaker": "Ben",
+        "text": "It fitted the bottle neatly. I'd measured that twice. But Grandad could barely get his fingers through the gap. On my screen, the shape had looked fine. We made the opening wider, even though I thought the original looked tidier."
+      },
+      {
+        "speaker": "Aisha",
+        "text": "Was he happy to tell you what needed improving?"
+      },
+      {
+        "speaker": "Ben",
+        "text": "At first he just said it was clever. I'd shown him pictures of all the stages, and he was impressed by the work. I left it with him for a day. After using it outside, he mentioned that the handle kept catching on his gardening bag. That was something I hadn't noticed at my desk."
+      },
+      {
+        "speaker": "Aisha",
+        "text": "What will you change next?"
+      },
+      {
+        "speaker": "Ben",
+        "text": "We only get one printing session a week, so I wanted to change the width and the angle together. My teacher asked how I'd know which change made it more comfortable. So I'll keep the width as it is and alter the angle first. Then Grandad can compare them."
+      },
+      {
+        "speaker": "Aisha",
+        "text": "It sounds as though making it is only part of the job."
+      },
+      {
+        "speaker": "Ben",
+        "text": "Definitely. I used to judge it by how good the model looked on screen. Now I'm more interested in whether Grandad reaches for it when he goes outside. If it makes the bottle easier for him to use, that's a better result than something tidy that stays in a cupboard."
+      }
+    ]
+  },
+  "part4": {
+    "instruction": "You will hear a student asking about a school robot challenge. Complete Questions 16-20. Write no more than three words and/or a number for each answer. You will hear the conversation twice.",
+    "title": "School Robot Challenge",
+    "example": {
+      "prompt": "Month of the challenge",
+      "answer": "June"
+    },
+    "items": [
+      {
+        "number": 16,
+        "prompt": "Category Ben will enter",
+        "answer": "delivery",
+        "alternatives": [
+          "delivery robot"
+        ],
+        "reason": "Ben chooses the delivery category, in which a robot carries an object. The racing category is mentioned as another choice."
+      },
+      {
+        "number": 17,
+        "prompt": "Number of pupils in Ben's team",
+        "answer": "3",
+        "alternatives": [
+          "three"
+        ],
+        "reason": "Ben has a team of three. A fourth pupil is allowed by the rules, but his team does not need one."
+      },
+      {
+        "number": 18,
+        "prompt": "Object the robot must carry",
+        "answer": "tennis ball",
+        "alternatives": [
+          "a tennis ball"
+        ],
+        "reason": "The teacher specifies a tennis ball. A small box was used in a previous challenge and is no longer the required object."
+      },
+      {
+        "number": 19,
+        "prompt": "Day Ben's team will practise",
+        "answer": "Thursday",
+        "alternatives": [],
+        "reason": "Wednesday's session clashes with Ben's club. He accepts the Thursday session instead."
+      },
+      {
+        "number": 20,
+        "prompt": "Room for the practice session",
+        "answer": "science lab",
+        "alternatives": [
+          "the science lab",
+          "science laboratory"
+        ],
+        "reason": "The practice has moved to the science lab. The hall will be used for the challenge itself."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "text": "Could I ask about the robot challenge in June? My friends and I would like to enter."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "Of course. There are two categories. In racing, the robot follows a marked route as quickly as possible. In delivery, it carries an object to the far end without dropping it."
+      },
+      {
+        "speaker": "Ben",
+        "text": "We've made something that moves steadily rather than quickly. Delivery would suit it better."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "Fine. How many of you are working on it? You can have up to four pupils in a team."
+      },
+      {
+        "speaker": "Ben",
+        "text": "There are three of us. I can work on the wheels, and the others will build and test the holder. I don't think we need a fourth person."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "That sounds sensible. Make sure the holder fits a tennis ball. It must stay on the robot throughout the route."
+      },
+      {
+        "speaker": "Ben",
+        "text": "I thought we had to carry a small box."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "That was last year's object. This time we're using a tennis ball, which will be harder to keep still. You'll get a chance to try the route before the event."
+      },
+      {
+        "speaker": "Ben",
+        "text": "When can we do that?"
+      },
+      {
+        "speaker": "Teacher",
+        "text": "There's a practice on Wednesday after school, or you can come on Thursday."
+      },
+      {
+        "speaker": "Ben",
+        "text": "I have a club on Wednesday, so we'll take Thursday. Is the practice in the hall?"
+      },
+      {
+        "speaker": "Teacher",
+        "text": "The challenge itself will be. For practice, come to the science lab. We've moved the trial route there because the hall is being used for rehearsals."
+      },
+      {
+        "speaker": "Ben",
+        "text": "I'll tell the others. We'll bring our robot then."
+      }
+    ]
+  },
+  "part5": {
+    "instruction": "You will hear a teacher explaining a smart-garden trial. Complete Questions 21-25. Write no more than three words and/or a number for each answer. You will hear the announcement twice.",
+    "title": "School Smart-garden Trial",
+    "example": {
+      "prompt": "Place where the plants will be kept",
+      "answer": "greenhouse"
+    },
+    "items": [
+      {
+        "number": 21,
+        "prompt": "Length of the trial",
+        "answer": "2 weeks",
+        "alternatives": [
+          "two weeks"
+        ],
+        "reason": "The trial lasts two weeks. The teacher mentions a month only as a possible longer study in the future."
+      },
+      {
+        "number": 22,
+        "prompt": "What the sensor will measure",
+        "answer": "soil moisture",
+        "alternatives": [
+          "moisture",
+          "moisture in soil"
+        ],
+        "reason": "The sensor measures soil moisture, meaning how wet the soil is. Air temperature is not the measurement used in this trial."
+      },
+      {
+        "number": 23,
+        "prompt": "When to record readings each morning",
+        "answer": "before watering",
+        "alternatives": [],
+        "reason": "Readings must be taken before watering each morning, so pupils record the condition that determines whether water is needed."
+      },
+      {
+        "number": 24,
+        "prompt": "Where each group will enter its results",
+        "answer": "shared spreadsheet",
+        "alternatives": [
+          "a shared spreadsheet"
+        ],
+        "reason": "Pupils will enter readings in the shared spreadsheet. They may take paper notes while standing beside the plants, but these are not the final record."
+      },
+      {
+        "number": 25,
+        "prompt": "First action after noticing an unusual reading",
+        "answer": "check again",
+        "alternatives": [
+          "check them again",
+          "repeat the measurement",
+          "take another reading"
+        ],
+        "reason": "The teacher tells pupils to check again if a number is very different from previous readings. They should not delete it simply because it is unexpected."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "Teacher",
+        "text": "Next week we will begin our smart-garden trial in the greenhouse. You'll compare two groups of plants. One group will be watered after checking a sensor; the other will follow our usual watering routine."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "The trial will last two weeks. We might carry out a longer study of a month later, but for now we need a short trial that every group can complete."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "The sensor measures soil moisture. In other words, it tells us how wet the soil is. It doesn't measure the temperature of the air. Keep the plants in similar light so that the comparison is fair."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "Take and record your readings before watering each morning. If you measure just afterwards, you'll mainly see the effect of the water you've just added. We want to know what the plants need first."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "Each group will put its results in our shared spreadsheet. You may jot numbers on paper while you're beside the plants, but enter them in the spreadsheet during the lesson. That way, everyone can compare the same record."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "If a reading is very different from yesterday's, check again. Make sure the sensor is in the right position and take another reading. An unexpected number may be real, or the equipment may have been moved. Don't remove it just because it looks unusual; keep a note of what you found and discuss it with me."
+      }
+    ]
+  }
+}

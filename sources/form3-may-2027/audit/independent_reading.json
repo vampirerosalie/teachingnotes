@@ -1,0 +1,306 @@
+{
+  "reviewer": "Independent listening-content author reviewing reading-content author work",
+  "scope": "All 54 Reading items, all source passages, Part1 source image briefs and the exact mother reading instructions. Content review; rendered artwork is outside this audit.",
+  "status": "PASS after corrections listed below",
+  "reading_sha256": "b1f5c2931fe1a25467af7fb8c4b06276c4d080b1bb56d88523b9c844252738c1",
+  "changes_applied": [
+    {
+      "location": "Part1 Q8 options",
+      "issue": "The correct option alone explained that both requirements were satisfied, giving a length/structure clue without reading the table.",
+      "fix": "All three choices now contain only the course name. Stimulus/image wording is unchanged."
+    },
+    {
+      "location": "Part4 Q36/Q38/Q40 answer alternatives",
+      "issue": "Articleless alternative answers produced ungrammatical completed sentences.",
+      "fix": "Removed chief judge / coloured sticker / deliberately repeated card as alternatives. Retained the chief judge / a coloured sticker / a deliberately repeated card."
+    },
+    {
+      "location": "Part5 first text, unused B",
+      "issue": "A conditional statement about what a vote would have done could also fit Q45 without contradicting events.",
+      "fix": "Changed it to a definite selection sent unchanged; this is contradicted by the subsequent combination of elements from both designs."
+    },
+    {
+      "location": "Part5 first text, Q45 correct D",
+      "issue": "The original option repeated communicated, immediately repeated again after the gap, creating an unnecessary word-match cue.",
+      "fix": "Paraphrased the correct option as understanding each cover's message rather than which people liked best."
+    },
+    {
+      "location": "Part5 second text, unused H",
+      "issue": "The instant-result time-saving claim could fit Q49 as the writer's initial overconfidence.",
+      "fix": "Changed it to a group decision to replace the daily count, contradicted by the final paragraph and premature before the group meeting."
+    }
+  ],
+  "part1": [
+    {
+      "number": 1,
+      "key": "A",
+      "judgement": "Unique: examination/advice and separately charged parts. B falsely guarantees repair; C contradicts no drop-off."
+    },
+    {
+      "number": 2,
+      "key": "C",
+      "judgement": "Unique: current shared file preserves corrections; title remains. A outdated copy; B unrequested title change."
+    },
+    {
+      "number": 3,
+      "key": "B",
+      "judgement": "Unique timing:10.00–10.45,15mintransfer,11.00–11.45. A no transfer; C no transfer and ends12.15."
+    },
+    {
+      "number": 4,
+      "key": "C",
+      "judgement": "Unique timing change before music, wording retained. Alternatives propose shortening wording or reversing sequence."
+    },
+    {
+      "number": 5,
+      "key": "A",
+      "judgement": "Unique valid donation: labelled stand-alone charger. B skips owner privacy task; C loose battery prohibited."
+    },
+    {
+      "number": 6,
+      "key": "B",
+      "judgement": "Completed necessary repair versus unapproved optional upgrade; no requirement to approve upgrade before collection."
+    },
+    {
+      "number": 7,
+      "key": "B",
+      "judgement": "Inference: expand conditions, not repeat identical trial or alter exhibition floor to conceal weakness."
+    },
+    {
+      "number": 8,
+      "key": "C",
+      "judgement": "Two constraints required: Tuesday and supplied device. Options normalised to avoid answer-style cue."
+    },
+    {
+      "number": 9,
+      "key": "A",
+      "judgement": "Offline scores exist, but submission awaits reconnect. Repetition/live connection not required."
+    },
+    {
+      "number": 10,
+      "key": "C",
+      "judgement": "Receipt supports investigation of account error. It does not establish scanner returns; returns are explicitly at desk."
+    },
+    {
+      "number": 11,
+      "key": "A",
+      "judgement": "Different purposes: editable source for later changes, PDF for printer. Discarding source or editing exported PDF conflicts with instruction."
+    },
+    {
+      "number": 12,
+      "key": "B",
+      "judgement": "Own useful model+limitation+futuretest. Purchase and concealing faults both conflict with conditions."
+    }
+  ],
+  "part2": {
+    "result": "Reconstructed all four paragraphs with the ten corrections and read continuously. Expected past narrative, passive forms, articles, adverbs and complement patterns are grammatical.",
+    "keys": {
+      "13": "were",
+      "14": "taken",
+      "15": "by",
+      "16": "compare",
+      "17": "was",
+      "18": "their",
+      "19": "an",
+      "20": "carefully",
+      "21": "explaining",
+      "22": "reused"
+    },
+    "reconstruction_file": "audit/reading_reconstruction.json"
+  },
+  "part3": {
+    "result": "All ten canonical answers appear verbatim in the article and meet no more than three words and/or a number. Prompts paraphrase the functions and facts rather than repeat the source clauses.",
+    "verified": [
+      {
+        "number": 23,
+        "answer": "reception desk",
+        "source": "Borrowed a plan from the reception desk."
+      },
+      {
+        "number": 24,
+        "answer": "two",
+        "source": "Two visitors with limited sight were invited before production."
+      },
+      {
+        "number": 25,
+        "answer": "cardboard",
+        "source": "First cheap model could be cut up and changed."
+      },
+      {
+        "number": 26,
+        "answer": "raised arrows",
+        "source": "Direction marked by arrows; texture distractor indicates entrances/stairways."
+      },
+      {
+        "number": 27,
+        "answer": "six minutes",
+        "source": "Initial trial duration."
+      },
+      {
+        "number": 28,
+        "answer": "local college",
+        "source": "Institution making stronger copies."
+      },
+      {
+        "number": 29,
+        "answer": "orange band",
+        "source": "Orientation indicator nearest the user."
+      },
+      {
+        "number": 30,
+        "answer": "large-print sheets",
+        "source": "Extra written room-name resources."
+      },
+      {
+        "number": 31,
+        "answer": "front lobby",
+        "source": "Collection place distinct from plan source reception and feedback box exit."
+      },
+      {
+        "number": 32,
+        "answer": "education officer",
+        "source": "Staff member reviewing suggestions every Friday."
+      }
+    ]
+  },
+  "part4": {
+    "result": "All ten canonical answers appear verbatim in the article; Q33–40 ≤five words; Q41–42 single words with no paragraph location hints. Mixed questions and inline blanks retained.",
+    "verified": [
+      {
+        "number": 33,
+        "answer": "near the entrance",
+        "note": "Location of public screen,3words."
+      },
+      {
+        "number": 34,
+        "answer": "the entry history",
+        "note": "Nadia's first investigation into repeatedtask,3words."
+      },
+      {
+        "number": 35,
+        "answer": "the original paper cards",
+        "note": "Original evidence independently checked againstdigital,4words."
+      },
+      {
+        "number": 36,
+        "answer": "the chief judge",
+        "note": "3words; grammatical article retained in blank."
+      },
+      {
+        "number": 37,
+        "answer": "into separate numbered piles",
+        "note": "Division of responsibility,4words."
+      },
+      {
+        "number": 38,
+        "answer": "a coloured sticker",
+        "note": "Processed-card indicator,3words; article retained."
+      },
+      {
+        "number": 39,
+        "answer": "second",
+        "note": "GreenTeam's final position,not provisionallead."
+      },
+      {
+        "number": 40,
+        "answer": "a deliberately repeated card",
+        "note": "Rehearsaltest,4words; article retained."
+      },
+      {
+        "number": 41,
+        "answer": "provisional",
+        "note": "Unique contextual synonym for temporary/notfinal."
+      },
+      {
+        "number": 42,
+        "answer": "reliable",
+        "note": "Unique contextual synonym dependable/accurate."
+      }
+    ]
+  },
+  "part5": {
+    "result": "Both passages reconstructed with all answers and read continuously. Following two ambiguous unused-option repairs, each key has a contextual role and the extras contradict events or decisions. No answer depends solely on a unique repeated word.",
+    "text1": [
+      {
+        "number": 43,
+        "key": "C",
+        "link": "Missing explanation → negative assumption → request to talk."
+      },
+      {
+        "number": 44,
+        "key": "A",
+        "link": "Small-phone display rather than subject choice → full-size-screen misconception."
+      },
+      {
+        "number": 45,
+        "key": "D",
+        "link": "Questions about first impressions/theme → testing meaning, not preference → clearercommunication."
+      },
+      {
+        "number": 46,
+        "key": "E",
+        "link": "Explained changes → included peer observations/reasons → Mei can evaluate decisions."
+      },
+      {
+        "number": 47,
+        "key": "F",
+        "link": "Recipient now givingfeedback → remembers ownreaction → specific constructive response."
+      },
+      {
+        "number": 48,
+        "key": "G",
+        "link": "Conclusion on incomplete shortmessages → clarifybefore responding → genuineunderstanding."
+      }
+    ],
+    "text1_extras": {
+      "B": "Claims voting and sending unchanged; contradicted by combining colours/design in next paragraph.",
+      "H": "Claims abandonedtopic; Mei likedtopic and onlydetailschange."
+    },
+    "text2": [
+      {
+        "number": 49,
+        "key": "C",
+        "link": "One tidysuccess → overgeneralisation → friend's question."
+      },
+      {
+        "number": 50,
+        "key": "E",
+        "link": "Variedobjects/error → alteredconditions exposeweakness → contrastfirsttidyimage."
+      },
+      {
+        "number": 51,
+        "key": "A",
+        "link": "Manualcount → independentbenchmark → Withoutit contrastplausibleversuscorrect."
+      },
+      {
+        "number": 52,
+        "key": "B",
+        "link": "Preparationlongerthanmanual → totalspeedquestion → timeentireprocess."
+      },
+      {
+        "number": 53,
+        "key": "D",
+        "link": "Expectedrejection → instead usefulfailures → narrowerfixedcollection."
+      },
+      {
+        "number": 54,
+        "key": "F",
+        "link": "Manualcountretained/newuseexplored → valuelimits → suitabletoolsfortask."
+      }
+    ],
+    "text2_extras": {
+      "G": "Incorrectly treats failure as the program stopping, rather than condition-sensitive errors.",
+      "H": "Claims adoption for alldailybottles; finalparagraph explicitlykeepsmanualdailycount."
+    },
+    "reconstruction_file": "audit/reading_reconstruction.json"
+  },
+  "machine_checks": [
+    "Exactly54sequentialitems",
+    "Part1kind/title/lines/headers/rows unchanged and matchpart1_image_briefs.json",
+    "CanonicalPart3answers≤3words and verbatimintext",
+    "CanonicalPart4answers≤5words and verbatimintext",
+    "EachPart5uses6distinctletters with2unused",
+    "EveryPart2/P5gapreconstructed withno unresolvedmarkers"
+  ],
+  "remaining_work": "Parent must rebuild after these reading.json edits, inspect actual PDF pages and verify final answer page reflects removed alternatives. This audit does not claim artwork OCR or rendered-page approval."
+}

@@ -1,0 +1,139 @@
+{
+  "purpose": "May 2027 Listening Part 1: six rows, three picture choices in A/B/C order",
+  "layout": "6 rows x 3 columns; equal, separate illustrations on white; do not bake letters, captions, borders or answer marks into the art. The PDF places exact captions and A/B/C below. Objects must remain wholly inside each cell.",
+  "style": "Clear textbook illustrations for Malaysian Form 3. Neutral, contemporary devices without brands. Simple scenes with complete, anatomically correct hands. Avoid realistic personal information or decorative text.",
+  "rows": [
+    {
+      "row": 0,
+      "question_number": "Example",
+      "question": "What will Aisha do at the technology fair?",
+      "options": [
+        {
+          "letter": "A",
+          "label": "Demonstrate a robot",
+          "illustration": "Teenage girl using a handheld controller to demonstrate a small wheeled robot on a table. Entire robot visible."
+        },
+        {
+          "letter": "B",
+          "label": "Design a poster",
+          "illustration": "Teenage girl drawing a simple poster with marker pens on a large sheet. Show shapes and a robot drawing but no words."
+        },
+        {
+          "letter": "C",
+          "label": "Record a video",
+          "illustration": "Teenage girl holding a small video camera at eye level and filming a school exhibit. Clear camera body and lens, no poster or controller."
+        }
+      ]
+    },
+    {
+      "row": 1,
+      "question_number": 1,
+      "question": "Which device will Aisha borrow for her design project?",
+      "options": [
+        {
+          "letter": "A",
+          "label": "A laptop",
+          "illustration": "Complete open laptop, keyboard and hinged screen clearly visible, isolated on white."
+        },
+        {
+          "letter": "B",
+          "label": "A tablet",
+          "illustration": "Flat tablet computer with a colour drawing on its screen and a separate stylus beside it. No keyboard."
+        },
+        {
+          "letter": "C",
+          "label": "An e-reader",
+          "illustration": "Small dedicated e-reader with monochrome book page on screen and simple side buttons. Use short horizontal grey marks, no actual text; no stylus."
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "question_number": 2,
+      "question": "How will Ben take his video to the club meeting?",
+      "options": [
+        {
+          "letter": "A",
+          "label": "On a USB drive",
+          "illustration": "One recognisable USB flash drive with its rectangular metal USB-A plug clearly exposed. No cable."
+        },
+        {
+          "letter": "B",
+          "label": "On his laptop",
+          "illustration": "One closed laptop inside a partly open laptop carrying sleeve, computer shape obvious, no phone or USB drive."
+        },
+        {
+          "letter": "C",
+          "label": "On his phone",
+          "illustration": "One smartphone with a simple video-play triangle on screen, complete phone visible, no text."
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "question_number": 3,
+      "question": "Which model will Aisha build for the class display?",
+      "options": [
+        {
+          "letter": "A",
+          "label": "A bridge",
+          "illustration": "Small classroom model of an arch bridge standing on a flat cardboard base. Complete bridge visible, no vehicles."
+        },
+        {
+          "letter": "B",
+          "label": "A robot arm",
+          "illustration": "Small classroom robotic arm with two visible hinged sections and a simple gripper, fixed on a compact tabletop base. No humanoid body."
+        },
+        {
+          "letter": "C",
+          "label": "Traffic lights",
+          "illustration": "Small classroom model of a vertical traffic-light post with red, amber and green lenses, on a flat cardboard base."
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "question_number": 4,
+      "question": "Which item will Ben return to the shop?",
+      "options": [
+        {
+          "letter": "A",
+          "label": "A keyboard",
+          "illustration": "One complete standalone computer keyboard, all keys visible, no surrounding computer."
+        },
+        {
+          "letter": "B",
+          "label": "A headset",
+          "illustration": "One complete over-ear headset with two earcups and a clearly visible microphone boom; cord with connector at the end."
+        },
+        {
+          "letter": "C",
+          "label": "A speaker",
+          "illustration": "One small portable rectangular loudspeaker, grille and large speaker circle recognisable, no microphone or headphones."
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "question_number": 5,
+      "question": "What will Aisha do with her photographs first?",
+      "options": [
+        {
+          "letter": "A",
+          "label": "Make a backup",
+          "illustration": "Laptop connected to a small external hard drive. On the laptop screen, a photo thumbnail and a curved arrow towards a second identical thumbnail to show a second copy. No words."
+        },
+        {
+          "letter": "B",
+          "label": "Edit the colours",
+          "illustration": "Laptop showing a single landscape photo with a vertical before-and-after divider, one half pale and one half bright, plus a colour adjustment slider. No words or external drive."
+        },
+        {
+          "letter": "C",
+          "label": "Print the photographs",
+          "illustration": "Desktop printer producing a clearly coloured landscape photograph on paper. No laptop or external hard drive."
+        }
+      ]
+    }
+  ]
+}

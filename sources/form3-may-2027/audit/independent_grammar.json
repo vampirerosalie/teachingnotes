@@ -1,0 +1,251 @@
+{
+  "reviewer": "may_reading (independent of grammar author)",
+  "scope": "grammar_writing.json, grammar_notes_draft.json, source alignment, all 20 grammar answers, all 40 vocabulary meanings/examples, email and essay tasks/models",
+  "content_status": "passed_after_corrections",
+  "sources_checked": [
+    {
+      "url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page114.html",
+      "printed_page": 113,
+      "finding": "The unit teaches passive tenses and by/with. E5/E6 support continuous passives; E7 supports past perfect; F4 explicitly uses an active future perfect that must be changed to passive. The advanced forms in our notes are therefore source-supported rather than accidentally added from another unit."
+    },
+    {
+      "url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page118.html",
+      "printed_page": 117,
+      "finding": "The unit explicitly teaches passive gerunds, infinitives and modal verbs."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/on-the-same-wavelength?q=on-the-same-wavelength_1",
+      "finding": "Meaning and idiom classification confirmed: similar thinking. Chinese 想法一致；有共识 is appropriate."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/get-wires-crossed?topic=misunderstanding",
+      "finding": "Meaning and idiom classification confirmed: people understand the same situation differently. The Friday/Thursday example expresses this accurately."
+    },
+    {
+      "url": "https://downloads.bbc.co.uk/worldservice/learningenglish/grammarchallenge/pdfs/8_need_expert.pdf",
+      "finding": "Need plus -ing can express passive meaning. This justified removing the note's possible implication that needs must always be followed by to be."
+    }
+  ],
+  "corrections_made": [
+    {
+      "item": "Grammar practice 10",
+      "problem": "With only 'Correct ONE wrong word', replacing are with have creates the grammatical 'The new tablets have been checked now', competing with the intended been to being correction.",
+      "resolution": "Added 'Use the present continuous passive' to the instruction. The answer is now unambiguously being. Updated explanation."
+    },
+    {
+      "item": "Vocabulary 25 headphones example",
+      "problem": "The previous 'I wore headphones so that my recording would not disturb others' could imply headphones prevent the sound of making a recording.",
+      "resolution": "Clarified playback: 'I listened through headphones so that the recording would not disturb others.'"
+    },
+    {
+      "item": "Extension-note reminder",
+      "problem": "'Use to be after needs' could be read as an absolute, excluding the valid needs charging construction.",
+      "resolution": "Both source JSON files now say 'After a modal, keep be: can be repaired. Compare these passive patterns: needs to be charged; enjoys being taught.' Chinese: '情态动词后用 be；比较：needs to be charged、enjoys being taught。'. Root is updating the raster artwork to match."
+    },
+    {
+      "item": "Essay model",
+      "problem": "The automatic plant waterer repeated Listening Part 5's smart-garden theme.",
+      "resolution": "Replaced the model only with an automatic classroom light controller, maintaining exactly 120 words, the original title, all five WH prompts and all task requirements."
+    }
+  ],
+  "grammar_notes_review": {
+    "forms": "All listed be forms, past participles and example sentences are correct. Core covers simple present/past/future, perfect forms and agent/tool contrast. Extension covers continuous, modals, passive infinitive and passive gerund.",
+    "by_with": "The distinction is suitable for the supplied examples and matches the textbook. Agent: Sara/technicians; instrument: cloth. No invalid with/by item remains in the assessed practice.",
+    "chinese": "All eight explanation boxes and two reminder translations were read independently. Terms 时态、主语、过去分词、被动语态、执行者、工具、完成时、不定式 and 情态动词 match the English. No substantive mistranslation found.",
+    "limits": "The notes present standard be-passives rather than an exhaustive account of every passive construction. The reminder was softened where its wording could wrongly imply exclusivity.",
+    "illustration_status": "Completed: both source raster artworks and actualPDFpages16/17visuallyinspected; seegrammar_art_review.json withhashes."
+  },
+  "all_grammar_items": [
+    {
+      "number": 1,
+      "answer": "are checked",
+      "decision": "correct_unique",
+      "evidence": "Plural tablets; explicit present simple passive; every Friday."
+    },
+    {
+      "number": 2,
+      "answer": "was printed",
+      "decision": "correct_unique",
+      "evidence": "Singular sample; explicit past simple passive; yesterday."
+    },
+    {
+      "number": 3,
+      "answer": "will be delivered",
+      "decision": "correct_unique",
+      "evidence": "Future timing and explicit instruction to use will in the passive."
+    },
+    {
+      "number": 4,
+      "answer": "have been saved",
+      "decision": "correct_unique",
+      "evidence": "Plural files; explicit present perfect passive. Already at sentence end is grammatical."
+    },
+    {
+      "number": 5,
+      "answer": "by",
+      "decision": "correct_unique_with_given_choices",
+      "evidence": "The team is the agent; choice limited to by/with."
+    },
+    {
+      "number": 6,
+      "answer": "with",
+      "decision": "correct_unique_with_given_choices",
+      "evidence": "The brush is the instrument; choice limited to by/with."
+    },
+    {
+      "number": 7,
+      "answer": "are being tested",
+      "decision": "correct_unique",
+      "evidence": "Plural sensors; explicit present continuous passive; now."
+    },
+    {
+      "number": 8,
+      "answer": "had been updated",
+      "decision": "correct_unique",
+      "evidence": "Explicit past perfect passive; update before later past arrival."
+    },
+    {
+      "number": 9,
+      "answer": "chosen",
+      "decision": "correct_unique",
+      "evidence": "Was chose requires past participle chosen; one-word change."
+    },
+    {
+      "number": 10,
+      "answer": "being",
+      "decision": "correct_unique_after_fix",
+      "evidence": "Explicit present continuous passive eliminates the otherwise possible are-to-have repair."
+    },
+    {
+      "number": 11,
+      "answer": "must be deleted",
+      "decision": "correct_unique",
+      "evidence": "Explicit modal must and passive instruction."
+    },
+    {
+      "number": 12,
+      "answer": "be given",
+      "decision": "correct_unique",
+      "evidence": "Should already supplied; visitors receive instructions."
+    },
+    {
+      "number": 13,
+      "answer": "to be collected",
+      "decision": "correct_unique",
+      "evidence": "Ready plus explicitly requested passive infinitive; completed repair awaiting collection."
+    },
+    {
+      "number": 14,
+      "answer": "to be selected",
+      "decision": "correct_unique",
+      "evidence": "Hopes plus passive infinitive; Amir receives selection."
+    },
+    {
+      "number": 15,
+      "answer": "being interrupted",
+      "decision": "correct_unique",
+      "evidence": "Dislikes takes gerund; explicitly passive; Mina receives interruption."
+    },
+    {
+      "number": 16,
+      "answer": "being asked",
+      "decision": "correct_unique",
+      "evidence": "Enjoys takes gerund; explicitly passive; Lea receives request."
+    },
+    {
+      "number": 17,
+      "answer": "The school website is updated by pupils every Friday.",
+      "decision": "correct_with_alternative_adverb_position",
+      "evidence": "Required opening, agent, habitual time and present simple retained. Listed alternative with every Friday before by pupils is also valid."
+    },
+    {
+      "number": 18,
+      "answer": "The broken scanner was repaired by a technician yesterday.",
+      "decision": "correct_with_alternative_adverb_position",
+      "evidence": "Required opening, past tense, agent and yesterday retained. Listed alternative is valid."
+    },
+    {
+      "number": 19,
+      "answer": "The sensors will have been tested by the team by Friday.",
+      "decision": "correct_with_alternative_adverb_position",
+      "evidence": "Required opening and future perfect passive retained. Both by phrases have distinct roles; their order may vary as listed. This form is explicitly supported by textbook p113 F4."
+    },
+    {
+      "number": 20,
+      "answer": "Sara enjoys being asked for help with computer problems.",
+      "decision": "correct_with_equivalent_meaning_rewrites_accepted",
+      "evidence": "Uses required enjoys being and preserves enjoyment of receiving a request. Teacher acceptance note allows other grammatical equivalent rewrites."
+    }
+  ],
+  "vocabulary_review": {
+    "total": 40,
+    "weeks": "1–4, exactly ten distinct numbered entries per week",
+    "counts": {
+      "word": 24,
+      "phrase": 6,
+      "phrasal verb": 8,
+      "idiom": 2
+    },
+    "definition_check": "All 40 English/Chinese sense pairs checked. Examples match the taught sense, including crash as computer failure, set off as triggering an alarm, put in as installation and back up as making a saved copy.",
+    "phrasal_verbs": [
+      "log in",
+      "set off",
+      "put in",
+      "try out",
+      "back up",
+      "plug in",
+      "switch on",
+      "shut down"
+    ],
+    "idioms": [
+      "on the same wavelength",
+      "get one's wires crossed"
+    ],
+    "classification": "Communicate with/rely on/lead to are kept as phrase metadata rather than inaccurately presented as separable phrasal verbs. No PV/ID abbreviations should be printed; builder uses only word and meaning.",
+    "provenance": "Two idioms and selected computing phrasal verbs are identified as topic extensions, not falsely attributed as literal Unit9 textbook vocabulary.",
+    "remaining_content_errors": []
+  },
+  "email_review": {
+    "count": 1,
+    "instruction": "In about 80 words, write an email to Nisha.",
+    "model_word_count_verified": 80,
+    "count_method": "Whitespace-delimited words, including greeting and sign-off; contractions count as one.",
+    "task_coverage": {
+      "device_choice": "laptop",
+      "reasons": "keyboard for a changing book list and larger screen for poster designs",
+      "before_meeting": "check required programs, prepare book-title/owner columns, save a backup"
+    },
+    "tone": "Friendly, relevant and coherent. Includes greeting and sign-off.",
+    "layout_pending": "Resolved: actualPDFpage21hasHi,andNishaleft-aligned,withfullpromptinsideboxandexact80-wordinstruction. Rootintentionallymatchedtheseauthoredfields toapprovedmother."
+  },
+  "essay_review": {
+    "count": 1,
+    "title": "A Useful Invention for Our School",
+    "five_complete_wh_questions": [
+      "What would your invention be?",
+      "Where would it be used?",
+      "Who would use it?",
+      "How would it work?",
+      "Why would it help your school?"
+    ],
+    "model_word_count_verified": 120,
+    "count_method": "Whitespace-delimited words excluding title; contractions/possessives count as one.",
+    "model_wh_coverage": {
+      "what": "automatic light controller",
+      "where": "classrooms",
+      "who": "teachers and pupils",
+      "how": "sensor checks occupancy; empty for ten minutes triggers lights off; teacher wall button restores light",
+      "why": "save electricity and encourage responsible energy use"
+    },
+    "development": "Three clear paragraphs. Trial in one classroom and regular checks acknowledge limits without adding difficult technical requirements.",
+    "grammar": "Appropriate would for the imagined design; passive examples are natural and correct.",
+    "continuation": "Verified visually onactualPDFpage23: plainfull-pageruledcontinuationimmediatelyafteressaytask."
+  },
+  "listening_followup_sent_to_author": [
+    "P3Q12: narrow the question to confirmation needed before publication, since the initial choice was indeed based on clarity and could otherwise support two readings.",
+    "P3Q13: strengthen competing details in the script so low volume/background-information distractors are not merely absent arbitrary claims.",
+    "P3Q15: replace unmentioned extreme distractors about making all recordings alike or using tools only on damaged recordings with plausible speed/over-cleaning interpretations."
+  ],
+  "delivery_boundary": "Reviewed content and owned pages pass; root must verify later revisions and final public artifact. Seepage-specifichashlineage.",
+  "grammar_writing_sha256_at_content_completion": "855b0825bedd3a5b8736b45d3f0452cc21ca8b3362c9b946359ee47f6db6ff41"
+}

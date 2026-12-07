@@ -1,0 +1,434 @@
+{
+  "scope": "Independent individual visual inspection of assigned May PDF pages at1061x1500. Pixel hashes permit carry-forward only if page pixels are unchanged.",
+  "pdf_sha256_at_snapshot": "a6041d00841c4ec93a9c62ee6ea4b8d7604a0536ebd1ad5f901f0eaacad503cd",
+  "pages_viewed": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "pages": [
+    {
+      "page": 24,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-24.png",
+      "file_sha256": "c71458ce80e52859d146713be744241aa459ef686ff346d354654d342b1466c0",
+      "pixel_sha256": "4758210db7720b5106f789a901c3d0e2b80942ca8c3583e30549cd5993858868",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "All nine cards and captions for the example/Q1/Q2 are fully visible; no unintended crop or caption collision.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 25,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-25.png",
+      "file_sha256": "2d21ce4d7122bfbde0b0b35cd3edc56d1b109ad56ebae13c2c98d8e6a027ad3c",
+      "pixel_sha256": "eff41cfeaa42611c0b20f1adfd0b5ffeb11d95d7ea2c8ffec3a4c52f13943bc9",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "All nine Q3-Q5 cards are complete; bridge, arm, signal, keyboard, headset, speaker, backup, edit and print are clearly differentiated.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 26,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-26.png",
+      "file_sha256": "e42040cccc364800133621a05b2770f37e9b7272cbf3880efd24a375eef8213f",
+      "pixel_sha256": "0120ea347f68d738a816691dbe9e0458aca4dd924ab8c3db622b665734414f79",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Matching example, five days, eight options and answer lines fit; wrapped options remain distinct.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 27,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_final\\page-27.png",
+      "file_sha256": "da638fa00fc870768641b78e48c89abac47d1f546fa9cfb6872261904ec2b41b",
+      "pixel_sha256": "8757c04f59907e22999845b5579eb3badc35bf71047664d77dcb2408467a9748",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Fresh bottle-handle Part3 instruction, new example and Q11-Q15/options are all complete and legible. No clipping or overlap; spacing preserved.",
+      "carry_forward_pixels_unchanged": false,
+      "prior_pixel_sha256": "49e8c8876a860006610a043f6b7453e7b4bc8454395ff9defade86f30d53c2ac",
+      "final_rerender_viewed": true
+    },
+    {
+      "page": 28,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-28.png",
+      "file_sha256": "602ba63cf928ecac8372320ca2b70bbc35bb4d56d8089874d8c976e88e7e9b71",
+      "pixel_sha256": "54804e1aa85303f191ad68b44a1c54ea9998507cc76d10c6a2dd9f2c92188062",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "All six form rows, numbers16-20 and writing lines fit with ample cell height.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 29,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-29.png",
+      "file_sha256": "022a7020cc29c4e5c8fb413beed221ef40681a541fba50fca45b399296169a41",
+      "pixel_sha256": "1b7befcba1312c9f65871f09c600d47154aa3896220df7dd4f5247968baa7edd",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "All six form rows, including clarified Q23/Q25 prompts, fit without boundary collision.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 31,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-31.png",
+      "file_sha256": "e20eb18413affad07ace409ebb57d903ac1bbfd82726035d6ede4475bba20015",
+      "pixel_sha256": "9ed9f74c4be91691a08044f45126cff4cc77a6f2bb5876e73bbcd91bb5e4e272",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Reading Part1 answers1-6 and explanations are complete with clear bold headings.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 32,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-32.png",
+      "file_sha256": "cbf2fc89868e07542136bbdc7ae4a750ea589b24b8be04e72de4cb3025bda822",
+      "pixel_sha256": "cc962b01609a3aaa1975eb6376b03f0c296af811b2da18de4fa4dfcc53d914a3",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Reading Part1 answers7-12 are complete. Optional polish: Q8 explanation to Q9 heading has less blank space than most transitions; no overlap.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 33,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-33.png",
+      "file_sha256": "79d8c158d42f4d9d6ef5635a702b838dff33eb85dd4fde9982f576f461aa5ba6",
+      "pixel_sha256": "0c9e16fa79ba84051105dd5b253c99e4abb07b12ee318cce9667247717999762",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Ten correction rows13-22 and explanations fit all table cells without clipping.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 34,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-34.png",
+      "file_sha256": "2f4721b9d14c21702c002d22818a2c8dc21be1f016a44a969c75207bb681025d",
+      "pixel_sha256": "5303444fa539313d522d983e6a2f56ce039e67ab26ab0456978101faef5bd1d2",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Reading answers23-54 all visible; Part3/4/5 section separation is clear.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 35,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-35.png",
+      "file_sha256": "8f2b7f587be3bcf56c690ae8cded48103fea94d2e5a6de7a550ec3bf66aba392",
+      "pixel_sha256": "06b8d2d497d3b28f818b4ec729537945539cd49246ba9e017a7eb157391bb3be",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Grammar answers1-10 and reasons all visible, with clear item spacing.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 36,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-36.png",
+      "file_sha256": "89211cc4eb50a0e5be82d1ec0a534b64444d46e0642b0e1d614c85d80a41ec1a",
+      "pixel_sha256": "851e8b8bdef2370014eba68c6ad657f3ad12a4c2c572d78afe5695cec35c9eaa",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Grammar answers11-20, equivalent rewrites and acceptance note fit. Long alternatives wrap cleanly.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 37,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-37.png",
+      "file_sha256": "dca5185720924cefad56a4b04f3d0654d1ef600e475c79dcde264ce525785d7d",
+      "pixel_sha256": "6486e95acaaf12e23b17247ebe8064485f70d326b8460e7dd812f73544ad307f",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Email and essay models fit fully; email sign-off is left aligned; model word counts and acceptance note are visible.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 38,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-38.png",
+      "file_sha256": "c713c4cff6846e9ca7d138baaa23a8f11d0db9e670b59190f3977705a90652eb",
+      "pixel_sha256": "b158584685ec5792e4131dbab1577b74672bef410e82f9bd3dcf30f6f5d44c15",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Listening answers1-9 and reasons complete. Optional polish: Q6-Q8 transitions are tighter than surrounding items; no overlap.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 39,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_final\\page-39.png",
+      "file_sha256": "caa91adbb614122aaccb09d35174560c96d61e191ca3c3423afabce86ef24afe",
+      "pixel_sha256": "3aa8cacb1a1d8c1acccc9ac2ed45a0e89d1c1eeb353a8db4a7f2107605928150",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Fresh Q11-Q15 keys/reasons are complete and consistent with the bottle-handle scenario; answers10 and16-18 remain intact.",
+      "carry_forward_pixels_unchanged": false,
+      "prior_pixel_sha256": "7e04b56a7457d2f961e6ada08959521d79608b3f6669186d1a88ded7061ebe6e",
+      "final_rerender_viewed": true
+    },
+    {
+      "page": 40,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-40.png",
+      "file_sha256": "82f73b980c324c1868e2d2185f68e2c899362ab6916f5268c0f4bccbef28ef45",
+      "pixel_sha256": "135366404018c720196f7e39dd4a46b0de67d193ca71c5215f6a5c11886517b5",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Listening answers19-25 and alternatives fit; no clipped final lines.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 41,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-41.png",
+      "file_sha256": "26ccd10934095ee1004268830fb05fa02f0b9401c4ea46849d6ff76f02730237",
+      "pixel_sha256": "b9f5cf9442e4b6ca7617ddbf7497c6d0a13ba94565feac7968d3731df2b7f37b",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Part1 example and Q1/Q2 transcripts complete; speaker turns are readable.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 42,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-42.png",
+      "file_sha256": "446b4879c0598cf14475f3cdf8eeff467cdb77edc34e59996690824b329e647d",
+      "pixel_sha256": "29539f4874ddd3a1459e454383c83b28e4a2326b618ad466cd83336e8f3d1ca5",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Part1 Q3-Q5 transcripts complete; no cutoff at final reply.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 43,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-43.png",
+      "file_sha256": "8b6d4e4c4b9cf2ea40947f0b615c427437fca03c6f5bcc0b48cd205302593cba",
+      "pixel_sha256": "cf2b7a2c9ba5920b8082fa6c676b2130653ddb28a2d0045def405158553d7b6e",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Part2 transcript includes Monday example and Tuesday-Saturday in order; final teacher suggestion visible.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 44,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_final\\page-44.png",
+      "file_sha256": "5683d1750e3a9fb90bc2de79b828d80860d944025cc40b27bb4db3aa916b3cb0",
+      "pixel_sha256": "bea94aca412deba698f705b071ae55422a80413df4a641009cd391e2b12bdcdd",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "The new example and full bottle-handle dialogue are visible, including the final comparison with an unused tidy object. No old archive passage remains.",
+      "carry_forward_pixels_unchanged": false,
+      "prior_pixel_sha256": "18357ecee679962d0d726d9b7088d0ae15ad51501b8df5d118c48a18a99ceb75",
+      "final_rerender_viewed": true
+    },
+    {
+      "page": 45,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-45.png",
+      "file_sha256": "a5c85ea6b7d434753af7d7f6dce3bd2095dc3e9a897f1f46ede1f69b58c09da4",
+      "pixel_sha256": "42c0af9f7e1d17a8ba58eb21d1c2e1e9e836e9cf3655e3baeebec1e3371bc97d",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Part4 transcript complete, including final confirmation to bring the robot.",
+      "carry_forward_pixels_unchanged": true
+    },
+    {
+      "page": 46,
+      "image": "tmp\\may2027\\audit\\visual_snapshot_a604\\page-46.png",
+      "file_sha256": "bf3b9041d6053587cc5d79986d357538c11df9a9c379b30a4d3d4e54ce38b473",
+      "pixel_sha256": "266645324c9ee16461da2e7fe95b93cf4d80af3657ee950669069ebd0da03fa2",
+      "size": [
+        1061,
+        1500
+      ],
+      "viewed": true,
+      "result": "pass",
+      "finding": "Part5 full announcement complete, including final unusual-reading guidance.",
+      "carry_forward_pixels_unchanged": true
+    }
+  ],
+  "spoken_text_completeness": [
+    {
+      "part": "part1",
+      "pages": [
+        41,
+        42
+      ],
+      "turns": 32,
+      "missing_turns": [],
+      "result": "pass"
+    },
+    {
+      "part": "part2",
+      "pages": [
+        43
+      ],
+      "turns": 12,
+      "missing_turns": [],
+      "result": "pass"
+    },
+    {
+      "part": "part4",
+      "pages": [
+        45
+      ],
+      "turns": 13,
+      "missing_turns": [],
+      "result": "pass"
+    },
+    {
+      "part": "part5",
+      "pages": [
+        46
+      ],
+      "turns": 6,
+      "missing_turns": [],
+      "result": "pass"
+    },
+    {
+      "part": "part3",
+      "pages": [
+        44
+      ],
+      "turns": 12,
+      "missing_turns": [],
+      "result": "pass"
+    }
+  ],
+  "material_visual_defects": [],
+  "optional_polish": [
+    {
+      "page": 32,
+      "issue": "Q8→Q9 answer-block spacing is tighter than adjacent transitions, without collision."
+    },
+    {
+      "page": 38,
+      "issue": "Q6→Q7 and Q7→Q8 answer-block spacing is tighter than adjacent transitions, without collision."
+    }
+  ],
+  "pending_after_source_change": [],
+  "status": "all22_assigned_pages_passed_final_visual_review;2_nonblocking_spacing_notes_recorded",
+  "final_pdf_sha256": "7510f032aef489873feb557c18a9628913a34b646ae296e5bc8c68a805d1f214",
+  "final_pdf_bytes": 25074135,
+  "final_listening_json_sha256": "188ad00dfead5f184e9d933c06f7ae475eb737509d993eb554d80ee10221a031",
+  "final_changed_pages_reinspected": [
+    27,
+    39,
+    44
+  ],
+  "final_unchanged_pages_carried_forward": [
+    24,
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    40,
+    41,
+    42,
+    43,
+    45,
+    46
+  ]
+}

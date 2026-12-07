@@ -1,0 +1,83 @@
+{
+  "scope": "May2027 Unit9 grammar, vocabulary and writing author review; no PDF or image-generation claim.",
+  "hashes": {
+    "grammar_writing.json": "f97c7a1d67f775432132aac4676dd290057e02689d29aa1b308edfd2571cdcb1",
+    "source_notes.json": "f7e8b83771db0e6d22312d547e41e8cfa3f6f32427b4a420d960459d677bb3df",
+    "grammar_notes_draft.json": "a55ac2091f5a194990cfe0872e39c03001ca51447716df5e9ff02f7843d20c2d"
+  },
+  "status": "author_checks_passed; independent content and rendered-page checks remain for parent",
+  "counts": {
+    "grammar_notes": 2,
+    "note_panels": 8,
+    "grammar_questions": 20,
+    "vocabulary": 40,
+    "weekly_counts": {
+      "1": 10,
+      "2": 10,
+      "3": 10,
+      "4": 10
+    },
+    "kinds_internal_only": {
+      "word": 24,
+      "phrase": 6,
+      "phrasal verb": 8,
+      "idiom": 2
+    },
+    "emails": 1,
+    "essays": 1,
+    "essay_wh_questions": 5,
+    "email_model_words": 80,
+    "essay_model_words": 120
+  },
+  "checks": [
+    {
+      "check": "Source alignment",
+      "result": "pass",
+      "evidence": "Unit9 printedpp113 and117 support the grammar. pp110-116 support the vocabulary and equipment-comparison theme. Six vocabulary items are marked as extensions. Writing format adaptation is explicit."
+    },
+    {
+      "check": "Grammar keys and constraints",
+      "result": "pass",
+      "evidence": "Q1-4 and7-8 specify tense; Q5-6 specify by/with; Q9-10 each have one replacement word; Q11-16 specify modal/passive infinitive/gerund forms; Q17-20 preserve meaning with stated constraints."
+    },
+    {
+      "check": "Alternatives",
+      "result": "pass",
+      "evidence": "Q17-19 retain agent/time with alternative adverb positions. General transformation acceptance note retains valid equivalent phrasing."
+    },
+    {
+      "check": "Vocabulary completeness and meanings",
+      "result": "pass",
+      "evidence": "All40 source candidates retained, four groups of10, unique headwords, concise Chinese glosses and original examples. No displayed PV/ID label in the word field."
+    },
+    {
+      "check": "Email task and model",
+      "result": "pass",
+      "evidence": "Model answers the choice, reasons and preparation request. 80 words including greeting/sign-off. Prompt body excludes greeting/sign-off so builder can place them correctly."
+    },
+    {
+      "check": "Essay task and model",
+      "result": "pass",
+      "evidence": "Five complete WH questions; 120-word model covers invention=automatic plant waterer, place=garden beside science room, users=club/caretaker, operation=sensor/pump/tank, benefits=weekends/water-saving."
+    },
+    {
+      "check": "Infographic text synchronisation",
+      "result": "pass",
+      "evidence": "Full grammar note content equals grammar_notes_draft.json exactly; no silent art-copy changes."
+    },
+    {
+      "check": "Rendered layout and actual image text",
+      "result": "pending_parent",
+      "evidence": "This author only supplied JSON. Parent must check rendered pages, line wrapping, spacing and image text."
+    }
+  ],
+  "builder_adaptation": [
+    "Render exactly two whole-page grammar note assets using the supplied keys.",
+    "Keep 20 grammar questions and four vocabulary weeks of ten items. Retain kind metadata internally but display no PV/ID/phrase labels or legend.",
+    "Writing planning page20; email page21; one essay task page22; plain ruled continuation page23. Do not duplicate the essay task or bubble map on the continuation.",
+    "The incoming email body is email.prompt only. Add its greeting and left-aligned sign-off separately; print the instruction as the exact single line provided.",
+    "The essays array contains exactly one essay with number2 and five complete WH questions. Do not reuse April wording about two essays.",
+    "Update answer keys and models to this file; display model word counts consistently with the documented counting method."
+  ],
+  "material_defects_remaining": []
+}
