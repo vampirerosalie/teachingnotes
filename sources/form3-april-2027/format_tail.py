@@ -82,20 +82,9 @@ for q,h in zip(qs,heights):
 
 # The writing content is the user-requested change from emails to essays.
 # Keep both essay bubble maps and add one plain ruled continuation page per task.
-tail_page('Essay Writing - Planning your answer','Writing')
-tail_instruction('Use the notes to develop an essay of about 120 words.')
-rect(44,109,507,145,colors.HexColor('#f5f5f5'),lw=.7)
-paragraph('Build a paragraph',56,121,483,14,19,'TNR-B')
-for y,tx in [(151,'Point: introduce an event or an activity.'),(182,'Develop: explain what happened or why it matters.'),(213,'Detail: add an action, feeling, reason or example.')]:
-    paragraph(tx,56,y,483,13,19)
-paragraph('Compare these two ways of developing an idea:',44,279,507,13,19,'TNR-B')
-paragraph('A short point: I was worried when the lights went out.',44,316,507,13,20)
-paragraph('A developed point: I was worried when the lights went out because I could not see my sister. Then I heard her voice beside me and felt calmer.',44,354,507,13,22)
-rect(44,441,507,282,None,lw=.7)
-paragraph('Before you write',57,456,480,14,19,'TNR-B')
-for y,tx in [(494,'Read all five questions and choose relevant details.'),(536,'Write a few keywords for each paragraph.'),(578,'Link ideas using because, so, before or if when suitable.'),(620,'Check that pronouns, verb forms and punctuation are clear.')]:
-    paragraph(tx,57,y,480,13,20)
-paragraph('The next two tasks are essays. They do not need an email greeting or sign-off.',57,669,480,12.5,18,'TNR-I')
+# The standalone writing-planning lesson is omitted at the user's request.
+if G.get('metadata', {}).get('include_writing_planning_page', False):
+    raise ValueError('Standalone writing planning pages are disabled for this booklet')
 
 def essay_bubble_map(essay, top):
     """A central topic with five complete WH questions around it."""

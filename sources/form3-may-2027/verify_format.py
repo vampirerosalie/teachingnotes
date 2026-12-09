@@ -9,7 +9,6 @@ def main():
     raw=PDF.read_bytes();d=fitz.open(stream=raw,filetype='pdf')
     index=json.loads((BASE/'page_index.json').read_text(encoding='utf-8'))
     log=json.loads((BASE/'layout_log.json').read_text(encoding='utf-8'))
-    contract=json.loads((BASE/'audit/mother_format_contract.json').read_text(encoding='utf-8'))
     R=json.loads((BASE/'reading.json').read_text(encoding='utf-8'))
     G=json.loads((BASE/'grammar_writing.json').read_text(encoding='utf-8'))
     errors=[];count=0;details={}
@@ -40,8 +39,9 @@ def main():
         bs=body_baselines(pn,size,top);gaps=[b-a for a,b in zip(bs,bs[1:])]
         check(bool(gaps) and min(gaps)>=minimum-.25,'body leading retained',{'page':pn,'minimum':minimum,'actual':min(gaps) if gaps else None})
 
-    check(len(d)==contract['scope']['expected_pages']==56,'56-page packet')
-    expected_groups=[(g.get('section'),g.get('title'),g['pages']) for g in contract['verification_page_groups']]
+    check(len(d)==G['metadata']['expected_pdf_pages']==55,'55-page packet')
+    expected_groups=[(g['section'],g['title'],g['pages']) for g in json.loads((BASE/'format_page_groups.json').read_text(encoding='utf-8'))]
+    check(all('planning your answer' not in p.get_text().lower() for p in d),'no standalone planning page')
     for section,title,want in expected_groups:check(pages(section,title)==want,'section page flow',[section,title,pages(section,title),want])
     for pn in range(1,len(d)+1):
         ss=spans(pn);foot=[s for s in ss if s['bbox'][1]>800]
@@ -99,7 +99,8 @@ def main():
         if images:
             b=images[0]['bbox'];check(close(b,(50,31,545,773.5),.5),'grammar infographic rectangle',[pn,b])
         check(d[pn-1].get_text().strip()==str(pn),'no added header on grammar art',pn)
-    for pn in [p['page'] for p in index if p['section'].startswith('Grammar practice')]:check(not rects(pn),'open grammar practice layout',pn)
+    from verify_grammar_spacing import visible_grammar_rectangles
+    for pn in [p['page'] for p in index if p['section'].startswith('Grammar practice')]:check(not visible_grammar_rectangles(d[pn-1],pn),'open grammar practice layout',pn)
 
     ep=one(title='QUESTION 1 - Email Writing')
     rect_check(ep,(44,100,551,255),'email incoming box')
@@ -155,6 +156,10 @@ def main():
         for top in (138,471):
             rect_check(pn,(x,top,x+248.64,top+296),'weekly vocabulary outer table')
             for k in range(11):line_check(pn,(x,top+26+k*27,x+248.64,top+26+k*27),'vocabulary row rule')
+
+    from verify_grammar_spacing import check_grammar_spacing
+    for item in check_grammar_spacing(d, BASE/'grammar_spacing_contract.json'):
+        check(item['pass'],item['check'],item.get('detail'))
 
     report={'status':'passed' if not errors else 'failed','checked_at_utc':datetime.now(timezone.utc).isoformat(),'pdf':PDF.name,'sha256':hashlib.sha256(raw).hexdigest(),'pages':len(d),'checks':count,'errors':errors,'scope':'Automated structural checks of actual PDF paths, text baselines, image placement and page index. Not a substitute for readable-scale visual review or semantic answer checking.'}
     (BASE/'format_checks.json').write_text(json.dumps(report,indent=2),encoding='utf-8')

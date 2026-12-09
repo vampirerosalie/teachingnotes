@@ -1,31 +1,76 @@
-# Form 3 English — April 2027
+# Form 3 English - April 2027
 
-Original practice for **Close-Up B1 Units 7–8**, continuing January 1–2, February 3–4 and March 5–6. This is the teacher's monthly sequence, not a claim about an official national pacing calendar.
+Current revision: **48 pages**, dated 2026-12-09. The standalone `Writing - Planning your answer` / `Essay Writing - Planning your answer` page was removed at the user's request. Actual writing questions, their five-WH bubble maps, and ruled continuation pages remain. Later printed page numbers are consecutive.
 
-The 49-page PDF preserves the approved exam mother format: 12 integrated illustrated Part 1 stimuli, boxed error passage and fact file, paraphrased reading questions, mixed Part 4 blanks, two full-sized Part 5 passages with separate A–H boxes, 4 illustrated grammar pages, 20 grammar exercises, 40 bilingual vocabulary entries including phrasal verbs and idioms, 2 guided essays with five WH-question bubbles and separate ruled continuation pages, 25 listening questions, keys, models and complete transcripts.
+The removal and footer renumbering preserve every retained page body exactly.
 
-## Source and review
+## Current sources and verification
 
-`source_notes.json` records textbook/SoW references and adaptations. `format_requirements.json` and `audit/mother_format_contract.json` record the mother layout. The four grammar note pages cover core and extension grammar without shrinking the reference page size.
+`grammar_writing.json` sets `metadata.include_writing_planning_page` to false; `format_tail.py` omits the standalone page and rejects re-enabling it. Task-level `planning` fields remain editorial task guidance, not a printed standalone lesson. `page_index.json`, `format_page_groups.json`, `layout_log.json`, and `asset_manifest.json` describe this current revision. `planning_removal_revision.json` records its hash and the old-to-new page mapping.
 
-`reading.json`, `grammar_writing.json`, and `listening.json` are the content source. The dated audit files distinguish original-author review from independent review, first-build findings from final checks, and script checks from audio checks. `ten_checks.json` is the final PDF delivery checklist; `master_checks.json`, `format_checks.json`, and the render manifest identify the exact checked artifact.
+Earlier `audit/`, `ten_checks.json`, and other pre-removal reports keep their original hashes. They are historical evidence only. Do not use an old page count or a previous hash as proof of this revision. The current verifiers are `verify_master.py` and `verify_format.py`; they no longer require a planning page. Rendering and readable-scale inspection remain necessary after a rebuild.
 
 ## Restore and build
 
-1. Download the PDF named in `delivery.json` into this directory.
-2. With Python, install `reportlab pymupdf pillow`.
-3. Run `python restore_assets.py`. This recovers the 17 exact illustration pixel arrays from the verified PDF; no images need to be regenerated.
-4. On Windows with Times New Roman and SimSun installed, run `python build_pdf.py`.
-5. Run `python verify_master.py` and `python verify_format.py`, render with Poppler and inspect all pages before publishing any revision.
+Use Python with `reportlab`, `pymupdf`, and `pillow`, and the licensed Times New Roman and SimSun fonts expected by `build_pdf.py`.
 
-The original verified PDF hash can change on a rebuild because PDF creation metadata changes; image pixels, source content and layout are the reproducible parts. A revised PDF requires a fresh manifest and visual review. Fonts are not redistributed.
+1. Place the exact current delivered PDF beside these files as `Form_3_English_April_2027_Units_7_8.pdf`. Its SHA-256 must match `asset_manifest.json`.
+2. Run `python -X utf8 restore_assets.py --check-only` to verify its 17 embedded production images without writing files.
+3. Run `python -X utf8 restore_assets.py` to recover images into `assets/`.
+4. Preserve the canonical PDF if needed, then run `python -X utf8 build_pdf.py`. The builder overwrites its output and regenerates `page_index.json` and `layout_log.json`.
+5. Run `python -X utf8 verify_master.py` and `python -X utf8 verify_format.py`. A rebuild has its own metadata/hash; the master check refreshes its image manifest after successful source and content checks. Render the rebuilt PDF with Poppler and inspect all pages before publication.
 
-## Listening audio status
+No audio is changed by this revision. Refer to the library's existing audio entry; old source audio-status text does not describe the current publication. Cloud copies are canonical; large local PDFs and renders can be cleared after cloud verification.
 
-The complete April listening exercises, answers and scripts are included. **No April MP3 has been generated or verified yet.** The user-approved February/March recordings were recently replaced from another chat; their actual synthesis settings could not be verified from the repository, and a filename or revision label is not evidence of the complete voice configuration. This April delivery does not alter those approved recordings or claim their voices were reproduced.
+## Current page index
 
-## R2 content revision — 2026-12-06
-
-The supplied review has been implemented in Reading Parts 1, 2 and 5 and Listening Parts 1–5. See `REVISION_R2.md` for the page-level changes. The 49-page mother layout and image pixels are preserved; gap labels stay with their answer lines.
-
-Current evidence: `audit/revision_independent_review.json`, `audit/revision_render_manifest.json`, `audit/revision_visual_reading.json`, `audit/revision_visual_listening.json`, and `audit/revision_drive_verified.json`. Twenty-one changed pages were inspected at readable scale; the other 28 have exactly the same pixels as the previously inspected revision. Historical audit files retain their original hashes and must not be presented as new R2 inspections. At commit preparation, Drive is verified and GitHub deployment is pending.
+| Page | Material |
+|---|---|
+| 1 | PART 1 |
+| 2 | PART 1 |
+| 3 | PART 1 |
+| 4 | PART 1 |
+| 5 | PART 1 |
+| 6 | PART 1 |
+| 7 | PART 2 |
+| 8 | PART 3 |
+| 9 | Reading Part 3 - Fact file |
+| 10 | PART 4 |
+| 11 | Reading Part 4 - Questions |
+| 12 | PART 5 |
+| 13 | Reading Part 5 - Sentences A-H |
+| 14 | PART 5 |
+| 15 | Reading Part 5 - Sentences A-H |
+| 16 | Grammar notes |
+| 17 | Grammar notes |
+| 18 | Grammar notes |
+| 19 | Grammar notes |
+| 20 | Grammar practice |
+| 21 | Grammar practice continued |
+| 22 | QUESTION 1 - Essay Writing |
+| 23 | Writing continuation - Question 1 |
+| 24 | QUESTION 2 - Essay Writing |
+| 25 | Writing continuation - Question 2 |
+| 26 | Listening - PART 1 |
+| 27 | Listening |
+| 28 | Listening |
+| 29 | Listening |
+| 30 | Listening |
+| 31 | Listening |
+| 32 | Vocabulary and spelling |
+| 33 | PART 1 - Answers and explanations |
+| 34 | PART 1 - Answers and explanations |
+| 35 | PART 2 - Answers |
+| 36 | PART 3 - Answers |
+| 37 | Grammar practice - Answers |
+| 38 | Grammar practice - Answers |
+| 39 | Essay writing models |
+| 40 | Listening - Answers and explanations |
+| 41 | Listening - Answers and explanations |
+| 42 | Listening - Answers and explanations |
+| 43 | Listening - PART 1 transcript |
+| 44 | Listening transcript |
+| 45 | Listening - PART 2 transcript |
+| 46 | Listening - PART 3 transcript |
+| 47 | Listening - PART 4 transcript |
+| 48 | Listening - PART 5 transcript |

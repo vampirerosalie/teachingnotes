@@ -1,0 +1,14 @@
+[
+  {
+    "script": "verify_master.py",
+    "returncode": 0,
+    "stdout": "{\"status\": \"passed\", \"checked_at_utc\": \"2026-12-09T02:48:44.737929+00:00\", \"pdf\": \"Form_3_English_May_2027_Unit_9.pdf\", \"bytes\": 34757300, \"sha256\": \"5f20e10d50fc4f8a96799cf5d455305e763817f8cf48d9d5c57c85c850d37815\", \"pages\": 55, \"check_count\": 1535, \"errors\": [], \"fonts\": [\"SimSun-0\", \"TimesNewRomanPS-BoldMT\", \"TimesNewRomanPS-ItalicMT\", \"TimesNewRomanPSMT\"], \"text_overlap_count\": 0, \"max_logged_text_bottom\": 784.0, \"recoverable_images\": 19, \"reading_primary_answers_checked_in_passages\": 20, \"vocabulary_items\": 40, \"vocabulary_kinds\": {\"word\": 24, \"phrase\": 6, \"phrasal verb\": 8, \"idiom\": 2}, \"cjk_glyph_spans_checked\": 44, \"grammar_items\": 44, \"essay_model_word_counts\": [120], \"listening_items\": 25, \"transcript_utterances_checked\": 75, \"scope\": \"Automated source/extracted-text/log-geometry/font/image-integrity checks only. No image-text proofreading, semantic uniqueness, paraphrase quality, audio matching or human visual-inspection claim.\"}\n",
+    "stderr": ""
+  },
+  {
+    "script": "verify_format.py",
+    "returncode": 0,
+    "stdout": "{\"status\": \"passed\", \"checked_at_utc\": \"2026-12-09T02:48:59.185366+00:00\", \"pdf\": \"Form_3_English_May_2027_Unit_9.pdf\", \"sha256\": \"5f20e10d50fc4f8a96799cf5d455305e763817f8cf48d9d5c57c85c850d37815\", \"pages\": 55, \"checks\": 733, \"errors\": [], \"scope\": \"Automated structural checks of actual PDF paths, text baselines, image placement and page index. Not a substitute for readable-scale visual review or semantic answer checking.\"}\n",
+    "stderr": ""
+  }
+]

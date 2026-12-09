@@ -1,0 +1,20 @@
+[
+  {
+    "script": "restore_assets.py",
+    "returncode": 0,
+    "stdout": "{\"status\": \"restored\", \"pages\": 48, \"images\": 17, \"pdf_sha256\": \"30d08b02e6c331561934823415c9abd197a278ba50c06305c73ed941a4bad2bf\"}\n",
+    "stderr": ""
+  },
+  {
+    "script": "verify_master.py",
+    "returncode": 0,
+    "stdout": "{\"status\": \"passed\", \"checked_at_utc\": \"2026-12-09T02:41:53.479286+00:00\", \"pdf\": \"Form_3_English_April_2027_Units_7_8.pdf\", \"bytes\": 50315194, \"sha256\": \"30d08b02e6c331561934823415c9abd197a278ba50c06305c73ed941a4bad2bf\", \"pages\": 48, \"check_count\": 1351, \"errors\": [], \"fonts\": [\"SimSun-0\", \"TimesNewRomanPS-BoldMT\", \"TimesNewRomanPS-ItalicMT\", \"TimesNewRomanPSMT\"], \"text_overlap_count\": 0, \"max_logged_text_bottom\": 784.0, \"recoverable_images\": 17, \"reading_primary_answers_checked_in_passages\": 20, \"vocabulary_items\": 40, \"vocabulary_kinds\": {\"word\": 25, \"phrase\": 3, \"phrasal verb\": 9, \"idiom\": 3}, \"cjk_glyph_spans_checked\": 41, \"grammar_items\": 20, \"essay_model_word_counts\": [120, 121], \"listening_items\": 25, \"transcript_utterances_checked\": 66, \"scope\": \"Automated source/extracted-text/log-geometry/font/image-integrity checks only. No image-text proofreading, semantic uniqueness, paraphrase quality, audio matching or human visual-inspection claim.\"}\n",
+    "stderr": ""
+  },
+  {
+    "script": "verify_format.py",
+    "returncode": 0,
+    "stdout": "{\"status\": \"passed\", \"checked_at_utc\": \"2026-12-09T02:42:09.494150+00:00\", \"pdf\": \"Form_3_English_April_2027_Units_7_8.pdf\", \"sha256\": \"30d08b02e6c331561934823415c9abd197a278ba50c06305c73ed941a4bad2bf\", \"pages\": 48, \"checks\": 512, \"errors\": [], \"scope\": \"Automated structural checks of actual PDF paths, text baselines, image placement and page index. Not a substitute for readable-scale visual review or semantic answer checking.\"}\n",
+    "stderr": ""
+  }
+]

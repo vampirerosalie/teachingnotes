@@ -1,0 +1,36 @@
+{
+  "status": "prepared",
+  "scope": "Only prepared copies; originals and PDFs untouched. Grammar helper verified separately.",
+  "months": [
+    {
+      "month": "march",
+      "source": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\march_revision",
+      "output": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\source_patches\\march",
+      "standalone_data_removed": false,
+      "expected_pdf_pages": 46,
+      "question_and_writing_task_objects_preserved": true,
+      "source_file_sha256": "ab3d90028a2962aee7f32f7e1abeb35cec6436c329e7e22c49d68aadb4412c95",
+      "data_file_sha256": "f1885d03ad444c64e2e595796c0b4f65e07526b88960c265ecbbc5a14f460d93"
+    },
+    {
+      "month": "april",
+      "source": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\april2027",
+      "output": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\source_patches\\april",
+      "standalone_data_removed": true,
+      "expected_pdf_pages": 48,
+      "question_and_writing_task_objects_preserved": true,
+      "source_file_sha256": "5d1bcfe64891e39e8768df4d6238f8322c84399c9e054902b4768909f67e1336",
+      "data_file_sha256": "f1f83c95bc1414d085f5463a51d1573df6bc5fca5605cc678539aab2a7af9576"
+    },
+    {
+      "month": "may",
+      "source": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\may2027",
+      "output": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\source_patches\\may",
+      "standalone_data_removed": true,
+      "expected_pdf_pages": 55,
+      "question_and_writing_task_objects_preserved": true,
+      "source_file_sha256": "1aa3bcc9a85d37202a711a9baf4e8ad67b108ec742f40ef69ca6eac6b0d68fb7",
+      "data_file_sha256": "6e4e5458d090c13de4099a240922b767ddc28cc92d6c7a6b42b49696b22b7bc0"
+    }
+  ]
+}

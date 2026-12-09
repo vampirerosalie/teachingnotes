@@ -678,5 +678,9 @@
         "I have checked my paragraphs, verbs and word count."
       ]
     }
-  ]
+  ],
+  "metadata": {
+    "include_writing_planning_page": false,
+    "expected_pdf_pages": 46
+  }
 }

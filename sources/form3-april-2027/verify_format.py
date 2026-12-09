@@ -9,7 +9,6 @@ def main():
     raw=PDF.read_bytes();d=fitz.open(stream=raw,filetype='pdf')
     index=json.loads((BASE/'page_index.json').read_text(encoding='utf-8'))
     log=json.loads((BASE/'layout_log.json').read_text(encoding='utf-8'))
-    contract=json.loads((BASE/'audit/mother_format_contract.json').read_text(encoding='utf-8'))
     R=json.loads((BASE/'reading.json').read_text(encoding='utf-8'))
     G=json.loads((BASE/'grammar_writing.json').read_text(encoding='utf-8'))
     errors=[];count=0;details={}
@@ -40,17 +39,9 @@ def main():
         bs=body_baselines(pn,size,top);gaps=[b-a for a,b in zip(bs,bs[1:])]
         check(bool(gaps) and min(gaps)>=minimum-.25,'body leading retained',{'page':pn,'minimum':minimum,'actual':min(gaps) if gaps else None})
 
-    check(len(d)==49,'49-page packet')
-    expected_groups=[
-      ('Reading Part 1',None,list(range(1,7))),('Reading Part 2',None,[7]),('PART 3',None,[8]),
-      ('Reading Part 3 - Fact file',None,[9]),('PART 4',None,[10]),('Reading Part 4 - Questions',None,[11]),
-      ('Reading Part 5',None,[12,14]),('Reading Part 5 - Sentences A-H',None,[13,15]),
-      ('Grammar notes',None,[16,17,18,19]),('Grammar practice',None,[20]),('Grammar practice continued',None,[21]),
-      (None,'Essay Writing - Planning your answer',[22]),(None,'QUESTION 1 - Essay Writing',[23]),(None,'QUESTION 2 - Essay Writing',[25]),
-      ('Writing continuation - Question 1',None,[24]),('Writing continuation - Question 2',None,[26]),
-      ('Listening Part 1',None,[27,28]),('Listening Part 2',None,[29]),('Listening Part 3',None,[30]),('Listening Part 4',None,[31]),('Listening Part 5',None,[32]),
-      ('Vocabulary',None,[33]),(None,'PART 1 - Answers and explanations',[34,35]),(None,'PART 2 - Answers',[36]),(None,'PART 3 - Answers',[37]),
-      (None,'Grammar practice - Answers',[38,39]),(None,'Essay writing models',[40]),(None,'Listening - Answers and explanations',[41,42,43]),('Transcripts',None,list(range(44,50)))]
+    check(len(d)==G['metadata']['expected_pdf_pages']==48,'48-page packet')
+    expected_groups=[(g['section'],g['title'],g['pages']) for g in json.loads((BASE/'format_page_groups.json').read_text(encoding='utf-8'))]
+    check(all('planning your answer' not in p.get_text().lower() for p in d),'no standalone planning page')
     for section,title,want in expected_groups:check(pages(section,title)==want,'section page flow',[section,title,pages(section,title),want])
     for pn in range(1,len(d)+1):
         ss=spans(pn);foot=[s for s in ss if s['bbox'][1]>800]

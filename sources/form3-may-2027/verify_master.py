@@ -24,7 +24,7 @@ def spoken_norm(s):
 def main():
     if not PDF.is_file():raise FileNotFoundError('Build May PDF first: '+str(PDF))
     pdf_bytes=PDF.read_bytes();d=fitz.open(stream=pdf_bytes,filetype='pdf');R=read('reading.json');G=read('grammar_writing.json');L=read('listening.json')
-    log=read('layout_log.json');index=read('page_index.json');contract=read('audit/mother_format_contract.json')
+    log=read('layout_log.json');index=read('page_index.json')
     errors=[];check_count=0
     def check(ok,label,detail=None):
         nonlocal check_count
@@ -39,7 +39,7 @@ def main():
     texts={i+1:p.get_text() for i,p in enumerate(d)}
     def text(pn):return norm(texts[pn])
     digest=hashlib.sha256(pdf_bytes).hexdigest()
-    check(len(d)==contract['scope']['expected_pages']==56,'56 pages',len(d))
+    check(len(d)==G['metadata']['expected_pdf_pages']==55,'55 pages',len(d))
     check([p['page'] for p in index]==list(range(1,len(d)+1)),'index matches PDF')
     check('May 2027' in (d.metadata.get('title') or '') and 'Unit 9' in (d.metadata.get('title') or ''),'May PDF title')
     check([q['number'] for q in R['part1']]==list(range(1,13)),'Reading1-12')
@@ -72,7 +72,7 @@ def main():
     check(len(pages(section='Grammar notes'))==6 and all(len(n['sections'])==4 for n in G['grammar_notes']),'six grammar pages/four panels each')
     check([q['number'] for q in G['grammar_practice']]==list(range(1,45)),'grammar1-44')
     grammar_key_pages=pages(title='Grammar practice - Answers')
-    key_splits=contract['sections']['grammar_practice']['split']
+    key_splits=[10,10,8,8,8]
     check(key_splits==[10,10,8,8,8] and len(grammar_key_pages)==len(key_splits),'five grammar answer pages in 10/10/8/8/8 split')
     key_page_by_number={};offset=0
     for pn,amount in zip(grammar_key_pages,key_splits):
@@ -106,7 +106,8 @@ def main():
         check(len(e['notes'])==5 and all(re.match(r'^(What|Where|Who|How|Why|When)\b.+\?$',q) for q in e['notes']),'five full WH questions',e['number'])
         pn=one(title='QUESTION '+str(e['number'])+' - Essay Writing')
         for q in e['notes']:check(norm(q) in text(pn),'WH prompt printed',q)
-    check('five question bubbles' in text(one(title='Writing - Planning your answer')),'planning five questions')
+    check(all('planning your answer' not in text(pn) for pn in texts),'no standalone planning page')
+    check(not G.get('metadata',{}).get('include_writing_planning_page',False),'planning page disabled')
     em=G['email'];count=len(em['model'].split())
     check(count==em['model_word_count'] and 70<=count<=90,'email model about80 words',[count,em['model_word_count']])
     check(norm(em['model']) in text(model_page),'complete email model printed')
@@ -176,7 +177,9 @@ def main():
         if h in by_hash:assets.append({'file':name,'pixel_sha256':h,**by_hash[h]})
     report={'status':'passed' if not errors else 'failed','checked_at_utc':datetime.now(timezone.utc).isoformat(),'pdf':PDF.name,'bytes':PDF.stat().st_size,'sha256':digest,'pages':len(d),'check_count':check_count,'errors':errors,'fonts':fonts,'text_overlap_count':len(overlaps),'max_logged_text_bottom':max(a['top']+a['h'] for a in log),'recoverable_images':len(assets),'reading_primary_answers_checked_in_passages':reading_count,'vocabulary_items':len(G['vocabulary']),'vocabulary_kinds':dict(kinds),'cjk_glyph_spans_checked':cjk_count,'grammar_items':len(G['grammar_practice']),'essay_model_word_counts':counts,'listening_items':len(answers),'transcript_utterances_checked':len(utterances),'scope':'Automated source/extracted-text/log-geometry/font/image-integrity checks only. No image-text proofreading, semantic uniqueness, paraphrase quality, audio matching or human visual-inspection claim.'}
     (BASE/'master_checks.json').write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding='utf-8')
-    if not errors:(BASE/'asset_manifest.json').write_text(json.dumps({'pdf_sha256':digest,'pages':len(d),'image_count':len(assets),'assets':assets},indent=2),encoding='utf-8')
+    for a in assets:
+        a['pages']=[pn for pn,p in enumerate(d,1) if any(im[0]==a['xref'] for im in p.get_images(full=True))]
+    if not errors:(BASE/'asset_manifest.json').write_text(json.dumps({'pdf_sha256':digest,'pdf_name':PDF.name,'pages':len(d),'image_count':len(assets),'assets':assets},indent=2),encoding='utf-8')
     print(json.dumps(report,ensure_ascii=False))
     if errors:raise SystemExit(1)
 

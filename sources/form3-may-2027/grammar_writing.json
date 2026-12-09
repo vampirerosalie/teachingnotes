@@ -1248,59 +1248,49 @@
       "curriculum_adaptation": "Original approximately 120-word guided essay adapting Unit9 technology, equipment choices and explaining reasons. The textbook Unit9 writing pages teach sentence transformation, so this is a requested format adaptation, not a reproduction."
     }
   ],
-  "writing_planning": {
-    "title": "Writing - Planning your answer",
-    "instruction": "Plan a short reply for the email and clear paragraphs for the essay.",
-    "point_reason_detail": [
-      "Point: give your choice or introduce your invention.",
-      "Reason: explain how it meets a need.",
-      "Detail: add a useful action, example or result."
-    ],
-    "short_point": "I would choose a laptop.",
-    "developed_point": "I would choose a laptop because its keyboard makes a long book list easier to update. We can use it to design the posters too.",
-    "checklist": [
-      "Email: answer every request and give relevant reasons.",
-      "Email: include a friendly greeting and sign-off; aim for about 80 words.",
-      "Essay: use all five guiding questions and group related ideas.",
-      "Essay: write about 120 words; check links, verb forms and punctuation."
-    ],
-    "footer_note": "Use an email greeting and sign-off only for Task 1. Task 2 is an essay.",
-    "tasks": [
-      {
-        "number": 1,
-        "format": "Email",
-        "target_words": 80,
-        "order": "Greeting → choice and reasons → preparation → sign-off"
-      },
-      {
-        "number": 2,
-        "format": "Essay",
-        "target_words": 120,
-        "order": "Invention and place → users and operation → benefits"
-      }
-    ]
-  },
   "metadata": {
     "month": "May",
     "year": 2027,
     "units": [
       9
     ],
-    "expected_pdf_pages": 46,
+    "expected_pdf_pages": 55,
     "grammar_art_keys": [
       "u9_passive_core",
-      "u9_passive_extension"
+      "u9_passive_extension",
+      "future_choices",
+      "future_time_forms",
+      "imagined_situations",
+      "conditions_unless"
     ],
     "source_notes": "source_notes.json",
     "provenance": "Original teaching explanations, practice, examples and writing models aligned to Unit9. May is a pacing choice; Units10 and11 remain in the Form3 scheme of work.",
     "builder_changes": [
-      "Render exactly two whole-page grammar note assets using the supplied keys.",
-      "Keep 20 grammar questions and four vocabulary weeks of ten items. Retain kind metadata internally but display no PV/ID/phrase labels or legend.",
-      "Writing planning page20; email page21; one essay task page22; plain ruled continuation page23. Do not duplicate the essay task or bubble map on the continuation.",
+      "Render all six whole-page grammar note assets using the supplied keys.",
+      "Keep all 44 grammar questions in chunks of 10, 10, 8, 8 and 8. Retain four vocabulary weeks of ten items; no displayed PV/ID/phrase labels or legend.",
+      "Do not render a standalone writing planning page. Email is page27; the essay task is page28 and its plain ruled continuation is page29. Do not duplicate the essay task or bubble map on the continuation.",
       "The incoming email body is email.prompt only. Add its greeting and left-aligned sign-off separately; print the instruction as the exact single line provided.",
       "The essays array contains exactly one essay with number2 and five complete WH questions. Do not reuse April wording about two essays.",
       "Update answer keys and models to this file; display model word counts consistently with the documented counting method."
-    ]
+    ],
+    "include_writing_planning_page": false,
+    "grammar_practice_layout": {
+      "font": "TNR",
+      "font_size": 12.8,
+      "width": 507,
+      "inline_blank_leading": 32,
+      "other_leading": 18,
+      "first_baselines": [
+        130.8,
+        40.8,
+        114.8,
+        114.8,
+        114.8
+      ],
+      "last_content_baseline_limit": 778,
+      "minimum_inter_question_gap": 24,
+      "answer_line_spacing": 31
+    }
   },
   "teacher_aid": {
     "grammar_transformations_acceptance": "For Questions17-20, also accept grammatical rewrites that use the required form and preserve the meaning. Questions17-19 require the original agent and time. Accept normal changes in adverb position and sentence-final punctuation.",

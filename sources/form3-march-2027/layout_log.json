@@ -1,0 +1,6322 @@
+[
+  {
+    "page": 1,
+    "x": 42,
+    "top": 28,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 1"
+  },
+  {
+    "page": 1,
+    "x": 42,
+    "top": 55,
+    "w": 511.28,
+    "h": 17,
+    "text": "Read each text. Choose the best answer A, B or C."
+  },
+  {
+    "page": 1,
+    "x": 42,
+    "top": 322.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "1. Which resident has followed the notice correctly?"
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 348.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Lina leaves her shoe rack outside her front door until the entrance hall is ready to use again."
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 368.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Adam takes his bicycle into his flat on Friday and returns the borrowed trolley as soon as he finishes."
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 388.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Ravi waits until Saturday morning to use the trolley because the stairs will still be open then."
+  },
+  {
+    "page": 1,
+    "x": 42,
+    "top": 687.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "2. Which message correctly passes on the arrangements?"
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 713.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  \"Arrive at nine-forty-five with the soft balls and go straight into the hall to prepare.\""
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 733.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  \"Arrive at nine-forty-five with the usual balls; the hall will be available from ten.\""
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 753.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  \"Arrive at nine-forty-five, use the soft balls and wait until ten before entering the hall.\""
+  },
+  {
+    "page": 2,
+    "x": 42,
+    "top": 278.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "3. Which pair of visits can Farah complete?"
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 304.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Birch at 2.15, followed by Cedar at 3.00."
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 324.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Willow at 2.30, followed by Cedar at 3.00."
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 344.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Cedar at 3.00, followed by Willow at 3.30."
+  },
+  {
+    "page": 2,
+    "x": 42,
+    "top": 643.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "4. Which activity should the club choose under its rule?"
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 669.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Badminton, because it attracted the largest group and had the lowest equipment cost."
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 689.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Table tennis, because it meets both requirements and costs less than the other qualifying activity."
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 709.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Floorball, because beginners rated it more highly than the other two activities."
+  },
+  {
+    "page": 3,
+    "x": 42,
+    "top": 278.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "5. Why does Leena prefer to adjust her current desk first?"
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 304.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  She wants to keep a quieter study place while reducing the difficulty caused by the sunlight."
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 324.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  She expects her father's work calls to finish before she needs the living-room table."
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 344.0,
+    "w": 496.28,
+    "h": 32,
+    "text": "C  She believes closing the bedroom curtains will make her existing desk more comfortable than a shared table."
+  },
+  {
+    "page": 3,
+    "x": 42,
+    "top": 643.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "6. What should Nabil do if no club assistant is available at five?"
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 669.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Leave the rackets at reception and collect his deposit when the equipment desk reopens."
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 689.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Keep the rackets safely overnight and return them when an assistant can refund the deposit."
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 709.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Use the return cupboard by five and come back for his deposit after the rackets have been checked."
+  },
+  {
+    "page": 4,
+    "x": 42,
+    "top": 278.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "7. What changed the writer's view of Zain's suggestion?"
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 304.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Realising that Zain's version could finish sooner, leaving time for an additional activity."
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 324.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Seeing that pupils needed more time to learn the skill before attempting it on their own."
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 344.0,
+    "w": 496.28,
+    "h": 32,
+    "text": "C  Seeing that the revised arrangement increased participation without losing the purpose of the exercise."
+  },
+  {
+    "page": 4,
+    "x": 42,
+    "top": 643.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "8. How much must Hana's group pay when it arrives, before any deposit is returned?"
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 669.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  RM50"
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 689.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  RM30"
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 709.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  RM60"
+  },
+  {
+    "page": 5,
+    "x": 42,
+    "top": 278.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "9. For whom would the reviewer most likely recommend this table?"
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 304.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  A family needing a permanent dining space for several people in a small kitchen."
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 324.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Someone working at home who needs to make a shared space available again once they finish."
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 344.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  A child who likes to spread out large drawings and lean on the table while working."
+  },
+  {
+    "page": 5,
+    "x": 42,
+    "top": 643.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "10. What is Mum mainly considering when she suggests where to put the towels?"
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 669.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Making the shelf easier to reach without moving the model-making equipment."
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 689.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Keeping the room tidy enough for Auntie to unpack before the evening meal."
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 709.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Ensuring that Auntie can use a suitable seat comfortably during her stay."
+  },
+  {
+    "page": 6,
+    "x": 42,
+    "top": 278.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "11. Which plan follows the instructions if the walls are still damp on Sunday morning?"
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 304.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Leave the furniture in the store and hold the meeting in the library until the room is ready."
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 324.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Return the furniture carefully before the meeting, keeping every item away from the painted walls."
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 344.0,
+    "w": 496.28,
+    "h": 32,
+    "text": "C  Hold the meeting in the library but return the furniture so visitors can inspect the clubroom afterwards."
+  },
+  {
+    "page": 6,
+    "x": 42,
+    "top": 643.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "12. Which pupil can join the 10 a.m. session as arranged?"
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 669.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  A thirteen-year-old regular member who books on Thursday and arrives at 9.40 with a signed form."
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 689.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  A fourteen-year-old newcomer who books on Thursday and arrives at 9.40 with a signed form."
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 709.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  A fifteen-year-old newcomer who books on Thursday and arrives at 9.55 with a signed form."
+  },
+  {
+    "page": 7,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 2"
+  },
+  {
+    "page": 7,
+    "x": 42,
+    "top": 58,
+    "w": 511.28,
+    "h": 17,
+    "text": "Replace each numbered, underlined error with one correct word. Change only that word."
+  },
+  {
+    "page": 7,
+    "x": 42,
+    "top": 84,
+    "w": 511.28,
+    "h": 17,
+    "text": "Example 0: She play every day.  Answer: plays"
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 127,
+    "w": 485.28,
+    "h": 19,
+    "text": "An Afternoon Space"
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 151,
+    "w": 485.28,
+    "h": 93.07,
+    "text": "Our block [[13|have]] a small room beside the entrance that nobody uses after lunch. Last month, the residents decided to turn it into a place for quiet exercise. We are going [[14|too]] try the idea for six weeks before buying any new equipment. A neighbour who teaches movement classes offered to help us plan the sessions."
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 251.07,
+    "w": 485.28,
+    "h": 93.07,
+    "text": "If the weather [[15|stay]] dry, we will begin outside in the courtyard. If it rains, everyone will [[16|brings]] their own mat into the room. We will keep the entrance clear so people can still reach their flats. My sister suggested putting up [[17|an]] useful notice to explain where bags should go."
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 351.13,
+    "w": 485.28,
+    "h": 69.8,
+    "text": "Before the first session, the room was [[18|clean]] by a team of volunteers. There were too [[19|much]] broken chairs inside, so the caretaker arranged to remove them. We placed the remaining equipment [[20|careful]] against the wall and checked that the windows could open."
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 427.93,
+    "w": 485.28,
+    "h": 93.07,
+    "text": "We agreed to [[21|leaving]] enough time between groups for people to collect their things. Next Friday, the organisers will ask everyone for comments before they make [[22|them]] final decisions. They want to know whether the timetable suits both students and older residents. The room may be small, but we hope it can become a useful part of our home."
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 562,
+    "w": 22,
+    "h": 17,
+    "text": "13"
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 592,
+    "w": 22,
+    "h": 17,
+    "text": "14"
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 622,
+    "w": 22,
+    "h": 17,
+    "text": "15"
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 652,
+    "w": 22,
+    "h": 17,
+    "text": "16"
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 682,
+    "w": 22,
+    "h": 17,
+    "text": "17"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 562,
+    "w": 22,
+    "h": 17,
+    "text": "18"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 592,
+    "w": 22,
+    "h": 17,
+    "text": "19"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 622,
+    "w": 22,
+    "h": 17,
+    "text": "20"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 652,
+    "w": 22,
+    "h": 17,
+    "text": "21"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 682,
+    "w": 22,
+    "h": 17,
+    "text": "22"
+  },
+  {
+    "page": 8,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 3"
+  },
+  {
+    "page": 8,
+    "x": 42,
+    "top": 58,
+    "w": 511.28,
+    "h": 17,
+    "text": "Read the text and complete the fact file."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 102,
+    "w": 485.28,
+    "h": 19,
+    "text": "A Room for Everyone"
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 126,
+    "w": 485.28,
+    "h": 122.57,
+    "text": "The ground-floor room at Cedar Court had once been a meeting place, but it had become a store for broken furniture. Fifteen-year-old Sara suggested reopening it rather than building somewhere new. Her group spoke to households over three evenings. They had first planned a morning meeting, but this would have excluded several night-shift workers, who were usually asleep then. Residents wanted both a quiet reading area and somewhere for gentle exercise when it rained."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 262.57,
+    "w": 485.28,
+    "h": 122.57,
+    "text": "Before buying anything, the students marked possible areas on the floor with blue tape. They borrowed folding chairs and invited residents to try the layout. One person found the route from the entrance to the windows too narrow, so they moved the reading area. They also checked whether two people could pass each other when someone was seated. A clear route mattered more than another table. Testing first helped them avoid buying items that would prevent people from moving easily through the room."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 399.14,
+    "w": 485.28,
+    "h": 122.57,
+    "text": "The nearby library supplied books from its reading programmes. A furniture shop offered low cupboards cheaply, but these would have been difficult to move. The group chose wheeled shelves instead. They could divide the space during quiet sessions and roll back against the wall before exercise began. Neither activity needed a permanent claim on the whole space. The students checked that residents could move them safely without needing someone stronger to help each time."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 535.71,
+    "w": 485.28,
+    "h": 102.14,
+    "text": "A booking could last no more than two hours, including time for putting things away. This prevented one group from occupying the room all afternoon. The caretaker kept the key, while a timetable showed everyone which periods were free. Deliveries through the main entrance interrupted sessions, so suppliers were asked to use the side door. Clear labels then helped volunteers put the boxes away without disturbing the people already using the room."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 651.86,
+    "w": 485.28,
+    "h": 102.14,
+    "text": "After a month, the residents' committee agreed to organise repairs and replace damaged items. The students would continue collecting suggestions, but would not be responsible for every practical job. A helper could explain the booking system to anyone who found it confusing. Sara was pleased that the project had become part of everyday life. Expensive equipment had not made the room successful; testing how people would share it had."
+  },
+  {
+    "page": 9,
+    "x": 43,
+    "top": 30,
+    "w": 509,
+    "h": 17,
+    "text": "Complete the fact file. Use no more than three words and/or a number from the text."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 70,
+    "w": 265,
+    "h": 16,
+    "text": "A Room for Everyone"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 70,
+    "w": 216,
+    "h": 16,
+    "text": "Answer"
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 101,
+    "w": 265,
+    "h": 34,
+    "text": "Items that had prevented the old meeting room from being used"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 101,
+    "w": 216,
+    "h": 17,
+    "text": "23."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 161,
+    "w": 265,
+    "h": 17,
+    "text": "Length of the household consultation"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 161,
+    "w": 216,
+    "h": 17,
+    "text": "24."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 221,
+    "w": 265,
+    "h": 34,
+    "text": "Residents likely to be left out by a morning-only meeting"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 221,
+    "w": 216,
+    "h": 17,
+    "text": "25."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 281,
+    "w": 265,
+    "h": 34,
+    "text": "Temporary material used to show where each area might go"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 281,
+    "w": 216,
+    "h": 17,
+    "text": "26."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 341,
+    "w": 265,
+    "h": 17,
+    "text": "Organisation that provided the reading material"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 341,
+    "w": 216,
+    "h": 17,
+    "text": "27."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 401,
+    "w": 265,
+    "h": 34,
+    "text": "Storage chosen so that the room could be rearranged between activities"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 401,
+    "w": 216,
+    "h": 17,
+    "text": "28."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 461,
+    "w": 265,
+    "h": 17,
+    "text": "Maximum length of one group's reservation"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 461,
+    "w": 216,
+    "h": 17,
+    "text": "29."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 521,
+    "w": 265,
+    "h": 17,
+    "text": "Person who looked after the key between sessions"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 521,
+    "w": 216,
+    "h": 17,
+    "text": "30."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 581,
+    "w": 265,
+    "h": 34,
+    "text": "Entrance selected to reduce disruption when supplies arrived"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 581,
+    "w": 216,
+    "h": 17,
+    "text": "31."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 641,
+    "w": 265,
+    "h": 34,
+    "text": "Group that would keep the reopened room in good condition"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 641,
+    "w": 216,
+    "h": 17,
+    "text": "32."
+  },
+  {
+    "page": 10,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 4"
+  },
+  {
+    "page": 10,
+    "x": 42,
+    "top": 58,
+    "w": 511.28,
+    "h": 17,
+    "text": "Read the article and answer Questions 33-42."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 100,
+    "w": 485.28,
+    "h": 19,
+    "text": "A Place in the Relay"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 124,
+    "w": 485.28,
+    "h": 87.7,
+    "text": "When Nadia moved farther from school, she thought she would have to leave the relay team. Her bus left at four, while training finished at half past four. Running alone near home would not help her practise passing the baton with Maya. Rather than dropping out, she explained the problem to her teacher."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 225.7,
+    "w": 485.28,
+    "h": 87.7,
+    "text": "Maya was hesitant about practising at lunchtime. The courtyard was shorter than the track, and pupils crossed it to reach the canteen. The school caretaker showed them a clear strip beside the garden. After checking with their teacher, he drew a chalk line to mark the start. They could practise the handover there without trying to run a complete race."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 327.41,
+    "w": 485.28,
+    "h": 153.48,
+    "text": "At first, Nadia waited until Maya called her name before she began moving. Maya was already too close, so both girls had to slow down. They tried again with an agreed signal. Nadia realised that timing mattered more than speed. They changed one thing at a time so they could see which adjustment helped. When classmates stopped nearby, she became so worried about being watched that she kept looking behind her. Their teacher approved an earlier, quieter practice time. Soon Nadia could keep her eyes ahead and trust Maya to place the baton in her hand."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 494.89,
+    "w": 485.28,
+    "h": 131.56,
+    "text": "Three weeks later, a change to the bus timetable created another difficulty. The school meet was on Saturday, when Nadia's usual service would finish before the last race. She did not want the team to rearrange the programme for her. Her mother contacted a neighbour who worked near the school. He agreed to collect Nadia on his way home, after checking the arrangement with her mother. She wrote down the collection point and made sure both adults had each other's number."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 640.44,
+    "w": 485.28,
+    "h": 131.56,
+    "text": "On the day, their handover went smoothly, but another teammate dropped the baton. Nadia thought their practice had been wasted. Then she saw Maya encouraging the runner to continue. Nadia joined in, and the team completed the race. Finishing together mattered more to her than their position on the results board. Afterwards, she described how they had adapted their training to a different space and timetable. Winning still mattered, but staying in the team had taught her to find another way when the usual one was unavailable."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 29,
+    "w": 507,
+    "h": 17,
+    "text": "Complete the sentences or answer the questions."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 46,
+    "w": 507,
+    "h": 17,
+    "text": "Use no more than five words and/or a number from the text."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 82,
+    "w": 507,
+    "h": 18,
+    "text": "33. Why could Nadia no longer stay until the normal end of training?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 147,
+    "w": 507,
+    "h": 18,
+    "text": "34. Who identified an alternative practice area for the girls?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 212,
+    "w": 507,
+    "h": 18,
+    "text": "35. What showed the girls where their practice run could begin?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 295,
+    "w": 507,
+    "h": 19.0,
+    "text": "36. At first, Nadia did not start moving until _____."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 342,
+    "w": 507,
+    "h": 18,
+    "text": "37. What made Nadia repeatedly turn to look behind her?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 425,
+    "w": 507,
+    "h": 38.0,
+    "text": "38. A later alteration to _____ made travelling home after the school meet difficult."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 472,
+    "w": 507,
+    "h": 18,
+    "text": "39. Who agreed to take Nadia home after the event?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 555,
+    "w": 507,
+    "h": 38.0,
+    "text": "40. By the end of the race, Nadia valued _____ more than the team's final placing."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 635,
+    "w": 507,
+    "h": 17,
+    "text": "Find one word in the article for each meaning below."
+  },
+  {
+    "page": 11,
+    "x": 49,
+    "top": 673,
+    "w": 336,
+    "h": 16,
+    "text": "Meaning"
+  },
+  {
+    "page": 11,
+    "x": 395,
+    "top": 673,
+    "w": 151,
+    "h": 16,
+    "text": "Word"
+  },
+  {
+    "page": 11,
+    "x": 49,
+    "top": 695,
+    "w": 336,
+    "h": 17,
+    "text": "41. unsure about taking action"
+  },
+  {
+    "page": 11,
+    "x": 395,
+    "top": 695,
+    "w": 151,
+    "h": 0,
+    "text": ""
+  },
+  {
+    "page": 11,
+    "x": 49,
+    "top": 739,
+    "w": 336,
+    "h": 17,
+    "text": "42. changed something to suit new conditions"
+  },
+  {
+    "page": 11,
+    "x": 395,
+    "top": 739,
+    "w": 151,
+    "h": 0,
+    "text": ""
+  },
+  {
+    "page": 12,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 5"
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 60,
+    "w": 507,
+    "h": 17,
+    "text": "Choose from sentences A-H to fill gaps 43-48. There are two extra sentences."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 96,
+    "w": 507,
+    "h": 21,
+    "text": "The Room on the Plan"
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 130,
+    "w": 507,
+    "h": 101.6,
+    "text": "Before we moved into our new flat, I copied a bedroom layout from a website. It had a large desk by the window and two wide beds. My brother looked at my drawing, then at the measurements Mum had written down. [[43]] The room we would share was long and narrow, so the arrangement on my page could not simply be transferred into it."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 244.6,
+    "w": 507,
+    "h": 101.6,
+    "text": "We cut small paper shapes for the furniture and placed them on a larger sheet. [[44]] Moving the desk to the other wall opened a clear route to the door, but left room for only one chair. I thought this meant my brother would need to study elsewhere. He pointed out that his homework time was usually earlier than mine."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 359.2,
+    "w": 507,
+    "h": 76.2,
+    "text": "[[45]] We made a weekly plan and left a drawer for each person's books. We also agreed that either of us could ask to change a time when a project needed longer. The desk no longer had to belong permanently to one person."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 448.4,
+    "w": 507,
+    "h": 101.6,
+    "text": "Grandma noticed something else when she visited. She wanted to sit by the window, but our model left little space between the beds. [[46]] We shifted one bed and tried walking through the real room with a chair in place. The new route worked without losing the storage underneath. We had to think beyond the needs of the two people sharing it."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 563.0,
+    "w": 507,
+    "h": 101.6,
+    "text": "After moving day, the room looked less impressive than the picture I had copied. [[47]] We could both reach our things, open the door fully and put away our bags. When my brother later needed a wider surface for a model, we used a folding board over the desk for that afternoon."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 677.6,
+    "w": 507,
+    "h": 50.8,
+    "text": "[[48]] I kept the paper furniture in an envelope rather than throwing it away. We would probably need it again as our routines changed."
+  },
+  {
+    "page": 13,
+    "x": 44,
+    "top": 30,
+    "w": 507,
+    "h": 17,
+    "text": "Sentences A-H"
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 75,
+    "w": 20,
+    "h": 18,
+    "text": "A"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 75,
+    "w": 456,
+    "h": 18,
+    "text": "Our disagreement was really about when, rather than where, we would study."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 124,
+    "w": 20,
+    "h": 18,
+    "text": "B"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 124,
+    "w": 456,
+    "h": 18,
+    "text": "We checked whether smaller beds would leave room for two separate work areas."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 173,
+    "w": 20,
+    "h": 18,
+    "text": "C"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 173,
+    "w": 456,
+    "h": 18,
+    "text": "Leaving space for another change turned out to be part of the design."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 222,
+    "w": 20,
+    "h": 18,
+    "text": "D"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 222,
+    "w": 456,
+    "h": 18,
+    "text": "I had not checked whether the room shown had the same proportions as ours."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 271,
+    "w": 20,
+    "h": 18,
+    "text": "E"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 271,
+    "w": 456,
+    "h": 18,
+    "text": "We could test an alternative without having to lift anything heavy."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 320,
+    "w": 20,
+    "h": 18,
+    "text": "F"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 320,
+    "w": 456,
+    "h": 18,
+    "text": "The needs of someone who did not sleep there had not entered our discussion."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 369,
+    "w": 20,
+    "h": 18,
+    "text": "G"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 369,
+    "w": 456,
+    "h": 18,
+    "text": "By then, ease of use had become more important to us than appearance."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 418,
+    "w": 20,
+    "h": 18,
+    "text": "H"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 418,
+    "w": 456,
+    "h": 18,
+    "text": "We decided to choose the storage units before working out where the beds should go."
+  },
+  {
+    "page": 14,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 5"
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 60,
+    "w": 507,
+    "h": 17,
+    "text": "Choose from sentences A-H to fill gaps 49-54. There are two extra sentences."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 96,
+    "w": 507,
+    "h": 21,
+    "text": "A Different Kind of Progress"
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 130,
+    "w": 507,
+    "h": 101.6,
+    "text": "Our badminton club used to end every practice with a short match. I usually won against Ben, so I assumed I was improving faster. Then our coach asked us to keep one simple record: how many times we could return the shuttle to a partner without stopping. [[49]] My best run was seven, while Ben's was nearly three times as long."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 244.6,
+    "w": 507,
+    "h": 101.6,
+    "text": "I argued that a match was different. A difficult shot could win a point even if my partner could not reach it. The coach agreed, but asked what happened when an opponent returned that shot. [[50]] I often had no plan for the next return because I had expected the point to be over."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 359.2,
+    "w": 507,
+    "h": 101.6,
+    "text": "For the next week, Ben and I worked towards a shared target. We had to keep an exchange going twenty times. [[51]] At first I hit harder whenever we approached the target, and the shuttle landed beyond Ben. We started again from zero, with neither of us able to improve the total alone."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 473.8,
+    "w": 507,
+    "h": 76.2,
+    "text": "Ben suggested that I aim for an area he could reach comfortably. I worried that this would make the exercise too easy. [[52]] It required me to control where the shuttle went instead of simply sending it over the net. By the fourth session, we reached our target twice."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 563.0,
+    "w": 507,
+    "h": 76.2,
+    "text": "When we returned to match practice, I did not suddenly win every point. [[53]] I was recovering my position after each shot and keeping longer exchanges alive. That gave me more chances to notice when the other player left a space."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 652.2,
+    "w": 507,
+    "h": 101.6,
+    "text": "I still recorded match results, but added a second column to my notebook. [[54]] On weeks when I lost a close game, I could see whether another part of my play had improved. Ben and I continued the shared exercise before our matches, even when we were going to face each other."
+  },
+  {
+    "page": 15,
+    "x": 44,
+    "top": 30,
+    "w": 507,
+    "h": 17,
+    "text": "Sentences A-H"
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 75,
+    "w": 20,
+    "h": 18,
+    "text": "A"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 75,
+    "w": 456,
+    "h": 18,
+    "text": "For once, a successful attempt depended on making my partner's next attempt possible."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 124,
+    "w": 20,
+    "h": 18,
+    "text": "B"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 124,
+    "w": 456,
+    "h": 18,
+    "text": "However, I was less likely to treat one attacking move as the end of my job."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 173,
+    "w": 20,
+    "h": 18,
+    "text": "C"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 173,
+    "w": 456,
+    "h": 18,
+    "text": "We agreed to raise the target whenever one player won two matches in a row."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 222,
+    "w": 20,
+    "h": 18,
+    "text": "D"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 222,
+    "w": 456,
+    "h": 18,
+    "text": "That question exposed a weakness which the final score had hidden."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 271,
+    "w": 20,
+    "h": 18,
+    "text": "E"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 271,
+    "w": 456,
+    "h": 18,
+    "text": "The number in it described something I could work on, even without winning."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 320,
+    "w": 20,
+    "h": 18,
+    "text": "F"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 320,
+    "w": 456,
+    "h": 36,
+    "text": "We decided to exchange partners so that each of us could practise against a stronger player."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 369,
+    "w": 20,
+    "h": 18,
+    "text": "G"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 369,
+    "w": 456,
+    "h": 18,
+    "text": "The new measure put our performances in a rather different order."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 418,
+    "w": 20,
+    "h": 18,
+    "text": "H"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 418,
+    "w": 456,
+    "h": 18,
+    "text": "I soon realised that placing it accurately was a challenge of its own."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Grammar practice"
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 69,
+    "w": 507,
+    "h": 32,
+    "text": "Complete the sentences with the correct forms of the words in brackets, or follow the instruction."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 118,
+    "w": 507,
+    "h": 36,
+    "text": "1. We chose the colour yesterday and have bought the paint. We ____________________ (paint) the kitchen on Saturday. Use be going to for the plan."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 188.0,
+    "w": 507,
+    "h": 36,
+    "text": "2. 'I can't carry this box and open the door.' 'I ____________________ (open) it for you.' Use will to make an offer."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 258.0,
+    "w": 507,
+    "h": 36,
+    "text": "3. Look! That stack of boxes is leaning dangerously. It ____________________ (fall). Use be going to for the prediction."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 328.0,
+    "w": 507,
+    "h": 18,
+    "text": "4. I promise I ____________________ (not leave) the front door unlocked again. Use will."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 380.0,
+    "w": 507,
+    "h": 36,
+    "text": "5. ____________________ (you / carry) the small table upstairs, please? Use will to make a request."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 450.0,
+    "w": 507,
+    "h": 18,
+    "text": "6. Mum will inspect the room as soon as the decorator ____________________ (finish)."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 502.0,
+    "w": 507,
+    "h": 18,
+    "text": "7. We won't move the sofa back until the paint ____________________ (dry)."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 554.0,
+    "w": 507,
+    "h": 36,
+    "text": "8. We have already agreed to keep the spare chair. Where ____________________ (you / put) it? Use be going to."
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 624.0,
+    "w": 507,
+    "h": 36,
+    "text": "9. 'I hadn't thought about dinner. I'll make some soup now.' Is the speaker making a promise, making an immediate decision, or describing an earlier plan?"
+  },
+  {
+    "page": 18,
+    "x": 44,
+    "top": 723.0,
+    "w": 507,
+    "h": 18,
+    "text": "10. Correct one word: The workers will replaces the damaged roof next month."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 28,
+    "w": 507,
+    "h": 36,
+    "text": "11. In our class game, if a player ____________________ (step) outside the marked area, the referee ____________________ (stop) play. Use the zero conditional."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 78.0,
+    "w": 507,
+    "h": 36,
+    "text": "12. If the weather ____________________ (improve) this afternoon, we ____________________ (practise) outdoors. Use the first conditional with will."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 128.0,
+    "w": 507,
+    "h": 36,
+    "text": "13. We ____________________ (not enter) Saturday's match if we ____________________ (not find) another player. Use the first conditional with will."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 178.0,
+    "w": 507,
+    "h": 36,
+    "text": "14. In this game, a team ____________________ (win) whenever it ____________________ (collect) five flags. Use the zero conditional."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 228.0,
+    "w": 507,
+    "h": 36,
+    "text": "15. If there ____________________ (be) fewer than six players tomorrow, we can use the smaller court."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 278.0,
+    "w": 507,
+    "h": 36,
+    "text": "16. If your partner ____________________ (not understand) the rules, explain them again before you start."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 328.0,
+    "w": 507,
+    "h": 36,
+    "text": "17. Join the sentences using after. Begin with We.\nThe electrician will finish the repairs. Then we will switch on the lights."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 444.0,
+    "w": 507,
+    "h": 36,
+    "text": "18. Write a question using be going to.\nwhere / you / live / next year"
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 560.0,
+    "w": 507,
+    "h": 36,
+    "text": "19. Join the sentences using the zero conditional. Begin with If.\nIn our game, a player hits the target. The player earns two points."
+  },
+  {
+    "page": 19,
+    "x": 44,
+    "top": 676.0,
+    "w": 507,
+    "h": 36,
+    "text": "20. Join the sentences using the first conditional. Begin with If.\nThe school may close the field tomorrow. We will use the hall in that case."
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "QUESTION 1 - Essay Writing"
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 70,
+    "w": 507,
+    "h": 32,
+    "text": "Your class has been discussing homes that suit different families. In about 120 words, write an essay about a home you would like to live in. You must use the notes below."
+  },
+  {
+    "page": 20,
+    "x": 212.5,
+    "top": 133.5,
+    "w": 170,
+    "h": 35.0,
+    "text": "What type of home would you like?"
+  },
+  {
+    "page": 20,
+    "x": 58.0,
+    "top": 230.25,
+    "w": 142,
+    "h": 17.5,
+    "text": "Where would it be?"
+  },
+  {
+    "page": 20,
+    "x": 395.0,
+    "top": 221.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "Who would live there with you?"
+  },
+  {
+    "page": 20,
+    "x": 58.0,
+    "top": 350.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "What special features would it have?"
+  },
+  {
+    "page": 20,
+    "x": 395.0,
+    "top": 350.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "Why would this home suit your family?"
+  },
+  {
+    "page": 20,
+    "x": 231.5,
+    "top": 253.5,
+    "w": 132,
+    "h": 35.0,
+    "text": "A Home I Would Like to Live In"
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 424,
+    "w": 507,
+    "h": 18,
+    "text": "Write your essay in about 120 words."
+  },
+  {
+    "page": 22,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "QUESTION 2 - Essay Writing"
+  },
+  {
+    "page": 22,
+    "x": 44,
+    "top": 70,
+    "w": 507,
+    "h": 32,
+    "text": "Your teacher wants the class to choose a sports activity that everyone can try. In about 120 words, write an essay recommending an activity. You must use the notes below."
+  },
+  {
+    "page": 22,
+    "x": 212.5,
+    "top": 133.5,
+    "w": 170,
+    "h": 35.0,
+    "text": "What activity would you suggest?"
+  },
+  {
+    "page": 22,
+    "x": 58.0,
+    "top": 221.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "Where and when would it take place?"
+  },
+  {
+    "page": 22,
+    "x": 395.0,
+    "top": 221.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "What would you need to prepare?"
+  },
+  {
+    "page": 22,
+    "x": 58.0,
+    "top": 350.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "How could everyone take part?"
+  },
+  {
+    "page": 22,
+    "x": 395.0,
+    "top": 350.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "Why would it be good for your class?"
+  },
+  {
+    "page": 22,
+    "x": 231.5,
+    "top": 253.5,
+    "w": 132,
+    "h": 35.0,
+    "text": "A Sports Activity for Our Class"
+  },
+  {
+    "page": 22,
+    "x": 44,
+    "top": 424,
+    "w": 507,
+    "h": 18,
+    "text": "Write your essay in about 120 words."
+  },
+  {
+    "page": 24,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 1"
+  },
+  {
+    "page": 24,
+    "x": 44,
+    "top": 65,
+    "w": 507,
+    "h": 32,
+    "text": "You will hear six short conversations, including an example. For Questions 1-5, circle the correct answer, A, B or C. You will hear each conversation twice."
+  },
+  {
+    "page": 24,
+    "x": 43,
+    "top": 106,
+    "w": 503,
+    "h": 17,
+    "text": "Example. What will Maya take to the reading corner?"
+  },
+  {
+    "page": 24,
+    "x": 48,
+    "top": 257,
+    "w": 151,
+    "h": 14,
+    "text": "A desk lamp"
+  },
+  {
+    "page": 24,
+    "x": 43,
+    "top": 283,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 24,
+    "x": 219,
+    "top": 257,
+    "w": 151,
+    "h": 14,
+    "text": "A cushion"
+  },
+  {
+    "page": 24,
+    "x": 214,
+    "top": 283,
+    "w": 161,
+    "h": 16,
+    "text": "B (example)"
+  },
+  {
+    "page": 24,
+    "x": 390,
+    "top": 257,
+    "w": 151,
+    "h": 14,
+    "text": "A storage box"
+  },
+  {
+    "page": 24,
+    "x": 385,
+    "top": 283,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 24,
+    "x": 43,
+    "top": 320,
+    "w": 503,
+    "h": 17,
+    "text": "1. Where will Ben study this afternoon?"
+  },
+  {
+    "page": 24,
+    "x": 48,
+    "top": 471,
+    "w": 151,
+    "h": 14,
+    "text": "In the living room"
+  },
+  {
+    "page": 24,
+    "x": 43,
+    "top": 497,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 24,
+    "x": 219,
+    "top": 471,
+    "w": 151,
+    "h": 14,
+    "text": "In his bedroom"
+  },
+  {
+    "page": 24,
+    "x": 214,
+    "top": 497,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 24,
+    "x": 390,
+    "top": 471,
+    "w": 151,
+    "h": 14,
+    "text": "In the dining room"
+  },
+  {
+    "page": 24,
+    "x": 385,
+    "top": 497,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 24,
+    "x": 43,
+    "top": 534,
+    "w": 503,
+    "h": 17,
+    "text": "2. What does Maya need to buy before the badminton session?"
+  },
+  {
+    "page": 24,
+    "x": 48,
+    "top": 685,
+    "w": 151,
+    "h": 14,
+    "text": "A water bottle"
+  },
+  {
+    "page": 24,
+    "x": 43,
+    "top": 711,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 24,
+    "x": 219,
+    "top": 685,
+    "w": 151,
+    "h": 14,
+    "text": "A racket"
+  },
+  {
+    "page": 24,
+    "x": 214,
+    "top": 711,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 24,
+    "x": 390,
+    "top": 685,
+    "w": 151,
+    "h": 14,
+    "text": "A pair of sports shoes"
+  },
+  {
+    "page": 24,
+    "x": 385,
+    "top": 711,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 25,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening"
+  },
+  {
+    "page": 25,
+    "x": 43,
+    "top": 72,
+    "w": 503,
+    "h": 17,
+    "text": "3. What will Ben put beside the front door?"
+  },
+  {
+    "page": 25,
+    "x": 48,
+    "top": 223,
+    "w": 151,
+    "h": 14,
+    "text": "A coat hook"
+  },
+  {
+    "page": 25,
+    "x": 43,
+    "top": 249,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 25,
+    "x": 219,
+    "top": 223,
+    "w": 151,
+    "h": 14,
+    "text": "An umbrella stand"
+  },
+  {
+    "page": 25,
+    "x": 214,
+    "top": 249,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 25,
+    "x": 390,
+    "top": 223,
+    "w": 151,
+    "h": 14,
+    "text": "A shoe rack"
+  },
+  {
+    "page": 25,
+    "x": 385,
+    "top": 249,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 25,
+    "x": 43,
+    "top": 286,
+    "w": 503,
+    "h": 17,
+    "text": "4. Which activity has Maya arranged for Sunday?"
+  },
+  {
+    "page": 25,
+    "x": 48,
+    "top": 437,
+    "w": 151,
+    "h": 14,
+    "text": "Cycling"
+  },
+  {
+    "page": 25,
+    "x": 43,
+    "top": 463,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 25,
+    "x": 219,
+    "top": 437,
+    "w": 151,
+    "h": 14,
+    "text": "Table tennis"
+  },
+  {
+    "page": 25,
+    "x": 214,
+    "top": 463,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 25,
+    "x": 390,
+    "top": 437,
+    "w": 151,
+    "h": 14,
+    "text": "Swimming"
+  },
+  {
+    "page": 25,
+    "x": 385,
+    "top": 463,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 25,
+    "x": 43,
+    "top": 500,
+    "w": 503,
+    "h": 17,
+    "text": "5. What is Ben responsible for bringing to practice?"
+  },
+  {
+    "page": 25,
+    "x": 48,
+    "top": 651,
+    "w": 151,
+    "h": 14,
+    "text": "A stopwatch"
+  },
+  {
+    "page": 25,
+    "x": 43,
+    "top": 677,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 25,
+    "x": 219,
+    "top": 651,
+    "w": 151,
+    "h": 14,
+    "text": "A ball"
+  },
+  {
+    "page": 25,
+    "x": 214,
+    "top": 677,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 25,
+    "x": 390,
+    "top": 651,
+    "w": 151,
+    "h": 14,
+    "text": "A whistle"
+  },
+  {
+    "page": 25,
+    "x": 385,
+    "top": 677,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 22,
+    "text": "Listening"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 88,
+    "w": 507,
+    "h": 18,
+    "text": "PART 2   |   QUESTIONS 6-10"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 120,
+    "w": 507,
+    "h": 48,
+    "text": "Listen to Maya telling Ben about a sports club week. What difficulty did the club have on each day? For Questions 6-10, write a letter A-H beside each day. Use each letter only once. There are two extra letters. You will hear the conversation twice."
+  },
+  {
+    "page": 26,
+    "x": 56,
+    "top": 203,
+    "w": 480,
+    "h": 16,
+    "text": "EXAMPLE"
+  },
+  {
+    "page": 26,
+    "x": 56,
+    "top": 229,
+    "w": 250,
+    "h": 17,
+    "text": "0. Monday"
+  },
+  {
+    "page": 26,
+    "x": 327,
+    "top": 229,
+    "w": 200,
+    "h": 17,
+    "text": "Answer: C"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 303,
+    "w": 220,
+    "h": 17,
+    "text": "DAY"
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 303,
+    "w": 230,
+    "h": 17,
+    "text": "PROBLEM"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 343,
+    "w": 115,
+    "h": 17,
+    "text": "6. Tuesday"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 408,
+    "w": 115,
+    "h": 17,
+    "text": "7. Wednesday"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 473,
+    "w": 115,
+    "h": 17,
+    "text": "8. Thursday"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 538,
+    "w": 115,
+    "h": 17,
+    "text": "9. Friday"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 603,
+    "w": 115,
+    "h": 17,
+    "text": "10. Saturday"
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 343,
+    "w": 20,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 343,
+    "w": 207,
+    "h": 17,
+    "text": "A session began later than planned."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 391,
+    "w": 20,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 391,
+    "w": 207,
+    "h": 34,
+    "text": "An activity was too advanced for the group."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 439,
+    "w": 20,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 439,
+    "w": 207,
+    "h": 34,
+    "text": "There was not enough space for everyone."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 487,
+    "w": 20,
+    "h": 17,
+    "text": "D"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 487,
+    "w": 207,
+    "h": 17,
+    "text": "Some equipment had been damaged."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 535,
+    "w": 20,
+    "h": 17,
+    "text": "E"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 535,
+    "w": 207,
+    "h": 17,
+    "text": "The results were not written down."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 583,
+    "w": 20,
+    "h": 17,
+    "text": "F"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 583,
+    "w": 207,
+    "h": 17,
+    "text": "Visitors could not find the right room."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 631,
+    "w": 20,
+    "h": 17,
+    "text": "G"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 631,
+    "w": 207,
+    "h": 17,
+    "text": "The cost was higher than expected."
+  },
+  {
+    "page": 26,
+    "x": 319,
+    "top": 679,
+    "w": 20,
+    "h": 17,
+    "text": "H"
+  },
+  {
+    "page": 26,
+    "x": 342,
+    "top": 679,
+    "w": 207,
+    "h": 17,
+    "text": "The jobs were not shared fairly."
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 22,
+    "text": "Listening"
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 88,
+    "w": 507,
+    "h": 18,
+    "text": "PART 3   |   QUESTIONS 11-15"
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 120,
+    "w": 507,
+    "h": 32,
+    "text": "Listen to Maya and Ben discussing a sports morning. For Questions 11-15, circle the correct answer, A, B or C. You will hear the conversation twice."
+  },
+  {
+    "page": 27,
+    "x": 56,
+    "top": 183,
+    "w": 480,
+    "h": 17,
+    "text": "EXAMPLE"
+  },
+  {
+    "page": 27,
+    "x": 56,
+    "top": 206,
+    "w": 481,
+    "h": 17,
+    "text": "0. Who is the sports morning intended for?"
+  },
+  {
+    "page": 27,
+    "x": 73,
+    "top": 229,
+    "w": 20,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 95,
+    "top": 229,
+    "w": 440,
+    "h": 17,
+    "text": "People living in the neighbourhood"
+  },
+  {
+    "page": 27,
+    "x": 73,
+    "top": 247,
+    "w": 20,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 95,
+    "top": 247,
+    "w": 440,
+    "h": 17,
+    "text": "Members of the school team"
+  },
+  {
+    "page": 27,
+    "x": 73,
+    "top": 265,
+    "w": 20,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 95,
+    "top": 265,
+    "w": 440,
+    "h": 17,
+    "text": "Experienced sports club members"
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 318,
+    "w": 507,
+    "h": 17,
+    "text": "11. What first encouraged Ben to organise the morning?"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 342,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 342,
+    "w": 468,
+    "h": 17,
+    "text": "New residents were unsure where to find organised activities."
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 361,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 361,
+    "w": 468,
+    "h": 17,
+    "text": "People wanted to be active but worried about keeping up with others."
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 380,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 380,
+    "w": 468,
+    "h": 17,
+    "text": "Local families wanted opportunities to meet experienced players."
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 414.75,
+    "w": 507,
+    "h": 17,
+    "text": "12. Why will the pupils work in small groups?"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 438.75,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 438.75,
+    "w": 468,
+    "h": 17,
+    "text": "To increase how often each person can practise"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 457.75,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 457.75,
+    "w": 468,
+    "h": 17,
+    "text": "To keep people of similar ability together"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 476.75,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 476.75,
+    "w": 468,
+    "h": 17,
+    "text": "To let each group focus on its favourite activity"
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 511.5,
+    "w": 507,
+    "h": 17,
+    "text": "13. What did Ben change after the trial session?"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 535.5,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 535.5,
+    "w": 468,
+    "h": 17,
+    "text": "He asked learners to watch the whole demonstration twice."
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 554.5,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 554.5,
+    "w": 468,
+    "h": 17,
+    "text": "He kept the demonstration continuous but made it slower."
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 573.5,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 573.5,
+    "w": 468,
+    "h": 17,
+    "text": "He included practice between short stages of the demonstration."
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 608.25,
+    "w": 507,
+    "h": 17,
+    "text": "14. What is Ben's advice for volunteers helping a beginner?"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 632.25,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 632.25,
+    "w": 468,
+    "h": 17,
+    "text": "Adapt the task so the learner can manage an early success."
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 651.25,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 651.25,
+    "w": 468,
+    "h": 17,
+    "text": "Let a confident partner demonstrate before the learner tries again."
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 670.25,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 670.25,
+    "w": 468,
+    "h": 17,
+    "text": "Keep the task unchanged and allow several attempts."
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 705.0,
+    "w": 507,
+    "h": 17,
+    "text": "15. What will Ben use to judge whether the morning was successful?"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 729.0,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 729.0,
+    "w": 468,
+    "h": 17,
+    "text": "Whether people feel they have improved during the morning"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 748.0,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 748.0,
+    "w": 468,
+    "h": 17,
+    "text": "Whether participants are keen to join a similar activity later"
+  },
+  {
+    "page": 27,
+    "x": 61,
+    "top": 767.0,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 83,
+    "top": 767.0,
+    "w": 468,
+    "h": 17,
+    "text": "Whether everyone tries every activity available"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 22,
+    "text": "Listening"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 88,
+    "w": 507,
+    "h": 18,
+    "text": "PART 4   |   QUESTIONS 16-20"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 120,
+    "w": 507,
+    "h": 48,
+    "text": "You will hear a conversation between a student and a booking assistant. Complete Questions 16-20. Write no more than three words and/or a number for each answer. You will hear the conversation twice."
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 203,
+    "w": 473,
+    "h": 19,
+    "text": "Community Sports Workshop Booking"
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 251,
+    "w": 194,
+    "h": 18,
+    "text": "Day of the workshop"
+  },
+  {
+    "page": 28,
+    "x": 283,
+    "top": 251,
+    "w": 250,
+    "h": 18,
+    "text": "Sunday"
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 312,
+    "w": 194,
+    "h": 18,
+    "text": "Total number of people attending"
+  },
+  {
+    "page": 28,
+    "x": 272,
+    "top": 323,
+    "w": 27,
+    "h": 18,
+    "text": "16."
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 373,
+    "w": 194,
+    "h": 18,
+    "text": "Room reserved for the group"
+  },
+  {
+    "page": 28,
+    "x": 272,
+    "top": 384,
+    "w": 27,
+    "h": 18,
+    "text": "17."
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 434,
+    "w": 194,
+    "h": 18,
+    "text": "Time the workshop itself begins"
+  },
+  {
+    "page": 28,
+    "x": 272,
+    "top": 445,
+    "w": 27,
+    "h": 18,
+    "text": "18."
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 495,
+    "w": 194,
+    "h": 18,
+    "text": "One item each participant must bring"
+  },
+  {
+    "page": 28,
+    "x": 272,
+    "top": 506,
+    "w": 27,
+    "h": 18,
+    "text": "19."
+  },
+  {
+    "page": 28,
+    "x": 61,
+    "top": 556,
+    "w": 194,
+    "h": 36,
+    "text": "Document needed to confirm the booking"
+  },
+  {
+    "page": 28,
+    "x": 272,
+    "top": 567,
+    "w": 27,
+    "h": 18,
+    "text": "20."
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 22,
+    "text": "Listening"
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 88,
+    "w": 507,
+    "h": 18,
+    "text": "PART 5   |   QUESTIONS 21-25"
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 120,
+    "w": 507,
+    "h": 48,
+    "text": "You will hear a teacher giving information about a room-design exhibition. Complete Questions 21-25. Write no more than three words and/or a number for each answer. You will hear the recording twice."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 203,
+    "w": 473,
+    "h": 19,
+    "text": "Small Space, Big Ideas Exhibition"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 251,
+    "w": 194,
+    "h": 18,
+    "text": "Month of the exhibition"
+  },
+  {
+    "page": 29,
+    "x": 283,
+    "top": 251,
+    "w": 250,
+    "h": 18,
+    "text": "April"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 312,
+    "w": 194,
+    "h": 36,
+    "text": "Drawing showing the room from above"
+  },
+  {
+    "page": 29,
+    "x": 272,
+    "top": 323,
+    "w": 27,
+    "h": 18,
+    "text": "21."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 373,
+    "w": 194,
+    "h": 36,
+    "text": "Feature every design must make better use of"
+  },
+  {
+    "page": 29,
+    "x": 272,
+    "top": 384,
+    "w": 27,
+    "h": 18,
+    "text": "22."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 434,
+    "w": 194,
+    "h": 36,
+    "text": "Maximum number of words in each label"
+  },
+  {
+    "page": 29,
+    "x": 272,
+    "top": 445,
+    "w": 27,
+    "h": 18,
+    "text": "23."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 495,
+    "w": 194,
+    "h": 18,
+    "text": "New location of the display"
+  },
+  {
+    "page": 29,
+    "x": 272,
+    "top": 506,
+    "w": 27,
+    "h": 18,
+    "text": "24."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 556,
+    "w": 194,
+    "h": 18,
+    "text": "Visitors will respond using"
+  },
+  {
+    "page": 29,
+    "x": 272,
+    "top": 567,
+    "w": 27,
+    "h": 18,
+    "text": "25."
+  },
+  {
+    "page": 30,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Vocabulary and spelling"
+  },
+  {
+    "page": 30,
+    "x": 43,
+    "top": 66,
+    "w": 509,
+    "h": 16,
+    "text": "40 words and expressions - 10 each week"
+  },
+  {
+    "page": 30,
+    "x": 43.0,
+    "top": 115,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 1"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 146,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 146,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 146,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 172.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "1"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 172.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "bungalow"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 172.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "单层独立屋"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 199.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "2"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 199.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "cottage"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 199.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "乡间小屋"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 226.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "3"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 226.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "detached house"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 226.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "独立式住宅"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 253.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "4"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 253.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "semi-detached house"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 253.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "半独立式住宅"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 280.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "5"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 280.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "terraced house"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 280.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "排屋"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 307.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "6"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 307.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "block of flats"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 307.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "公寓楼"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 334.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "7"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 334.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "ceiling"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 334.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "天花板"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 361.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "8"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 361.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "roof"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 361.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "屋顶"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 388.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "9"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 388.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "move in"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 388.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "搬入"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 415.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "10"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 415.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "feel at home"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 415.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "感到自在；宾至如归"
+  },
+  {
+    "page": 30,
+    "x": 303.64,
+    "top": 115,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 2"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 146,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 146,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 146,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 172.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "11"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 172.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "garage"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 172.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "车库"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 199.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "12"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 199.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "neighbourhood"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 199.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "社区；住宅区"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 226.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "13"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 226.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "furniture"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 226.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "家具"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 253.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "14"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 253.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "housework"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 253.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "家务"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 280.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "15"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 280.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "plumber"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 280.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "水管工"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 307.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "16"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 307.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "make one's bed"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 307.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "整理床铺"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 334.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "17"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 334.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "move out"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 334.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "搬出"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 361.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "18"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 361.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "put away"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 361.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "收好；放回原处"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 388.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "19"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 388.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "tidy up"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 388.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "收拾整齐"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 415.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "20"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 415.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "a roof over one's head"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 415.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "栖身之所；住处"
+  },
+  {
+    "page": 30,
+    "x": 43.0,
+    "top": 448,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 3"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 479,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 479,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 479,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 505.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "21"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 505.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "athlete"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 505.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "运动员"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 532.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "22"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 532.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "referee"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 532.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "裁判员"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 559.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "23"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 559.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "tournament"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 559.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "锦标赛"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 586.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "24"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 586.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "track"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 586.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "跑道"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 613.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "25"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 613.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "pitch"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 613.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "球场"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 640.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "26"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 640.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "racket"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 640.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "球拍"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 667.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "27"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 667.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "helmet"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 667.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "头盔"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 694.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "28"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 694.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "warm up"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 694.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "热身"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 721.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "29"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 721.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "take up"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 715.8,
+    "w": 86.64,
+    "h": 21.4,
+    "text": "开始从事\n（兴趣或运动）"
+  },
+  {
+    "page": 30,
+    "x": 49.0,
+    "top": 748.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "30"
+  },
+  {
+    "page": 30,
+    "x": 78.0,
+    "top": 748.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "get the ball rolling"
+  },
+  {
+    "page": 30,
+    "x": 199.0,
+    "top": 742.8,
+    "w": 86.64,
+    "h": 21.4,
+    "text": "开始行动；\n让事情开始"
+  },
+  {
+    "page": 30,
+    "x": 303.64,
+    "top": 448,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 4"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 479,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 479,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 479,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 505.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "31"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 505.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "opponent"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 505.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "对手"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 532.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "32"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 532.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "teamwork"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 532.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "团队合作"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 559.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "33"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 559.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "concentration"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 559.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "专注；注意力"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 586.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "34"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 586.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "coordination"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 586.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "协调能力"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 613.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "35"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 613.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "compete"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 613.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "参赛；竞争"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 640.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "36"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 640.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "individual sport"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 640.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "个人运动项目"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 667.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "37"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 667.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "training"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 667.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "训练"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 694.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "38"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 694.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "cool down"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 694.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "运动后放松身体"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 721.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "39"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 721.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "carry on"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 721.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "继续"
+  },
+  {
+    "page": 30,
+    "x": 309.64,
+    "top": 748.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "40"
+  },
+  {
+    "page": 30,
+    "x": 338.64,
+    "top": 748.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "be on the ball"
+  },
+  {
+    "page": 30,
+    "x": 459.64,
+    "top": 748.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "反应敏捷；机警"
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "PART 1 - Answers and explanations"
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 80,
+    "w": 507,
+    "h": 36,
+    "text": "1. B  Adam takes his bicycle into his flat on Friday and returns the borrowed trolley as soon as he finishes."
+  },
+  {
+    "page": 31,
+    "x": 56,
+    "top": 122,
+    "w": 495,
+    "h": 34,
+    "text": "Belongings must be inside each flat by Friday evening. Adam meets the deadline and returns the shared trolley promptly. The corridor is not an alternative storage area."
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 173,
+    "w": 507,
+    "h": 18,
+    "text": "2. C  \"Arrive at nine-forty-five, use the soft balls and wait until ten before entering the hall.\""
+  },
+  {
+    "page": 31,
+    "x": 56,
+    "top": 197,
+    "w": 495,
+    "h": 34,
+    "text": "Arrival is fifteen minutes before ten, but the hall cannot be used until ten. The soft balls replace the usual outdoor ones."
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 248,
+    "w": 507,
+    "h": 18,
+    "text": "3. A  Birch at 2.15, followed by Cedar at 3.00."
+  },
+  {
+    "page": 31,
+    "x": 56,
+    "top": 272,
+    "w": 495,
+    "h": 34,
+    "text": "Birch finishes at 2.45, allowing fifteen minutes to reach Cedar for 3.00. B and C leave no time to walk between houses."
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 323,
+    "w": 507,
+    "h": 36,
+    "text": "4. B  Table tennis, because it meets both requirements and costs less than the other qualifying activity."
+  },
+  {
+    "page": 31,
+    "x": 56,
+    "top": 365,
+    "w": 495,
+    "h": 34,
+    "text": "Table tennis and floorball meet both minimums. Table tennis has the lower cost. Badminton fails the beginner-rating requirement despite its attendance and price."
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 416,
+    "w": 507,
+    "h": 36,
+    "text": "5. A  She wants to keep a quieter study place while reducing the difficulty caused by the sunlight."
+  },
+  {
+    "page": 31,
+    "x": 56,
+    "top": 458,
+    "w": 495,
+    "h": 51,
+    "text": "Her bedroom avoids Dad's afternoon calls. Turning the desk may reduce glare without losing that quieter space. The calls take place after lunch, and closing the curtains has already made the room too dark."
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 526,
+    "w": 507,
+    "h": 36,
+    "text": "6. C  Use the return cupboard by five and come back for his deposit after the rackets have been checked."
+  },
+  {
+    "page": 31,
+    "x": 56,
+    "top": 568,
+    "w": 495,
+    "h": 34,
+    "text": "The cupboard permits an on-time return without staff present. The deposit may be collected later, but that does not permit an overnight loan."
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "PART 1 - Answers and explanations"
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 80,
+    "w": 507,
+    "h": 36,
+    "text": "7. C  Seeing that the revised arrangement increased participation without losing the purpose of the exercise."
+  },
+  {
+    "page": 32,
+    "x": 56,
+    "top": 122,
+    "w": 495,
+    "h": 34,
+    "text": "The pair version reduces waiting while keeping the same skill. The writer changes their judgement of the suggestion, not the planned learning goal."
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 173,
+    "w": 507,
+    "h": 18,
+    "text": "8. A  RM50"
+  },
+  {
+    "page": 32,
+    "x": 56,
+    "top": 197,
+    "w": 495,
+    "h": 34,
+    "text": "The total due before use is RM48 + RM12 + RM20 = RM80. RM30 has already been paid, leaving RM50. The later deposit refund is a separate step."
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 248,
+    "w": 507,
+    "h": 36,
+    "text": "9. B  Someone working at home who needs to make a shared space available again once they finish."
+  },
+  {
+    "page": 32,
+    "x": 56,
+    "top": 290,
+    "w": 495,
+    "h": 34,
+    "text": "The recommendation depends on the reviewer's successful use: one person, light study materials and easy storage. The other uses match limitations described in the review."
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 341,
+    "w": 507,
+    "h": 18,
+    "text": "10. C  Ensuring that Auntie can use a suitable seat comfortably during her stay."
+  },
+  {
+    "page": 32,
+    "x": 56,
+    "top": 365,
+    "w": 495,
+    "h": 34,
+    "text": "Mum links the clear chair to putting on shoes and rejects a low stool that Auntie found difficult. Her concern is usable, comfortable seating rather than appearance alone."
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 416,
+    "w": 507,
+    "h": 36,
+    "text": "11. A  Leave the furniture in the store and hold the meeting in the library until the room is ready."
+  },
+  {
+    "page": 32,
+    "x": 56,
+    "top": 458,
+    "w": 495,
+    "h": 34,
+    "text": "The caretaker's confirmation, not the arrival of visitors, controls the furniture move. A library meeting is already provided as the alternative."
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 509,
+    "w": 507,
+    "h": 36,
+    "text": "12. B  A fourteen-year-old newcomer who books on Thursday and arrives at 9.40 with a signed form."
+  },
+  {
+    "page": 32,
+    "x": 56,
+    "top": 551,
+    "w": 495,
+    "h": 34,
+    "text": "B meets the age, newcomer, advance-booking, permission and equipment-check conditions. A has attended regular classes; C misses the required check time."
+  },
+  {
+    "page": 33,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "PART 2 - Answers"
+  },
+  {
+    "page": 33,
+    "x": 44,
+    "top": 69,
+    "w": 507,
+    "h": 17,
+    "text": "An Afternoon Space"
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 103,
+    "w": 20,
+    "h": 14,
+    "text": "No."
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 103,
+    "w": 112,
+    "h": 14,
+    "text": "Correction"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 103,
+    "w": 339,
+    "h": 14,
+    "text": "Reason"
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 129,
+    "w": 20,
+    "h": 14,
+    "text": "13"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 129,
+    "w": 112,
+    "h": 14,
+    "text": "have > has"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 129,
+    "w": 339,
+    "h": 14,
+    "text": "The singular subject our block takes has."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 155,
+    "w": 20,
+    "h": 14,
+    "text": "14"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 155,
+    "w": 112,
+    "h": 14,
+    "text": "too > to"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 155,
+    "w": 339,
+    "h": 14,
+    "text": "Be going to is followed by the base form of a verb."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 181,
+    "w": 20,
+    "h": 14,
+    "text": "15"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 181,
+    "w": 112,
+    "h": 14,
+    "text": "stay > stays"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 181,
+    "w": 339,
+    "h": 14,
+    "text": "A future condition uses the present simple; weather is singular."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 207,
+    "w": 20,
+    "h": 14,
+    "text": "16"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 207,
+    "w": 112,
+    "h": 14,
+    "text": "brings > bring"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 207,
+    "w": 339,
+    "h": 14,
+    "text": "Will is followed by the base form of the verb."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 233,
+    "w": 20,
+    "h": 14,
+    "text": "17"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 233,
+    "w": 112,
+    "h": 14,
+    "text": "an > a"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 233,
+    "w": 339,
+    "h": 14,
+    "text": "Useful begins with the consonant sound /j/, so it takes a."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 259,
+    "w": 20,
+    "h": 14,
+    "text": "18"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 259,
+    "w": 112,
+    "h": 14,
+    "text": "clean > cleaned"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 259,
+    "w": 339,
+    "h": 14,
+    "text": "The passive form is was + past participle."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 285,
+    "w": 20,
+    "h": 14,
+    "text": "19"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 285,
+    "w": 112,
+    "h": 14,
+    "text": "much > many"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 285,
+    "w": 339,
+    "h": 14,
+    "text": "Chairs is a plural countable noun, so use many."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 311,
+    "w": 20,
+    "h": 14,
+    "text": "20"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 311,
+    "w": 112,
+    "h": 14,
+    "text": "careful > carefully"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 311,
+    "w": 339,
+    "h": 14,
+    "text": "An adverb describes how the equipment was placed."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 337,
+    "w": 20,
+    "h": 14,
+    "text": "21"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 337,
+    "w": 112,
+    "h": 14,
+    "text": "leaving > leave"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 337,
+    "w": 339,
+    "h": 14,
+    "text": "Agree to is followed by the base form."
+  },
+  {
+    "page": 33,
+    "x": 50,
+    "top": 363,
+    "w": 20,
+    "h": 14,
+    "text": "22"
+  },
+  {
+    "page": 33,
+    "x": 82,
+    "top": 363,
+    "w": 112,
+    "h": 14,
+    "text": "them > their"
+  },
+  {
+    "page": 33,
+    "x": 206,
+    "top": 363,
+    "w": 339,
+    "h": 14,
+    "text": "A possessive determiner is needed before final decisions."
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "PART 3 - Answers"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 70,
+    "w": 507,
+    "h": 18,
+    "text": "23. broken furniture"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 90,
+    "w": 507,
+    "h": 18,
+    "text": "24. three evenings"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 110,
+    "w": 507,
+    "h": 18,
+    "text": "25. night-shift workers"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 130,
+    "w": 507,
+    "h": 18,
+    "text": "26. blue tape"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 150,
+    "w": 507,
+    "h": 18,
+    "text": "27. library / the nearby library / nearby library"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 170,
+    "w": 507,
+    "h": 18,
+    "text": "28. wheeled shelves"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 190,
+    "w": 507,
+    "h": 18,
+    "text": "29. two hours"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 210,
+    "w": 507,
+    "h": 18,
+    "text": "30. caretaker / the caretaker"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 230,
+    "w": 507,
+    "h": 18,
+    "text": "31. side door / the side door"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 250,
+    "w": 507,
+    "h": 18,
+    "text": "32. residents' committee / the residents' committee"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 287,
+    "w": 507,
+    "h": 19,
+    "text": "PART 4 - Answers"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 316,
+    "w": 507,
+    "h": 18,
+    "text": "33. Her bus left at four"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 336,
+    "w": 507,
+    "h": 18,
+    "text": "34. The school caretaker / school caretaker / the caretaker / caretaker"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 356,
+    "w": 507,
+    "h": 18,
+    "text": "35. a chalk line / chalk line"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 376,
+    "w": 507,
+    "h": 18,
+    "text": "36. Maya called her name"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 396,
+    "w": 507,
+    "h": 18,
+    "text": "37. being watched"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 416,
+    "w": 507,
+    "h": 18,
+    "text": "38. the bus timetable"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 436,
+    "w": 507,
+    "h": 18,
+    "text": "39. a neighbour / neighbour"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 456,
+    "w": 507,
+    "h": 18,
+    "text": "40. finishing together"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 476,
+    "w": 507,
+    "h": 18,
+    "text": "41. hesitant"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 496,
+    "w": 507,
+    "h": 18,
+    "text": "42. adapted"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 530,
+    "w": 507,
+    "h": 19,
+    "text": "PART 5 - Answers"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 559,
+    "w": 240,
+    "h": 18,
+    "text": "43. D"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 579,
+    "w": 240,
+    "h": 18,
+    "text": "44. E"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 599,
+    "w": 240,
+    "h": 18,
+    "text": "45. A"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 619,
+    "w": 240,
+    "h": 18,
+    "text": "46. F"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 639,
+    "w": 240,
+    "h": 18,
+    "text": "47. G"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 659,
+    "w": 240,
+    "h": 18,
+    "text": "48. C"
+  },
+  {
+    "page": 34,
+    "x": 298,
+    "top": 559,
+    "w": 240,
+    "h": 18,
+    "text": "49. G"
+  },
+  {
+    "page": 34,
+    "x": 298,
+    "top": 579,
+    "w": 240,
+    "h": 18,
+    "text": "50. D"
+  },
+  {
+    "page": 34,
+    "x": 298,
+    "top": 599,
+    "w": 240,
+    "h": 18,
+    "text": "51. A"
+  },
+  {
+    "page": 34,
+    "x": 298,
+    "top": 619,
+    "w": 240,
+    "h": 18,
+    "text": "52. H"
+  },
+  {
+    "page": 34,
+    "x": 298,
+    "top": 639,
+    "w": 240,
+    "h": 18,
+    "text": "53. B"
+  },
+  {
+    "page": 34,
+    "x": 298,
+    "top": 659,
+    "w": 240,
+    "h": 18,
+    "text": "54. E"
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Grammar practice - Answers"
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 74,
+    "w": 507,
+    "h": 18,
+    "text": "1. are going to paint"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 98,
+    "w": 495,
+    "h": 17,
+    "text": "The subject we takes are; going to is followed by the base verb paint."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 132,
+    "w": 507,
+    "h": 18,
+    "text": "2. will open / 'll open"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 156,
+    "w": 495,
+    "h": 17,
+    "text": "An offer made while speaking uses will followed by the base verb."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 190,
+    "w": 507,
+    "h": 18,
+    "text": "3. is going to fall"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 214,
+    "w": 495,
+    "h": 17,
+    "text": "The leaning boxes provide present evidence. The subject it takes is."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 248,
+    "w": 507,
+    "h": 18,
+    "text": "4. will not leave / won't leave"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 272,
+    "w": 495,
+    "h": 17,
+    "text": "The negative form is will not or won't, followed by leave."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 306,
+    "w": 507,
+    "h": 18,
+    "text": "5. Will you carry"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 330,
+    "w": 495,
+    "h": 17,
+    "text": "In a question, will comes before the subject, followed by the base verb."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 364,
+    "w": 507,
+    "h": 18,
+    "text": "6. finishes / has finished"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 388,
+    "w": 495,
+    "h": 34,
+    "text": "The future-time clause uses a present tense. Finishes is the expected present simple form; has finished can emphasise completion."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 439,
+    "w": 507,
+    "h": 18,
+    "text": "7. dries / has dried / is dry"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 463,
+    "w": 495,
+    "h": 34,
+    "text": "Use a present tense after until for a future time. Has dried stresses completion; is dry is also a valid present-tense description of the paint's condition."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 514,
+    "w": 507,
+    "h": 18,
+    "text": "8. are you going to put"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 538,
+    "w": 495,
+    "h": 17,
+    "text": "The question form is are + you + going to + put."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 572,
+    "w": 507,
+    "h": 18,
+    "text": "9. making an immediate decision / an immediate decision"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 596,
+    "w": 495,
+    "h": 17,
+    "text": "The speaker decides what to do at the moment of speaking."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 630,
+    "w": 507,
+    "h": 18,
+    "text": "10. replace"
+  },
+  {
+    "page": 35,
+    "x": 56,
+    "top": 654,
+    "w": 495,
+    "h": 17,
+    "text": "Will is followed by the base form, not the third-person form."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Grammar practice - Answers"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 74,
+    "w": 507,
+    "h": 18,
+    "text": "11. steps; stops"
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 98,
+    "w": 495,
+    "h": 17,
+    "text": "A general game rule uses present simple in both clauses; both subjects are singular."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 132,
+    "w": 507,
+    "h": 18,
+    "text": "12. improves; will practise"
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 156,
+    "w": 495,
+    "h": 17,
+    "text": "The condition uses present simple; the possible future result uses will plus the base verb."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 190,
+    "w": 507,
+    "h": 18,
+    "text": "13. will not enter; do not find / won't enter; don't find"
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 214,
+    "w": 495,
+    "h": 17,
+    "text": "Use won't in the result clause and present simple don't find in the if-clause."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 248,
+    "w": 507,
+    "h": 18,
+    "text": "14. wins; collects"
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 272,
+    "w": 495,
+    "h": 17,
+    "text": "Whenever introduces a general rule. A team and it both take singular present simple verbs."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 306,
+    "w": 507,
+    "h": 18,
+    "text": "15. are"
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 330,
+    "w": 495,
+    "h": 17,
+    "text": "Fewer than six players is plural. The if-clause uses present simple even though the situation is tomorrow."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 364,
+    "w": 507,
+    "h": 18,
+    "text": "16. does not understand / doesn't understand"
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 388,
+    "w": 495,
+    "h": 17,
+    "text": "Use present simple in the condition before the instruction explain."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 422,
+    "w": 507,
+    "h": 36,
+    "text": "17. We will switch on the lights after the electrician finishes the repairs. / We will switch on the lights after the electrician has finished the repairs."
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 464,
+    "w": 495,
+    "h": 17,
+    "text": "Keep will in the main clause and a present tense after after."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 498,
+    "w": 507,
+    "h": 18,
+    "text": "18. Where are you going to live next year?"
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 522,
+    "w": 495,
+    "h": 17,
+    "text": "The question begins Where are you, followed by going to and the base verb live."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 556,
+    "w": 507,
+    "h": 54,
+    "text": "19. If a player hits the target in our game, the player earns two points. / If a player hits the target in our game, they earn two points. / If a player hits the target, the player earns two points. / If a player hits the target, they earn two points."
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 616,
+    "w": 495,
+    "h": 34,
+    "text": "A general game rule uses present simple in both clauses. Accept a suitable pronoun and a comma after the if-clause."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 667,
+    "w": 507,
+    "h": 18,
+    "text": "20. If the school closes the field tomorrow, we will use the hall."
+  },
+  {
+    "page": 36,
+    "x": 56,
+    "top": 691,
+    "w": 495,
+    "h": 17,
+    "text": "The possible condition takes present simple closes; the result takes will use."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Essay writing models"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 76,
+    "w": 507,
+    "h": 18,
+    "text": "Essay 1: A Home I Would Like to Live In"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 106,
+    "w": 507,
+    "h": 36,
+    "text": "My ideal home is a small terraced house near a park. It does not need to be expensive, but it should be comfortable for my whole family."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 151,
+    "w": 507,
+    "h": 36,
+    "text": "I would like a bright living room where we can read and talk together. A quiet study corner is also important because my sister and I need somewhere to finish our homework."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 196,
+    "w": 507,
+    "h": 36,
+    "text": "There should be a small garden behind the kitchen. We can grow herbs there and spend less time looking at screens. In the future, I am going to help my parents look after the plants."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 241,
+    "w": 507,
+    "h": 36,
+    "text": "For me, a good home is more than a beautiful building. It is a place where everyone feels welcome and has enough space to relax."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 286,
+    "w": 507,
+    "h": 15,
+    "text": "(119 words)"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 319,
+    "w": 507,
+    "h": 18,
+    "text": "Essay 2: A Sports Activity for Our Class"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 349,
+    "w": 507,
+    "h": 36,
+    "text": "I think our class should try badminton next month. It is a good choice because we can practise in pairs and learn to work with different classmates."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 394,
+    "w": 507,
+    "h": 36,
+    "text": "Before the session, we need to book the school hall and borrow enough rackets. Everyone should bring drinking water and wear suitable shoes."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 439,
+    "w": 507,
+    "h": 54,
+    "text": "Some pupils have never played before, so we can begin with simple games instead of a competition. More experienced players can help their partners learn how to serve. If someone finds the game difficult, we will let them practise from a shorter distance."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 502,
+    "w": 507,
+    "h": 36,
+    "text": "Afterwards, we can change partners and play again. This activity will help us stay active while giving everyone a fair chance to join in."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 547,
+    "w": 507,
+    "h": 15,
+    "text": "(117 words)"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 580,
+    "w": 507,
+    "h": 16,
+    "text": "These are sample responses. Accept relevant ideas, clear organisation and accurate language."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 20,
+    "text": "Listening - Answers and explanations"
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 101,
+    "w": 507,
+    "h": 18,
+    "text": "1. C"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 125,
+    "w": 495,
+    "h": 34,
+    "text": "His bedroom is being painted and his sister is practising in the living room. His books are moved to the dining table, which is free until dinner."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 176,
+    "w": 507,
+    "h": 18,
+    "text": "2. A"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 200,
+    "w": 495,
+    "h": 34,
+    "text": "Her container leaks, so it needs replacing. Her cousin will lend her a racket and her current shoes are suitable."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 251,
+    "w": 507,
+    "h": 18,
+    "text": "3. C"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 275,
+    "w": 495,
+    "h": 34,
+    "text": "The new item will have shelves to keep footwear off the floor. There is already a place for wet umbrellas, and coats are kept upstairs."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 326,
+    "w": 507,
+    "h": 18,
+    "text": "4. B"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 350,
+    "w": 495,
+    "h": 34,
+    "text": "The cycling trip is on Saturday. On Sunday, Maya has reserved a table and borrowed bats; her brother, not Maya, will be swimming."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 401,
+    "w": 507,
+    "h": 18,
+    "text": "5. A"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 425,
+    "w": 495,
+    "h": 34,
+    "text": "Ben must bring a device for measuring how long the relay teams take. The ball is already at school and Maya will bring the whistle."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 476,
+    "w": 507,
+    "h": 18,
+    "text": "6. B"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 500,
+    "w": 495,
+    "h": 17,
+    "text": "The coach assumed the pupils had experience and set a task beyond their existing skills."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 534,
+    "w": 507,
+    "h": 18,
+    "text": "7. F"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 558,
+    "w": 495,
+    "h": 17,
+    "text": "An outdated poster directed visitors upstairs, although the group was downstairs."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 592,
+    "w": 507,
+    "h": 18,
+    "text": "8. A"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 616,
+    "w": 495,
+    "h": 17,
+    "text": "The coach arrived late after his bus broke down, so training started late."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 650,
+    "w": 507,
+    "h": 18,
+    "text": "9. H"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 674,
+    "w": 495,
+    "h": 17,
+    "text": "Two pupils did all the setting up and packing away while the others did not help."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 20,
+    "text": "Listening - Answers and explanations"
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 101,
+    "w": 507,
+    "h": 18,
+    "text": "10. E"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 125,
+    "w": 495,
+    "h": 17,
+    "text": "The times were measured successfully but no written record was kept."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 159,
+    "w": 507,
+    "h": 18,
+    "text": "11. B"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 183,
+    "w": 495,
+    "h": 34,
+    "text": "The families were interested in sport but believed club members would be much better than them. Their concern was their own ability, not finding a venue or meeting experienced players."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 234,
+    "w": 507,
+    "h": 18,
+    "text": "12. A"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 258,
+    "w": 495,
+    "h": 34,
+    "text": "Ben wants shorter queues so that everyone gets more turns. He does not say the groups will be organised by ability or by a preferred activity."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 309,
+    "w": 507,
+    "h": 18,
+    "text": "13. C"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 333,
+    "w": 495,
+    "h": 34,
+    "text": "Ben will show a short stage, let people try it, and then continue. He changes the sequence of showing and practising rather than repeating or slowing a complete demonstration."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 384,
+    "w": 507,
+    "h": 18,
+    "text": "14. A"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 408,
+    "w": 495,
+    "h": 34,
+    "text": "Moving the target nearer makes the task easier at first, before the challenge gradually increases. The advice is to adapt the task, not to rely on another demonstration or unchanged repetition."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 459,
+    "w": 507,
+    "h": 18,
+    "text": "15. B"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 483,
+    "w": 495,
+    "h": 34,
+    "text": "The question 'When can we do this again?' is the sign Ben values most. Wanting to return is his main measure, rather than reported improvement or completing every activity."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 534,
+    "w": 507,
+    "h": 18,
+    "text": "16. 16 / sixteen"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 558,
+    "w": 495,
+    "h": 17,
+    "text": "The original estimate was eighteen, but the confirmed total, including helpers, is sixteen."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 592,
+    "w": 507,
+    "h": 18,
+    "text": "17. garden room / the garden room"
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 616,
+    "w": 495,
+    "h": 17,
+    "text": "The group needs the garden room with its open floor, rather than the upstairs meeting room."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 650,
+    "w": 507,
+    "h": 18,
+    "text": "18. 10.15 / 10:15 / 10.15 a.m. / 10:15 a.m."
+  },
+  {
+    "page": 39,
+    "x": 56,
+    "top": 674,
+    "w": 495,
+    "h": 17,
+    "text": "Arrival and registration are at ten. The workshop starts at quarter past ten."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 20,
+    "text": "Listening - Answers and explanations"
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 101,
+    "w": 507,
+    "h": 18,
+    "text": "19. hand towel / a hand towel"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 125,
+    "w": 495,
+    "h": 17,
+    "text": "Mats and water are provided. Participants must bring their own hand towel."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 159,
+    "w": 507,
+    "h": 18,
+    "text": "20. permission form / a permission form / the permission form"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 183,
+    "w": 495,
+    "h": 17,
+    "text": "The assistant can confirm the places after the signed permission form is returned."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 217,
+    "w": 507,
+    "h": 18,
+    "text": "21. floor plan / a floor plan"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 241,
+    "w": 495,
+    "h": 17,
+    "text": "Each entry begins with a floor plan, described as a view looking straight down into the room."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 275,
+    "w": 507,
+    "h": 18,
+    "text": "22. natural light"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 299,
+    "w": 495,
+    "h": 17,
+    "text": "All designs must use natural light more effectively; adding an expensive lamp is not the aim."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 333,
+    "w": 507,
+    "h": 18,
+    "text": "23. 6 / six"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 357,
+    "w": 495,
+    "h": 17,
+    "text": "Two or three words may be enough, but the absolute limit is six words per label."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 391,
+    "w": 507,
+    "h": 18,
+    "text": "24. entrance hall / the entrance hall"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 415,
+    "w": 495,
+    "h": 17,
+    "text": "The display has moved from the library to the entrance hall, where visiting families will see it."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 449,
+    "w": 507,
+    "h": 18,
+    "text": "25. coloured stickers"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 473,
+    "w": 495,
+    "h": 17,
+    "text": "Visitors will place coloured stickers beside useful ideas instead of leaving written comments."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 1 transcript"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Example"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 104,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: We have cleared the reading corner. Can you bring that little lamp from your room?"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 129,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: My sister needs it for her homework, but I can bring something soft to sit on. The floor is quite hard."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 172,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Good idea. We already have a large box for the books, so there is nothing else to carry."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 212,
+    "w": 507,
+    "h": 18,
+    "text": "Question 1"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 238,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Are you going to work in your bedroom, Ben?"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 263,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Dad is painting it today. I've moved my books to the dining table. Nobody needs it until dinner."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 288,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Wouldn't the sofa be more comfortable?"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 313,
+    "w": 507,
+    "h": 36,
+    "text": "Ben: Perhaps, but my sister is practising the violin in the living room. I need somewhere I can concentrate, even if the chair is harder."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 371,
+    "w": 507,
+    "h": 18,
+    "text": "Question 2"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 397,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Have you got everything for badminton tomorrow?"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 422,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: Almost. My drink leaked all over my bag yesterday, so I need a new container that closes properly."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 465,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: What about a racket and shoes?"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 490,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: My cousin is lending me her spare racket. The coach has checked my shoes and says they're suitable. I'll wait until I've tried the sport before buying anything else."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening transcript"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Question 3"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 104,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: The entrance to your house looks much tidier. Are you putting hooks on that empty wall?"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 129,
+    "w": 507,
+    "h": 36,
+    "text": "Ben: We keep coats upstairs. Mum wants two low shelves beside the door so that our trainers don't block the way."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 172,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Will there be room for wet umbrellas too?"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 197,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: They already stand in the tall pot outside. We can leave that where it is."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 237,
+    "w": 507,
+    "h": 18,
+    "text": "Question 4"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 263,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Are we still going cycling on Sunday?"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 288,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: We've moved that to Saturday because the weather should be better. For Sunday, I've reserved a table at the sports centre and borrowed two bats."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 331,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Is your brother joining us?"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 356,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: He has a swimming lesson there. We can meet him afterwards, but I don't fancy getting in the pool myself."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 414,
+    "w": 507,
+    "h": 18,
+    "text": "Question 5"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 440,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: I'll bring the whistle for tomorrow's practice. Can you check how long each relay team takes?"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 465,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Certainly. I'll bring the timer I use for running. Do you need me to carry the ball as well?"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 490,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: No, that's already in the school cupboard. Just make sure your timer works."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 515,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: I've checked it, and the battery is fine."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 2 transcript"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: How did sports club week go?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 103,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: Monday was crowded. Two groups had booked the same court, and we couldn't all move safely. We split the hour between us."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 146,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Was Tuesday easier?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 171,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: The coach thought we'd played before. His first task needed skills that none of us had learnt, so he had to go back to the basics."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 214,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: What happened on Wednesday?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 239,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: An old poster sent our guests to the upstairs room. They wandered around until someone brought them downstairs to us."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 282,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Did Thursday's training start on time?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 307,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: We were ready, but the coach's bus broke down. He arrived half an hour after the starting time. Nobody missed the training; we just finished later."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 350,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: And Friday?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 375,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: Two pupils put everything out and packed it away while the others stood chatting. Next time we'll give everybody a particular job."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 418,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: At least Saturday's races went smoothly?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 443,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: The stopwatch worked, and we timed every runner. Unfortunately, nobody put the times on paper. By the afternoon, we couldn't remember them accurately enough to compare the runners."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 3 transcript"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Example"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 104,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Is the sports morning only for your school team?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 129,
+    "w": 507,
+    "h": 36,
+    "text": "Ben: No. Anyone living around here can join us, including families who have never belonged to a club."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 182,
+    "w": 507,
+    "h": 18,
+    "text": "Questions 11-15"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 208,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: What gave you the idea for the sports morning, Ben?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 233,
+    "w": 507,
+    "h": 54,
+    "text": "Ben: Two families moved into our block recently. They wanted to be active but thought everyone at a club would be much better than them. We already have a good court. What they needed was an easier way to get started."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 294,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Will everyone try the activities together?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 319,
+    "w": 507,
+    "h": 54,
+    "text": "Ben: In small groups. At school, I once spent most of a session standing behind twenty people. If our queues are short, everyone will get more turns. The groups won't compete against one another, so people can move between them."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 380,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: You tested one activity yesterday. Did it work?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 405,
+    "w": 507,
+    "h": 54,
+    "text": "Ben: The activity was fine, but I explained the whole sequence at once. By the time I'd finished, people had forgotten the beginning. Now I'll show one short stage, let them try it, and then show the next. Extra instructions on a poster wouldn't solve that problem."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 466,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: What should the volunteers do if somebody finds an activity difficult?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 491,
+    "w": 507,
+    "h": 54,
+    "text": "Ben: Make the first step smaller. For example, move a target nearer so the person can experience success, then move it back gradually. They mustn't take over. We're not asking volunteers to demonstrate how brilliant they are; we want them to help other people keep trying."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 552,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Are you going to record everyone's best time?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 577,
+    "w": 507,
+    "h": 36,
+    "text": "Ben: Only if they want us to. For me, a cheerful 'When can we do this again?' matters more than a fast result. Even with very few spectators, I'll be pleased if people leave feeling that they belong here."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 4 transcript"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Hello. I'm calling about our community sports workshop booking for Sunday."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 103,
+    "w": 507,
+    "h": 18,
+    "text": "Assistant: Certainly. I have an estimate of eighteen people here. Is that still correct?"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 128,
+    "w": 507,
+    "h": 36,
+    "text": "Ben: Two can't come. There will be sixteen altogether, including the helpers. Please don't add the helpers again."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 171,
+    "w": 507,
+    "h": 18,
+    "text": "Assistant: Understood. Would you like the meeting room upstairs?"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 196,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: We need room to move around. Could we use the garden room instead? It has an open floor."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 221,
+    "w": 507,
+    "h": 36,
+    "text": "Assistant: Yes, I'll reserve the garden room. Please arrive at ten for registration. The workshop itself begins at quarter past ten and lasts an hour."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 264,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Is there somewhere we can leave our school bags while we exercise?"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 289,
+    "w": 507,
+    "h": 36,
+    "text": "Assistant: Yes. There are lockers just outside the room. Please keep bags off the floor so that nobody trips over them."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 332,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Do we need to bring exercise mats?"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 357,
+    "w": 507,
+    "h": 36,
+    "text": "Assistant: Those are provided, and there is drinking water beside the room. Each participant must bring a hand towel. We don't lend those out."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 400,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Is there anything else you need from me before Sunday?"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 425,
+    "w": 507,
+    "h": 36,
+    "text": "Assistant: Please return the permission form with the required signatures. Once I receive that, I can confirm your places. You can bring the payment on the day; it isn't needed to confirm the booking."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 468,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Thank you. I'll collect the signatures and send it back tomorrow."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 5 transcript"
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 36,
+    "text": "Teacher: Our Small Space, Big Ideas exhibition will take place in April. Your task is to improve a room without making it bigger. You may choose your own bedroom or invent a room for a teenager."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 121,
+    "w": 507,
+    "h": 54,
+    "text": "Teacher: Begin with a floor plan. That means showing the room as if you were looking straight down into it. Mark the door, windows and furniture clearly. A picture of the outside of the house won't show us how the room works."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 182,
+    "w": 507,
+    "h": 54,
+    "text": "Teacher: Every design must make better use of natural light. Think about where a desk could go without blocking a window. This task isn't about buying an expensive lamp or adding more electrical equipment."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 243,
+    "w": 507,
+    "h": 36,
+    "text": "Teacher: Add short labels to explain your ideas. Two or three words may be enough, but don't use more than six words in any one label. You can give a fuller explanation when you speak to visitors."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 286,
+    "w": 507,
+    "h": 72,
+    "text": "Teacher: We planned to put the display in the library. It will now be in the entrance hall, where visiting families can see it easily. Visitors will use coloured stickers to mark ideas they find useful. They won't need to write comments. Afterwards, we'll discuss which ideas could work in our own homes."
+  }
+]

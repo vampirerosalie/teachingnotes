@@ -1,0 +1,130 @@
+{
+  "status": "source_audit_complete",
+  "scope": "Read-only local source and prior recorded extraction audit. Current published PDF identity and final layout are verified separately by root. No PDF or builder edited.",
+  "months": [
+    {
+      "month": "March",
+      "source_folder": "tmp\\march_revision",
+      "planning_page": 20,
+      "old_total": 47,
+      "expected_total": 46,
+      "builder_block": {
+        "file": "tmp\\march_revision\\format_tail.py",
+        "first_line": 92,
+        "last_line_before_next_section": 106,
+        "next_section_line": 107,
+        "next_section": "def essay_bubble_map(essay, top):"
+      },
+      "writing_after_removal": [
+        {
+          "page": 20,
+          "title": "QUESTION 1 - Essay Writing",
+          "section": "Writing"
+        },
+        {
+          "page": 21,
+          "title": "",
+          "section": "Writing continuation - Question 1"
+        },
+        {
+          "page": 22,
+          "title": "QUESTION 2 - Essay Writing",
+          "section": "Writing"
+        },
+        {
+          "page": 23,
+          "title": "",
+          "section": "Writing continuation - Question 2"
+        }
+      ],
+      "printed_page_references_in_writing_sources": []
+    },
+    {
+      "month": "April",
+      "source_folder": "tmp\\april2027",
+      "planning_page": 22,
+      "old_total": 49,
+      "expected_total": 48,
+      "builder_block": {
+        "file": "tmp\\april2027\\format_tail.py",
+        "first_line": 85,
+        "last_line_before_next_section": 99,
+        "next_section_line": 100,
+        "next_section": "def essay_bubble_map(essay, top):"
+      },
+      "writing_after_removal": [
+        {
+          "page": 22,
+          "title": "QUESTION 1 - Essay Writing",
+          "section": "Writing"
+        },
+        {
+          "page": 23,
+          "title": "",
+          "section": "Writing continuation - Question 1"
+        },
+        {
+          "page": 24,
+          "title": "QUESTION 2 - Essay Writing",
+          "section": "Writing"
+        },
+        {
+          "page": 25,
+          "title": "",
+          "section": "Writing continuation - Question 2"
+        }
+      ],
+      "printed_page_references_in_writing_sources": []
+    },
+    {
+      "month": "May",
+      "source_folder": "tmp\\may2027",
+      "planning_page": 27,
+      "old_total": 56,
+      "expected_total": 55,
+      "builder_block": {
+        "file": "tmp\\may2027\\format_tail.py",
+        "first_line": 103,
+        "last_line_before_next_section": 117,
+        "next_section_line": 118,
+        "next_section": "email=G['email']"
+      },
+      "writing_after_removal": [
+        {
+          "page": 27,
+          "title": "QUESTION 1 - Email Writing",
+          "section": "Writing"
+        },
+        {
+          "page": 28,
+          "title": "QUESTION 2 - Essay Writing",
+          "section": "Writing"
+        },
+        {
+          "page": 29,
+          "title": "",
+          "section": "Writing continuation - Question 2"
+        }
+      ],
+      "printed_page_references_in_writing_sources": []
+    }
+  ],
+  "january": {
+    "finding": "No planning page in recorded PDF page beginnings; grammar18-19 leads directly to writing20-22, listening23.",
+    "evidence": "tmp/font_revision/january_font_probe.json",
+    "caution": "Root must confirm current published PDF is same content."
+  },
+  "february": {
+    "finding": "No planning heading in full recorded text; grammar18-19 leads directly to email20-22, listening23.",
+    "evidence": "tmp/font_revision/feb_text.txt",
+    "caution": "Root must confirm current published PDF is same content."
+  },
+  "safeguards": [
+    "Remove only the identified standalone page/block, leaving email/essay prompt, five-WH bubble maps and plain ruled continuation pages intact.",
+    "Renumber all later printed footers and PDF page labels, while retaining question numbering and corresponding answers.",
+    "Do not blanket-remove JSON keys named planning: essay-level planning is task data; writing_planning is the standalone page metadata.",
+    "If maintaining builders, remove their standalone tail_page block and update assertions requiring Planning your answer, page_flow contract, page_index/layout_log, asset_manifest page locations and delivery/hash/page counts.",
+    "May grammar_writing.json contains stale historical expected_pdf_pages46 and writing-planningpage20 notes; do not derive current pagination from them. Current page_index reports56/p27.",
+    "Use current cloud PDF page deletion plus exact retained-body pixel/text equality, to avoid accidentally regenerating older layouts or replacing updated vocabulary/audio."
+  ]
+}

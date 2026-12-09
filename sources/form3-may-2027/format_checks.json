@@ -1,10 +1,10 @@
 {
   "status": "passed",
-  "checked_at_utc": "2026-12-07T09:09:02.135616+00:00",
+  "checked_at_utc": "2026-12-09T02:48:59.185366+00:00",
   "pdf": "Form_3_English_May_2027_Unit_9.pdf",
-  "sha256": "e5d85729b7939aedf6682d1416699915ce4393e6945df8d5ff27673ed3334579",
-  "pages": 56,
-  "checks": 534,
+  "sha256": "5f20e10d50fc4f8a96799cf5d455305e763817f8cf48d9d5c57c85c850d37815",
+  "pages": 55,
+  "checks": 733,
   "errors": [],
   "scope": "Automated structural checks of actual PDF paths, text baselines, image placement and page index. Not a substitute for readable-scale visual review or semantic answer checking."
 }

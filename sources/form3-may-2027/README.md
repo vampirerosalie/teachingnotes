@@ -1,73 +1,83 @@
-# Form 3 English — May 2027
+# Form 3 English - May 2027
 
-Original teaching materials aligned with **Close-Up B1 Unit 9: High-Tech World**, printed pages 109–120. This 56-page packet follows the approved January–April mother layout and uses one email task and one essay task.
+Current revision: **55 pages**, dated 2026-12-09. The standalone `Writing - Planning your answer` / `Essay Writing - Planning your answer` page was removed at the user's request. Actual writing questions, their five-WH bubble maps, and ruled continuation pages remain. Later printed page numbers are consecutive.
 
-May retains its one-unit main topic. At the user’s request, four grammar lessons and 24 matching questions integrate omissions identified in the March resource; learner pages do not label them by original month or unit. This revision does not change the earlier monthly packets or claim that every gap identified elsewhere is closed.
+May retains all six grammar lessons and 44 grammar questions; its five practice pages keep the same 10/10/8/8/8 question groups, 12.8 pt Times New Roman, 32 pt leading within blank-containing prompts, and 31 pt spacing between full-sentence answer rules.
 
-May covers one unit by deliberate pacing. January covered Units 1–2, February 3–4, March 5–6 and April 7–8. The researched KPM-authored Form 3 Scheme of Work covers Units 1–11: **Units 10 and 11 remain after May**. This is a custom monthly sequence, not an official national monthly timetable or an official 2027 examination paper. See [source_notes.json](source_notes.json) for textbook links, the public SoW mirror and adaptation notes.
+## Current sources and verification
 
-## Contents and page order
+`grammar_writing.json` sets `metadata.include_writing_planning_page` to false; `format_tail.py` omits the standalone page and rejects re-enabling it. Task-level `planning` fields remain editorial task guidance, not a printed standalone lesson. `page_index.json`, `format_page_groups.json`, `layout_log.json`, and `asset_manifest.json` describe this current revision. `planning_removal_revision.json` records its hash and the old-to-new page mapping.
 
-| Pages | Material |
+Earlier `audit/`, `ten_checks.json`, and other pre-removal reports keep their original hashes. They are historical evidence only. Do not use an old page count or a previous hash as proof of this revision. The current verifiers are `verify_master.py` and `verify_format.py`; they no longer require a planning page. Rendering and readable-scale inspection remain necessary after a rebuild.
+
+## Restore and build
+
+Use Python with `reportlab`, `pymupdf`, and `pillow`, and the licensed Times New Roman and SimSun fonts expected by `build_pdf.py`.
+
+1. Place the exact current delivered PDF beside these files as `Form_3_English_May_2027_Unit_9.pdf`. Its SHA-256 must match `asset_manifest.json`.
+2. Run `python -X utf8 restore_assets.py --check-only` to verify its 19 embedded production images without writing files.
+3. Run `python -X utf8 restore_assets.py` to recover images into `assets/`.
+4. Preserve the canonical PDF if needed, then run `python -X utf8 build_pdf.py`. The builder overwrites its output and regenerates `page_index.json` and `layout_log.json`.
+5. Run `python -X utf8 verify_master.py` and `python -X utf8 verify_format.py`. A rebuild has its own metadata/hash; the master check refreshes its image manifest after successful source and content checks. Render the rebuilt PDF with Poppler and inspect all pages before publication.
+
+No audio is changed by this revision. Refer to the library's existing audio entry; old source audio-status text does not describe the current publication. Cloud copies are canonical; large local PDFs and renders can be cleared after cloud verification.
+
+## Current page index
+
+| Page | Material |
 |---|---|
-| 1–15 | Reading Parts 1–5, Questions 1–54: 12 integrated illustrated prompts, boxed passages, a fact file, mixed direct questions and inline blanks, and two gapped texts with separate A–H option pages |
-| 16–21 | Six illustrated grammar lessons: two passive-voice pages plus future forms and conditionals |
-| 22–26 | Forty-four grammar questions; added Questions 21–44 are on pages 24–26 |
-| 27–30 | Planning; one 80-word email; one 120-word essay with five WH bubbles; plain ruled continuation |
-| 31–36 | Twenty-five listening questions across five parts |
-| 37 | Forty bilingual vocabulary entries, including eight phrasal verbs and two idioms |
-| 38–41 | Reading answers |
-| 42–46 | Grammar answers; added Questions 21–44 are on pages 44–46 |
-| 47 | Email and essay models |
-| 48–50 | Listening answers and explanations |
-| 51–56 | Complete listening transcripts |
-
-The model email contains 80 words including its greeting and sign-off. The model essay contains 120 words excluding its title. Contractions and hyphenated words count as one. Vocabulary classifications remain internal metadata; `(PV)`, `(ID)` and classification legends are not printed.
-
-The textbook's Unit 9 writing section teaches sentence transformation. The email and essay here are original adaptations requested for this packet; they apply the unit's technology, equipment-choice and explanation themes rather than reproducing the textbook writing exercise.
-
-## Editable sources and review evidence
-
-- [reading.json](reading.json), [grammar_writing.json](grammar_writing.json) and [listening.json](listening.json) contain the content, keys and scripts.
-- [build_pdf.py](build_pdf.py) and the three `format_*.py` segments create the PDF. [audit/mother_format_contract.json](audit/mother_format_contract.json) records the approved geometry and page sequence.
-- [part1_image_briefs.json](part1_image_briefs.json), [grammar_notes_draft.json](grammar_notes_draft.json) and [listening_image_brief.json](listening_image_brief.json) record illustration content. Exact production images are recoverable through [asset_manifest.json](asset_manifest.json); regenerating images is unnecessary for a rebuild.
-- `author_audit_*.json` records author review. `audit/independent_*.json` and the page-specific visual reports record separate checks and their limits.
-- [CHECKS.md](CHECKS.md) explains the evidence. The final `ten_checks.json`, `master_checks.json`, `format_checks.json` and delivery records must be read with their recorded PDF hashes. A preliminary or historical report is not proof that a later revision passed.
-
-## Restore, check and build
-
-Use Python with `reportlab`, `pymupdf` and `pillow`. The builder expects licensed Windows **Times New Roman** files (`times.ttf`, `timesbd.ttf`, `timesi.ttf`, `timesbi.ttf`) and **SimSun** (`simsun.ttc`) in `C:/Windows/Fonts`. Fonts are not redistributed and must not silently be substituted.
-
-1. Download the exact delivered May PDF identified by `delivery.json`, once publication is final, and place it beside these sources as `Form_3_English_May_2027_Unit_9.pdf`. The SHA-256 must match `asset_manifest.json`.
-2. Check the PDF and its 19 production images without writing any image files:
-
-   ```powershell
-   python -X utf8 restore_assets.py --check-only
-   ```
-
-3. Restore the exact image pixels into `assets/`, then build and run the two automated checks:
-
-   ```powershell
-   python -X utf8 restore_assets.py
-   python -X utf8 build_pdf.py
-   python -X utf8 verify_master.py
-   python -X utf8 verify_format.py
-   ```
-
-4. Render every page with Poppler and inspect the actual images at readable scale. Use a second renderer for Chinese text and any changed or suspect page. For example, create a `render` directory, then run:
-
-   ```powershell
-   pdftoppm -scale-to 1500 -png Form_3_English_May_2027_Unit_9.pdf render/page
-   ```
-
-5. Check questions against answers and scripts independently. For this revision, original-page pixel preservation is checked by `audit/revision_verifier.py`, and `audit/grammar_revision_render_delta.json` binds the final two reminder edits to the reviewed predecessor.
-
-Rebuilds may change the complete PDF hash because creation metadata changes. Refresh the manifest and delivery checks for any new artifact; do not alter an old manifest merely to bypass the exact-PDF check.
-
-`build_pdf.py` writes the PDF, `page_index.json` and `layout_log.json`; the two verifier scripts write their check reports. Preserve the downloaded canonical PDF separately if needed before rebuilding, because the builder uses the same output filename.
-
-## Listening audio and storage
-
-The packet includes listening exercises, answers and complete scripts. **No May MP3 has been generated or verified.** Script completion does not establish audio completion or voice quality. The approved February/March recordings are outside this source revision.
-
-The source publication consists of small text files, code, manifests and review records. It does not need duplicate PDF binaries, generated PNGs, page renders, audio files, temporary dependencies or ZIP archives in the source directory of the repository. Large local working files can be removed only after the corresponding cloud delivery is verified; `restore_assets.py` enables later recovery from the canonical PDF.
+| 1 | PART 1 |
+| 2 | PART 1 |
+| 3 | PART 1 |
+| 4 | PART 1 |
+| 5 | PART 1 |
+| 6 | PART 1 |
+| 7 | PART 2 |
+| 8 | PART 3 |
+| 9 | Reading Part 3 - Fact file |
+| 10 | PART 4 |
+| 11 | Reading Part 4 - Questions |
+| 12 | PART 5 |
+| 13 | Reading Part 5 - Sentences A-H |
+| 14 | PART 5 |
+| 15 | Reading Part 5 - Sentences A-H |
+| 16 | Grammar notes |
+| 17 | Grammar notes |
+| 18 | Grammar notes |
+| 19 | Grammar notes |
+| 20 | Grammar notes |
+| 21 | Grammar notes |
+| 22 | Grammar practice |
+| 23 | Grammar practice continued |
+| 24 | Grammar practice |
+| 25 | Grammar practice |
+| 26 | Grammar practice |
+| 27 | QUESTION 1 - Email Writing |
+| 28 | QUESTION 2 - Essay Writing |
+| 29 | Writing continuation - Question 2 |
+| 30 | Listening - PART 1 |
+| 31 | Listening |
+| 32 | Listening |
+| 33 | Listening |
+| 34 | Listening |
+| 35 | Listening |
+| 36 | Vocabulary and spelling |
+| 37 | PART 1 - Answers and explanations |
+| 38 | PART 1 - Answers and explanations |
+| 39 | PART 2 - Answers |
+| 40 | PART 3 - Answers |
+| 41 | Grammar practice - Answers |
+| 42 | Grammar practice - Answers |
+| 43 | Grammar practice - Answers |
+| 44 | Grammar practice - Answers |
+| 45 | Grammar practice - Answers |
+| 46 | Writing models |
+| 47 | Listening - Answers and explanations |
+| 48 | Listening - Answers and explanations |
+| 49 | Listening - Answers and explanations |
+| 50 | Listening - PART 1 transcript |
+| 51 | Listening transcript |
+| 52 | Listening - PART 2 transcript |
+| 53 | Listening - PART 3 transcript |
+| 54 | Listening - PART 4 transcript |
+| 55 | Listening - PART 5 transcript |

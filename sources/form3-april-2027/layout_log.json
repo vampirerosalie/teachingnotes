@@ -1,0 +1,6338 @@
+[
+  {
+    "page": 1,
+    "x": 42,
+    "top": 28,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 1"
+  },
+  {
+    "page": 1,
+    "x": 42,
+    "top": 55,
+    "w": 511.28,
+    "h": 17,
+    "text": "Read each text. Choose the best answer A, B or C."
+  },
+  {
+    "page": 1,
+    "x": 42,
+    "top": 322.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "1. What has changed for people who still wish to attend on Saturday?"
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 348.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  They must meet the guide at a different building at the original time."
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 368.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  They will follow another route but keep their original meeting arrangements."
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 388.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  They must transfer their booking to next month because the riverside path is unavailable."
+  },
+  {
+    "page": 1,
+    "x": 42,
+    "top": 687.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "2. What should Aina do?"
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 713.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Miss the rehearsal and send suggestions after listening to the recording that evening."
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 733.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Attend her scene and give her suggestions before the group discussion is recorded."
+  },
+  {
+    "page": 1,
+    "x": 57,
+    "top": 753.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Attend her scene, listen to the later discussion and prepare suggestions for Thursday."
+  },
+  {
+    "page": 2,
+    "x": 42,
+    "top": 278.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "3. Which plan allows Sam to complete both sessions?"
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 304.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Photography at 9.30, then pottery at 11.00."
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 324.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Photography at 9.30, then drama at 10.30."
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 344.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Pottery at 10.00, then photography at 11.00."
+  },
+  {
+    "page": 2,
+    "x": 42,
+    "top": 643.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "4. Which task should Daniel carry out?"
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 669.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Revise last week's programme by adding an announcement that the hall has reopened."
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 689.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Prepare a replacement notice using the arrangements that have already been confirmed."
+  },
+  {
+    "page": 2,
+    "x": 57,
+    "top": 709.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Gather current activity details and send them to Mrs Tan for checking."
+  },
+  {
+    "page": 3,
+    "x": 42,
+    "top": 278.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "5. Which entry follows the challenge rules?"
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 304.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  A photograph taken this week, with its edges trimmed to focus attention on the subject."
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 324.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  A photograph taken this week, with an unwanted bottle digitally removed from the background."
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 344.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  An older photograph taken by the entrant, with its brightness adjusted before Friday's deadline."
+  },
+  {
+    "page": 3,
+    "x": 42,
+    "top": 643.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "6. A customer cannot attend on Sunday. Which action meets the conditions for a refund?"
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 669.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Leave the ticket unused and wait for the organiser to return the payment."
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 689.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Keep the ticket unused and send the refund request on Tuesday morning."
+  },
+  {
+    "page": 3,
+    "x": 57,
+    "top": 709.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Send the organiser a refund request on Saturday and leave the ticket unused."
+  },
+  {
+    "page": 4,
+    "x": 42,
+    "top": 278.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "7. What did the writer learn from Zara's display?"
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 304.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  An unfinished piece usually attracts more attention than a successful piece."
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 324.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  The cracked bowl should be displayed after a successful replacement has been completed."
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 344.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Showing a difficulty can help others understand the learning behind a piece of work."
+  },
+  {
+    "page": 4,
+    "x": 42,
+    "top": 643.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "8. Which course meets all of Irfan's needs?"
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 669.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Colour Start, because he can begin without buying his own equipment."
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 689.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Paint Outdoors, because it welcomes new painters and has the lowest fee."
+  },
+  {
+    "page": 4,
+    "x": 57,
+    "top": 709.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Develop Your Style, because materials are included and the fee is within his budget."
+  },
+  {
+    "page": 5,
+    "x": 42,
+    "top": 278.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "9. What does the reviewer value most about the club?"
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 304.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  The leader completes difficult steps so beginners can finish their meals quickly."
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 324.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Members are guided to understand mistakes instead of having everything corrected for them."
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 344.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Members improve by copying the leader's demonstrations rather than checking their own methods."
+  },
+  {
+    "page": 5,
+    "x": 42,
+    "top": 643.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "10. When may a pupil leave with a parent?"
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 669.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  After the pupil has passed the parent's message to the trip leader."
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 689.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  After the parent has informed a member of staff at the visitor centre."
+  },
+  {
+    "page": 5,
+    "x": 57,
+    "top": 709.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  After the parent has spoken directly to the trip leader about the change."
+  },
+  {
+    "page": 6,
+    "x": 42,
+    "top": 278.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "11. Which sequence follows the workshop instructions?"
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 304.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  Paint it during the workshop, leave it there to dry, then attach the ribbon at home after collection."
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 324.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  Shape it during the workshop, leave it there to dry, then paint it and attach the ribbon at home."
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 344.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  Paint it and attach the ribbon during the workshop, then leave it there to dry before collection."
+  },
+  {
+    "page": 6,
+    "x": 42,
+    "top": 643.0,
+    "w": 511.28,
+    "h": 17,
+    "text": "12. Who can help backstage at this Saturday's show?"
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 669.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "A  A new volunteer who has acted before but cannot attend Wednesday's session."
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 689.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "B  A new volunteer who has never acted but completes Wednesday's training."
+  },
+  {
+    "page": 6,
+    "x": 57,
+    "top": 709.0,
+    "w": 496.28,
+    "h": 16,
+    "text": "C  A new volunteer who registers now and plans to receive all their training at Saturday's show."
+  },
+  {
+    "page": 7,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 2"
+  },
+  {
+    "page": 7,
+    "x": 42,
+    "top": 58,
+    "w": 511.28,
+    "h": 17,
+    "text": "Replace each numbered, underlined error with one correct word. Change only that word."
+  },
+  {
+    "page": 7,
+    "x": 42,
+    "top": 84,
+    "w": 511.28,
+    "h": 17,
+    "text": "Example 0: She play every day.  Answer: plays"
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 127,
+    "w": 485.28,
+    "h": 19,
+    "text": "A Game Worth Changing"
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 151,
+    "w": 485.28,
+    "h": 69.8,
+    "text": "Our board-game club had [[13|went]] to a local library to test a game we had designed. We had been [[14|arrange]] the tables for twenty minutes when the first families arrived. The librarian asked [[15|we]] to play one short round before explaining all the rules."
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 227.8,
+    "w": 485.28,
+    "h": 116.33,
+    "text": "At first, the younger children seemed confused. Some of our instruction cards [[16|was]] covered in writing, and players spent more time reading than making choices. We could [[17|heard]] other groups finishing their turns while the players at our table were still discussing what to do. The librarian's advice [[18|were]] to reduce the amount of reading without making the game less interesting."
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 351.13,
+    "w": 485.28,
+    "h": 69.8,
+    "text": "I listened [[19|careful]] as [[20|a]] experienced player suggested using small drawings to show each action. We agreed to [[21|waiting]] until after the round before changing the cards, so nobody would have to work from two versions of the instructions."
+  },
+  {
+    "page": 7,
+    "x": 55,
+    "top": 427.93,
+    "w": 485.28,
+    "h": 93.07,
+    "text": "During the break, club members checked [[22|they]] designs and replaced the longest instructions with simple pictures. We tried the game again with a new family. This time, the children started more quickly, but they still had to decide which moves were best. We had discovered that clear instructions could make a challenging game more enjoyable."
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 562,
+    "w": 22,
+    "h": 17,
+    "text": "13"
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 592,
+    "w": 22,
+    "h": 17,
+    "text": "14"
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 622,
+    "w": 22,
+    "h": 17,
+    "text": "15"
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 652,
+    "w": 22,
+    "h": 17,
+    "text": "16"
+  },
+  {
+    "page": 7,
+    "x": 49,
+    "top": 682,
+    "w": 22,
+    "h": 17,
+    "text": "17"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 562,
+    "w": 22,
+    "h": 17,
+    "text": "18"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 592,
+    "w": 22,
+    "h": 17,
+    "text": "19"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 622,
+    "w": 22,
+    "h": 17,
+    "text": "20"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 652,
+    "w": 22,
+    "h": 17,
+    "text": "21"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 682,
+    "w": 22,
+    "h": 17,
+    "text": "22"
+  },
+  {
+    "page": 8,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 3"
+  },
+  {
+    "page": 8,
+    "x": 42,
+    "top": 58,
+    "w": 511.28,
+    "h": 17,
+    "text": "Read the text and complete the fact file."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 102,
+    "w": 485.28,
+    "h": 19,
+    "text": "A Club That Listens"
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 126,
+    "w": 485.28,
+    "h": 114.4,
+    "text": "When the media club decided to collect stories about their town, its members expected the recording to be easy. Their first interview took place beside a busy road. On playback, passing traffic covered much of the conversation. Although the speaker had interesting memories, the recording could not be used. The students realised that choosing a quiet setting mattered as much as preparing good questions."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 254.4,
+    "w": 485.28,
+    "h": 114.4,
+    "text": "At the public library, members could borrow small recorders without paying for them. Before arranging interviews, they spoke to six neighbours about possible topics. The responses changed their original plan: instead of asking everyone about famous buildings, they would explore ordinary activities that had brought people together. An elderly shopkeeper described evening games, while another resident recalled learning to sew with her friends."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 382.8,
+    "w": 485.28,
+    "h": 114.4,
+    "text": "The club set a limit of four minutes for each finished recording. This was long enough to develop one memory without losing listeners' attention. During editing, useful details were written on green cards and moved around until the account followed a clear order. The students removed long pauses but kept the speaker's meaning. They also prepared printed summaries for visitors who preferred reading or could not hear the recordings clearly."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 511.2,
+    "w": 485.28,
+    "h": 114.4,
+    "text": "Before a recording was shared, each speaker listened to the edited version and approved its use. One resident asked the club to remove a family name, and the students respected that request. Copies of the approved files were stored on the school server, so a damaged personal device would not destroy their work. Only the English teacher could upload a final recording to the project's public page."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "top": 639.6,
+    "w": 485.28,
+    "h": 114.4,
+    "text": "At the launch, visitors left suggestions in a comment box rather than interrupting interviews that were still taking place. Several suggested subjects the club had overlooked. The members decided to collect these ideas for a second series. Their hobby had become more than operating equipment: it required patience, careful selection and respect for the people whose experiences they were presenting."
+  },
+  {
+    "page": 9,
+    "x": 43,
+    "top": 30,
+    "w": 509,
+    "h": 17,
+    "text": "Complete the fact file. Use no more than three words and/or a number from the text."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 70,
+    "w": 265,
+    "h": 16,
+    "text": "A Club That Listens"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 70,
+    "w": 216,
+    "h": 16,
+    "text": "Answer"
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 101,
+    "w": 265,
+    "h": 34,
+    "text": "Sound that made the first conversation difficult to hear"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 101,
+    "w": 216,
+    "h": 17,
+    "text": "23."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 161,
+    "w": 265,
+    "h": 34,
+    "text": "Organisation that supplied equipment without charging the club"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 161,
+    "w": 216,
+    "h": 17,
+    "text": "24."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 221,
+    "w": 265,
+    "h": 34,
+    "text": "People consulted before the interview subjects were selected"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 221,
+    "w": 216,
+    "h": 17,
+    "text": "25."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 281,
+    "w": 265,
+    "h": 34,
+    "text": "Longest permitted running time for one completed audio item"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 281,
+    "w": 216,
+    "h": 17,
+    "text": "26."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 341,
+    "w": 265,
+    "h": 34,
+    "text": "Movable planning materials used to organise an account"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 341,
+    "w": 216,
+    "h": 17,
+    "text": "27."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 401,
+    "w": 265,
+    "h": 34,
+    "text": "Alternative format offered to visitors unable to follow the audio"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 401,
+    "w": 216,
+    "h": 17,
+    "text": "28."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 461,
+    "w": 265,
+    "h": 34,
+    "text": "Person whose agreement was required before their edited interview was released"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 461,
+    "w": 216,
+    "h": 17,
+    "text": "29."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 521,
+    "w": 265,
+    "h": 34,
+    "text": "Backup location protecting the approved work from personal-device failure"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 521,
+    "w": 216,
+    "h": 17,
+    "text": "30."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 581,
+    "w": 265,
+    "h": 17,
+    "text": "Person authorised to put the completed audio online"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 581,
+    "w": 216,
+    "h": 17,
+    "text": "31."
+  },
+  {
+    "page": 9,
+    "x": 50,
+    "top": 641,
+    "w": 265,
+    "h": 34,
+    "text": "Place for audience feedback that would not disturb ongoing conversations"
+  },
+  {
+    "page": 9,
+    "x": 329,
+    "top": 641,
+    "w": 216,
+    "h": 17,
+    "text": "32."
+  },
+  {
+    "page": 10,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 4"
+  },
+  {
+    "page": 10,
+    "x": 42,
+    "top": 58,
+    "w": 511.28,
+    "h": 17,
+    "text": "Read the article and answer Questions 33-42."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 100,
+    "w": 485.28,
+    "h": 19,
+    "text": "The Route We Did Not Take"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 124,
+    "w": 485.28,
+    "h": 118.4,
+    "text": "Ben had been looking forward to reaching the waterfall on his school's nature trip. The group had walked for an hour when their guide received news of a damaged footbridge farther along the route. The path beyond it was closed. Ben was reluctant to turn back; he had promised his sister a photograph of the waterfall. However, the guide explained that there would be another chance to visit, and the group followed her away from the closed path."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 256.4,
+    "w": 485.28,
+    "h": 118.4,
+    "text": "They waited in a village hall while their teacher contacted the visitor centre. The centre manager arranged a different collection point with the coach driver. Before setting out that morning, the teacher had left a printed route card at the centre. It helped the manager understand where the group had intended to go and where they could now be collected. Nobody needed to guess which direction the pupils had taken."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 388.8,
+    "w": 485.28,
+    "h": 142.08,
+    "text": "The wait seemed long, especially after the rain began. Some pupils repeatedly asked when they would leave. Ben suggested a storytelling game in which each person added one sentence. At first the stories made little sense, but soon everyone was laughing. Meanwhile, the teacher sent messages to families through the school office. Parents would receive one checked update rather than several different versions passed between pupils. The driver would give a collection time once the changed route had been confirmed."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 544.88,
+    "w": 485.28,
+    "h": 118.4,
+    "text": "When the coach arrived, Asha could not find her notebook. Ben wanted to board immediately, but the teacher asked everyone to check their seats. Asha found it underneath a cushion. The guide counted the group again before anyone left the hall. Ben was reassured by the careful checks; earlier, he had thought they were only slowing things down. He now understood why the adults kept checking people and belongings after each change of plan."
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "top": 677.28,
+    "w": 485.28,
+    "h": 94.72,
+    "text": "Back at school, his sister asked whether the outing had been a failure. Ben showed her a photograph of his friends telling their ridiculous story. He had not taken the picture he had planned, yet staying together had mattered more than reaching the waterfall. He would remember how they had dealt with disappointment, not simply the place they had missed."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 29,
+    "w": 507,
+    "h": 17,
+    "text": "Complete the sentences or answer the questions."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 46,
+    "w": 507,
+    "h": 17,
+    "text": "Use no more than five words and/or a number from the text."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 82,
+    "w": 507,
+    "h": 18,
+    "text": "33. What had made part of the intended walk unavailable?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 147,
+    "w": 507,
+    "h": 18,
+    "text": "34. Where did the pupils stay while a new journey home was arranged?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 212,
+    "w": 507,
+    "h": 18,
+    "text": "35. Who organised the revised pickup with the driver?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 295,
+    "w": 507,
+    "h": 38.0,
+    "text": "36. The teacher had provided _____ so that staff knew the group's intended journey."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 342,
+    "w": 507,
+    "h": 18,
+    "text": "37. What activity helped the pupils stop focusing on the delay?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 425,
+    "w": 507,
+    "h": 38.0,
+    "text": "38. Families received a reliable update through _____ rather than several pupil messages."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 472,
+    "w": 507,
+    "h": 18,
+    "text": "39. What belonging was recovered during the checks before departure?"
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 555,
+    "w": 507,
+    "h": 38.0,
+    "text": "40. Ben finally considered _____ more important than arriving at the planned attraction."
+  },
+  {
+    "page": 11,
+    "x": 44,
+    "top": 635,
+    "w": 507,
+    "h": 17,
+    "text": "Find one word in the article for each meaning below."
+  },
+  {
+    "page": 11,
+    "x": 49,
+    "top": 673,
+    "w": 336,
+    "h": 16,
+    "text": "Meaning"
+  },
+  {
+    "page": 11,
+    "x": 395,
+    "top": 673,
+    "w": 151,
+    "h": 16,
+    "text": "Word"
+  },
+  {
+    "page": 11,
+    "x": 49,
+    "top": 695,
+    "w": 336,
+    "h": 17,
+    "text": "41. unwilling to do something"
+  },
+  {
+    "page": 11,
+    "x": 395,
+    "top": 695,
+    "w": 151,
+    "h": 0,
+    "text": ""
+  },
+  {
+    "page": 11,
+    "x": 49,
+    "top": 739,
+    "w": 336,
+    "h": 17,
+    "text": "42. made to feel less worried"
+  },
+  {
+    "page": 11,
+    "x": 395,
+    "top": 739,
+    "w": 151,
+    "h": 0,
+    "text": ""
+  },
+  {
+    "page": 12,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 5"
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 60,
+    "w": 507,
+    "h": 17,
+    "text": "Choose from sentences A-H to fill gaps 43-48. There are two extra sentences."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 96,
+    "w": 507,
+    "h": 21,
+    "text": "The Jacket I Almost Changed"
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 130,
+    "w": 507,
+    "h": 127.0,
+    "text": "When I joined the sewing club, my aunt asked whether I could repair a loose cuff and a tear near one pocket on her old jacket. I imagined a bright patch and shiny new buttons. When I showed her my sketch, she hesitated. [[43]] She explained that her father had bought the jacket when she started her first job. She wanted to wear it again without making it look like a different coat."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 270.0,
+    "w": 507,
+    "h": 76.2,
+    "text": "Before I removed any thread, the club leader asked me to photograph the jacket from several angles. I wondered why we needed pictures for such a small job. [[44]] A week later, I was glad not to have to rely on memory when putting the cuff back into place."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 359.2,
+    "w": 507,
+    "h": 76.2,
+    "text": "First, I practised on some spare fabric. My first line of stitches looked neat, but the thread pulled loose when I gently stretched the material. [[45]] I adjusted the machine and tried again. This time, the stitches held as the cloth moved."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 448.4,
+    "w": 507,
+    "h": 101.6,
+    "text": "Only after several successful attempts did I begin the actual repair. When I checked my work, I discovered that my new stitches had partly closed the pocket opening. [[46]] It was disappointing to undo something I had just finished, but the pocket still needed to be useful."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 563.0,
+    "w": 507,
+    "h": 101.6,
+    "text": "When my aunt came to collect the jacket, she put it on, moved her arms and tried both pockets. Until then, I had only examined it lying flat on a table. [[47]] Nothing pulled out of shape, and she said she would wear it when she visited her father the following week."
+  },
+  {
+    "page": 12,
+    "x": 44,
+    "top": 677.6,
+    "w": 507,
+    "h": 76.2,
+    "text": "She was pleased that the jacket felt familiar again. I began to understand why she had refused my first design. [[48]] At the next club meeting, I brought an old schoolbag to repair. Before choosing any materials, I made a list of what its owner still needed it to do."
+  },
+  {
+    "page": 13,
+    "x": 44,
+    "top": 30,
+    "w": 507,
+    "h": 17,
+    "text": "Sentences A-H"
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 75,
+    "w": 20,
+    "h": 18,
+    "text": "A"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 75,
+    "w": 456,
+    "h": 18,
+    "text": "Those images would show how the parts fitted together before I took them apart."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 124,
+    "w": 20,
+    "h": 18,
+    "text": "B"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 124,
+    "w": 456,
+    "h": 36,
+    "text": "Her hesitation came from doubt about whether such an old garment was worth repairing."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 173,
+    "w": 20,
+    "h": 18,
+    "text": "C"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 173,
+    "w": 456,
+    "h": 18,
+    "text": "There was a fault to correct before I trusted the same method on something valuable."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 222,
+    "w": 20,
+    "h": 18,
+    "text": "D"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 222,
+    "w": 456,
+    "h": 18,
+    "text": "I had been planning the changes I wanted without finding out what she hoped to keep."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 271,
+    "w": 20,
+    "h": 18,
+    "text": "E"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 271,
+    "w": 456,
+    "h": 18,
+    "text": "I removed that section and tried again, keeping the loose inner layer clear of the needle."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 320,
+    "w": 20,
+    "h": 18,
+    "text": "F"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 320,
+    "w": 456,
+    "h": 18,
+    "text": "The real test was whether it still felt right when used in the usual way."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 369,
+    "w": 20,
+    "h": 18,
+    "text": "G"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 369,
+    "w": 456,
+    "h": 36,
+    "text": "The completed repair had helped her keep something important, which mattered more than adding my own design."
+  },
+  {
+    "page": 13,
+    "x": 58,
+    "top": 418,
+    "w": 20,
+    "h": 18,
+    "text": "H"
+  },
+  {
+    "page": 13,
+    "x": 81,
+    "top": 418,
+    "w": 456,
+    "h": 36,
+    "text": "The different photographs showed how the jacket had changed at each stage of the repair."
+  },
+  {
+    "page": 14,
+    "x": 42,
+    "top": 32,
+    "w": 511.28,
+    "h": 18,
+    "text": "PART 5"
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 60,
+    "w": 507,
+    "h": 17,
+    "text": "Choose from sentences A-H to fill gaps 49-54. There are two extra sentences."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 96,
+    "w": 507,
+    "h": 21,
+    "text": "Behind the Curtain"
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 130,
+    "w": 507,
+    "h": 101.6,
+    "text": "I wanted to join the school play, but the idea of standing in front of an audience made me nervous. I nearly put away the registration form. Then Leela invited me to help with sound effects behind the curtain. [[49]] There was a way to contribute without taking a speaking role."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 244.6,
+    "w": 507,
+    "h": 101.6,
+    "text": "At the first rehearsal, I confidently played a recording of rain as soon as the scene began. It covered an important line. [[50]] On our next attempt, I waited for the actor's pause before starting the recording quietly. The audience needed to hear the words before noticing the storm."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 359.2,
+    "w": 507,
+    "h": 101.6,
+    "text": "Leela later asked someone else to cover my job while I attended a class meeting. My notes said only 'effect one' and 'effect two'. [[51]] I replaced them with the name of each sound and the action that came just before it. My replacement could finally follow the sequence without asking me each time."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 473.8,
+    "w": 507,
+    "h": 76.2,
+    "text": "I also tried writing exact times beside every effect. However, the same scene lasted longer when an actor spoke more slowly. [[52]] I began listening for agreed words and watching movements instead of staring at a clock."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 563.0,
+    "w": 507,
+    "h": 101.6,
+    "text": "During the performance, I missed one cue. For a moment, I considered returning to the beginning of the recording. [[53]] I followed the actors and prepared the next effect instead. The teacher later praised me for keeping the scene moving rather than trying to erase the mistake."
+  },
+  {
+    "page": 14,
+    "x": 44,
+    "top": 677.6,
+    "w": 507,
+    "h": 101.6,
+    "text": "Afterwards, several parents discussed the story, but nobody mentioned the person operating the sound. I was surprised to feel pleased. [[54]] I had helped create something they could enjoy without needing to be its centre. At the next club meeting, I volunteered again and offered to train a new helper using the clearer notes."
+  },
+  {
+    "page": 15,
+    "x": 44,
+    "top": 30,
+    "w": 507,
+    "h": 17,
+    "text": "Sentences A-H"
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 75,
+    "w": 20,
+    "h": 18,
+    "text": "A"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 75,
+    "w": 456,
+    "h": 36,
+    "text": "The difficulty was judging when to remain silent, not just knowing which button to press."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 124,
+    "w": 20,
+    "h": 18,
+    "text": "B"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 124,
+    "w": 456,
+    "h": 18,
+    "text": "The scene required a different sound effect from the one I had chosen."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 173,
+    "w": 20,
+    "h": 18,
+    "text": "C"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 173,
+    "w": 456,
+    "h": 18,
+    "text": "My private reminders were useless to someone who had never followed my routine."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 222,
+    "w": 20,
+    "h": 18,
+    "text": "D"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 222,
+    "w": 456,
+    "h": 18,
+    "text": "A fixed schedule could not allow for those small changes in how people performed."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 271,
+    "w": 20,
+    "h": 18,
+    "text": "E"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 271,
+    "w": 456,
+    "h": 36,
+    "text": "Repeating everything would have turned a small error into an interruption of the whole scene."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 320,
+    "w": 20,
+    "h": 18,
+    "text": "F"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 320,
+    "w": 456,
+    "h": 18,
+    "text": "The variation showed that I had not measured the first rehearsal carefully enough."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 369,
+    "w": 20,
+    "h": 18,
+    "text": "G"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 369,
+    "w": 456,
+    "h": 18,
+    "text": "I had mistaken joining a production for being one of the people its audience could see."
+  },
+  {
+    "page": 15,
+    "x": 58,
+    "top": 418,
+    "w": 20,
+    "h": 18,
+    "text": "H"
+  },
+  {
+    "page": 15,
+    "x": 81,
+    "top": 418,
+    "w": 456,
+    "h": 36,
+    "text": "Their attention remaining on the action was a sign that my unseen contribution had worked."
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Grammar practice"
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 69,
+    "w": 507,
+    "h": 32,
+    "text": "Complete the sentences with the correct forms of the words in brackets, or follow the instruction."
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 118,
+    "w": 507,
+    "h": 36,
+    "text": "1. By the time the rescue boat arrived, the family ____________________ (move) to higher ground. Use the past perfect simple."
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 186.0,
+    "w": 507,
+    "h": 36,
+    "text": "2. The walkers were exhausted. They ____________________ (climb) for three hours before reaching the shelter. Use the past perfect continuous."
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 254.0,
+    "w": 507,
+    "h": 36,
+    "text": "3. We ____________________ (pitch) our tent when the storm began, so we had to stop. Use the past continuous."
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 322.0,
+    "w": 507,
+    "h": 36,
+    "text": "4. Sam could not unlock the gate because he ____________________ (not bring) the correct key. Use the past perfect simple."
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 390.0,
+    "w": 507,
+    "h": 36,
+    "text": "5. Complete the question tag: Nora had checked the route before leaving, ____________________?"
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 458.0,
+    "w": 507,
+    "h": 18,
+    "text": "6. Complete the question tag: These boots aren't waterproof, ____________________?"
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 508.0,
+    "w": 507,
+    "h": 36,
+    "text": "7. Who ____________________ (you / call) after you reached the campsite yesterday? Complete the object question in the past simple."
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 576.0,
+    "w": 507,
+    "h": 36,
+    "text": "8. At the age of eight, Amir ____________________ (can) swim across the small school pool. Write the form for general past ability."
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 644.0,
+    "w": 507,
+    "h": 18,
+    "text": "9. In the question 'Who found the missing map?', is who the subject or the object?"
+  },
+  {
+    "page": 20,
+    "x": 44,
+    "top": 723.0,
+    "w": 507,
+    "h": 18,
+    "text": "10. Remove ONE unnecessary word: Visitors must to sign in before the club session."
+  },
+  {
+    "page": 21,
+    "x": 44,
+    "top": 28,
+    "w": 507,
+    "h": 36,
+    "text": "11. After her course next month, Hana ____________________ (be able to) edit her own videos. Use will for the future."
+  },
+  {
+    "page": 21,
+    "x": 44,
+    "top": 78.0,
+    "w": 507,
+    "h": 36,
+    "text": "12. Use might to show uncertainty: The drama group ____________________ (perform) outdoors, but the venue has not been decided."
+  },
+  {
+    "page": 21,
+    "x": 44,
+    "top": 128.0,
+    "w": 507,
+    "h": 36,
+    "text": "13. Give advice using ought: You ____________________ ask permission before photographing someone."
+  },
+  {
+    "page": 21,
+    "x": 44,
+    "top": 178.0,
+    "w": 507,
+    "h": 36,
+    "text": "14. Only trained staff may enter the lighting room. Students ____________________ (mustn't / don't have to) go inside."
+  },
+  {
+    "page": 21,
+    "x": 44,
+    "top": 228.0,
+    "w": 507,
+    "h": 36,
+    "text": "15. Entry to the craft exhibition is free. Visitors ____________________ (mustn't / don't have to) pay for tickets."
+  },
+  {
+    "page": 21,
+    "x": 44,
+    "top": 278.0,
+    "w": 507,
+    "h": 36,
+    "text": "16. The cookery club has one rule for everyone: each member ____________________ (have to) bring a clean apron."
+  },
+  {
+    "page": 21,
+    "x": 44,
+    "top": 328.0,
+    "w": 507,
+    "h": 36,
+    "text": "17. Join the sentences using by the time and the past perfect. Begin with By the time.\nWe put away all the equipment. The guide returned later."
+  },
+  {
+    "page": 21,
+    "x": 44,
+    "top": 444.0,
+    "w": 507,
+    "h": 36,
+    "text": "18. You expected your friend to bring a torch, but cannot see it. Write a negative question beginning with Didn't to check."
+  },
+  {
+    "page": 21,
+    "x": 44,
+    "top": 560.0,
+    "w": 507,
+    "h": 36,
+    "text": "19. Join the ideas using can't to express a logical conclusion.\nRavi is in school now. It is impossible that he is the person at our front door."
+  },
+  {
+    "page": 21,
+    "x": 44,
+    "top": 676.0,
+    "w": 507,
+    "h": 36,
+    "text": "20. Rewrite using needn't. Keep the same meaning.\nThe club provides brushes, so you do not have to bring your own."
+  },
+  {
+    "page": 22,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "QUESTION 1 - Essay Writing"
+  },
+  {
+    "page": 22,
+    "x": 44,
+    "top": 70,
+    "w": 507,
+    "h": 32,
+    "text": "Your class is sharing stories about unexpected situations. In about 120 words, write a story about a frightening experience, real or imagined. You must use the notes below."
+  },
+  {
+    "page": 22,
+    "x": 212.5,
+    "top": 133.5,
+    "w": 170,
+    "h": 35.0,
+    "text": "Where were you when it happened?"
+  },
+  {
+    "page": 22,
+    "x": 58.0,
+    "top": 230.25,
+    "w": 142,
+    "h": 17.5,
+    "text": "Who was with you?"
+  },
+  {
+    "page": 22,
+    "x": 395.0,
+    "top": 221.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "What unexpected problem did you face?"
+  },
+  {
+    "page": 22,
+    "x": 58.0,
+    "top": 350.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "How did you get help and reach safety?"
+  },
+  {
+    "page": 22,
+    "x": 395.0,
+    "top": 350.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "What did you learn from the experience?"
+  },
+  {
+    "page": 22,
+    "x": 231.5,
+    "top": 253.5,
+    "w": 132,
+    "h": 35.0,
+    "text": "A Frightening Experience"
+  },
+  {
+    "page": 22,
+    "x": 44,
+    "top": 424,
+    "w": 507,
+    "h": 18,
+    "text": "Write your essay in about 120 words."
+  },
+  {
+    "page": 24,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "QUESTION 2 - Essay Writing"
+  },
+  {
+    "page": 24,
+    "x": 44,
+    "top": 70,
+    "w": 507,
+    "h": 32,
+    "text": "Your friend would like a worthwhile new hobby. In about 120 words, write an essay recommending a hobby and explaining how to get started. You must use the notes below."
+  },
+  {
+    "page": 24,
+    "x": 212.5,
+    "top": 133.5,
+    "w": 170,
+    "h": 35.0,
+    "text": "What hobby would you recommend?"
+  },
+  {
+    "page": 24,
+    "x": 58.0,
+    "top": 221.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "When and where could your friend do it?"
+  },
+  {
+    "page": 24,
+    "x": 395.0,
+    "top": 212.75,
+    "w": 142,
+    "h": 52.5,
+    "text": "What equipment or materials would your friend need?"
+  },
+  {
+    "page": 24,
+    "x": 58.0,
+    "top": 350.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "How could a beginner start safely and improve?"
+  },
+  {
+    "page": 24,
+    "x": 395.0,
+    "top": 350.5,
+    "w": 142,
+    "h": 35.0,
+    "text": "Why is this hobby worth trying?"
+  },
+  {
+    "page": 24,
+    "x": 231.5,
+    "top": 253.5,
+    "w": 132,
+    "h": 35.0,
+    "text": "A Hobby Worth Trying"
+  },
+  {
+    "page": 24,
+    "x": 44,
+    "top": 424,
+    "w": 507,
+    "h": 18,
+    "text": "Write your essay in about 120 words."
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 1"
+  },
+  {
+    "page": 26,
+    "x": 44,
+    "top": 65,
+    "w": 507,
+    "h": 32,
+    "text": "You will hear six short conversations, including an example. For Questions 1-5, circle the correct answer, A, B or C. You will hear each conversation twice."
+  },
+  {
+    "page": 26,
+    "x": 43,
+    "top": 106,
+    "w": 503,
+    "h": 17,
+    "text": "Example. What will Maya do at the youth centre this Saturday?"
+  },
+  {
+    "page": 26,
+    "x": 48,
+    "top": 257,
+    "w": 151,
+    "h": 14,
+    "text": "Painting"
+  },
+  {
+    "page": 26,
+    "x": 43,
+    "top": 283,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 26,
+    "x": 219,
+    "top": 257,
+    "w": 151,
+    "h": 14,
+    "text": "Cookery"
+  },
+  {
+    "page": 26,
+    "x": 214,
+    "top": 283,
+    "w": 161,
+    "h": 16,
+    "text": "B (example)"
+  },
+  {
+    "page": 26,
+    "x": 390,
+    "top": 257,
+    "w": 151,
+    "h": 14,
+    "text": "Drama"
+  },
+  {
+    "page": 26,
+    "x": 385,
+    "top": 283,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 26,
+    "x": 43,
+    "top": 320,
+    "w": 503,
+    "h": 17,
+    "text": "1. What does Ben still need to buy for the guided walk?"
+  },
+  {
+    "page": 26,
+    "x": 48,
+    "top": 471,
+    "w": 151,
+    "h": 14,
+    "text": "A waterproof jacket"
+  },
+  {
+    "page": 26,
+    "x": 43,
+    "top": 497,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 26,
+    "x": 219,
+    "top": 471,
+    "w": 151,
+    "h": 14,
+    "text": "A torch"
+  },
+  {
+    "page": 26,
+    "x": 214,
+    "top": 497,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 26,
+    "x": 390,
+    "top": 471,
+    "w": 151,
+    "h": 14,
+    "text": "A whistle"
+  },
+  {
+    "page": 26,
+    "x": 385,
+    "top": 497,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 26,
+    "x": 43,
+    "top": 534,
+    "w": 503,
+    "h": 17,
+    "text": "2. Where will the photography group meet on Sunday?"
+  },
+  {
+    "page": 26,
+    "x": 48,
+    "top": 685,
+    "w": 151,
+    "h": 14,
+    "text": "At the visitor centre"
+  },
+  {
+    "page": 26,
+    "x": 43,
+    "top": 711,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 26,
+    "x": 219,
+    "top": 685,
+    "w": 151,
+    "h": 14,
+    "text": "At the cafe"
+  },
+  {
+    "page": 26,
+    "x": 214,
+    "top": 711,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 26,
+    "x": 390,
+    "top": 685,
+    "w": 151,
+    "h": 14,
+    "text": "In the car park"
+  },
+  {
+    "page": 26,
+    "x": 385,
+    "top": 711,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening"
+  },
+  {
+    "page": 27,
+    "x": 43,
+    "top": 72,
+    "w": 503,
+    "h": 17,
+    "text": "3. Which hobby has Maya chosen to learn this term?"
+  },
+  {
+    "page": 27,
+    "x": 48,
+    "top": 223,
+    "w": 151,
+    "h": 14,
+    "text": "Playing the guitar"
+  },
+  {
+    "page": 27,
+    "x": 43,
+    "top": 249,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 219,
+    "top": 223,
+    "w": 151,
+    "h": 14,
+    "text": "Photography"
+  },
+  {
+    "page": 27,
+    "x": 214,
+    "top": 249,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 390,
+    "top": 223,
+    "w": 151,
+    "h": 14,
+    "text": "Pottery"
+  },
+  {
+    "page": 27,
+    "x": 385,
+    "top": 249,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 43,
+    "top": 286,
+    "w": 503,
+    "h": 17,
+    "text": "4. What will Ben do during the school performance?"
+  },
+  {
+    "page": 27,
+    "x": 48,
+    "top": 437,
+    "w": 151,
+    "h": 14,
+    "text": "Act on stage"
+  },
+  {
+    "page": 27,
+    "x": 43,
+    "top": 463,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 219,
+    "top": 437,
+    "w": 151,
+    "h": 14,
+    "text": "Play the keyboard"
+  },
+  {
+    "page": 27,
+    "x": 214,
+    "top": 463,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 390,
+    "top": 437,
+    "w": 151,
+    "h": 14,
+    "text": "Control the stage lights"
+  },
+  {
+    "page": 27,
+    "x": 385,
+    "top": 463,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 27,
+    "x": 43,
+    "top": 500,
+    "w": 503,
+    "h": 17,
+    "text": "5. Where will the group take their final photograph?"
+  },
+  {
+    "page": 27,
+    "x": 48,
+    "top": 651,
+    "w": 151,
+    "h": 14,
+    "text": "At a shelter"
+  },
+  {
+    "page": 27,
+    "x": 43,
+    "top": 677,
+    "w": 161,
+    "h": 16,
+    "text": "A"
+  },
+  {
+    "page": 27,
+    "x": 219,
+    "top": 651,
+    "w": 151,
+    "h": 14,
+    "text": "On a bridge"
+  },
+  {
+    "page": 27,
+    "x": 214,
+    "top": 677,
+    "w": 161,
+    "h": 16,
+    "text": "B"
+  },
+  {
+    "page": 27,
+    "x": 390,
+    "top": 651,
+    "w": 151,
+    "h": 14,
+    "text": "Beside the river"
+  },
+  {
+    "page": 27,
+    "x": 385,
+    "top": 677,
+    "w": 161,
+    "h": 16,
+    "text": "C"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 22,
+    "text": "Listening"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 88,
+    "w": 507,
+    "h": 18,
+    "text": "PART 2   |   QUESTIONS 6-10"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 120,
+    "w": 507,
+    "h": 48,
+    "text": "Listen to Maya telling Ben about a creative activities week. What problem did the group have on each day? For Questions 6-10, write a letter A-H beside each day. Use each letter only once. There are two extra letters. You will hear the conversation twice."
+  },
+  {
+    "page": 28,
+    "x": 56,
+    "top": 203,
+    "w": 480,
+    "h": 16,
+    "text": "EXAMPLE"
+  },
+  {
+    "page": 28,
+    "x": 56,
+    "top": 229,
+    "w": 250,
+    "h": 17,
+    "text": "0. Monday"
+  },
+  {
+    "page": 28,
+    "x": 327,
+    "top": 229,
+    "w": 200,
+    "h": 17,
+    "text": "Answer: C"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 303,
+    "w": 220,
+    "h": 17,
+    "text": "DAY"
+  },
+  {
+    "page": 28,
+    "x": 319,
+    "top": 303,
+    "w": 230,
+    "h": 17,
+    "text": "PROBLEM"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 343,
+    "w": 115,
+    "h": 17,
+    "text": "6. Tuesday"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 408,
+    "w": 115,
+    "h": 17,
+    "text": "7. Wednesday"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 473,
+    "w": 115,
+    "h": 17,
+    "text": "8. Thursday"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 538,
+    "w": 115,
+    "h": 17,
+    "text": "9. Friday"
+  },
+  {
+    "page": 28,
+    "x": 44,
+    "top": 603,
+    "w": 115,
+    "h": 17,
+    "text": "10. Saturday"
+  },
+  {
+    "page": 28,
+    "x": 319,
+    "top": 343,
+    "w": 20,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 28,
+    "x": 342,
+    "top": 343,
+    "w": 207,
+    "h": 17,
+    "text": "There was too little time to finish."
+  },
+  {
+    "page": 28,
+    "x": 319,
+    "top": 391,
+    "w": 20,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 28,
+    "x": 342,
+    "top": 391,
+    "w": 207,
+    "h": 17,
+    "text": "There were too few tools to use."
+  },
+  {
+    "page": 28,
+    "x": 319,
+    "top": 439,
+    "w": 20,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 28,
+    "x": 342,
+    "top": 439,
+    "w": 207,
+    "h": 17,
+    "text": "The materials were unsuitable."
+  },
+  {
+    "page": 28,
+    "x": 319,
+    "top": 487,
+    "w": 20,
+    "h": 17,
+    "text": "D"
+  },
+  {
+    "page": 28,
+    "x": 342,
+    "top": 487,
+    "w": 207,
+    "h": 17,
+    "text": "Some finished work was damaged."
+  },
+  {
+    "page": 28,
+    "x": 319,
+    "top": 535,
+    "w": 20,
+    "h": 17,
+    "text": "E"
+  },
+  {
+    "page": 28,
+    "x": 342,
+    "top": 535,
+    "w": 207,
+    "h": 17,
+    "text": "An important instruction was missed."
+  },
+  {
+    "page": 28,
+    "x": 319,
+    "top": 583,
+    "w": 20,
+    "h": 17,
+    "text": "F"
+  },
+  {
+    "page": 28,
+    "x": 342,
+    "top": 583,
+    "w": 207,
+    "h": 17,
+    "text": "Background noise caused difficulty."
+  },
+  {
+    "page": 28,
+    "x": 319,
+    "top": 631,
+    "w": 20,
+    "h": 17,
+    "text": "G"
+  },
+  {
+    "page": 28,
+    "x": 342,
+    "top": 631,
+    "w": 207,
+    "h": 17,
+    "text": "The activity cost too much."
+  },
+  {
+    "page": 28,
+    "x": 319,
+    "top": 679,
+    "w": 20,
+    "h": 17,
+    "text": "H"
+  },
+  {
+    "page": 28,
+    "x": 342,
+    "top": 679,
+    "w": 207,
+    "h": 17,
+    "text": "The group could not find the room."
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 22,
+    "text": "Listening"
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 88,
+    "w": 507,
+    "h": 18,
+    "text": "PART 3   |   QUESTIONS 11-15"
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 120,
+    "w": 507,
+    "h": 32,
+    "text": "Listen to Ben telling Maya about a photography workshop at a market. For Questions 11-15, circle the correct answer, A, B or C. You will hear the conversation twice."
+  },
+  {
+    "page": 29,
+    "x": 56,
+    "top": 183,
+    "w": 480,
+    "h": 17,
+    "text": "EXAMPLE"
+  },
+  {
+    "page": 29,
+    "x": 56,
+    "top": 206,
+    "w": 481,
+    "h": 17,
+    "text": "0. Who organised the workshop?"
+  },
+  {
+    "page": 29,
+    "x": 73,
+    "top": 229,
+    "w": 20,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 29,
+    "x": 95,
+    "top": 229,
+    "w": 440,
+    "h": 17,
+    "text": "A local photography club"
+  },
+  {
+    "page": 29,
+    "x": 73,
+    "top": 247,
+    "w": 20,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 29,
+    "x": 95,
+    "top": 247,
+    "w": 440,
+    "h": 17,
+    "text": "Ben's school"
+  },
+  {
+    "page": 29,
+    "x": 73,
+    "top": 265,
+    "w": 20,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 29,
+    "x": 95,
+    "top": 265,
+    "w": 440,
+    "h": 17,
+    "text": "A camera shop"
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 318,
+    "w": 507,
+    "h": 17,
+    "text": "11. What did Ben mainly want to learn?"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 342,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 342,
+    "w": 468,
+    "h": 17,
+    "text": "How to use a camera with unfamiliar controls"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 361,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 361,
+    "w": 468,
+    "h": 17,
+    "text": "How to make the intended subject stand out"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 380,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 380,
+    "w": 468,
+    "h": 17,
+    "text": "How to help people look natural in photographs"
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 414.75,
+    "w": 507,
+    "h": 17,
+    "text": "12. Why did the group change its first photography activity?"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 438.75,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 438.75,
+    "w": 468,
+    "h": 17,
+    "text": "The seller needed the planned space for his work."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 457.75,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 457.75,
+    "w": 468,
+    "h": 17,
+    "text": "The light beside the window was easier to use."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 476.75,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 476.75,
+    "w": 468,
+    "h": 17,
+    "text": "The leader wanted pupils to begin with objects that stayed still."
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 511.5,
+    "w": 507,
+    "h": 17,
+    "text": "13. What helped Ben become less nervous?"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 535.5,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 535.5,
+    "w": 468,
+    "h": 17,
+    "text": "Watching the leader show the group what to do"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 554.5,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 554.5,
+    "w": 468,
+    "h": 17,
+    "text": "Receiving encouraging feedback about his photograph"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 573.5,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 573.5,
+    "w": 468,
+    "h": 17,
+    "text": "Working on a small task with a clear goal"
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 608.25,
+    "w": 507,
+    "h": 17,
+    "text": "14. What will Ben do before his next visit to the market?"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 632.25,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 632.25,
+    "w": 468,
+    "h": 17,
+    "text": "Arrange to go with fewer people"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 651.25,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 651.25,
+    "w": 468,
+    "h": 17,
+    "text": "Agree on a suitable time with the seller"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 670.25,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 670.25,
+    "w": 468,
+    "h": 17,
+    "text": "Choose a quieter part of the market to photograph"
+  },
+  {
+    "page": 29,
+    "x": 44,
+    "top": 705.0,
+    "w": 507,
+    "h": 17,
+    "text": "15. What did Ben learn from his favourite photograph?"
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 729.0,
+    "w": 18,
+    "h": 17,
+    "text": "A"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 729.0,
+    "w": 468,
+    "h": 17,
+    "text": "A carefully chosen viewpoint can make an ordinary subject interesting."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 748.0,
+    "w": 18,
+    "h": 17,
+    "text": "B"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 748.0,
+    "w": 468,
+    "h": 17,
+    "text": "Several photographs together can tell the story of a place."
+  },
+  {
+    "page": 29,
+    "x": 61,
+    "top": 767.0,
+    "w": 18,
+    "h": 17,
+    "text": "C"
+  },
+  {
+    "page": 29,
+    "x": 83,
+    "top": 767.0,
+    "w": 468,
+    "h": 17,
+    "text": "Including activity in the background can give a subject more meaning."
+  },
+  {
+    "page": 30,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 22,
+    "text": "Listening"
+  },
+  {
+    "page": 30,
+    "x": 44,
+    "top": 88,
+    "w": 507,
+    "h": 18,
+    "text": "PART 4   |   QUESTIONS 16-20"
+  },
+  {
+    "page": 30,
+    "x": 44,
+    "top": 120,
+    "w": 507,
+    "h": 32,
+    "text": "You will hear a student booking a film-making workshop. Complete Questions 16-20. Write no more than three words and/or a number for each answer. You will hear the conversation twice."
+  },
+  {
+    "page": 30,
+    "x": 61,
+    "top": 197,
+    "w": 473,
+    "h": 19,
+    "text": "Youth Film-making Workshop"
+  },
+  {
+    "page": 30,
+    "x": 61,
+    "top": 245,
+    "w": 194,
+    "h": 18,
+    "text": "Day of the workshop"
+  },
+  {
+    "page": 30,
+    "x": 283,
+    "top": 245,
+    "w": 250,
+    "h": 18,
+    "text": "Saturday"
+  },
+  {
+    "page": 30,
+    "x": 61,
+    "top": 306,
+    "w": 194,
+    "h": 18,
+    "text": "Film-making technique chosen"
+  },
+  {
+    "page": 30,
+    "x": 272,
+    "top": 317,
+    "w": 27,
+    "h": 18,
+    "text": "16."
+  },
+  {
+    "page": 30,
+    "x": 61,
+    "top": 367,
+    "w": 194,
+    "h": 18,
+    "text": "Starting time of the booked session"
+  },
+  {
+    "page": 30,
+    "x": 272,
+    "top": 378,
+    "w": 27,
+    "h": 18,
+    "text": "17."
+  },
+  {
+    "page": 30,
+    "x": 61,
+    "top": 428,
+    "w": 194,
+    "h": 18,
+    "text": "Item Ben must bring"
+  },
+  {
+    "page": 30,
+    "x": 272,
+    "top": 439,
+    "w": 27,
+    "h": 18,
+    "text": "18."
+  },
+  {
+    "page": 30,
+    "x": 61,
+    "top": 489,
+    "w": 194,
+    "h": 18,
+    "text": "Room where the workshop takes place"
+  },
+  {
+    "page": 30,
+    "x": 272,
+    "top": 500,
+    "w": 27,
+    "h": 18,
+    "text": "19."
+  },
+  {
+    "page": 30,
+    "x": 61,
+    "top": 550,
+    "w": 194,
+    "h": 18,
+    "text": "How booking details will arrive"
+  },
+  {
+    "page": 30,
+    "x": 272,
+    "top": 561,
+    "w": 27,
+    "h": 18,
+    "text": "20."
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 22,
+    "text": "Listening"
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 88,
+    "w": 507,
+    "h": 18,
+    "text": "PART 5   |   QUESTIONS 21-25"
+  },
+  {
+    "page": 31,
+    "x": 44,
+    "top": 120,
+    "w": 507,
+    "h": 48,
+    "text": "You will hear a teacher explaining an adventure-story activity. Complete Questions 21-25. Write no more than three words and/or a number for each answer. You will hear the announcement twice."
+  },
+  {
+    "page": 31,
+    "x": 61,
+    "top": 203,
+    "w": 473,
+    "h": 19,
+    "text": "Adventure Story Afternoon"
+  },
+  {
+    "page": 31,
+    "x": 61,
+    "top": 251,
+    "w": 194,
+    "h": 18,
+    "text": "Month of the event"
+  },
+  {
+    "page": 31,
+    "x": 283,
+    "top": 251,
+    "w": 250,
+    "h": 18,
+    "text": "May"
+  },
+  {
+    "page": 31,
+    "x": 61,
+    "top": 312,
+    "w": 194,
+    "h": 18,
+    "text": "Number of pupils in each group"
+  },
+  {
+    "page": 31,
+    "x": 272,
+    "top": 323,
+    "w": 27,
+    "h": 18,
+    "text": "21."
+  },
+  {
+    "page": 31,
+    "x": 61,
+    "top": 373,
+    "w": 194,
+    "h": 36,
+    "text": "Story section that introduces the setting"
+  },
+  {
+    "page": 31,
+    "x": 272,
+    "top": 384,
+    "w": 27,
+    "h": 18,
+    "text": "22."
+  },
+  {
+    "page": 31,
+    "x": 61,
+    "top": 434,
+    "w": 194,
+    "h": 36,
+    "text": "Object used to show the characters' route"
+  },
+  {
+    "page": 31,
+    "x": 272,
+    "top": 445,
+    "w": 27,
+    "h": 18,
+    "text": "23."
+  },
+  {
+    "page": 31,
+    "x": 61,
+    "top": 495,
+    "w": 194,
+    "h": 18,
+    "text": "Maximum length of each performance"
+  },
+  {
+    "page": 31,
+    "x": 272,
+    "top": 506,
+    "w": 27,
+    "h": 18,
+    "text": "24."
+  },
+  {
+    "page": 31,
+    "x": 61,
+    "top": 556,
+    "w": 194,
+    "h": 36,
+    "text": "Something the group must give a reason for"
+  },
+  {
+    "page": 31,
+    "x": 272,
+    "top": 567,
+    "w": 27,
+    "h": 18,
+    "text": "25."
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Vocabulary and spelling"
+  },
+  {
+    "page": 32,
+    "x": 43,
+    "top": 66,
+    "w": 509,
+    "h": 16,
+    "text": "40 words and expressions - 10 each week"
+  },
+  {
+    "page": 32,
+    "x": 43.0,
+    "top": 115,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 1"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 146,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 146,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 146,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 172.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "1"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 172.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "destination"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 172.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "目的地"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 199.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "2"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 199.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "strength"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 199.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "力量；体力"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 226.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "3"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 226.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "conditions"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 226.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "环境状况；条件"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 253.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "4"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 253.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "companion"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 253.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "同伴"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 280.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "5"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 280.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "expedition"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 280.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "探险；远征"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 307.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "6"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 307.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "limit"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 307.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "极限；限度"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 334.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "7"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 334.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "explorer"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 334.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "探险家"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 361.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "8"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 361.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "cope with"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 361.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "应付；处理困难"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 388.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "9"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 388.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "give up"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 388.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "放弃"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 415.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "10"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 415.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "scared to death"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 415.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "吓坏了；怕得要命"
+  },
+  {
+    "page": 32,
+    "x": 303.64,
+    "top": 115,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 2"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 146,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 146,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 146,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 172.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "11"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 172.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "journey"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 172.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "旅程"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 199.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "12"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 199.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "survive"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 199.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "幸存；生存下来"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 226.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "13"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 226.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "injure"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 226.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "使受伤"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 253.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "14"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 253.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "panic"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 253.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "惊慌；恐慌"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 280.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "15"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 280.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "rescue"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 280.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "营救；救援"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 307.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "16"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 307.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "exhausted"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 307.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "筋疲力尽的"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 334.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "17"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 334.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "ordeal"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 334.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "痛苦或艰难的经历"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 361.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "18"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 361.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "deal with"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 361.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "处理；应对"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 388.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "19"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 388.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "carry on"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 388.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "继续"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 415.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "20"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 415.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "as quick as lightning"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 415.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "快如闪电"
+  },
+  {
+    "page": 32,
+    "x": 43.0,
+    "top": 448,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 3"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 479,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 479,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 479,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 505.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "21"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 505.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "photography"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 505.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "摄影"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 532.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "22"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 532.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "cookery"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 532.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "烹饪"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 559.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "23"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 559.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "martial arts"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 559.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "武术"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 586.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "24"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 586.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "drama"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 586.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "戏剧；戏剧表演"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 613.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "25"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 613.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "sculpture"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 613.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "雕塑"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 640.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "26"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 640.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "painting"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 640.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "绘画；画作"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 667.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "27"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 667.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "call for"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 667.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "需要；要求"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 694.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "28"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 694.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "find out"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 694.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "查明；弄清楚"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 721.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "29"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 721.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "show off"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 721.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "炫耀"
+  },
+  {
+    "page": 32,
+    "x": 49.0,
+    "top": 748.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "30"
+  },
+  {
+    "page": 32,
+    "x": 78.0,
+    "top": 748.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "take up"
+  },
+  {
+    "page": 32,
+    "x": 199.0,
+    "top": 748.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "开始从事（爱好等）"
+  },
+  {
+    "page": 32,
+    "x": 303.64,
+    "top": 448,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 4"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 479,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 479,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 479,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 505.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "31"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 505.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "ballet"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 505.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "芭蕾舞"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 532.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "32"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 532.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "gaming"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 532.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "玩电子游戏"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 559.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "33"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 559.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "audition"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 559.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "试演；试镜"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 586.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "34"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 586.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "stamina"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 586.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "耐力"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 613.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "35"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 613.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "talented"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 613.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "有才华的"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 640.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "36"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 640.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "audience"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 640.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "观众"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 667.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "37"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 667.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "be cut out for"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 661.8,
+    "w": 86.64,
+    "h": 21.4,
+    "text": "适合做；\n具备所需才能"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 694.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "38"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 694.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "take to"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 694.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "开始喜欢"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 721.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "39"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 721.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "call out"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 721.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "喊出；叫出（名字）"
+  },
+  {
+    "page": 32,
+    "x": 309.64,
+    "top": 748.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "40"
+  },
+  {
+    "page": 32,
+    "x": 338.64,
+    "top": 748.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "try out for"
+  },
+  {
+    "page": 32,
+    "x": 459.64,
+    "top": 748.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "参加选拔；参加试演"
+  },
+  {
+    "page": 33,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "PART 1 - Answers and explanations"
+  },
+  {
+    "page": 33,
+    "x": 44,
+    "top": 80,
+    "w": 507,
+    "h": 18,
+    "text": "1. B  They will follow another route but keep their original meeting arrangements."
+  },
+  {
+    "page": 33,
+    "x": 56,
+    "top": 104,
+    "w": 495,
+    "h": 34,
+    "text": "The route changes, while the visitor-centre meeting at 8.30 remains. Only those who do not want the replacement walk need to move their booking."
+  },
+  {
+    "page": 33,
+    "x": 44,
+    "top": 155,
+    "w": 507,
+    "h": 18,
+    "text": "2. C  Attend her scene, listen to the later discussion and prepare suggestions for Thursday."
+  },
+  {
+    "page": 33,
+    "x": 56,
+    "top": 179,
+    "w": 495,
+    "h": 34,
+    "text": "Aina can finish her scene before her bus. She should hear the recorded discussion before preparing suggestions for Thursday."
+  },
+  {
+    "page": 33,
+    "x": 44,
+    "top": 230,
+    "w": 507,
+    "h": 18,
+    "text": "3. A  Photography at 9.30, then pottery at 11.00."
+  },
+  {
+    "page": 33,
+    "x": 56,
+    "top": 254,
+    "w": 495,
+    "h": 34,
+    "text": "Photography ends at 10.30, leaving time to reach pottery for 11.00 and finish by noon. The other plans allow no travelling time between sessions."
+  },
+  {
+    "page": 33,
+    "x": 44,
+    "top": 305,
+    "w": 507,
+    "h": 18,
+    "text": "4. B  Prepare a replacement notice using the arrangements that have already been confirmed."
+  },
+  {
+    "page": 33,
+    "x": 56,
+    "top": 329,
+    "w": 495,
+    "h": 34,
+    "text": "Daniel should update the entrance board using Mrs Tan's verified list. The information has already been checked, and last week's poster should not be used."
+  },
+  {
+    "page": 33,
+    "x": 44,
+    "top": 380,
+    "w": 507,
+    "h": 18,
+    "text": "5. A  A photograph taken this week, with its edges trimmed to focus attention on the subject."
+  },
+  {
+    "page": 33,
+    "x": 56,
+    "top": 404,
+    "w": 495,
+    "h": 34,
+    "text": "Cropping is permitted and the photograph is recent enough. Removing an object digitally and submitting an older photograph both break stated rules."
+  },
+  {
+    "page": 33,
+    "x": 44,
+    "top": 455,
+    "w": 507,
+    "h": 18,
+    "text": "6. C  Send the organiser a refund request on Saturday and leave the ticket unused."
+  },
+  {
+    "page": 33,
+    "x": 56,
+    "top": 479,
+    "w": 495,
+    "h": 34,
+    "text": "The customer must actively request a refund by Monday noon. A request made on Saturday meets the deadline; leaving the ticket unused does not produce an automatic refund."
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "PART 1 - Answers and explanations"
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 80,
+    "w": 507,
+    "h": 18,
+    "text": "7. C  Showing a difficulty can help others understand the learning behind a piece of work."
+  },
+  {
+    "page": 34,
+    "x": 56,
+    "top": 104,
+    "w": 495,
+    "h": 51,
+    "text": "Showing an unsuccessful attempt can lead to useful discussion about learning. The writer displays the cracked bowl without waiting for a successful replacement; the text does not compare which pieces are more popular."
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 172,
+    "w": 507,
+    "h": 18,
+    "text": "8. A  Colour Start, because he can begin without buying his own equipment."
+  },
+  {
+    "page": 34,
+    "x": 56,
+    "top": 196,
+    "w": 495,
+    "h": 34,
+    "text": "Colour Start fits his budget, experience and equipment situation. Paint Outdoors requires his own materials; Develop Your Style is not a beginner course."
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 247,
+    "w": 507,
+    "h": 36,
+    "text": "9. B  Members are guided to understand mistakes instead of having everything corrected for them."
+  },
+  {
+    "page": 34,
+    "x": 56,
+    "top": 289,
+    "w": 495,
+    "h": 34,
+    "text": "The reviewer values understanding the cause of a problem by comparing members' own methods with the instructions. The leader neither completes their work nor supplies demonstrations for them to copy."
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 340,
+    "w": 507,
+    "h": 18,
+    "text": "10. C  After the parent has spoken directly to the trip leader about the change."
+  },
+  {
+    "page": 34,
+    "x": 56,
+    "top": 364,
+    "w": 495,
+    "h": 34,
+    "text": "The parent must speak directly to the trip leader before the pupil leaves. A message passed by the pupil or contact with visitor-centre staff does not meet that instruction."
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 415,
+    "w": 507,
+    "h": 36,
+    "text": "11. A  Paint it during the workshop, leave it there to dry, then attach the ribbon at home after collection."
+  },
+  {
+    "page": 34,
+    "x": 56,
+    "top": 457,
+    "w": 495,
+    "h": 34,
+    "text": "Participants shape and paint the decoration during the workshop, leave it there to dry, and attach the ribbon at home after collecting it."
+  },
+  {
+    "page": 34,
+    "x": 44,
+    "top": 508,
+    "w": 507,
+    "h": 18,
+    "text": "12. B  A new volunteer who has never acted but completes Wednesday's training."
+  },
+  {
+    "page": 34,
+    "x": 56,
+    "top": 532,
+    "w": 495,
+    "h": 34,
+    "text": "Wednesday's training must be completed before Saturday's show. Acting experience is unnecessary, and training during the show would be too late."
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "PART 2 - Answers"
+  },
+  {
+    "page": 35,
+    "x": 44,
+    "top": 69,
+    "w": 507,
+    "h": 17,
+    "text": "A Game Worth Changing"
+  },
+  {
+    "page": 35,
+    "x": 50,
+    "top": 103,
+    "w": 20,
+    "h": 14,
+    "text": "No."
+  },
+  {
+    "page": 35,
+    "x": 82,
+    "top": 103,
+    "w": 112,
+    "h": 14,
+    "text": "Correction"
+  },
+  {
+    "page": 35,
+    "x": 206,
+    "top": 103,
+    "w": 339,
+    "h": 14,
+    "text": "Reason"
+  },
+  {
+    "page": 35,
+    "x": 50,
+    "top": 129,
+    "w": 20,
+    "h": 14,
+    "text": "13"
+  },
+  {
+    "page": 35,
+    "x": 82,
+    "top": 129,
+    "w": 112,
+    "h": 14,
+    "text": "went > gone"
+  },
+  {
+    "page": 35,
+    "x": 206,
+    "top": 129,
+    "w": 339,
+    "h": 14,
+    "text": "The past perfect uses had followed by the past participle gone, not went."
+  },
+  {
+    "page": 35,
+    "x": 50,
+    "top": 155,
+    "w": 20,
+    "h": 14,
+    "text": "14"
+  },
+  {
+    "page": 35,
+    "x": 82,
+    "top": 155,
+    "w": 112,
+    "h": 14,
+    "text": "arrange > arranging"
+  },
+  {
+    "page": 35,
+    "x": 206,
+    "top": 155,
+    "w": 339,
+    "h": 28,
+    "text": "The past perfect continuous uses had been followed by the -ing form arranging."
+  },
+  {
+    "page": 35,
+    "x": 50,
+    "top": 195,
+    "w": 20,
+    "h": 14,
+    "text": "15"
+  },
+  {
+    "page": 35,
+    "x": 82,
+    "top": 195,
+    "w": 112,
+    "h": 14,
+    "text": "we > us"
+  },
+  {
+    "page": 35,
+    "x": 206,
+    "top": 195,
+    "w": 339,
+    "h": 14,
+    "text": "The verb asked needs the object pronoun us, not the subject pronoun we."
+  },
+  {
+    "page": 35,
+    "x": 50,
+    "top": 221,
+    "w": 20,
+    "h": 14,
+    "text": "16"
+  },
+  {
+    "page": 35,
+    "x": 82,
+    "top": 221,
+    "w": 112,
+    "h": 14,
+    "text": "was > were"
+  },
+  {
+    "page": 35,
+    "x": 206,
+    "top": 221,
+    "w": 339,
+    "h": 14,
+    "text": "Instruction cards is plural, so the past-tense verb must be were."
+  },
+  {
+    "page": 35,
+    "x": 50,
+    "top": 247,
+    "w": 20,
+    "h": 14,
+    "text": "17"
+  },
+  {
+    "page": 35,
+    "x": 82,
+    "top": 247,
+    "w": 112,
+    "h": 14,
+    "text": "heard > hear"
+  },
+  {
+    "page": 35,
+    "x": 206,
+    "top": 247,
+    "w": 339,
+    "h": 14,
+    "text": "The modal verb could is followed by the base form hear."
+  },
+  {
+    "page": 35,
+    "x": 50,
+    "top": 273,
+    "w": 20,
+    "h": 14,
+    "text": "18"
+  },
+  {
+    "page": 35,
+    "x": 82,
+    "top": 273,
+    "w": 112,
+    "h": 14,
+    "text": "were > was"
+  },
+  {
+    "page": 35,
+    "x": 206,
+    "top": 273,
+    "w": 339,
+    "h": 14,
+    "text": "Advice is an uncountable singular noun, so the past-tense verb must be was."
+  },
+  {
+    "page": 35,
+    "x": 50,
+    "top": 299,
+    "w": 20,
+    "h": 14,
+    "text": "19"
+  },
+  {
+    "page": 35,
+    "x": 82,
+    "top": 299,
+    "w": 112,
+    "h": 14,
+    "text": "careful > carefully"
+  },
+  {
+    "page": 35,
+    "x": 206,
+    "top": 299,
+    "w": 339,
+    "h": 14,
+    "text": "The adverb carefully describes how the writer listened."
+  },
+  {
+    "page": 35,
+    "x": 50,
+    "top": 325,
+    "w": 20,
+    "h": 14,
+    "text": "20"
+  },
+  {
+    "page": 35,
+    "x": 82,
+    "top": 325,
+    "w": 112,
+    "h": 14,
+    "text": "a > an"
+  },
+  {
+    "page": 35,
+    "x": 206,
+    "top": 325,
+    "w": 339,
+    "h": 14,
+    "text": "Experienced begins with a vowel sound, so it takes the article an."
+  },
+  {
+    "page": 35,
+    "x": 50,
+    "top": 351,
+    "w": 20,
+    "h": 14,
+    "text": "21"
+  },
+  {
+    "page": 35,
+    "x": 82,
+    "top": 351,
+    "w": 112,
+    "h": 14,
+    "text": "waiting > wait"
+  },
+  {
+    "page": 35,
+    "x": 206,
+    "top": 351,
+    "w": 339,
+    "h": 14,
+    "text": "Agreed to is followed by the base form wait."
+  },
+  {
+    "page": 35,
+    "x": 50,
+    "top": 377,
+    "w": 20,
+    "h": 14,
+    "text": "22"
+  },
+  {
+    "page": 35,
+    "x": 82,
+    "top": 377,
+    "w": 112,
+    "h": 14,
+    "text": "they > their"
+  },
+  {
+    "page": 35,
+    "x": 206,
+    "top": 377,
+    "w": 339,
+    "h": 14,
+    "text": "The possessive determiner their is needed before the noun designs."
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "PART 3 - Answers"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 70,
+    "w": 507,
+    "h": 18,
+    "text": "23. passing traffic"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 90,
+    "w": 507,
+    "h": 18,
+    "text": "24. public library / the public library"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 110,
+    "w": 507,
+    "h": 18,
+    "text": "25. six neighbours"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 130,
+    "w": 507,
+    "h": 18,
+    "text": "26. four minutes"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 150,
+    "w": 507,
+    "h": 18,
+    "text": "27. green cards"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 170,
+    "w": 507,
+    "h": 18,
+    "text": "28. printed summaries"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 190,
+    "w": 507,
+    "h": 18,
+    "text": "29. each speaker"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 210,
+    "w": 507,
+    "h": 18,
+    "text": "30. school server / the school server"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 230,
+    "w": 507,
+    "h": 18,
+    "text": "31. English teacher / the English teacher"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 250,
+    "w": 507,
+    "h": 18,
+    "text": "32. comment box / a comment box"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 287,
+    "w": 507,
+    "h": 19,
+    "text": "PART 4 - Answers"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 316,
+    "w": 507,
+    "h": 18,
+    "text": "33. a damaged footbridge / damaged footbridge"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 336,
+    "w": 507,
+    "h": 18,
+    "text": "34. a village hall / village hall"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 356,
+    "w": 507,
+    "h": 18,
+    "text": "35. The centre manager / centre manager / the centre manager"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 376,
+    "w": 507,
+    "h": 18,
+    "text": "36. a printed route card / printed route card"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 396,
+    "w": 507,
+    "h": 18,
+    "text": "37. a storytelling game / storytelling game"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 416,
+    "w": 507,
+    "h": 18,
+    "text": "38. the school office / school office"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 436,
+    "w": 507,
+    "h": 18,
+    "text": "39. her notebook / notebook"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 456,
+    "w": 507,
+    "h": 18,
+    "text": "40. staying together"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 476,
+    "w": 507,
+    "h": 18,
+    "text": "41. reluctant"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 496,
+    "w": 507,
+    "h": 18,
+    "text": "42. reassured"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 530,
+    "w": 507,
+    "h": 19,
+    "text": "PART 5 - Answers"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 559,
+    "w": 240,
+    "h": 18,
+    "text": "43. D"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 579,
+    "w": 240,
+    "h": 18,
+    "text": "44. A"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 599,
+    "w": 240,
+    "h": 18,
+    "text": "45. C"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 619,
+    "w": 240,
+    "h": 18,
+    "text": "46. E"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 639,
+    "w": 240,
+    "h": 18,
+    "text": "47. F"
+  },
+  {
+    "page": 36,
+    "x": 44,
+    "top": 659,
+    "w": 240,
+    "h": 18,
+    "text": "48. G"
+  },
+  {
+    "page": 36,
+    "x": 298,
+    "top": 559,
+    "w": 240,
+    "h": 18,
+    "text": "49. G"
+  },
+  {
+    "page": 36,
+    "x": 298,
+    "top": 579,
+    "w": 240,
+    "h": 18,
+    "text": "50. A"
+  },
+  {
+    "page": 36,
+    "x": 298,
+    "top": 599,
+    "w": 240,
+    "h": 18,
+    "text": "51. C"
+  },
+  {
+    "page": 36,
+    "x": 298,
+    "top": 619,
+    "w": 240,
+    "h": 18,
+    "text": "52. D"
+  },
+  {
+    "page": 36,
+    "x": 298,
+    "top": 639,
+    "w": 240,
+    "h": 18,
+    "text": "53. E"
+  },
+  {
+    "page": 36,
+    "x": 298,
+    "top": 659,
+    "w": 240,
+    "h": 18,
+    "text": "54. H"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Grammar practice - Answers"
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 74,
+    "w": 507,
+    "h": 18,
+    "text": "1. had moved"
+  },
+  {
+    "page": 37,
+    "x": 56,
+    "top": 98,
+    "w": 495,
+    "h": 17,
+    "text": "The move was complete before the boat arrived, so use had + past participle."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 132,
+    "w": 507,
+    "h": 18,
+    "text": "2. had been climbing"
+  },
+  {
+    "page": 37,
+    "x": 56,
+    "top": 156,
+    "w": 495,
+    "h": 17,
+    "text": "The focus is the duration of an activity before a past point: had been + verb-ing."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 190,
+    "w": 507,
+    "h": 18,
+    "text": "3. were pitching"
+  },
+  {
+    "page": 37,
+    "x": 56,
+    "top": 214,
+    "w": 495,
+    "h": 17,
+    "text": "The tent-pitching was in progress when the storm began. We takes were."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 248,
+    "w": 507,
+    "h": 18,
+    "text": "4. had not brought / hadn't brought"
+  },
+  {
+    "page": 37,
+    "x": 56,
+    "top": 272,
+    "w": 495,
+    "h": 17,
+    "text": "The earlier failure to bring the key explains the later problem. Bring has the past participle brought."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 306,
+    "w": 507,
+    "h": 18,
+    "text": "5. hadn't she"
+  },
+  {
+    "page": 37,
+    "x": 56,
+    "top": 330,
+    "w": 495,
+    "h": 17,
+    "text": "A positive statement with had takes a negative tag. Nora becomes she."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 364,
+    "w": 507,
+    "h": 18,
+    "text": "6. are they"
+  },
+  {
+    "page": 37,
+    "x": 56,
+    "top": 388,
+    "w": 495,
+    "h": 17,
+    "text": "A negative statement with are takes a positive tag. These boots becomes they."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 422,
+    "w": 507,
+    "h": 18,
+    "text": "7. did you call"
+  },
+  {
+    "page": 37,
+    "x": 56,
+    "top": 446,
+    "w": 495,
+    "h": 17,
+    "text": "Who is the object; use did + subject + base verb in a past simple object question."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 480,
+    "w": 507,
+    "h": 18,
+    "text": "8. could"
+  },
+  {
+    "page": 37,
+    "x": 56,
+    "top": 504,
+    "w": 495,
+    "h": 17,
+    "text": "Could describes a general ability someone had in the past."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 538,
+    "w": 507,
+    "h": 18,
+    "text": "9. the subject / subject"
+  },
+  {
+    "page": 37,
+    "x": 56,
+    "top": 562,
+    "w": 495,
+    "h": 17,
+    "text": "Who asks about the person who performed the action found. No did is needed here."
+  },
+  {
+    "page": 37,
+    "x": 44,
+    "top": 596,
+    "w": 507,
+    "h": 18,
+    "text": "10. to"
+  },
+  {
+    "page": 37,
+    "x": 56,
+    "top": 620,
+    "w": 495,
+    "h": 17,
+    "text": "Must is followed by the base verb without to: Visitors must sign in."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Grammar practice - Answers"
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 74,
+    "w": 507,
+    "h": 18,
+    "text": "11. will be able to"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 98,
+    "w": 495,
+    "h": 17,
+    "text": "Use will be able to for future ability. Will can is not grammatical."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 132,
+    "w": 507,
+    "h": 18,
+    "text": "12. might perform"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 156,
+    "w": 495,
+    "h": 17,
+    "text": "Might + base verb expresses a possibility, not a confirmed plan."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 190,
+    "w": 507,
+    "h": 18,
+    "text": "13. ought to"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 214,
+    "w": 495,
+    "h": 17,
+    "text": "Ought is followed by to + base verb when giving advice."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 248,
+    "w": 507,
+    "h": 18,
+    "text": "14. mustn't / must not"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 272,
+    "w": 495,
+    "h": 17,
+    "text": "The rule prohibits students from entering. Mustn't means not allowed."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 306,
+    "w": 507,
+    "h": 18,
+    "text": "15. don't have to / do not have to"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 330,
+    "w": 495,
+    "h": 17,
+    "text": "Free entry removes the need to pay. Don't have to expresses lack of obligation, not prohibition."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 364,
+    "w": 507,
+    "h": 18,
+    "text": "16. has to"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 388,
+    "w": 495,
+    "h": 17,
+    "text": "Each member is singular, so use has to. The rule makes bringing an apron necessary."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 422,
+    "w": 507,
+    "h": 18,
+    "text": "17. By the time the guide returned, we had put away all the equipment."
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 446,
+    "w": 495,
+    "h": 17,
+    "text": "Putting away the equipment was completed before the guide returned. Put has the past participle put."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 480,
+    "w": 507,
+    "h": 18,
+    "text": "18. Didn't you bring a torch? / Didn't you bring your torch?"
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 504,
+    "w": 495,
+    "h": 17,
+    "text": "Didn't + subject + base verb makes a negative past simple question expressing the speaker's expectation."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 538,
+    "w": 507,
+    "h": 54,
+    "text": "19. Ravi can't be the person at our front door because he is in school now. / Ravi cannot be the person at our front door because he is in school now. / Ravi is in school now, so he can't be the person at our front door. / Ravi is in school now, so he cannot be the person at our front door."
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 598,
+    "w": 495,
+    "h": 34,
+    "text": "Can't be expresses a negative logical conclusion based on evidence. Keep the reason and both linked ideas."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 649,
+    "w": 507,
+    "h": 54,
+    "text": "20. The club provides brushes, so you needn't bring your own. / You needn't bring your own brushes because the club provides them. / The club provides brushes, so you need not bring your own."
+  },
+  {
+    "page": 38,
+    "x": 56,
+    "top": 709,
+    "w": 495,
+    "h": 17,
+    "text": "Needn't means not necessary, like don't have to. It does not mean that bringing brushes is forbidden."
+  },
+  {
+    "page": 38,
+    "x": 44,
+    "top": 743,
+    "w": 507,
+    "h": 16,
+    "text": "Questions 17-20: accept other correct rewrites that preserve the meaning and use the required structure."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Essay writing models"
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 76,
+    "w": 507,
+    "h": 18,
+    "text": "Essay 1: A Frightening Experience"
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 106,
+    "w": 507,
+    "h": 36,
+    "text": "Last Saturday, I was walking with my cousin along a forest trail near our campsite. We had checked the weather before leaving, but dark clouds soon appeared."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 151,
+    "w": 507,
+    "h": 36,
+    "text": "Suddenly, heavy rain hid the path, and we could no longer see the next sign. I felt frightened because we had been walking for almost an hour."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 196,
+    "w": 507,
+    "h": 36,
+    "text": "Instead of wandering further, we stayed together inside a small shelter. My cousin called the campsite office and described the sign we had last passed. A guide found us and led us back along a safer path."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 241,
+    "w": 507,
+    "h": 36,
+    "text": "Although we were wet and tired, we were relieved. I learnt to tell someone our route, carry useful supplies and ask for help before a small problem becomes worse."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 286,
+    "w": 507,
+    "h": 15,
+    "text": "(120 words)"
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 319,
+    "w": 507,
+    "h": 18,
+    "text": "Essay 2: A Hobby Worth Trying"
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 349,
+    "w": 507,
+    "h": 36,
+    "text": "I would recommend nature photography to my friend because it makes an ordinary walk more interesting. We could practise in the neighbourhood park on Saturday mornings."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 394,
+    "w": 507,
+    "h": 36,
+    "text": "A simple phone camera is enough, so beginners needn't buy expensive equipment. A small notebook is useful for recording where each picture was taken."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 439,
+    "w": 507,
+    "h": 54,
+    "text": "To begin safely, we should stay on marked paths and avoid disturbing wildlife. An adult could join us when we explore an unfamiliar place. We can improve by trying different angles and comparing our pictures afterwards."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 502,
+    "w": 507,
+    "h": 54,
+    "text": "This hobby encourages patience and careful observation. For example, I once noticed tiny insects on a leaf while preparing a photograph. It also gives us a reason to spend time outdoors and share our discoveries."
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 565,
+    "w": 507,
+    "h": 15,
+    "text": "(121 words)"
+  },
+  {
+    "page": 39,
+    "x": 44,
+    "top": 598,
+    "w": 507,
+    "h": 16,
+    "text": "These are sample responses. Accept relevant ideas, clear organisation and accurate language."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 20,
+    "text": "Listening - Answers and explanations"
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 101,
+    "w": 507,
+    "h": 18,
+    "text": "1. C"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 125,
+    "w": 495,
+    "h": 34,
+    "text": "Ben can borrow a jacket and a school torch. He cannot use his broken whistle and turns down Maya's offer, so he will buy a replacement."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 176,
+    "w": 507,
+    "h": 18,
+    "text": "2. A"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 200,
+    "w": 495,
+    "h": 34,
+    "text": "The car park is the old meeting point. The leader's message moves the meeting to the visitor centre; the cafe visit comes after the walk."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 251,
+    "w": 507,
+    "h": 18,
+    "text": "3. B"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 275,
+    "w": 495,
+    "h": 34,
+    "text": "Guitar lessons clash with another activity, and pottery is her friend's choice. Maya has enrolled in the class that will help her use a camera."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 326,
+    "w": 507,
+    "h": 18,
+    "text": "4. C"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 350,
+    "w": 495,
+    "h": 34,
+    "text": "Ben tried acting but chose a backstage role. His sister will play the keyboard; he will operate the lights from the control desk."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 401,
+    "w": 507,
+    "h": 18,
+    "text": "5. A"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 425,
+    "w": 495,
+    "h": 34,
+    "text": "They agree to use the covered area where they had lunch. Its table can support the camera, allowing everyone to appear in the photograph."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 476,
+    "w": 507,
+    "h": 18,
+    "text": "6. E"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 500,
+    "w": 495,
+    "h": 34,
+    "text": "The pupils missed the instructions on the back of the worksheet and decorated the boxes in the wrong order."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 551,
+    "w": 507,
+    "h": 18,
+    "text": "7. B"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 575,
+    "w": 495,
+    "h": 17,
+    "text": "Nine pupils had only four brushes, so they had to share. There were not enough tools for everyone."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 609,
+    "w": 507,
+    "h": 18,
+    "text": "8. A"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 633,
+    "w": 495,
+    "h": 34,
+    "text": "The pupils were still working on their detailed designs when the lesson ended and needed another session."
+  },
+  {
+    "page": 40,
+    "x": 44,
+    "top": 684,
+    "w": 507,
+    "h": 18,
+    "text": "9. D"
+  },
+  {
+    "page": 40,
+    "x": 56,
+    "top": 708,
+    "w": 495,
+    "h": 17,
+    "text": "Two completed clay animals fell while being carried, damaging their tails."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 20,
+    "text": "Listening - Answers and explanations"
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 101,
+    "w": 507,
+    "h": 18,
+    "text": "10. F"
+  },
+  {
+    "page": 41,
+    "x": 56,
+    "top": 125,
+    "w": 495,
+    "h": 17,
+    "text": "The band next door made it difficult for the drama partners to hear one another."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 159,
+    "w": 507,
+    "h": 18,
+    "text": "11. B"
+  },
+  {
+    "page": 41,
+    "x": 56,
+    "top": 183,
+    "w": 495,
+    "h": 34,
+    "text": "People noticed the busy background before Ben's friends, so he wanted his intended subject to stand out. His friends already looked relaxed, and he was content to use his own camera."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 234,
+    "w": 507,
+    "h": 18,
+    "text": "12. A"
+  },
+  {
+    "page": 41,
+    "x": 56,
+    "top": 258,
+    "w": 495,
+    "h": 34,
+    "text": "A delivery arrived, so the seller needed the counter clear to sort boxes. Moving to the window and working with still objects were features of the replacement activity, not the reason for the change."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 309,
+    "w": 507,
+    "h": 18,
+    "text": "13. C"
+  },
+  {
+    "page": 41,
+    "x": 56,
+    "top": 333,
+    "w": 495,
+    "h": 34,
+    "text": "Focusing on taking three pictures of one orange stopped Ben comparing himself with the others. He was still nervous after the demonstration, and the encouraging feedback came later."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 384,
+    "w": 507,
+    "h": 18,
+    "text": "14. B"
+  },
+  {
+    "page": 41,
+    "x": 56,
+    "top": 408,
+    "w": 495,
+    "h": 34,
+    "text": "Ben accepts the seller's suggestion to phone ahead and arrange a quiet period. A smaller group was Ben's first idea; a quiet period means a suitable time, not a different place."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 459,
+    "w": 507,
+    "h": 18,
+    "text": "15. A"
+  },
+  {
+    "page": 41,
+    "x": 56,
+    "top": 483,
+    "w": 495,
+    "h": 51,
+    "text": "Changing from an overhead view to table level revealed details on the ordinary orange. Ben's favourite single photograph excluded the busy market, so its success came from the viewpoint rather than a series or background activity."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 551,
+    "w": 507,
+    "h": 18,
+    "text": "16. stop motion / stop-motion"
+  },
+  {
+    "page": 41,
+    "x": 56,
+    "top": 575,
+    "w": 495,
+    "h": 34,
+    "text": "Ben chooses stop motion, which uses photographs of objects moved a little at a time. He does not book the live-action course."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 626,
+    "w": 507,
+    "h": 18,
+    "text": "17. 11.30 / 11:30 / 11.30 a.m. / 11:30 a.m."
+  },
+  {
+    "page": 41,
+    "x": 56,
+    "top": 650,
+    "w": 495,
+    "h": 17,
+    "text": "The nine-thirty session is full. Ben accepts the session beginning at half past eleven."
+  },
+  {
+    "page": 41,
+    "x": 44,
+    "top": 684,
+    "w": 507,
+    "h": 18,
+    "text": "18. small toy / a small toy"
+  },
+  {
+    "page": 41,
+    "x": 56,
+    "top": 708,
+    "w": 495,
+    "h": 17,
+    "text": "The centre provides tablets. Ben must bring a small toy to use as the character in his film."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 20,
+    "text": "Listening - Answers and explanations"
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 101,
+    "w": 507,
+    "h": 18,
+    "text": "19. studio two / Studio 2"
+  },
+  {
+    "page": 42,
+    "x": 56,
+    "top": 125,
+    "w": 495,
+    "h": 17,
+    "text": "The workshop is in Studio Two. The main hall is only a landmark on the way to that room."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 159,
+    "w": 507,
+    "h": 18,
+    "text": "20. email / by email"
+  },
+  {
+    "page": 42,
+    "x": 56,
+    "top": 183,
+    "w": 495,
+    "h": 17,
+    "text": "The full booking details will be sent by email. A text message is only a reminder the day before."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 217,
+    "w": 507,
+    "h": 18,
+    "text": "21. 3 / three"
+  },
+  {
+    "page": 42,
+    "x": 56,
+    "top": 241,
+    "w": 495,
+    "h": 34,
+    "text": "The teacher specifies groups of three. One pupil narrates while the other two act; a fourth pupil is not needed."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 292,
+    "w": 507,
+    "h": 18,
+    "text": "22. opening scene / the opening scene"
+  },
+  {
+    "page": 42,
+    "x": 56,
+    "top": 316,
+    "w": 495,
+    "h": 34,
+    "text": "The opening scene must make the location clear. The story's title alone is not enough to show where the action happens."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 367,
+    "w": 507,
+    "h": 18,
+    "text": "23. paper map / a paper map"
+  },
+  {
+    "page": 42,
+    "x": 56,
+    "top": 391,
+    "w": 495,
+    "h": 17,
+    "text": "Every group needs a paper map to show the route. A real compass is optional."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 425,
+    "w": 507,
+    "h": 18,
+    "text": "24. 4 minutes / four minutes"
+  },
+  {
+    "page": 42,
+    "x": 56,
+    "top": 449,
+    "w": 495,
+    "h": 34,
+    "text": "Performances must be no longer than four minutes. Rehearsals may take longer because pupils can stop and try again."
+  },
+  {
+    "page": 42,
+    "x": 44,
+    "top": 500,
+    "w": 507,
+    "h": 18,
+    "text": "25. decision / a decision / one decision"
+  },
+  {
+    "page": 42,
+    "x": 56,
+    "top": 524,
+    "w": 495,
+    "h": 34,
+    "text": "After acting, the group explains one decision made by its characters and why it helped. Listing costumes or props is not the task."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 1 transcript"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Example"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 104,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Did you get a place in Saturday's painting class?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 129,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: It was full, but there was space in the bread-making workshop. I've signed up for that instead."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 154,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: What about the drama group you mentioned?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 179,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: Their rehearsal is on Sunday. I can still join them, but on Saturday I'll be mixing ingredients rather than learning lines."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 237,
+    "w": 507,
+    "h": 18,
+    "text": "Question 1"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 263,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Have you sorted out your equipment for the guided walk?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 288,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: My jacket's too small, so I'm using my cousin's. I found my whistle, but it won't make a sound."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 313,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: I can lend you mine. Then you'd only need a torch."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 338,
+    "w": 507,
+    "h": 36,
+    "text": "Ben: You'll need yours for Saturday's match. I'll pick up a new one at the sports shop. The school is lending us torches."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 396,
+    "w": 507,
+    "h": 18,
+    "text": "Question 2"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 422,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Shall I meet you in the car park before Sunday's photography walk?"
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 447,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: Didn't you see the leader's message? Some parking spaces are closed. We're meeting inside the visitor centre now."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 490,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: I thought someone had mentioned the cafe."
+  },
+  {
+    "page": 43,
+    "x": 44,
+    "top": 515,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: That's where we'll eat after the walk. Go to the information counter first; the leader will be waiting there."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening transcript"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Question 3"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 104,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Are you taking guitar lessons this term?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 129,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: They're on Mondays, when I already have swimming. My friend suggested pottery, but she's doing that without me."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 172,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: So have you chosen anything?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 197,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: Yes, a Sunday class on taking better pictures. Mum will lend me her camera. I've already enrolled, so I needn't buy any equipment yet."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 255,
+    "w": 507,
+    "h": 18,
+    "text": "Question 4"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 281,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Did you get an acting part in the school performance?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 306,
+    "w": 507,
+    "h": 36,
+    "text": "Ben: I tried, but I realised I'd rather work behind the scenes. I'll be at the control desk, making sure each part of the stage is lit at the right moment."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 349,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Who's playing the keyboard, then?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 374,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: My sister. We can practise our cues together."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 414,
+    "w": 507,
+    "h": 18,
+    "text": "Question 5"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 440,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: The river looks good in our pictures. Shall we take the group photo there too?"
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 465,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: We still need one for the newsletter, but there's nowhere beside the river to rest the camera."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 490,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: We could use the bridge rail."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 515,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: It's too narrow for everyone to stand there without blocking the path."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 540,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: The covered area where we had lunch has a wide table. I can put the camera on that and set the timer."
+  },
+  {
+    "page": 44,
+    "x": 44,
+    "top": 583,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Good idea. Then everyone can be in the picture."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 2 transcript"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Did everything go smoothly during creative activities week?"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 103,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: Not quite. On Monday, the card we'd brought kept bending. It was too thin for our models, although our tools were fine. The teacher found us some thicker card."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 146,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: What happened on Tuesday?"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 171,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: We decorated the boxes before joining them. We'd followed the front of the worksheet but hadn't noticed the steps on the back. The teacher pointed out what we'd skipped."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 214,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: And Wednesday?"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 239,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Nine pupils wanted to paint, but there were only four brushes. We simply had to share them."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 264,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Was Thursday better organised?"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 289,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: Our designs were so detailed that we were still working when the class ended. We needed another session."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 332,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Did Friday's display go well?"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 357,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: Most pieces looked lovely, but two clay animals fell while we were carrying them. They'd been complete, and now their tails needed repairing."
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 400,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: What about Saturday's drama activity?"
+  },
+  {
+    "page": 45,
+    "x": 44,
+    "top": 425,
+    "w": 507,
+    "h": 36,
+    "text": "Maya: A band was practising next door. Even with the door shut, we couldn't make out what our partners were saying."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 3 transcript"
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Example"
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 104,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Was the market photography workshop organised by your school?"
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 129,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: The local photography club ran it. I saw its poster in a camera shop."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 164,
+    "w": 507,
+    "h": 18,
+    "text": "Questions 11-15"
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 190,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: What made you join?"
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 215,
+    "w": 507,
+    "h": 54,
+    "text": "Ben: My friends look relaxed when I photograph them. Yet when I show the pictures to other people, they notice the busy market behind my friends first. I wanted to understand why. The club had cameras to lend us, but I was happy to use mine."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 276,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: What did you photograph first?"
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 301,
+    "w": 507,
+    "h": 54,
+    "text": "Ben: We planned to photograph a fruit seller serving customers. Just then, a delivery arrived, and he needed the counter clear for sorting boxes. We moved some fruit to an empty table by the window. It was useful to work with something that stayed still."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 362,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Were you confident about showing your work?"
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 387,
+    "w": 507,
+    "h": 72,
+    "text": "Ben: I was nervous. The leader demonstrated first, but I still thought everyone would do better. Then she asked me to choose one orange and take three pictures from different angles. With only that to concentrate on, I forgot about comparing myself with the others. Later, she said my final picture worked well."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 466,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Would you go back?"
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 491,
+    "w": 507,
+    "h": 54,
+    "text": "Ben: Yes. At first I thought a smaller group would make it easier. But the seller said that even one person could get in the way during deliveries. He suggested I phone before coming so we could arrange a quiet period. That's what I'll do next time."
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 552,
+    "w": 507,
+    "h": 18,
+    "text": "Maya: Which picture did you like best?"
+  },
+  {
+    "page": 46,
+    "x": 44,
+    "top": 577,
+    "w": 507,
+    "h": 54,
+    "text": "Ben: The orange. From above, it looked ordinary. At table level, the window light showed tiny marks on its skin. You couldn't see the busy market behind it. I'd expected my best shot to show the whole place, but changing where I stood made that small subject much more interesting."
+  },
+  {
+    "page": 47,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 4 transcript"
+  },
+  {
+    "page": 47,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Hello. I'd like to book a place on Saturday's film-making workshop."
+  },
+  {
+    "page": 47,
+    "x": 44,
+    "top": 103,
+    "w": 507,
+    "h": 36,
+    "text": "Assistant: Would you prefer live action, with people acting, or stop motion? For stop motion, you move objects a little between photographs, so they appear to move in the finished film."
+  },
+  {
+    "page": 47,
+    "x": 44,
+    "top": 146,
+    "w": 507,
+    "h": 36,
+    "text": "Ben: Stop motion, please. I'd like to make a toy character move. Could I join the session at nine thirty?"
+  },
+  {
+    "page": 47,
+    "x": 44,
+    "top": 189,
+    "w": 507,
+    "h": 18,
+    "text": "Assistant: That one is full. I can offer you half past eleven instead. It finishes at one thirty."
+  },
+  {
+    "page": 47,
+    "x": 44,
+    "top": 214,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Half past eleven is fine. Do I need to bring my own tablet?"
+  },
+  {
+    "page": 47,
+    "x": 44,
+    "top": 239,
+    "w": 507,
+    "h": 36,
+    "text": "Assistant: No, we provide those. Please bring a small toy to be your character. Choose something that can stand up on its own."
+  },
+  {
+    "page": 47,
+    "x": 44,
+    "top": 282,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Where should I go when I arrive?"
+  },
+  {
+    "page": 47,
+    "x": 44,
+    "top": 307,
+    "w": 507,
+    "h": 36,
+    "text": "Assistant: The workshop is in Studio Two. Walk past the main hall, and you'll see it on your left. Staff at reception can direct you."
+  },
+  {
+    "page": 47,
+    "x": 44,
+    "top": 350,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Will you text me the booking details?"
+  },
+  {
+    "page": 47,
+    "x": 44,
+    "top": 375,
+    "w": 507,
+    "h": 36,
+    "text": "Assistant: We'll send the full details by email. You'll also receive a short text reminder the day before, so please give us both contact details."
+  },
+  {
+    "page": 47,
+    "x": 44,
+    "top": 418,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Certainly. I'll check the email with my parent this evening."
+  },
+  {
+    "page": 48,
+    "x": 44,
+    "top": 38,
+    "w": 507,
+    "h": 18,
+    "text": "Listening - PART 5 transcript"
+  },
+  {
+    "page": 48,
+    "x": 44,
+    "top": 78,
+    "w": 507,
+    "h": 54,
+    "text": "Teacher: Our Adventure Story Afternoon will be in May. You will create a short story about a group facing an unexpected problem outdoors. The story can be invented; you do not have to describe something that really happened to you."
+  },
+  {
+    "page": 48,
+    "x": 44,
+    "top": 139,
+    "w": 507,
+    "h": 36,
+    "text": "Teacher: Work in groups of three. One pupil will narrate, and the other two will act. You needn't find a fourth person to move the scenery; keep the stage simple."
+  },
+  {
+    "page": 48,
+    "x": 44,
+    "top": 182,
+    "w": 507,
+    "h": 54,
+    "text": "Teacher: Your opening scene must make the location clear. Are your characters in a forest or near a village? The title may give a clue, but the opening scene should show the audience where the action happens."
+  },
+  {
+    "page": 48,
+    "x": 44,
+    "top": 243,
+    "w": 507,
+    "h": 36,
+    "text": "Teacher: Include a paper map to show the route your characters follow. You may add a real compass if you have one, but the paper map is the only required prop. Draw it yourselves."
+  },
+  {
+    "page": 48,
+    "x": 44,
+    "top": 286,
+    "w": 507,
+    "h": 72,
+    "text": "Teacher: Each performance must last no more than four minutes. Rehearsals can take longer because you may stop and try again. Afterwards, explain one decision your characters made, and why it helped them. For example, why did they turn back? We want to understand their thinking, not just hear a list of the costumes and props you used."
+  }
+]

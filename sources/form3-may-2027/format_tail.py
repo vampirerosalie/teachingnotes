@@ -52,68 +52,58 @@ for note in G['grammar_notes']:
     else:
         raise FileNotFoundError('Required illustrated lesson: '+str(art))
 
-# Grammar practice: open inline blanks, then a spacious continuation page with
-# two ruled answer lines for the four sentence transformations, as in February.
-tail_page('Grammar practice','Grammar practice')
-t=tail_instruction('Complete the sentences with the correct forms of the words in brackets, or follow the instruction.')+17
-qs=G['grammar_practice'][:10]
-heights=[paragraph(str(q['number'])+'. '+q['prompt'],44,0,507,12.8,18,draw=False)+(29 if q['number'] in [9,10] else 0) for q in qs]
-gap=(770-t-sum(heights))/9
-if gap<14:raise ValueError('Grammar practice first page is too crowded')
-for q,h in zip(qs,heights):
-    ph=paragraph(str(q['number'])+'. '+q['prompt'],44,t,507,12.8,18)
-    if q['number'] in [9,10]:tail_line(64,t+ph+22,487)
-    t+=h+gap
+# Grammar practice keeps each original question chunk and gives inline blanks
+# more vertical room. Positions are measured from text baselines, not box tops.
+def grammar_practice_chunk(questions, first_baseline):
+    layouts = []
+    for q in questions:
+        number = q['number']
+        text = str(number)+'. '+q['prompt']
+        leading = 32 if '___' in q['prompt'] else 18
+        if number <= 20:
+            answer_lines = 1 if number in (9, 10) else (2 if 17 <= number <= 20 else 0)
+        else:
+            answer_lines = q.get('answer_lines', 0)
+        ph = paragraph(text, 44, 0, 507, 12.8, leading, draw=False)
+        occupied = ph-leading + (30.2+(answer_lines-1)*31 if answer_lines else 4)
+        layouts.append((text, leading, answer_lines, ph, occupied))
+    gap = (778-first_baseline-sum(item[4] for item in layouts))/(len(layouts)-1)
+    if gap < 24:
+        raise ValueError('Grammar practice needs more vertical space, not smaller text')
+    baseline = first_baseline
+    for text, leading, answer_lines, ph, occupied in layouts:
+        paragraph(text, 44, baseline-12.8, 507, 12.8, leading)
+        # Log the font's drawn bounds, not Paragraph's trailing-leading padding.
+        # This keeps the existing strict overlap checker meaningful at 32 pt leading.
+        ascent, descent = pdfmetrics.getAscentDescent('TNR', 12.8)
+        if LOG and LOG[-1]['text'] == text:
+            LOG[-1]['top'] = round(baseline-ascent, 2)
+            LOG[-1]['h'] = round(ph-leading+ascent-descent, 2)
+        for j in range(answer_lines):
+            tail_line(64, baseline+(ph-leading)+30.2+j*31, 487)
+        if baseline+occupied > 778.001:
+            raise ValueError('Grammar practice extends beyond the writing area')
+        baseline += occupied+gap
+
+tail_page('Grammar practice', 'Grammar practice')
+tail_instruction('Complete the sentences with the correct forms of the words in brackets, or follow the instruction.')
+grammar_practice_chunk(G['grammar_practice'][:10], 130.8)
 
 tail_page('', 'Grammar practice continued')
-t=28
-qs=G['grammar_practice'][10:20]
-heights=[]
-for q in qs:
-    h=paragraph(str(q['number'])+'. '+q['prompt'],44,0,507,12.8,18,draw=False)
-    heights.append(h+(66 if q['number']>=17 else 0))
-gap=(778-t-sum(heights))/9
-if gap<11:raise ValueError('Grammar practice continuation is too crowded')
-for q,h in zip(qs,heights):
-    ph=paragraph(str(q['number'])+'. '+q['prompt'],44,t,507,12.8,18)
-    if q['number']>=17:
-        tail_line(64,t+ph+26,487);tail_line(64,t+ph+59,487)
-    t+=h+gap
+grammar_practice_chunk(G['grammar_practice'][10:20], 40.8)
 
-# Additional grammar uses the same open worksheet layout, with eight items per
-# page. Extra rules are supplied only for responses that require whole sentences.
 for chunk in range(3):
     tail_page('Grammar practice', 'Grammar practice extension')
-    t=tail_instruction('Complete each sentence or follow the instruction. Write full sentences only when asked.')+17
-    qs=G['grammar_practice'][20+chunk*8:28+chunk*8]
-    if len(qs)!=8:raise ValueError('Expected eight additional grammar items per page')
-    heights=[]
-    for q in qs:
-        ph=paragraph(str(q['number'])+'. '+q['prompt'],44,0,507,12.8,18,draw=False)
-        heights.append(ph+q.get('answer_lines',0)*31)
-    gap=(778-t-sum(heights))/7
-    if gap<16:raise ValueError('Additional grammar practice needs more space, not smaller text')
-    for q,h in zip(qs,heights):
-        ph=paragraph(str(q['number'])+'. '+q['prompt'],44,t,507,12.8,18)
-        for j in range(q.get('answer_lines',0)):
-            tail_line(64,t+ph+25+j*31,487)
-        t+=h+gap
+    tail_instruction('Complete each sentence or follow the instruction. Write full sentences only when asked.')
+    qs = G['grammar_practice'][20+chunk*8:28+chunk*8]
+    if len(qs) != 8:
+        raise ValueError('Expected eight additional grammar items per page')
+    grammar_practice_chunk(qs, 114.8)
 
 # May: one email in the February box/ruled layout, one essay with WH bubbles.
-tail_page('Writing - Planning your answer','Writing')
-tail_instruction('Plan your ideas before writing your email and essay.')
-rect(44,109,507,145,colors.HexColor('#f5f5f5'),lw=.7)
-paragraph('Build a paragraph',56,121,483,14,19,'TNR-B')
-for y,tx in [(151,'Point: give a relevant idea or suggestion.'),(182,'Develop: explain what happened or why it matters.'),(213,'Detail: add an action, reason or example.')]:
-    paragraph(tx,56,y,483,13,19)
-paragraph('Compare these two ways of developing an idea:',44,279,507,13,19,'TNR-B')
-paragraph('A short point: The instructions were difficult to follow.',44,316,507,13,20)
-paragraph('A developed point: The instructions were difficult to follow because each step had several unfamiliar words. A diagram helped me see which button to press first.',44,354,507,13,22)
-rect(44,441,507,282,None,lw=.7)
-paragraph('Before you write',57,456,480,14,19,'TNR-B')
-for y,tx in [(494,'Email: answer all the questions and explain your suggestions.'),(536,'Essay: use the five question bubbles to organise your ideas.'),(578,'Link ideas using because, so, before or if when suitable.'),(620,'Check that pronouns, verb forms and punctuation are clear.')]:
-    paragraph(tx,57,y,480,13,20)
-paragraph('Use a greeting and a sign-off for your email. Write your essay in paragraphs.',57,669,480,12.5,18,'TNR-I')
+# The standalone writing-planning lesson is omitted at the user's request.
+if G.get('metadata', {}).get('include_writing_planning_page', False):
+    raise ValueError('Standalone writing planning pages are disabled for this booklet')
 
 email=G['email']
 tail_page('QUESTION 1 - Email Writing','Writing')

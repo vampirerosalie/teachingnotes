@@ -814,7 +814,7 @@
       7,
       8
     ],
-    "expected_pdf_pages": 49,
+    "expected_pdf_pages": 48,
     "grammar_art_keys": [
       "u7_core",
       "u7_questions",
@@ -822,25 +822,8 @@
       "u8_obligation"
     ],
     "source_notes": "source_notes.json",
-    "provenance": "Original teaching explanations, questions, examples and models aligned to researched textbook topics."
-  },
-  "writing_planning": {
-    "title": "Essay Writing - Planning your answer",
-    "instruction": "Use the notes to develop an essay of about 120 words.",
-    "point_reason_detail": [
-      "Point: describe an event or recommend an activity.",
-      "Reason: explain why something happened or is worthwhile.",
-      "Detail: add a clear action, result or example."
-    ],
-    "short_point": "I recommend photography.",
-    "developed_point": "I recommend photography because it helps us notice small details. For example, we can record the different shapes of leaves during a walk.",
-    "checklist": [
-      "Read all five questions and choose relevant details.",
-      "Plan a clear order: events for a story, grouped ideas for a recommendation.",
-      "Use suitable links such as when, because, so and for example.",
-      "Check pronouns, verb forms, punctuation and the ending."
-    ],
-    "footer_note": "These are compositions. They do not need an email greeting or sign-off."
+    "provenance": "Original teaching explanations, questions, examples and models aligned to researched textbook topics.",
+    "include_writing_planning_page": false
   },
   "teacher_aid": {
     "grammar_transformations_acceptance": "For Questions 17-20, also accept grammatically correct rewrites that use the required form and preserve the original meaning.",

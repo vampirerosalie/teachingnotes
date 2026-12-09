@@ -1,0 +1,3531 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "Month 1 no standalone planning",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 2 no standalone planning",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 page count",
+      "passed": true,
+      "detail": 46
+    },
+    {
+      "name": "Month 3 no standalone planning",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 1->1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 1",
+      "passed": true,
+      "detail": "1"
+    },
+    {
+      "name": "Month 3 retained body pixels 1->1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 2->2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 2",
+      "passed": true,
+      "detail": "2"
+    },
+    {
+      "name": "Month 3 retained body pixels 2->2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 3->3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 3",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "Month 3 retained body pixels 3->3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 4->4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 4",
+      "passed": true,
+      "detail": "4"
+    },
+    {
+      "name": "Month 3 retained body pixels 4->4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 5->5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 5",
+      "passed": true,
+      "detail": "5"
+    },
+    {
+      "name": "Month 3 retained body pixels 5->5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 6->6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 6",
+      "passed": true,
+      "detail": "6"
+    },
+    {
+      "name": "Month 3 retained body pixels 6->6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 7->7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 7",
+      "passed": true,
+      "detail": "7"
+    },
+    {
+      "name": "Month 3 retained body pixels 7->7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 8->8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 8",
+      "passed": true,
+      "detail": "8"
+    },
+    {
+      "name": "Month 3 retained body pixels 8->8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 9->9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 9",
+      "passed": true,
+      "detail": "9"
+    },
+    {
+      "name": "Month 3 retained body pixels 9->9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 10->10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 10",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "name": "Month 3 retained body pixels 10->10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 11->11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 11",
+      "passed": true,
+      "detail": "11"
+    },
+    {
+      "name": "Month 3 retained body pixels 11->11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 12->12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 12",
+      "passed": true,
+      "detail": "12"
+    },
+    {
+      "name": "Month 3 retained body pixels 12->12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 13->13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 13",
+      "passed": true,
+      "detail": "13"
+    },
+    {
+      "name": "Month 3 retained body pixels 13->13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 14->14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 14",
+      "passed": true,
+      "detail": "14"
+    },
+    {
+      "name": "Month 3 retained body pixels 14->14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 15->15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 15",
+      "passed": true,
+      "detail": "15"
+    },
+    {
+      "name": "Month 3 retained body pixels 15->15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 16->16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 16",
+      "passed": true,
+      "detail": "16"
+    },
+    {
+      "name": "Month 3 retained body pixels 16->16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 17->17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 17",
+      "passed": true,
+      "detail": "17"
+    },
+    {
+      "name": "Month 3 retained body pixels 17->17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 18->18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 18",
+      "passed": true,
+      "detail": "18"
+    },
+    {
+      "name": "Month 3 retained body pixels 18->18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 19->19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 19",
+      "passed": true,
+      "detail": "19"
+    },
+    {
+      "name": "Month 3 retained body pixels 19->19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 21->20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 20",
+      "passed": true,
+      "detail": "20"
+    },
+    {
+      "name": "Month 3 retained body pixels 21->20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 22->21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 21",
+      "passed": true,
+      "detail": "21"
+    },
+    {
+      "name": "Month 3 retained body pixels 22->21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 23->22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 22",
+      "passed": true,
+      "detail": "22"
+    },
+    {
+      "name": "Month 3 retained body pixels 23->22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 24->23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 23",
+      "passed": true,
+      "detail": "23"
+    },
+    {
+      "name": "Month 3 retained body pixels 24->23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 25->24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 24",
+      "passed": true,
+      "detail": "24"
+    },
+    {
+      "name": "Month 3 retained body pixels 25->24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 26->25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 25",
+      "passed": true,
+      "detail": "25"
+    },
+    {
+      "name": "Month 3 retained body pixels 26->25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 27->26",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 26",
+      "passed": true,
+      "detail": "26"
+    },
+    {
+      "name": "Month 3 retained body pixels 27->26",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 28->27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 27",
+      "passed": true,
+      "detail": "27"
+    },
+    {
+      "name": "Month 3 retained body pixels 28->27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 29->28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 28",
+      "passed": true,
+      "detail": "28"
+    },
+    {
+      "name": "Month 3 retained body pixels 29->28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 30->29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 29",
+      "passed": true,
+      "detail": "29"
+    },
+    {
+      "name": "Month 3 retained body pixels 30->29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 31->30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 30",
+      "passed": true,
+      "detail": "30"
+    },
+    {
+      "name": "Month 3 retained body pixels 31->30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 32->31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 31",
+      "passed": true,
+      "detail": "31"
+    },
+    {
+      "name": "Month 3 retained body pixels 32->31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 33->32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 32",
+      "passed": true,
+      "detail": "32"
+    },
+    {
+      "name": "Month 3 retained body pixels 33->32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 34->33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 33",
+      "passed": true,
+      "detail": "33"
+    },
+    {
+      "name": "Month 3 retained body pixels 34->33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 35->34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 34",
+      "passed": true,
+      "detail": "34"
+    },
+    {
+      "name": "Month 3 retained body pixels 35->34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 36->35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 35",
+      "passed": true,
+      "detail": "35"
+    },
+    {
+      "name": "Month 3 retained body pixels 36->35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 37->36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 36",
+      "passed": true,
+      "detail": "36"
+    },
+    {
+      "name": "Month 3 retained body pixels 37->36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 38->37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 37",
+      "passed": true,
+      "detail": "37"
+    },
+    {
+      "name": "Month 3 retained body pixels 38->37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 39->38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 38",
+      "passed": true,
+      "detail": "38"
+    },
+    {
+      "name": "Month 3 retained body pixels 39->38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 40->39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 39",
+      "passed": true,
+      "detail": "39"
+    },
+    {
+      "name": "Month 3 retained body pixels 40->39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 41->40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 40",
+      "passed": true,
+      "detail": "40"
+    },
+    {
+      "name": "Month 3 retained body pixels 41->40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 42->41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 41",
+      "passed": true,
+      "detail": "41"
+    },
+    {
+      "name": "Month 3 retained body pixels 42->41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 43->42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 42",
+      "passed": true,
+      "detail": "42"
+    },
+    {
+      "name": "Month 3 retained body pixels 43->42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 44->43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 43",
+      "passed": true,
+      "detail": "43"
+    },
+    {
+      "name": "Month 3 retained body pixels 44->43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 45->44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 44",
+      "passed": true,
+      "detail": "44"
+    },
+    {
+      "name": "Month 3 retained body pixels 45->44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 46->45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 45",
+      "passed": true,
+      "detail": "45"
+    },
+    {
+      "name": "Month 3 retained body pixels 46->45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 retained body text 47->46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 3 footer 46",
+      "passed": true,
+      "detail": "46"
+    },
+    {
+      "name": "Month 3 retained body pixels 47->46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 page count",
+      "passed": true,
+      "detail": 48
+    },
+    {
+      "name": "Month 4 no standalone planning",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 1->1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 1",
+      "passed": true,
+      "detail": "1"
+    },
+    {
+      "name": "Month 4 retained body pixels 1->1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 2->2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 2",
+      "passed": true,
+      "detail": "2"
+    },
+    {
+      "name": "Month 4 retained body pixels 2->2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 3->3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 3",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "Month 4 retained body pixels 3->3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 4->4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 4",
+      "passed": true,
+      "detail": "4"
+    },
+    {
+      "name": "Month 4 retained body pixels 4->4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 5->5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 5",
+      "passed": true,
+      "detail": "5"
+    },
+    {
+      "name": "Month 4 retained body pixels 5->5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 6->6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 6",
+      "passed": true,
+      "detail": "6"
+    },
+    {
+      "name": "Month 4 retained body pixels 6->6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 7->7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 7",
+      "passed": true,
+      "detail": "7"
+    },
+    {
+      "name": "Month 4 retained body pixels 7->7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 8->8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 8",
+      "passed": true,
+      "detail": "8"
+    },
+    {
+      "name": "Month 4 retained body pixels 8->8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 9->9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 9",
+      "passed": true,
+      "detail": "9"
+    },
+    {
+      "name": "Month 4 retained body pixels 9->9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 10->10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 10",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "name": "Month 4 retained body pixels 10->10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 11->11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 11",
+      "passed": true,
+      "detail": "11"
+    },
+    {
+      "name": "Month 4 retained body pixels 11->11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 12->12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 12",
+      "passed": true,
+      "detail": "12"
+    },
+    {
+      "name": "Month 4 retained body pixels 12->12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 13->13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 13",
+      "passed": true,
+      "detail": "13"
+    },
+    {
+      "name": "Month 4 retained body pixels 13->13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 14->14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 14",
+      "passed": true,
+      "detail": "14"
+    },
+    {
+      "name": "Month 4 retained body pixels 14->14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 15->15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 15",
+      "passed": true,
+      "detail": "15"
+    },
+    {
+      "name": "Month 4 retained body pixels 15->15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 16->16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 16",
+      "passed": true,
+      "detail": "16"
+    },
+    {
+      "name": "Month 4 retained body pixels 16->16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 17->17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 17",
+      "passed": true,
+      "detail": "17"
+    },
+    {
+      "name": "Month 4 retained body pixels 17->17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 18->18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 18",
+      "passed": true,
+      "detail": "18"
+    },
+    {
+      "name": "Month 4 retained body pixels 18->18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 19->19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 19",
+      "passed": true,
+      "detail": "19"
+    },
+    {
+      "name": "Month 4 retained body pixels 19->19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 20->20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 20",
+      "passed": true,
+      "detail": "20"
+    },
+    {
+      "name": "Month 4 retained body pixels 20->20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 21->21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 21",
+      "passed": true,
+      "detail": "21"
+    },
+    {
+      "name": "Month 4 retained body pixels 21->21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 23->22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 22",
+      "passed": true,
+      "detail": "22"
+    },
+    {
+      "name": "Month 4 retained body pixels 23->22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 24->23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 23",
+      "passed": true,
+      "detail": "23"
+    },
+    {
+      "name": "Month 4 retained body pixels 24->23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 25->24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 24",
+      "passed": true,
+      "detail": "24"
+    },
+    {
+      "name": "Month 4 retained body pixels 25->24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 26->25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 25",
+      "passed": true,
+      "detail": "25"
+    },
+    {
+      "name": "Month 4 retained body pixels 26->25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 27->26",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 26",
+      "passed": true,
+      "detail": "26"
+    },
+    {
+      "name": "Month 4 retained body pixels 27->26",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 28->27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 27",
+      "passed": true,
+      "detail": "27"
+    },
+    {
+      "name": "Month 4 retained body pixels 28->27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 29->28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 28",
+      "passed": true,
+      "detail": "28"
+    },
+    {
+      "name": "Month 4 retained body pixels 29->28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 30->29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 29",
+      "passed": true,
+      "detail": "29"
+    },
+    {
+      "name": "Month 4 retained body pixels 30->29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 31->30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 30",
+      "passed": true,
+      "detail": "30"
+    },
+    {
+      "name": "Month 4 retained body pixels 31->30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 32->31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 31",
+      "passed": true,
+      "detail": "31"
+    },
+    {
+      "name": "Month 4 retained body pixels 32->31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 33->32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 32",
+      "passed": true,
+      "detail": "32"
+    },
+    {
+      "name": "Month 4 retained body pixels 33->32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 34->33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 33",
+      "passed": true,
+      "detail": "33"
+    },
+    {
+      "name": "Month 4 retained body pixels 34->33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 35->34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 34",
+      "passed": true,
+      "detail": "34"
+    },
+    {
+      "name": "Month 4 retained body pixels 35->34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 36->35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 35",
+      "passed": true,
+      "detail": "35"
+    },
+    {
+      "name": "Month 4 retained body pixels 36->35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 37->36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 36",
+      "passed": true,
+      "detail": "36"
+    },
+    {
+      "name": "Month 4 retained body pixels 37->36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 38->37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 37",
+      "passed": true,
+      "detail": "37"
+    },
+    {
+      "name": "Month 4 retained body pixels 38->37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 39->38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 38",
+      "passed": true,
+      "detail": "38"
+    },
+    {
+      "name": "Month 4 retained body pixels 39->38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 40->39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 39",
+      "passed": true,
+      "detail": "39"
+    },
+    {
+      "name": "Month 4 retained body pixels 40->39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 41->40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 40",
+      "passed": true,
+      "detail": "40"
+    },
+    {
+      "name": "Month 4 retained body pixels 41->40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 42->41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 41",
+      "passed": true,
+      "detail": "41"
+    },
+    {
+      "name": "Month 4 retained body pixels 42->41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 43->42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 42",
+      "passed": true,
+      "detail": "42"
+    },
+    {
+      "name": "Month 4 retained body pixels 43->42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 44->43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 43",
+      "passed": true,
+      "detail": "43"
+    },
+    {
+      "name": "Month 4 retained body pixels 44->43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 45->44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 44",
+      "passed": true,
+      "detail": "44"
+    },
+    {
+      "name": "Month 4 retained body pixels 45->44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 46->45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 45",
+      "passed": true,
+      "detail": "45"
+    },
+    {
+      "name": "Month 4 retained body pixels 46->45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 47->46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 46",
+      "passed": true,
+      "detail": "46"
+    },
+    {
+      "name": "Month 4 retained body pixels 47->46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 48->47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 47",
+      "passed": true,
+      "detail": "47"
+    },
+    {
+      "name": "Month 4 retained body pixels 48->47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 retained body text 49->48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 4 footer 48",
+      "passed": true,
+      "detail": "48"
+    },
+    {
+      "name": "Month 4 retained body pixels 49->48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 page count",
+      "passed": true,
+      "detail": 55
+    },
+    {
+      "name": "Month 5 no standalone planning",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 1->1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 1",
+      "passed": true,
+      "detail": "1"
+    },
+    {
+      "name": "Month 5 retained body pixels 1->1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 2->2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 2",
+      "passed": true,
+      "detail": "2"
+    },
+    {
+      "name": "Month 5 retained body pixels 2->2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 3->3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 3",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "Month 5 retained body pixels 3->3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 4->4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 4",
+      "passed": true,
+      "detail": "4"
+    },
+    {
+      "name": "Month 5 retained body pixels 4->4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 5->5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 5",
+      "passed": true,
+      "detail": "5"
+    },
+    {
+      "name": "Month 5 retained body pixels 5->5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 6->6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 6",
+      "passed": true,
+      "detail": "6"
+    },
+    {
+      "name": "Month 5 retained body pixels 6->6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 7->7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 7",
+      "passed": true,
+      "detail": "7"
+    },
+    {
+      "name": "Month 5 retained body pixels 7->7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 8->8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 8",
+      "passed": true,
+      "detail": "8"
+    },
+    {
+      "name": "Month 5 retained body pixels 8->8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 9->9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 9",
+      "passed": true,
+      "detail": "9"
+    },
+    {
+      "name": "Month 5 retained body pixels 9->9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 10->10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 10",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "name": "Month 5 retained body pixels 10->10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 11->11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 11",
+      "passed": true,
+      "detail": "11"
+    },
+    {
+      "name": "Month 5 retained body pixels 11->11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 12->12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 12",
+      "passed": true,
+      "detail": "12"
+    },
+    {
+      "name": "Month 5 retained body pixels 12->12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 13->13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 13",
+      "passed": true,
+      "detail": "13"
+    },
+    {
+      "name": "Month 5 retained body pixels 13->13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 14->14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 14",
+      "passed": true,
+      "detail": "14"
+    },
+    {
+      "name": "Month 5 retained body pixels 14->14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 15->15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 15",
+      "passed": true,
+      "detail": "15"
+    },
+    {
+      "name": "Month 5 retained body pixels 15->15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 16->16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 16",
+      "passed": true,
+      "detail": "16"
+    },
+    {
+      "name": "Month 5 retained body pixels 16->16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 17->17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 17",
+      "passed": true,
+      "detail": "17"
+    },
+    {
+      "name": "Month 5 retained body pixels 17->17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 18->18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 18",
+      "passed": true,
+      "detail": "18"
+    },
+    {
+      "name": "Month 5 retained body pixels 18->18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 19->19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 19",
+      "passed": true,
+      "detail": "19"
+    },
+    {
+      "name": "Month 5 retained body pixels 19->19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 20->20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 20",
+      "passed": true,
+      "detail": "20"
+    },
+    {
+      "name": "Month 5 retained body pixels 20->20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 21->21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 21",
+      "passed": true,
+      "detail": "21"
+    },
+    {
+      "name": "Month 5 retained body pixels 21->21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 22->22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 22",
+      "passed": true,
+      "detail": "22"
+    },
+    {
+      "name": "Month 5 retained body text 23->23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 23",
+      "passed": true,
+      "detail": "23"
+    },
+    {
+      "name": "Month 5 retained body text 24->24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 24",
+      "passed": true,
+      "detail": "24"
+    },
+    {
+      "name": "Month 5 retained body text 25->25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 25",
+      "passed": true,
+      "detail": "25"
+    },
+    {
+      "name": "Month 5 retained body text 26->26",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 26",
+      "passed": true,
+      "detail": "26"
+    },
+    {
+      "name": "Month 5 retained body text 28->27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 27",
+      "passed": true,
+      "detail": "27"
+    },
+    {
+      "name": "Month 5 retained body pixels 28->27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 29->28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 28",
+      "passed": true,
+      "detail": "28"
+    },
+    {
+      "name": "Month 5 retained body pixels 29->28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 30->29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 29",
+      "passed": true,
+      "detail": "29"
+    },
+    {
+      "name": "Month 5 retained body pixels 30->29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 31->30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 30",
+      "passed": true,
+      "detail": "30"
+    },
+    {
+      "name": "Month 5 retained body pixels 31->30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 32->31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 31",
+      "passed": true,
+      "detail": "31"
+    },
+    {
+      "name": "Month 5 retained body pixels 32->31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 33->32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 32",
+      "passed": true,
+      "detail": "32"
+    },
+    {
+      "name": "Month 5 retained body pixels 33->32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 34->33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 33",
+      "passed": true,
+      "detail": "33"
+    },
+    {
+      "name": "Month 5 retained body pixels 34->33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 35->34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 34",
+      "passed": true,
+      "detail": "34"
+    },
+    {
+      "name": "Month 5 retained body pixels 35->34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 36->35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 35",
+      "passed": true,
+      "detail": "35"
+    },
+    {
+      "name": "Month 5 retained body pixels 36->35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 37->36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 36",
+      "passed": true,
+      "detail": "36"
+    },
+    {
+      "name": "Month 5 retained body pixels 37->36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 38->37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 37",
+      "passed": true,
+      "detail": "37"
+    },
+    {
+      "name": "Month 5 retained body pixels 38->37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 39->38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 38",
+      "passed": true,
+      "detail": "38"
+    },
+    {
+      "name": "Month 5 retained body pixels 39->38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 40->39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 39",
+      "passed": true,
+      "detail": "39"
+    },
+    {
+      "name": "Month 5 retained body pixels 40->39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 41->40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 40",
+      "passed": true,
+      "detail": "40"
+    },
+    {
+      "name": "Month 5 retained body pixels 41->40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 42->41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 41",
+      "passed": true,
+      "detail": "41"
+    },
+    {
+      "name": "Month 5 retained body pixels 42->41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 43->42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 42",
+      "passed": true,
+      "detail": "42"
+    },
+    {
+      "name": "Month 5 retained body pixels 43->42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 44->43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 43",
+      "passed": true,
+      "detail": "43"
+    },
+    {
+      "name": "Month 5 retained body pixels 44->43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 45->44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 44",
+      "passed": true,
+      "detail": "44"
+    },
+    {
+      "name": "Month 5 retained body pixels 45->44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 46->45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 45",
+      "passed": true,
+      "detail": "45"
+    },
+    {
+      "name": "Month 5 retained body pixels 46->45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 47->46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 46",
+      "passed": true,
+      "detail": "46"
+    },
+    {
+      "name": "Month 5 retained body pixels 47->46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 48->47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 47",
+      "passed": true,
+      "detail": "47"
+    },
+    {
+      "name": "Month 5 retained body pixels 48->47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 49->48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 48",
+      "passed": true,
+      "detail": "48"
+    },
+    {
+      "name": "Month 5 retained body pixels 49->48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 50->49",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 49",
+      "passed": true,
+      "detail": "49"
+    },
+    {
+      "name": "Month 5 retained body pixels 50->49",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 51->50",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 50",
+      "passed": true,
+      "detail": "50"
+    },
+    {
+      "name": "Month 5 retained body pixels 51->50",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 52->51",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 51",
+      "passed": true,
+      "detail": "51"
+    },
+    {
+      "name": "Month 5 retained body pixels 52->51",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 53->52",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 52",
+      "passed": true,
+      "detail": "52"
+    },
+    {
+      "name": "Month 5 retained body pixels 53->52",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 54->53",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 53",
+      "passed": true,
+      "detail": "53"
+    },
+    {
+      "name": "Month 5 retained body pixels 54->53",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 55->54",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 54",
+      "passed": true,
+      "detail": "54"
+    },
+    {
+      "name": "Month 5 retained body pixels 55->54",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 retained body text 56->55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Month 5 footer 55",
+      "passed": true,
+      "detail": "55"
+    },
+    {
+      "name": "Month 5 retained body pixels 56->55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q1 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q1 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q1 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q2 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q2 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q2 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q3 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q3 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q3 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q4 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q4 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q4 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q5 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q5 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q5 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q6 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q6 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q6 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q7 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q7 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q7 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q8 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q8 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q8 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q9 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q9 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q9 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q10 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q10 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q10 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q11 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q11 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q11 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q12 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q12 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q12 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q13 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q13 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q13 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q14 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q14 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q14 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q15 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q15 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q15 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q16 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q16 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q16 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q17 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q17 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q17 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q18 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q18 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q18 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q19 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q19 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q19 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q20 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q20 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q20 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q21 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q21 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q21 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q22 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q22 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q22 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q23 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q23 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q23 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q24 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q24 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q24 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q25 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q25 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q25 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q26 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q26 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q26 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q27 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q27 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q27 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q28 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q28 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q28 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q29 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q29 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q29 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q30 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q30 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q30 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q31 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q31 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q31 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q32 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q32 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q32 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q33 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q33 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q33 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q34 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q34 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q34 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q35 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q35 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q35 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q36 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q36 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q36 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q37 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q37 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q37 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q38 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q38 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q38 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q39 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q39 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q39 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q40 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q40 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q40 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q41 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q41 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q41 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q42 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q42 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q42 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q43 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q43 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q43 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q44 prompt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q44 answer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Grammar Q44 explanation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Q1 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q1 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q2 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q3 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q4 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q5 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q6 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q7 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q8 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q9 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q10 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q11 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q11 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q12 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q13 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q13 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q14 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q15 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q15 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q16 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q17 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q18 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q19 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q20 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q21 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q21 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q22 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q22 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q23 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q23 writing leading",
+      "passed": true,
+      "detail": [
+        31.999969482421875
+      ]
+    },
+    {
+      "name": "Q24 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q24 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q25 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q26 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q27 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q28 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q28 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q29 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q29 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q30 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q30 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q31 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q31 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q32 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q32 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q33 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q33 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q34 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q35 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q36 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q36 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q37 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q38 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q39 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q40 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q41 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q41 writing leading",
+      "passed": true,
+      "detail": [
+        32.0,
+        32.0
+      ]
+    },
+    {
+      "name": "Q42 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q42 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    },
+    {
+      "name": "Q43 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q44 font size preserved",
+      "passed": true,
+      "detail": [
+        12.8
+      ]
+    },
+    {
+      "name": "Q44 writing leading",
+      "passed": true,
+      "detail": [
+        32.0
+      ]
+    }
+  ],
+  "check_count": 644,
+  "spacing": [
+    {
+      "question": 1,
+      "page": 22,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 11,
+      "page": 23,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 13,
+      "page": 23,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 15,
+      "page": 23,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 21,
+      "page": 24,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 22,
+      "page": 24,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 23,
+      "page": 24,
+      "baseline_gaps": [
+        31.999969482421875
+      ]
+    },
+    {
+      "question": 24,
+      "page": 24,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 28,
+      "page": 24,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 29,
+      "page": 25,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 30,
+      "page": 25,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 31,
+      "page": 25,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 32,
+      "page": 25,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 33,
+      "page": 25,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 36,
+      "page": 25,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 41,
+      "page": 26,
+      "baseline_gaps": [
+        32.0,
+        32.0
+      ]
+    },
+    {
+      "question": 42,
+      "page": 26,
+      "baseline_gaps": [
+        32.0
+      ]
+    },
+    {
+      "question": 44,
+      "page": 26,
+      "baseline_gaps": [
+        32.0
+      ]
+    }
+  ],
+  "renders": [
+    "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\independent_review\\m5_p22.png",
+    "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\independent_review\\m5_p23.png",
+    "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\independent_review\\m5_p24.png",
+    "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\independent_review\\m5_p25.png",
+    "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\independent_review\\m5_p26.png",
+    "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\independent_review\\m3_p20.png",
+    "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\independent_review\\m4_p22.png",
+    "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\independent_review\\m5_p27.png",
+    "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\independent_review\\m3_p46.png",
+    "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\independent_review\\m4_p48.png",
+    "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\planning_removal_20261209\\independent_review\\m5_p55.png"
+  ],
+  "artifacts": {
+    "3": "d1363f938018a8e307e30d476ea40c1b691d32fcc5a375cc820c0cc03a4c5b2a",
+    "4": "30d08b02e6c331561934823415c9abd197a278ba50c06305c73ed941a4bad2bf",
+    "5": "5f20e10d50fc4f8a96799cf5d455305e763817f8cf48d9d5c57c85c850d37815"
+  },
+  "visual_review": [
+    {
+      "pages": "Original January20 andFebruary20",
+      "finding": "Writing starts with actual message/email task, not a standalone planning page."
+    },
+    {
+      "pages": "May22\u201326",
+      "finding": "Allfivegrammarpracticepagesreadat1500px. Q30,32,36 andotherwrappedinlineblankquestions now have32ptbaselineleading;12.8pttext preserved. Rewriteanswerlines remainspacious. Nooverlaporclipping."
+    },
+    {
+      "pages": "FinalMay22",
+      "finding": "Earlyreviewcaughtdeletedsecondinstructionline; rootcorrectedredactionboundaryandfirstbaseline. Finalrenderre-readconfirms completeinstruction andalltenquestions."
+    },
+    {
+      "pages": "March20,April22,May27",
+      "finding": "DeletiontransitionsretainactualessaywithWHbubblesor emailprompt; no accidental removalofwritingtasks."
+    },
+    {
+      "pages": "May28\u201329",
+      "finding": "EssayWHbubblemapandplainruledcontinuationpreserved."
+    },
+    {
+      "pages": "March46,April48,May55",
+      "finding": "Finaltranscriptpagesandupdatedfooterslegibleandintact."
+    }
+  ],
+  "checked_at_utc": "2026-12-09T02:40:38.700394+00:00",
+  "resolved_prepublication_issue": {
+    "page": "May22",
+    "issue": "Secondinstructionlineclippedbyinitialredaction",
+    "resolution": "Retainedtwo-lineinstruction;startbaseline130.8;verifiedinfinalSHA"
+  },
+  "limitations": "Read-only PDF inspection; publication and Drive/library byte verification are performed by parent. Page-body pixel comparison at72dpi usedcacheclearingbeforeeachrender. Allretainedtext comparedindependently; only fiveapprovedMaygrammarbodies differ."
+}

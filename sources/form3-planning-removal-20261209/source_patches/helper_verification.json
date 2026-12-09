@@ -1,0 +1,725 @@
+{
+  "status": "passed",
+  "method": "Executed prepared helper with actual ReportLab Paragraph line wrapping and installed Times New Roman; drawing recorded instead of creating another PDF.",
+  "font_size": 12.8,
+  "pages": [
+    {
+      "page": 22,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "first_baseline": 130.8,
+      "last_content": 778.0,
+      "gaps": [
+        56.0888888888889,
+        56.0888888888889,
+        56.0888888888889,
+        56.0888888888889,
+        56.0888888888889,
+        56.088888888888846,
+        56.088888888888846,
+        56.088888888888846,
+        56.08888888888889
+      ],
+      "minimum_gap": 56.088888888888846,
+      "records": [
+        {
+          "number": 1,
+          "baseline": 130.8,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 162.8,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 2,
+          "baseline": 222.8888888888889,
+          "leading": 32,
+          "height": 32,
+          "last_prompt_baseline": 222.8888888888889,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 3,
+          "baseline": 282.9777777777778,
+          "leading": 32,
+          "height": 32,
+          "last_prompt_baseline": 282.9777777777778,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 4,
+          "baseline": 343.0666666666667,
+          "leading": 32,
+          "height": 32,
+          "last_prompt_baseline": 343.0666666666667,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 5,
+          "baseline": 403.1555555555556,
+          "leading": 32,
+          "height": 32,
+          "last_prompt_baseline": 403.1555555555556,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 6,
+          "baseline": 463.2444444444445,
+          "leading": 32,
+          "height": 32,
+          "last_prompt_baseline": 463.2444444444445,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 7,
+          "baseline": 523.3333333333334,
+          "leading": 32,
+          "height": 32,
+          "last_prompt_baseline": 523.3333333333334,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 8,
+          "baseline": 583.4222222222222,
+          "leading": 32,
+          "height": 32,
+          "last_prompt_baseline": 583.4222222222222,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 9,
+          "baseline": 643.5111111111111,
+          "leading": 18,
+          "height": 18,
+          "last_prompt_baseline": 643.5111111111111,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 10,
+          "baseline": 729.8,
+          "leading": 18,
+          "height": 36,
+          "last_prompt_baseline": 747.8,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        }
+      ],
+      "answer_rules": [
+        {
+          "x": 64,
+          "baseline": 673.7111111111111,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 778.0,
+          "width": 487
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "numbers": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "first_baseline": 40.8,
+      "last_content": 778.0000000000001,
+      "gaps": [
+        33.37777777777778,
+        33.377777777777766,
+        33.377777777777794,
+        33.377777777777794,
+        33.377777777777794,
+        33.377777777777794,
+        33.37777777777778,
+        33.37777777777778,
+        33.37777777777778
+      ],
+      "minimum_gap": 33.377777777777766,
+      "records": [
+        {
+          "number": 11,
+          "baseline": 40.8,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 72.8,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 12,
+          "baseline": 110.17777777777778,
+          "leading": 32,
+          "height": 32,
+          "last_prompt_baseline": 110.17777777777778,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 13,
+          "baseline": 147.55555555555554,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 179.55555555555554,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 14,
+          "baseline": 216.93333333333334,
+          "leading": 32,
+          "height": 32,
+          "last_prompt_baseline": 216.93333333333334,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 15,
+          "baseline": 254.31111111111113,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 286.31111111111113,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 16,
+          "baseline": 323.6888888888889,
+          "leading": 32,
+          "height": 32,
+          "last_prompt_baseline": 323.6888888888889,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 17,
+          "baseline": 361.0666666666667,
+          "leading": 18,
+          "height": 36,
+          "last_prompt_baseline": 379.0666666666667,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 18,
+          "baseline": 473.6444444444445,
+          "leading": 18,
+          "height": 36,
+          "last_prompt_baseline": 491.6444444444445,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 19,
+          "baseline": 586.2222222222223,
+          "leading": 18,
+          "height": 36,
+          "last_prompt_baseline": 604.2222222222223,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 20,
+          "baseline": 698.8000000000001,
+          "leading": 18,
+          "height": 36,
+          "last_prompt_baseline": 716.8000000000001,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        }
+      ],
+      "answer_rules": [
+        {
+          "x": 64,
+          "baseline": 409.2666666666667,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 440.2666666666667,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 521.8444444444445,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 552.8444444444445,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 634.4222222222223,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 665.4222222222223,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 747.0000000000001,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 778.0000000000001,
+          "width": 487
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "numbers": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "first_baseline": 114.8,
+      "last_content": 778.0000000000001,
+      "gaps": [
+        56.0857142857143,
+        56.08571428571429,
+        56.08571428571429,
+        56.08571428571429,
+        56.085714285714275,
+        56.08571428571433,
+        56.08571428571433
+      ],
+      "minimum_gap": 56.085714285714275,
+      "records": [
+        {
+          "number": 21,
+          "baseline": 114.8,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 146.8,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 22,
+          "baseline": 206.8857142857143,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 238.8857142857143,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 23,
+          "baseline": 298.9714285714286,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 330.9714285714286,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 24,
+          "baseline": 391.0571428571429,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 423.0571428571429,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 25,
+          "baseline": 483.14285714285717,
+          "leading": 18,
+          "height": 18,
+          "last_prompt_baseline": 483.14285714285717,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 26,
+          "baseline": 569.4285714285714,
+          "leading": 18,
+          "height": 18,
+          "last_prompt_baseline": 569.4285714285714,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 27,
+          "baseline": 655.7142857142858,
+          "leading": 18,
+          "height": 18,
+          "last_prompt_baseline": 655.7142857142858,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 28,
+          "baseline": 742.0000000000001,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 774.0000000000001,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        }
+      ],
+      "answer_rules": [
+        {
+          "x": 64,
+          "baseline": 513.3428571428572,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 599.6285714285715,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 685.9142857142858,
+          "width": 487
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "numbers": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "first_baseline": 114.8,
+      "last_content": 778.0,
+      "gaps": [
+        46.39999999999999,
+        46.400000000000034,
+        46.39999999999998,
+        46.39999999999998,
+        46.39999999999998,
+        46.40000000000002,
+        46.40000000000002
+      ],
+      "minimum_gap": 46.39999999999998,
+      "records": [
+        {
+          "number": 29,
+          "baseline": 114.8,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 146.8,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 30,
+          "baseline": 197.2,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 229.2,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 31,
+          "baseline": 279.6,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 311.6,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 32,
+          "baseline": 362.0,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 394.0,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 33,
+          "baseline": 444.4,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 476.4,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 34,
+          "baseline": 526.8,
+          "leading": 18,
+          "height": 18,
+          "last_prompt_baseline": 526.8,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 35,
+          "baseline": 634.4,
+          "leading": 18,
+          "height": 18,
+          "last_prompt_baseline": 634.4,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 1
+        },
+        {
+          "number": 36,
+          "baseline": 742.0,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 774.0,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        }
+      ],
+      "answer_rules": [
+        {
+          "x": 64,
+          "baseline": 557.0,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 588.0,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 664.6,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 695.6,
+          "width": 487
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "numbers": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "first_baseline": 114.8,
+      "last_content": 778.0,
+      "gaps": [
+        26.342857142857156,
+        26.342857142857156,
+        26.34285714285714,
+        26.34285714285714,
+        26.342857142857156,
+        26.342857142857156,
+        26.342857142857085
+      ],
+      "minimum_gap": 26.342857142857085,
+      "records": [
+        {
+          "number": 37,
+          "baseline": 114.8,
+          "leading": 18,
+          "height": 36,
+          "last_prompt_baseline": 132.8,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 38,
+          "baseline": 220.34285714285716,
+          "leading": 18,
+          "height": 36,
+          "last_prompt_baseline": 238.34285714285716,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 39,
+          "baseline": 268.6857142857143,
+          "leading": 18,
+          "height": 36,
+          "last_prompt_baseline": 286.6857142857143,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 40,
+          "baseline": 374.22857142857146,
+          "leading": 18,
+          "height": 36,
+          "last_prompt_baseline": 392.22857142857146,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 41,
+          "baseline": 479.7714285714286,
+          "leading": 32,
+          "height": 96,
+          "last_prompt_baseline": 543.7714285714286,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 3
+        },
+        {
+          "number": 42,
+          "baseline": 574.1142857142858,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 606.1142857142858,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 43,
+          "baseline": 636.4571428571429,
+          "leading": 18,
+          "height": 36,
+          "last_prompt_baseline": 654.4571428571429,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        },
+        {
+          "number": 44,
+          "baseline": 742.0,
+          "leading": 32,
+          "height": 64,
+          "last_prompt_baseline": 774.0,
+          "font_size": 12.8,
+          "width": 507,
+          "wrapped_lines": 2
+        }
+      ],
+      "answer_rules": [
+        {
+          "x": 64,
+          "baseline": 163.0,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 194.0,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 316.8857142857143,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 347.8857142857143,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 422.42857142857144,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 453.42857142857144,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 684.657142857143,
+          "width": 487
+        },
+        {
+          "x": 64,
+          "baseline": 715.657142857143,
+          "width": 487
+        }
+      ]
+    }
+  ]
+}
