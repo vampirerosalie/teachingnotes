@@ -1,0 +1,46 @@
+{
+  "reviewer": "june_long_reading",
+  "independence": "Reviewer did not author Reading Parts 1–2 or grammar/writing/vocabulary. Reviewer authored Parts 3–5, which are excluded from this independent audit. Reviewer generated images 09–12 from already approved briefs, so those stimulus texts were familiar.",
+  "method_limit": "Reading Parts 1–2 were first displayed with their keys in the same file, so this is an independent evidence-and-distractor review, not a blinded reading solve. Grammar main answers and reasons were withheld for the first pass, although accepted_answers metadata on some rewrites remained visible. All 24 grammar answers were formulated before the main keys were displayed; do not describe this as a completely blinded trial.",
+  "reading_part1_solved_answers": {"1":"B","2":"C","3":"A","4":"B","5":"A","6":"C","7":"C","8":"B","9":"A","10":"C","11":"B","12":"A"},
+  "reading_part1_result": "All twelve keys agree with the source. No question has two defensible correct choices. Q2 correctly distinguishes an arranged hat/jacket from an unconfirmed scarf loan. Q8 distinguishes free eligibility from a reserved workshop place. Q11 needs both timing and a take-home creation. Q5 and Q12 require an overall evaluation rather than isolated keyword recognition.",
+  "reading_part2_solved_answers": {"13":"went","14":"told","15":"chosen","16":"keep","17":"our","18":"sharing","19":"were","20":"better (intended), but good is also grammatical as currently worded","21":"quietly","22":"to"},
+  "grammar_solved_answers": {
+    "1":"told","2":"was working","3":"had chosen","4":"could play","5":"would return","6":"had to attend","7":"her; there","8":"Sara told Ben that she would lend him her costume the next day.",
+    "9":"where the rehearsal was","10":"if / whether","11":"were doing","12":"had left","13":"admired","14":"The host asked Dan if he would perform the next day.","15":"I could hear","16":"Ella asked Sam how he learnt his lines. (She/her is also possible because Sam's gender is not established.)",
+    "17":"to place","18":"not to photograph","19":"asked","20":"The usher asked Leo to show her his ticket.","21":"not to reveal","22":"Mia asked her brother to lower the volume.","23":"not to","24":"Asha asked Ben not to tell her the ending."
+  },
+  "issues": [
+    {
+      "id":"R2-Q20",
+      "severity":"fix",
+      "problem":"The intended correction is better, but changing gooder to good also produces grammatical prose: 'sitting there was good because ...'. The existing sentence does not require a comparative form.",
+      "suggested_fix":"Change the source to: I explained that sitting there was [[20|gooder]] than sitting in front because I could stretch out beside the window. Keep key better."
+    },
+    {
+      "id":"Grammar-Q16",
+      "severity":"fix marking ambiguity",
+      "problem":"Sam's gender is not established, but the key explanation requires he/his and the listed alternatives only vary learnt/learned. A student reasonably using she/her should not be marked wrong.",
+      "suggested_fix":"Either add she/her versions to accepted answers and explain consistent pronoun reference, or make the prompt unambiguous by saying Ella asked her brother Sam. No change to the tested structure is needed."
+    }
+  ],
+  "optional_distractor_improvements": [
+    {
+      "id":"R1-Q4-C",
+      "problem":"Claiming an acting role by starting backstage is a relatively contrived misunderstanding.",
+      "suggested_replacement":"As a beginner, I should apply for backstage work rather than an acting role.",
+      "why":"This reflects a plausible misunderstanding about experience while remaining contradicted by beginners being invited to audition. It does not change the answer."
+    },
+    {
+      "id":"R1-Q10-A",
+      "problem":"A and B largely repeat the same reversal of Dan's preference, reducing the variety of distractors.",
+      "suggested_replacement":"He feels nervous at first but becomes comfortable once either activity begins.",
+      "why":"This draws on the real statement about forgetting nerves during a scene, but wrongly extends it to interviews. It is a plausible overgeneralisation and preserves C as the only supported answer."
+    }
+  ],
+  "grammar_notes_review": "The notes accurately distinguish said/told, usual contextual backshift, must as past obligation, pronoun/time/place changes, reported question word order, and told/asked someone (not) to. The still-true exception is included. Chinese rule summaries are consistent with the English examples. The commands note uses a female usher in its scene specification to support her.",
+  "vocabulary_review": "All forty selected English meanings, Chinese translations and sample uses fit the entertainment context. The twelve phrasal verbs and two supplementary idioms are correctly presented. No visible (PV)/(ID) labels are requested by the data. No translation correction needed.",
+  "writing_review": "Email prompt asks for an activity recommendation, reason and items to bring; model covers all three. The additional drawing interest is reasonable invented context and explicitly allowed by teacher notes. Essay model answers all five bubble questions, has clear chronology and an explained reaction. Models are examples rather than unique keys. No unsupported requirement to use reported speech in writing. No writing-planning page requested.",
+  "not_reviewed": ["PDF layout and font rendering", "Exact image-to-source proof beyond already generated images 09–12", "Publication links", "Source textbook full grammatical inventory"],
+  "mutations": "This audit only; source files left unchanged for parent to apply agreed fixes."
+}

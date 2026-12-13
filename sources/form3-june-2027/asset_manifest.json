@@ -1,0 +1,171 @@
+{
+  "pdf_sha256": "2604cd35cf5e9d463454f545b62922602b2e31870cefb74522a27beb063cbefd",
+  "assets": [
+    {
+      "file": "prompt_01.png",
+      "page": 1,
+      "xref": 2,
+      "size": [
+        1983,
+        793
+      ],
+      "pixel_sha256": "5900c9a5497276c29e389fbbb542429109a1d6a720910caa6ab642238bac3755",
+      "original_file_sha256": "e0a35f74e0a399b282351047ba0152f80574f3ce7e59d00970b251b8a8f6f114"
+    },
+    {
+      "file": "prompt_02.png",
+      "page": 1,
+      "xref": 3,
+      "size": [
+        1959,
+        803
+      ],
+      "pixel_sha256": "56d11610d95ee44011f1b5cba2735a495139155b6c8d8f203862b24dc921d887",
+      "original_file_sha256": "18126636a00ff76ca90f9d3450ee16e916930f8c217e5c54ed1ed7acec8c131f"
+    },
+    {
+      "file": "prompt_03.png",
+      "page": 2,
+      "xref": 5,
+      "size": [
+        1983,
+        793
+      ],
+      "pixel_sha256": "cd2456438af3be21cdc2754d51226be8ca1ce19cd19cb20b28cab0cee879a09f",
+      "original_file_sha256": "9e8d6a1a032a9a810961901adbc9584cd7aade020e1e6f687d52809244508f51"
+    },
+    {
+      "file": "prompt_04.png",
+      "page": 2,
+      "xref": 6,
+      "size": [
+        1983,
+        793
+      ],
+      "pixel_sha256": "a907a7bb3e88e4792eeeba80b89d0248ab9e9cb9c8e86d566e84d816ae26f6b0",
+      "original_file_sha256": "553bb51aab9400903fa32f384c402fd6165ea589c21cdafaf015448aa526c8c3"
+    },
+    {
+      "file": "prompt_05.png",
+      "page": 3,
+      "xref": 8,
+      "size": [
+        1983,
+        793
+      ],
+      "pixel_sha256": "462a7bcef90849e544add2857b1143e8ac568134df0dd6ac52a8a4b0670728f3",
+      "original_file_sha256": "aab7d5419b33debf2e929830b685fe6d29ab72d5171fa573606755fc93e96546"
+    },
+    {
+      "file": "prompt_06.png",
+      "page": 3,
+      "xref": 9,
+      "size": [
+        1983,
+        793
+      ],
+      "pixel_sha256": "15e767bbbcd88a93a963bb2391fd7c0e173582cc5848b27b6a9ccb5cdf7a2fc9",
+      "original_file_sha256": "e1c0212be1268bf4c36d8d889f491acf7793e5a5e871082574413fe926cf8f16"
+    },
+    {
+      "file": "prompt_07.png",
+      "page": 4,
+      "xref": 11,
+      "size": [
+        1983,
+        793
+      ],
+      "pixel_sha256": "3de4a97f1200692db4f8028ea01503b4f16d8ed2e1c3de1a1c2fdd634a1fcd47",
+      "original_file_sha256": "f7f80f0773c0cb436f31010c8b3e24f92093447c2e04b119f9c1060f45843994"
+    },
+    {
+      "file": "prompt_08.png",
+      "page": 4,
+      "xref": 12,
+      "size": [
+        1983,
+        793
+      ],
+      "pixel_sha256": "4a420b0cc0712d9647ceb8e325241ef4df113e96764bbe6ae1edf4501c54b545",
+      "original_file_sha256": "7a9e4329bd2f6d6dce90a6946d27b48a355be7ead7b2724793ef76a56082cf52"
+    },
+    {
+      "file": "prompt_09.png",
+      "page": 5,
+      "xref": 14,
+      "size": [
+        1983,
+        793
+      ],
+      "pixel_sha256": "1a241d369a2a1c36605cab333250dd0932e7519ed70da24825ed839569ac5a38",
+      "original_file_sha256": "8cd66024f1ac312eb9092a4ad6449bda62438712188ae6ce40c1de5058f6c0cd"
+    },
+    {
+      "file": "prompt_10.png",
+      "page": 5,
+      "xref": 15,
+      "size": [
+        1983,
+        793
+      ],
+      "pixel_sha256": "987573dedbf785aa5c9346dbab29c6f6691361a4b74f854863f060b32b205de5",
+      "original_file_sha256": "7c2024ef76db45bcc54875528612bb377545ae9bc245dcab2fa99625d418e073"
+    },
+    {
+      "file": "prompt_11.png",
+      "page": 6,
+      "xref": 17,
+      "size": [
+        1983,
+        793
+      ],
+      "pixel_sha256": "f292cc6dd1f7fcd2815db9635ab8f26270d58ba0be19788fa28812e4173fab68",
+      "original_file_sha256": "ad075d7ae5aad3f19e422ec9dfdf10ae924463c81daff1d0b151289357be499a"
+    },
+    {
+      "file": "prompt_12.png",
+      "page": 6,
+      "xref": 18,
+      "size": [
+        1983,
+        793
+      ],
+      "pixel_sha256": "ba3024fb970eb6212856f188fe2e87ce59745d55b59a1c3c3c974d7784b7b193",
+      "original_file_sha256": "69358ed8702612fad51d43b5060e326251edc34deebcf460a843e68aae205112"
+    },
+    {
+      "file": "grammar_reported_statements.png",
+      "page": 16,
+      "xref": 29,
+      "size": [
+        1024,
+        1536
+      ],
+      "pixel_sha256": "47f3ca40fd93d7715b2949627d8259dfa70dd7c20ed052a256567143a2788d9f",
+      "original_file_sha256": "636986e191ccd1ce7bf72305f282e3e6e8e9fde9f02dfd8b5a14289779c7a27e"
+    },
+    {
+      "file": "grammar_reported_questions.png",
+      "page": 17,
+      "xref": 31,
+      "size": [
+        1024,
+        1536
+      ],
+      "pixel_sha256": "55cee4422c7a6ba539f34fc65a1047e54ac1418893cd58101f89328fa683aaa4",
+      "original_file_sha256": "0be9cadf011bb46c8e9a18f26a31b57e41a32f6dc3e1d6706bc322436e57ee4a"
+    },
+    {
+      "file": "grammar_reported_commands_requests.png",
+      "page": 18,
+      "xref": 33,
+      "size": [
+        1024,
+        1536
+      ],
+      "pixel_sha256": "6b337f126cf6bf4030e1c9c2de4431032bac65602b8b1c5edaeca97dab5971d2",
+      "original_file_sha256": "b199642910a56923cdef33e1503901e3cfe20b18f46e5be63e376d699ff1fdeb"
+    }
+  ],
+  "recovery": "Use extract_assets.py with the verified delivered PDF. All15embeddedimagepixelarraysverifiedagainsttheirsourcePNGs."
+}

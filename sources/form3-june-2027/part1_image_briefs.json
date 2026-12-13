@@ -1,0 +1,151 @@
+{
+  "style": "Match the approved Form 3 mother. One complete integrated illustrated document per asset; ALL supplied stimulus text must be IN the raster image. BLACK AND WHITE ink, white background, serif lettering similar to Times New Roman, wide landscape about 2.5:1. Make text large and clear; reserve most of the area for wording. No question number, questions, A/B/C answer choices, watermark, invented text or added answers. Email greetings and sign-offs align LEFT. Tables preserve every cell. Do not crop any text.",
+  "prompts": [
+    {
+      "number": 1,
+      "kind": "poster",
+      "title": "MYSTERY MOVIE NIGHT",
+      "lines": [
+        "Friday, 7.30 p.m. at Riverside Hall. Book your seat by Thursday.",
+        "We can reveal the genre: adventure! Everyone will watch the same film, but its title will appear at the entrance on Friday evening. Our staff can confirm the running time beforehand. Buying a ticket means agreeing to our surprise choice."
+      ],
+      "visual": "A cinema-night poster with a small film reel and restrained ticket border. All exact words belong inside the poster; no film title should be invented."
+    },
+    {
+      "number": 2,
+      "kind": "chat",
+      "title": "COSTUME EXCHANGE",
+      "lines": [
+        "Lena: I can lend you my red jacket. Do you have a hat and scarf?",
+        "Amir: I found a hat at home. My scarf is needed for another character, though.",
+        "Lena: Keep that one. I'll ask Zara about hers. I'll bring the jacket after lunch.",
+        "Amir: Thanks! I'll collect the hat and meet you then."
+      ],
+      "visual": "A readable phone chat with four alternating sender-labelled speech bubbles. Do not add pictures that indicate the correct costume arrangement."
+    },
+    {
+      "number": 3,
+      "kind": "email",
+      "title": "FROM: RIVERSIDE THEATRE  |  TO: MS TAN",
+      "lines": [
+        "Dear Ms Tan,",
+        "To seat your school group together, we have moved your booking from the balcony to the stalls. Your Friday performance still begins at 7.30 p.m. The attached tickets replace your earlier ones. If the new seating area is unsuitable, please contact us by Thursday to discuss other seats.",
+        "Kind regards,",
+        "Booking Team"
+      ],
+      "visual": "An email window. Every supplied word is inside the email; greeting, closing and Booking Team sign-off align LEFT. Use a small theatre mask icon only."
+    },
+    {
+      "number": 4,
+      "kind": "notice",
+      "title": "YOUR FIRST AUDITION? WELCOME!",
+      "lines": [
+        "No previous stage experience is needed for our youth play. Book an audition slot and prepare a short poem to perform.",
+        "The director will choose the cast after seeing everyone. Rehearsal details will then be sent to those offered roles. Other applicants may still join the backstage team; taking part in the audition does not reserve a role."
+      ],
+      "visual": "A youth-theatre audition notice on a small noticeboard. Include one modest stage illustration. Do not add winners, crosses, ticks or any answers."
+    },
+    {
+      "number": 5,
+      "kind": "review",
+      "title": "FILM REVIEW: THE LAST LETTER",
+      "lines": [
+        "The two young leads make their friendship convincing, even during the quietest scenes. Halfway through, however, several long journeys tell us little that we do not already know. I began checking the time. Fortunately, the final meeting gives those earlier choices real meaning. I left glad that I had stayed, rather than wishing I had left sooner."
+      ],
+      "visual": "A film-review column with a small generic cinema-seat illustration. No stars or score, since these would add information absent from the review."
+    },
+    {
+      "number": 6,
+      "kind": "notice",
+      "title": "A PHOTO TO REMEMBER",
+      "lines": [
+        "Please put cameras away when the story begins. A brightly lit scene or a pause between scenes is still part of the performance.",
+        "After the final scene, the cast will return to thank the audience. Wait for the announcement before taking photographs of their bows. Flash must remain off throughout your visit."
+      ],
+      "visual": "A theatre visitor notice with one discreet camera illustration. Do not illustrate one of the possible answer moments or add crossed-out cameras."
+    },
+    {
+      "number": 7,
+      "kind": "advertisement",
+      "title": "COMIC WORKSHOP: START WHERE YOU ARE",
+      "lines": [
+        "Have a character sketch that needs a story? Bring it along. Have not drawn anything yet? You can begin at the workshop.",
+        "Our illustrator will help both groups turn an idea into a short comic. Paper and pencils are provided, although you may use your own. Reserve a place online; there is no need to send artwork with your booking."
+      ],
+      "visual": "A workshop flyer with a small comic-panel pencil illustration. All exact wording belongs inside the flyer."
+    },
+    {
+      "number": 8,
+      "kind": "admission_card",
+      "title": "SCREEN WORLDS: VISITOR INFORMATION",
+      "lines": [
+        "Your admission ticket covers the film-costume exhibition and the live demonstrations.",
+        "The clay-character workshop is also free for ticket holders, but it has only fifteen places. Reserve a workshop place separately before your visit. Buying general admission does not make that reservation. You will receive a workshop confirmation after completing the second booking."
+      ],
+      "visual": "A museum admission information card with a subtle ticket edge and small film-costume icon. No invented ticket number, price, date or booking code."
+    },
+    {
+      "number": 9,
+      "kind": "programme",
+      "title": "TONIGHT'S PLAY: ASHA'S JOURNEY",
+      "lines": [
+        "One artist, three stages of a life. Mira plays Asha in her first school production; Leela plays her during a successful theatre career; Kavita plays her as she returns to her hometown in retirement.",
+        "Each actor wears the same blue scarf. Watch for this detail when the scenes change: it connects the performers even as the years pass."
+      ],
+      "visual": "A theatre programme card with a small blue-scarf outline illustration printed in black ink. Do not illustrate an answer or create additional cast names."
+    },
+    {
+      "number": 10,
+      "kind": "interview",
+      "title": "TWO MINUTES WITH ACTOR DAN LEE",
+      "lines": [
+        "Interviewer: You seem relaxed in front of a crowded theatre. Is this easier?",
+        "Dan: Actually, no! On stage, I can respond to the audience and hide inside a character. Here, every answer is about me. I keep wondering how my words will look in print. Give me a live scene to perform and I soon forget my nerves."
+      ],
+      "visual": "A magazine interview panel with clearly distinguished Interviewer and Dan labels. A small theatre mask illustration may sit in one corner; all supplied words remain legible."
+    },
+    {
+      "number": 11,
+      "kind": "timetable",
+      "title": "SATURDAY ENTERTAINMENT CLUB",
+      "lines": [
+        "Aina can arrive at 1.30 p.m. and must leave by 4 p.m. She wants to create something to take home. Participants must attend a whole session."
+      ],
+      "headers": [
+        "Session",
+        "Time",
+        "What you do"
+      ],
+      "rows": [
+        [
+          "Props Lab",
+          "1.00-3.00 p.m.",
+          "Build a miniature stage"
+        ],
+        [
+          "Comic Strip",
+          "1.45-3.30 p.m.",
+          "Draw a short comic"
+        ],
+        [
+          "Make-up Magic",
+          "2.00-3.30 p.m.",
+          "Watch an artist demonstrate"
+        ]
+      ],
+      "visual": "A workshop schedule with a clear three-column table. Preserve all times and cells exactly. The introductory constraint belongs above the table INSIDE the same image. Small clock icon only."
+    },
+    {
+      "number": 12,
+      "kind": "chat",
+      "title": "ISLAND ROAD: WORTH WATCHING?",
+      "lines": [
+        "Ben: The trailer is full of chases. Why did you call it a family drama?",
+        "Amira: I saw it last night. Those chases are brief. Most scenes explore why the two brothers stopped speaking to each other.",
+        "Ben: That was not the impression I got.",
+        "Amira: The preview picked the fastest moments. It leaves out what connects them."
+      ],
+      "visual": "A phone chat with sender-labelled alternating speech bubbles. Include all four messages in order and a tiny film icon only."
+    }
+  ]
+}

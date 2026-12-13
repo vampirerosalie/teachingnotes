@@ -1,0 +1,22 @@
+{
+  "reviewer": "june_grammar_writing",
+  "method": "Viewed each full rendered page16–25 with view_image; compared content with grammar_writing.json and the approved May grammar reference.",
+  "status": "passes core format checks; two minor orphan-wrap refinements recommended",
+  "pages": [
+    {"page":16,"section":"Grammar statements lesson","result":"pass","observations":"Four panels, formula and reminder fully visible. Five separate tense-change lines correct. Present continuous, may, past-obligation must, unchanged forms and contextual pronoun/time/place examples all readable. English and Chinese clear; no evident distorted limbs or text overlap."},
+    {"page":17,"section":"Grammar questions lesson","result":"pass","observations":"All four panels and examples readable. WH and if/whether rules, statement order, do/did removal, pronoun/time changes and full stop taught. No clipping."},
+    {"page":18,"section":"Grammar commands/requests lesson","result":"pass","observations":"All positive/negative instructions, polite request and pronoun reference examples readable. Small supporting illustrations do not interfere with text. No clipping."},
+    {"page":19,"section":"Grammar practice1–8","result":"minor polish recommended","observations":"Large gaps between questions, roomy wrapped inline blanks and two well-spaced rewrite lines. Q4 wraps its final single word drums onto a line by itself; shortening the introduction would improve appearance without reducing font or spacing."},
+    {"page":20,"section":"Grammar practice9–16","result":"pass","observations":"Roomy blanks, two answer lines for each rewrite, no collisions. Q16 now identifies Sam as Ella's brother, making pronouns explicit."},
+    {"page":21,"section":"Grammar practice17–24","result":"minor polish recommended","observations":"Blanks and rewrite lines have suitable space; Q24 leaves only its terminal ellipsis on a new line. Remove redundant Report the request text to keep Begin wording together."},
+    {"page":22,"section":"Email writing","result":"pass","observations":"Incoming email enclosed in a clear box, Hi and Nisha left-aligned. Exact instruction In about80words, write an email to Nisha. Large full-width ruled writing area."},
+    {"page":23,"section":"Essay writing","result":"pass","observations":"Central topic plus all five complete WH-question bubbles. Connector lines end behind oval boundaries. Title and text fit; approximate120-word instruction clear; generous ruled space below."},
+    {"page":24,"section":"Essay continuation","result":"pass","observations":"Only full-page ruled writing table and page number; no planning lesson, repeated task, bubble map or extraneous text."},
+    {"page":25,"section":"Vocabulary","result":"pass","observations":"All40 entries visible across four ten-item tables, English and Chinese readable. Approved words, phrasal verbs and idioms present; no visible PV/ID classification labels. No clipped table content."}
+  ],
+  "issues": [
+    {"id":"orphan_q4","page":19,"question":4,"severity":"minor","status":"reported to parent","recommendation":"Shorten the introduction while preserving the direct quote, backshift instruction and reported blank; avoid a line containing only drums."},
+    {"id":"orphan_q24","page":21,"question":24,"severity":"minor","status":"reported to parent","recommendation":"Remove redundant Report the request wording; avoid a line containing only the ellipsis."}
+  ],
+  "no_edits_made_to_pdf_or_sources": true
+}

@@ -1,0 +1,16 @@
+{
+  "reference": "Approved Jan/Feb mother; latest May layout modules retained, with June scope changes",
+  "reference_pdf_sha256":"5a4a0f08782f68d1a409ba8a39d548a82cebe7d61d94eb8ff7ac4f330240b4df",
+  "paper":"A4 portrait, white background, black rules, page-number-only footer",
+  "fonts":"Embedded Times New Roman for English; SimSun for Chinese vocabulary. Raster illustration lettering visually proofread separately.",
+  "scope":{"unit":10,"student_pages":25,"total_pages":33,"reading_questions":54,"grammar_questions":24,"vocabulary":40,"emails":1,"essays":1,"listening":0},
+  "reading_part1":"Two integrated illustrated stimuli per page. All stimulus wording inside each illustration. Three plausible choices below. No hints in art.",
+  "reading_part2":"One boxed error-correction passage and two five-row answer tables. Each correction one word only.",
+  "reading_part3":"One boxed passage; ten-row fact file on following page. Paraphrased labels, max3words/numbers.",
+  "reading_part4":"One boxed passage; one answer page. Mix question and inline fill-in sentence forms. Q41/42 definitions without paragraph hints.",
+  "reading_part5":"Two gapped passages, each followed by separate boxed A-H options. Six used and two plausible extra choices each. Spacious13pt text.",
+  "grammar":"Three illustrated four-panel bilingual lessons, then three pages with eight items each. Blank-containing stems32pt leading, rewrites two answer lines31pt apart. No shrinking to squeeze content.",
+  "writing":"Incoming email in a box with left sign-off. Short80-word instruction. Five complete WH-question bubbles around essay topic, then response lines and one whole ruled continuation page. No standalone planning lesson.",
+  "vocabulary":"Four ten-row weekly tables.12phrasalverbs,2idioms. No printed PV/ID tags.",
+  "ten_review_areas":["scope and textbook alignment","master structure","integrated stimulus wording","Part1 distractors and Part2 corrections","Part3 paraphrase and facts","Part4 answers, limits and blanks","Part5 coherence and alternatives","grammar notes and solutions","writing models and vocabulary","rendered layout, fonts and cloud integrity"]
+}

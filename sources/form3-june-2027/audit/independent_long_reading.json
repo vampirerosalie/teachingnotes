@@ -1,0 +1,117 @@
+{
+  "scope": "Independent review of Reading Parts 3–5, authored by another agent. Questions and passages were read through a filtered view excluding answer, reason, evidence and alternatives fields; solutions were recorded before the full answer objects were opened. This audit covers content, not final PDF layout.",
+  "source_reviewed": "reading_part345.json",
+  "status": "material_issues_resolved_minor_suggestions_remain",
+  "blind_solution_comparison": {
+    "part3": {
+      "23": "second Friday",
+      "24": "upstairs reading room",
+      "25": "13–16",
+      "26": "twelve",
+      "27": "information desk",
+      "28": "two",
+      "29": "three weeks",
+      "30": "favourite illustrated page",
+      "31": "friendship",
+      "32": "illustrator"
+    },
+    "part4": {
+      "33": "Sunday afternoons",
+      "34": "after everyone had finished",
+      "35": "a broken heart",
+      "36": "waiting for something terrible",
+      "37": "notice the tiny clues",
+      "38": "reaction symbols",
+      "39": "a separate chat",
+      "40": "the same story",
+      "41": "irritated",
+      "42": "reluctant"
+    },
+    "part5": {
+      "43": "C",
+      "44": "F",
+      "45": "A",
+      "46": "E",
+      "47": "B",
+      "48": "D",
+      "49": "E",
+      "50": "C",
+      "51": "A",
+      "52": "F",
+      "53": "B",
+      "54": "D"
+    },
+    "result": "All intended keys match the independent solutions, but Q53 has a defensible unused alternative described below. Matching an intended key alone does not establish uniqueness."
+  },
+  "issues": [
+    {
+      "severity": "must_fix",
+      "location": "The Film's Invisible Character — option H and gap 53",
+      "finding": "H says the familiar melody confirms a connection Nora has already recognised from the approaching figure. This is wrong at gap 50, but also fits gap 53: her brother has finally appeared, the family tune returns, and she could already recognise him visually. The following sentence about its fuller sound still connects naturally. Thus H is not globally invalid even though B is the strongest intended answer.",
+      "recommended_change": "Replace H with: The whistle identifies her brother with certainty, making the search through the crowd unnecessary.",
+      "why_revision_works": "At gap 50 the stranger revealed in the following paragraph disproves certainty and the claim that searching is unnecessary. At gap 53 the music is played by several instruments, and the earlier whistle is explicitly linked to a mistaken guess. It remains topically plausible without surviving a full-context check.",
+      "source_edited": false,
+      "resolution": "Parent replaced H with: Nora has already recognised the whistler by his face, so the tune confirms what viewers know. Independently rechecked against gaps49–54. At50 it contradicts the unseen face and Nora turning afterwards; at53 the reprise is instrumental and the earlier whistler was a stranger. Other positions lack an active whistle or contradict the stated scene. The original gap53 ambiguity is resolved."
+    },
+    {
+      "severity": "answer_key_fairness",
+      "location": "Part 4 Q37",
+      "finding": "The broad question asks what Leen could do more easily when uncertainty was removed. Alongside noticing tiny clues, the passage explicitly says she could study an actor's expression or a strangely placed object. Both are defensible specific answers within the five-word maximum.",
+      "recommended_alternatives": [
+        "study an actor's expression",
+        "study a strangely placed object"
+      ],
+      "word_counts": [
+        4,
+        5
+      ],
+      "source_edited": false,
+      "resolution": "Parent added both proposed specific alternatives. Independently verified in the current JSON; four and five words respectively."
+    },
+    {
+      "severity": "minor_clarity",
+      "location": "Part 3 Q23",
+      "finding": "Day on which the monthly gathering takes place can be answered literally with Friday. The key expects the ordinal second Friday.",
+      "recommended_change": "Either accept Friday as a less specific but literally correct response, or tighten the label to Which Friday of the month the group meets. The latter preserves the intended frequency detail but naturally repeats Friday.",
+      "source_edited": false
+    },
+    {
+      "severity": "minor_answer_key_fairness",
+      "location": "Part 3 Q30",
+      "finding": "The model favourite illustrated page is correct and within the limit. Illustrated page is also a reasonable concise answer, because favourite is a choice condition rather than the identity of the required item. The passage additionally permits a photocopy of that page.",
+      "recommended_alternatives": [
+        "illustrated page",
+        "a photocopy"
+      ],
+      "qualification": "Accept a photocopy only as the passage's substitute for the illustrated page, not an arbitrary copied sheet.",
+      "source_edited": false
+    }
+  ],
+  "word_limit_review": {
+    "part3": "All supplied main answers and alternatives contain at most three whitespace-delimited words or numbers; the 13 to 16 alternative is three tokens. The proposed illustrated page and a photocopy alternatives are two each.",
+    "part4": "All supplied Q33–40 main answers and alternatives contain at most five words. Q41 and Q42 each have one word. Proposed Q37 additions contain four and five words respectively.",
+    "question41_42": "Definitions contain no paragraph, line, location or initial-letter hints. Irritated and reluctant are unique and correctly matched in the article."
+  },
+  "paraphrase_review": {
+    "part3": "Labels paraphrase meeting, membership, enrolment, borrowing and next-session requirements; none supplies the answer itself. Information desk versus social-media comments gives a relevant registration distinction. Maximum members versus twelve places is a sensible inference. The query about the visiting guest targets the occupation rather than simply matching a date.",
+    "part4": "Questions mostly paraphrase the article: major developments/important events; fear an unhappy development/expect something awful; uncertainty removed/knowing the result; caught up/finished the latest episode. The three sentence blanks preserve the mother-format requirement. Q38 repeats reaction/notification concepts but still requires identifying what bypassed the warning, which is fair at this level."
+  },
+  "part5_full_context_review": {
+    "The Truth Nobody Believed": "C, F, A, E, B and D form a coherent sequence. G invents a mismatch never shown and H contradicts the explicit invented vote. Both unused choices are relevant to the extra-question rule rather than unrelated topics. The game distinguishes printed card plots from spontaneous inventions; it does not require knowledge of real films. The ending says guesses remain imperfect, avoiding the claim that coherent stories guarantee truth.",
+    "The Film's Invisible Character": "E, C, A, F, B and D are the intended best links. G wrongly explains the reduction in musical score as movement away from the still-busy station. H has the Q53 ambiguity noted above. No claim equates a musical feature with a universal emotion; the final paragraph explicitly stresses context. Reading alone supplies all information, so there is no hidden listening requirement."
+  },
+  "coherence_and_level": {
+    "Panel by Panel": "Clear B1 club information with enough context for graphic novels and illustrator. Monthly meetings and three-week loans are consistent because books are returned before the next meeting. A July guest is compatible with a June booklet. The group permits different books, so the next session's illustrated-page task does not depend on everyone completing the same title.",
+    "The Spoiler Pact": "Engaging, age-relevant difference of viewing preference. The emoji and later notification problem are distinct incidents. No claim that spoilers are universally bad. Separate chats solve choice and access without forbidding Leen's preference. Stronger B1 phrases remain understandable from the narrative.",
+    "The Truth Nobody Believed": "A light original social scene, understandable rules, and a shift from performance cues towards story content. Literal truth means reading a printed plot, which the first paragraph establishes. No gambling or prior game knowledge is assumed.",
+    "The Film's Invisible Character": "Different text type from the other stories: an explanatory article organised around one invented film. Composer, arrangement and scrape are somewhat demanding but context supports comprehension. This suits a stretch reading passage without requiring specialist musical terms."
+  },
+  "part1_q4_note": "I authored Part 1, so this is not independent verification. Current Q4 key B is uniquely supported. A is a plausible timing error; C is a weaker distractor because claim a role suggests a guarantee not usually associated with an audition. If further tightening is wanted, use C: I must wait until I have stage experience before applying for an acting role. That would test eligibility but be easier to eliminate. Retaining current C is defensible; this is not a blocker.",
+  "not_checked_here": [
+    "Final image lettering",
+    "Final PDF spacing",
+    "Answers printed in the final PDF",
+    "Cloud publication"
+  ],
+  "final_recheck": "All intended keys remain unchanged. Revised second-passage H was tested against all six gaps and does not create another defensible solution. Q37 alternatives are now fair. Q23 precision and Q30 alternative-answer suggestions are optional minor improvements still pending parent decision."
+}

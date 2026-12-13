@@ -1,0 +1,686 @@
+{
+  "part1": [
+    {
+      "number": 1,
+      "stimulus": {
+        "kind": "poster",
+        "title": "MYSTERY MOVIE NIGHT",
+        "lines": [
+          "Friday, 7.30 p.m. at Riverside Hall. Book your seat by Thursday.",
+          "We can reveal the genre: adventure! Everyone will watch the same film, but its title will appear at the entrance on Friday evening. Our staff can confirm the running time beforehand. Buying a ticket means agreeing to our surprise choice."
+        ]
+      },
+      "question": "Which message accurately describes the event?",
+      "options": [
+        "We can choose an adventure film after we collect our tickets.",
+        "We know the type of film, but will discover its title on arrival.",
+        "We must wait until Friday to find out how long the film lasts."
+      ],
+      "answer": "B",
+      "reason": "Adventure is announced in advance, while the title is displayed at the entrance on Friday. Everyone watches the organiser's choice, and staff can give the running time before the event."
+    },
+    {
+      "number": 2,
+      "stimulus": {
+        "kind": "chat",
+        "title": "COSTUME EXCHANGE",
+        "lines": [
+          "Lena: I can lend you my red jacket. Do you have a hat and scarf?",
+          "Amir: I found a hat at home. My scarf is needed for another character, though.",
+          "Lena: Keep that one. I'll ask Zara about hers. I'll bring the jacket after lunch.",
+          "Amir: Thanks! I'll collect the hat and meet you then."
+        ]
+      },
+      "question": "What is the position at the end of the conversation?",
+      "options": [
+        "Amir will bring the hat and scarf, while Lena supplies the jacket.",
+        "Zara will bring the scarf and jacket, while Amir supplies the hat.",
+        "The hat and jacket are arranged, but a scarf still needs to be found."
+      ],
+      "answer": "C",
+      "reason": "Lena has agreed to bring her jacket and Amir will collect his hat. Amir's scarf is unavailable, and Lena has only proposed asking Zara; Zara has not agreed to lend one."
+    },
+    {
+      "number": 3,
+      "stimulus": {
+        "kind": "email",
+        "title": "FROM: RIVERSIDE THEATRE  |  TO: MS TAN",
+        "lines": [
+          "Dear Ms Tan,",
+          "To seat your school group together, we have moved your booking from the balcony to the stalls. Your Friday performance still begins at 7.30 p.m. The attached tickets replace your earlier ones. If the new seating area is unsuitable, please contact us by Thursday to discuss other seats.",
+          "Kind regards,",
+          "Booking Team"
+        ]
+      },
+      "question": "What should Ms Tan do if she accepts the change?",
+      "options": [
+        "Use the new tickets for the performance she originally booked.",
+        "Choose another performance before requesting replacement tickets.",
+        "Keep the original tickets and ask to change seats on arrival."
+      ],
+      "answer": "A",
+      "reason": "Only the seating area has changed. The Friday performance and its starting time are unchanged, and the attached tickets explicitly replace the earlier tickets."
+    },
+    {
+      "number": 4,
+      "stimulus": {
+        "kind": "notice",
+        "title": "YOUR FIRST AUDITION? WELCOME!",
+        "lines": [
+          "No previous stage experience is needed for our youth play. Book an audition slot and prepare a short poem to perform.",
+          "The director will choose the cast after seeing everyone. Rehearsal details will then be sent to those offered roles. Other applicants may still join the backstage team; taking part in the audition does not reserve a role."
+        ]
+      },
+      "question": "Which applicant has understood the notice correctly?",
+      "options": [
+        "I should receive rehearsal details as soon as I book my audition.",
+        "I can try for a role as a beginner, but the director may not choose me.",
+        "As a beginner, I should apply for backstage work rather than an acting role."
+      ],
+      "answer": "B",
+      "reason": "Beginners are welcome to audition, but the director selects the cast afterwards. Booking a slot does not earn a role or a rehearsal invitation, and backstage participation is an alternative rather than a route to a guaranteed role."
+    },
+    {
+      "number": 5,
+      "stimulus": {
+        "kind": "review",
+        "title": "FILM REVIEW: THE LAST LETTER",
+        "lines": [
+          "The two young leads make their friendship convincing, even during the quietest scenes. Halfway through, however, several long journeys tell us little that we do not already know. I began checking the time. Fortunately, the final meeting gives those earlier choices real meaning. I left glad that I had stayed, rather than wishing I had left sooner."
+        ]
+      },
+      "question": "What is the reviewer's overall opinion?",
+      "options": [
+        "The film is rewarding despite a slow section in the middle.",
+        "The film starts promisingly but its conclusion disappoints.",
+        "The film moves quickly but the friendship feels unconvincing."
+      ],
+      "answer": "A",
+      "reason": "The reviewer praises the acting, finds the middle slow, and values the ending enough to be glad of staying. The criticism concerns pacing, not the friendship or the conclusion."
+    },
+    {
+      "number": 6,
+      "stimulus": {
+        "kind": "notice",
+        "title": "A PHOTO TO REMEMBER",
+        "lines": [
+          "Please put cameras away when the story begins. A brightly lit scene or a pause between scenes is still part of the performance.",
+          "After the final scene, the cast will return to thank the audience. Wait for the announcement before taking photographs of their bows. Flash must remain off throughout your visit."
+        ]
+      },
+      "question": "When will the audience be allowed to take photographs?",
+      "options": [
+        "During a brightly lit scene, provided their flash is switched off.",
+        "Between scenes, while the actors are waiting to continue the story.",
+        "At the announced moment when the actors return to receive applause."
+      ],
+      "answer": "C",
+      "reason": "The permission applies to the announced curtain call, when the cast returns to thank the audience after the story has ended. Bright lighting, a scene change or turning flash off does not allow photography during the performance."
+    },
+    {
+      "number": 7,
+      "stimulus": {
+        "kind": "advertisement",
+        "title": "COMIC WORKSHOP: START WHERE YOU ARE",
+        "lines": [
+          "Have a character sketch that needs a story? Bring it along. Have not drawn anything yet? You can begin at the workshop.",
+          "Our illustrator will help both groups turn an idea into a short comic. Paper and pencils are provided, although you may use your own. Reserve a place online; there is no need to send artwork with your booking."
+        ]
+      },
+      "question": "What does the advertisement say about preparing for the workshop?",
+      "options": [
+        "Participants bring a sketch so the illustrator can choose who attends.",
+        "Participants should send in an idea before they reserve a place.",
+        "Participants can develop existing work or arrive ready to start from scratch."
+      ],
+      "answer": "C",
+      "reason": "Existing sketches are welcome, but students may also start at the workshop. Artwork or an idea is not required before booking, and work does not have to be submitted for selection."
+    },
+    {
+      "number": 8,
+      "stimulus": {
+        "kind": "admission_card",
+        "title": "SCREEN WORLDS: VISITOR INFORMATION",
+        "lines": [
+          "Your admission ticket covers the film-costume exhibition and the live demonstrations.",
+          "The clay-character workshop is also free for ticket holders, but it has only fifteen places. Reserve a workshop place separately before your visit. Buying general admission does not make that reservation. You will receive a workshop confirmation after completing the second booking."
+        ]
+      },
+      "question": "Rina has bought admission and wants to join the workshop. What should she do?",
+      "options": [
+        "Buy another admission ticket to add the workshop to her visit.",
+        "Reserve a workshop place separately without paying another fee.",
+        "Wait for her admission booking to produce a workshop confirmation."
+      ],
+      "answer": "B",
+      "reason": "The workshop costs nothing extra for admission-ticket holders, but its limited places require a separate reservation. General admission neither purchases nor automatically reserves a workshop place."
+    },
+    {
+      "number": 9,
+      "stimulus": {
+        "kind": "programme",
+        "title": "TONIGHT'S PLAY: ASHA'S JOURNEY",
+        "lines": [
+          "One artist, three stages of a life. Mira plays Asha in her first school production; Leela plays her during a successful theatre career; Kavita plays her as she returns to her hometown in retirement.",
+          "Each actor wears the same blue scarf. Watch for this detail when the scenes change: it connects the performers even as the years pass."
+        ]
+      },
+      "question": "Why does the programme list three actors as Asha?",
+      "options": [
+        "They show one person's experiences at different ages.",
+        "They show three relatives who enter the same profession.",
+        "They show one event from three characters' viewpoints."
+      ],
+      "answer": "A",
+      "reason": "Asha is one artist shown at school, during her career and in retirement. The scarf links the same character across the different periods; the performers are not playing relatives or separate observers of one event."
+    },
+    {
+      "number": 10,
+      "stimulus": {
+        "kind": "interview",
+        "title": "TWO MINUTES WITH ACTOR DAN LEE",
+        "lines": [
+          "Interviewer: You seem relaxed in front of a crowded theatre. Is this easier?",
+          "Dan: Actually, no! On stage, I can respond to the audience and hide inside a character. Here, every answer is about me. I keep wondering how my words will look in print. Give me a live scene to perform and I soon forget my nerves."
+        ]
+      },
+      "question": "What contrast does Dan describe?",
+      "options": [
+        "He feels nervous at first but becomes comfortable once either activity begins.",
+        "He prefers talking about himself to speaking as an invented character.",
+        "He feels comfortable acting live but uneasy when discussing himself."
+      ],
+      "answer": "C",
+      "reason": "Dan relaxes while playing a character for a live audience. An interview makes him nervous because he must discuss himself and consider how his answers will appear in print."
+    },
+    {
+      "number": 11,
+      "stimulus": {
+        "kind": "timetable",
+        "title": "SATURDAY ENTERTAINMENT CLUB",
+        "lines": [
+          "Aina can arrive at 1.30 p.m. and must leave by 4 p.m. She wants to create something to take home. Participants must attend a whole session."
+        ],
+        "headers": [
+          "Session",
+          "Time",
+          "What you do"
+        ],
+        "rows": [
+          [
+            "Props Lab",
+            "1.00-3.00 p.m.",
+            "Build a miniature stage"
+          ],
+          [
+            "Comic Strip",
+            "1.45-3.30 p.m.",
+            "Draw a short comic"
+          ],
+          [
+            "Make-up Magic",
+            "2.00-3.30 p.m.",
+            "Watch an artist demonstrate"
+          ]
+        ]
+      },
+      "question": "Which session meets all of Aina's requirements?",
+      "options": [
+        "Props Lab",
+        "Comic Strip",
+        "Make-up Magic"
+      ],
+      "answer": "B",
+      "reason": "Comic Strip starts after Aina can arrive, finishes before she must leave, and lets her make a comic. Props Lab starts too early; Make-up Magic is a demonstration to watch rather than something she creates."
+    },
+    {
+      "number": 12,
+      "stimulus": {
+        "kind": "chat",
+        "title": "ISLAND ROAD: WORTH WATCHING?",
+        "lines": [
+          "Ben: The trailer is full of chases. Why did you call it a family drama?",
+          "Amira: I saw it last night. Those chases are brief. Most scenes explore why the two brothers stopped speaking to each other.",
+          "Ben: That was not the impression I got.",
+          "Amira: The preview picked the fastest moments. It leaves out what connects them."
+        ]
+      },
+      "question": "Why does Amira explain what happens between the chases?",
+      "options": [
+        "To show that Ben's brief preview has given him an incomplete impression.",
+        "To explain how the trailer's action scenes change the brothers' relationship.",
+        "To argue that the full film contains more action than the preview suggests."
+      ],
+      "answer": "A",
+      "reason": "Amira has watched the whole film, while Ben has seen only the trailer. She explains that the trailer selects action scenes and leaves out the family relationships that occupy most of the film."
+    }
+  ],
+  "part2": {
+    "title": "Our First Drive-in Film",
+    "paragraphs": [
+      "Last Saturday, my family [[13|go]] to a drive-in cinema for the first time. At the entrance, an assistant [[14|said]] us where to park. She asked whether we had already [[15|choose]] our film and checked the title on our booking. Then she asked us to [[16|kept]] the space beside the car clear and reminded us that [[17|ours]] headlights must stay off during the film.",
+      "Before the story began, we argued cheerfully about snacks. Mum suggested [[18|share]] one large box of popcorn, but my brother wanted his own. My parents [[19|was]] also surprised that I preferred the back seat. I explained that sitting there was [[20|gooder]] than sitting in front because I could stretch out beside the window.",
+      "When the opening music began, we watched [[21|quiet]]. Nobody needed to change seats after all. During the interval, Dad bought a souvenir programme. My brother wanted to read the last page, but I asked him to wait until the film ended.",
+      "On the way home, we discussed our favourite scenes. The programme stayed closed on my lap because we had too much to say. Now I am looking forward [[22|at]] another visit, although next time we plan to agree on the snacks before leaving home."
+    ],
+    "answers": [
+      {
+        "number": 13,
+        "correction": "went",
+        "reason": "Last Saturday places the completed visit in the past. The past tense of go is went."
+      },
+      {
+        "number": 14,
+        "correction": "told",
+        "reason": "Told takes the person directly: told us where to park. Said would require to before us, but only the marked word may be changed."
+      },
+      {
+        "number": 15,
+        "correction": "chosen",
+        "reason": "Had already is followed by the past participle chosen, reporting a choice made before the assistant checked the booking."
+      },
+      {
+        "number": 16,
+        "correction": "keep",
+        "reason": "The reported request uses asked us to followed by the base form keep."
+      },
+      {
+        "number": 17,
+        "correction": "our",
+        "reason": "The possessive determiner our comes before headlights. Ours stands alone and cannot directly modify the noun."
+      },
+      {
+        "number": 18,
+        "correction": "sharing",
+        "reason": "Suggested is followed by an -ing form here: suggested sharing one large box."
+      },
+      {
+        "number": 19,
+        "correction": "were",
+        "reason": "Parents is plural, so the past-tense verb is were."
+      },
+      {
+        "number": 20,
+        "correction": "better",
+        "reason": "Than sitting in front requires the comparative better, not good or gooder. The narrator compares the comfort of the seats."
+      },
+      {
+        "number": 21,
+        "correction": "quietly",
+        "reason": "The adverb quietly describes how the family watched the film."
+      },
+      {
+        "number": 22,
+        "correction": "to",
+        "reason": "The fixed expression is look forward to, followed here by the noun phrase another visit."
+      }
+    ]
+  },
+  "part3": {
+    "title": "Panel by Panel",
+    "paragraphs": [
+      "At Riverside Library, a new group is discovering that pictures can leave readers with plenty to argue about. Panel by Panel brings teenagers together to explore graphic novels. Members compare the choices made by characters, recommend books and sometimes disagree about what an expression means. You do not need to be an excellent artist to join: enjoying a story is much more important than drawing one.",
+      "The group meets on the second Friday of each month, rather than every week. Its usual home is the upstairs reading room, away from the busy entrance. Membership is open to readers aged 13–16. There are twelve places because the organiser wants everyone to have time to speak. Anyone interested should put their name down at the information desk; leaving a comment on the library's social-media page does not reserve a place.",
+      "At the end of a meeting, each member may take two books home from the group's collection. These can be kept for three weeks, so there is time to read slowly and notice how the pictures work. Members return them before the next meeting. Nobody has to finish the same title, and the discussion is not a test of how much anyone remembers.",
+      "For the next session, each person should bring a favourite illustrated page. A photocopy is fine if the book belongs to someone else. Members will explain what the pictures tell them that the words do not. The next discussion will explore friendship: can two characters care about each other even when they make different choices? In July, a visiting illustrator will show how changing a character's face can change a whole scene. Members will then try suggesting expressions for the same short story."
+    ],
+    "questions": [
+      {
+        "number": 23,
+        "prompt": "Monthly session: which Friday?",
+        "answer": "second Friday",
+        "alternatives": [
+          "the second Friday"
+        ],
+        "reason": "The group meets on the second Friday of each month, not every Friday.",
+        "evidence": "on the second Friday of each month"
+      },
+      {
+        "number": 24,
+        "prompt": "Meeting space inside the library",
+        "answer": "upstairs reading room",
+        "reason": "The group's usual home is the upstairs reading room.",
+        "evidence": "the upstairs reading room"
+      },
+      {
+        "number": 25,
+        "prompt": "Age range accepted for membership",
+        "answer": "13–16",
+        "alternatives": [
+          "13 to 16"
+        ],
+        "reason": "Membership is open to readers aged 13–16.",
+        "evidence": "readers aged 13–16"
+      },
+      {
+        "number": 26,
+        "prompt": "Maximum number of members",
+        "answer": "twelve",
+        "alternatives": [
+          "12"
+        ],
+        "reason": "There are twelve places so every member has time to contribute.",
+        "evidence": "There are twelve places"
+      },
+      {
+        "number": 27,
+        "prompt": "Place to sign up in person",
+        "answer": "information desk",
+        "alternatives": [
+          "the information desk"
+        ],
+        "reason": "Interested readers must put their names down at the information desk; a social-media comment does not reserve a place.",
+        "evidence": "put their name down at the information desk"
+      },
+      {
+        "number": 28,
+        "prompt": "Number of titles one member may borrow after a session",
+        "answer": "two",
+        "alternatives": [
+          "two books",
+          "2",
+          "2 books"
+        ],
+        "reason": "Each member may take two books home from the group's collection.",
+        "evidence": "each member may take two books home"
+      },
+      {
+        "number": 29,
+        "prompt": "Length of the loan period",
+        "answer": "three weeks",
+        "alternatives": [
+          "3 weeks"
+        ],
+        "reason": "The books can be kept for three weeks.",
+        "evidence": "kept for three weeks"
+      },
+      {
+        "number": 30,
+        "prompt": "Item each reader should bring to explain next time",
+        "answer": "favourite illustrated page",
+        "reason": "Members should bring a favourite illustrated page and explain what its pictures communicate beyond the words.",
+        "evidence": "bring a favourite illustrated page",
+        "alternatives": [
+          "illustrated page",
+          "a photocopy"
+        ]
+      },
+      {
+        "number": 31,
+        "prompt": "Relationship theme to be discussed at the next session",
+        "answer": "friendship",
+        "reason": "The next discussion concerns friendship between characters who make different choices.",
+        "evidence": "The next discussion will explore friendship"
+      },
+      {
+        "number": 32,
+        "prompt": "Job of the guest demonstrating how faces affect a story",
+        "answer": "illustrator",
+        "alternatives": [
+          "visiting illustrator"
+        ],
+        "reason": "A visiting illustrator will demonstrate how changing a character's face changes a scene.",
+        "evidence": "a visiting illustrator will show how changing a character's face can change a whole scene"
+      }
+    ]
+  },
+  "part4": {
+    "title": "The Spoiler Pact",
+    "paragraphs": [
+      "Maya and her friends Hafiz and Leen loved a mystery series called The Quiet Street, but they watched it differently. Hafiz streamed each new episode on Friday night. Maya saved hers for Sunday afternoons, when she could watch without rushing. Leen often read the ending online before pressing play. To protect Maya's surprises, they agreed to discuss important events only after everyone had finished.",
+      "One Saturday, Hafiz posted a broken heart beside a photograph of Maya's favourite character in their main group chat. There was no explanation, but Maya immediately expected something awful. During the episode, she kept waiting for something terrible instead of following the investigation. The character survived; the symbol referred to a lost pet. Maya still felt irritated. Knowing the reaction without knowing the reason had changed how she watched.",
+      "Leen was surprised that Maya wanted to know nothing. She preferred learning the ending because it helped her notice the tiny clues. Without worrying about the result, she could study an actor's expression or a strangely placed object. Maya had assumed that learning an ending would remove all the fun. Leen's description made her realise that surprise was only one possible pleasure.",
+      "Their first compromise was to place a warning before any discussion of a new episode. However, reaction symbols still appeared in notifications on Maya's phone before she opened the messages. She did not want to avoid her friends' ordinary conversation just because they were ahead. Hafiz was reluctant to start another group, as he already belonged to several, but he accepted that their warning system was not enough.",
+      "They finally created a separate chat for people who had finished the latest episode. Their original group stayed open for weekend plans and jokes unrelated to the story. Leen could join the discussion as soon as she wanted; nobody asked her to stop reading endings. When Maya caught up, she joined them too. She realised that people could enjoy the same story in different ways. The useful rule was not that spoilers were always bad, but that friends should let one another choose what to learn in advance."
+    ],
+    "questions": [
+      {
+        "number": 33,
+        "kind": "question",
+        "prompt": "When did Maya usually make time to catch up with the series?",
+        "answer": "Sunday afternoons",
+        "reason": "Maya saved each episode for Sunday afternoons so she could watch without rushing.",
+        "evidence": "Maya saved hers for Sunday afternoons"
+      },
+      {
+        "number": 34,
+        "kind": "question",
+        "prompt": "At what point had the friends originally agreed to talk about major developments?",
+        "answer": "after everyone had finished",
+        "reason": "Their original agreement delayed discussion of important events until all three had watched.",
+        "evidence": "only after everyone had finished"
+      },
+      {
+        "number": 35,
+        "kind": "question",
+        "prompt": "Which symbol caused Maya to fear an unhappy development?",
+        "answer": "a broken heart",
+        "alternatives": [
+          "broken heart"
+        ],
+        "reason": "Hafiz placed a broken heart beside a character's photograph, leading Maya to expect something awful.",
+        "evidence": "Hafiz posted a broken heart"
+      },
+      {
+        "number": 36,
+        "kind": "blank",
+        "prompt": "Maya's attention shifted away from the investigation because she kept _____.",
+        "answer": "waiting for something terrible",
+        "reason": "While watching, she kept waiting for something terrible instead of following the investigation.",
+        "evidence": "she kept waiting for something terrible instead of following the investigation"
+      },
+      {
+        "number": 37,
+        "kind": "question",
+        "prompt": "What could Leen do more easily once uncertainty about the ending was removed?",
+        "answer": "notice the tiny clues",
+        "alternatives": [
+          "notice tiny clues",
+          "study an actor's expression",
+          "study a strangely placed object"
+        ],
+        "reason": "Knowing the outcome freed Leen to notice tiny clues. Either specific example (an expression or a placed object) is acceptable within five words.",
+        "evidence": "it helped her notice the tiny clues"
+      },
+      {
+        "number": 38,
+        "kind": "blank",
+        "prompt": "Warnings did not fully protect Maya because _____ were still visible in notifications.",
+        "answer": "reaction symbols",
+        "reason": "Maya could see reaction symbols in phone notifications without opening the warned messages.",
+        "evidence": "reaction symbols still appeared in notifications"
+      },
+      {
+        "number": 39,
+        "kind": "question",
+        "prompt": "What new arrangement allowed viewers who had caught up to discuss the episode freely?",
+        "answer": "a separate chat",
+        "alternatives": [
+          "separate chat"
+        ],
+        "reason": "They created a separate chat for those who had finished the latest episode.",
+        "evidence": "They finally created a separate chat"
+      },
+      {
+        "number": 40,
+        "kind": "blank",
+        "prompt": "Maya came to understand that there was more than one way to enjoy _____.",
+        "answer": "the same story",
+        "reason": "Her final understanding was that people could enjoy the same story in different ways.",
+        "evidence": "people could enjoy the same story in different ways"
+      },
+      {
+        "number": 41,
+        "kind": "vocabulary",
+        "prompt": "Find a word that means annoyed or slightly angry.",
+        "answer": "irritated",
+        "reason": "Maya felt irritated because the unexplained reaction had affected her viewing experience.",
+        "evidence": "Maya still felt irritated"
+      },
+      {
+        "number": 42,
+        "kind": "vocabulary",
+        "prompt": "Find a word that means unwilling or hesitant to do something.",
+        "answer": "reluctant",
+        "reason": "Hafiz was reluctant to start another group because he already belonged to several.",
+        "evidence": "Hafiz was reluctant to start another group"
+      }
+    ]
+  },
+  "part5": [
+    {
+      "title": "The Truth Nobody Believed",
+      "paragraphs": [
+        "At Leen's birthday, we played a film game. Each speaker either read a plot from a card or invented one. The others then voted on whether it came from the pack. I thought a serious expression would make my stories convincing. [[43]] By my first turn, my face felt as stiff as a photograph.",
+        "I invented a superhero who was afraid of heights and delivered every sentence like a newsreader. My friends voted 'invented'. Leen explained that I never sounded that formal when telling them something true. [[44]] My careful performance had made them suspicious rather than confident.",
+        "On her turn, Leen described a musician who could perform only while walking backwards. We laughed, but she produced a card with exactly that plot. [[45]] I began wondering whether we were paying enough attention to the stories themselves.",
+        "Before the next round, I suggested allowing one question before each vote. We agreed that the speaker had to answer it. [[46]] A detail that did not fit the rest of the account might tell us more than a nervous smile.",
+        "For my last turn, I chose a card about statues that secretly learnt to dance. I started laughing halfway through. Asked who discovered them, I gave the child’s name printed on the card. Everyone still voted 'invented'. [[47]] I put the card on the table, and the room burst into laughter.",
+        "I had finally told the truth without trying to look serious, and nobody had believed me. We played another round, now discussing what the characters did rather than how the speaker looked. [[48]] I enjoyed that round much more: I could concentrate on the tale instead of controlling every movement of my face."
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "An unlikely idea could belong to the pack just as easily as to someone's imagination."
+        },
+        {
+          "letter": "B",
+          "text": "They trusted my amused expression more than the answer I had taken directly from the page."
+        },
+        {
+          "letter": "C",
+          "text": "So I practised keeping my voice steady and my eyebrows still while the others took their turns."
+        },
+        {
+          "letter": "D",
+          "text": "Our guesses were still sometimes wrong, but at least we were considering what we had heard."
+        },
+        {
+          "letter": "E",
+          "text": "This would give us something to examine beyond the way the person spoke or behaved."
+        },
+        {
+          "letter": "F",
+          "text": "I had hidden my nerves, but I had also hidden the ordinary way I talked to them."
+        },
+        {
+          "letter": "G",
+          "text": "Their question exposed a difference between my description and the version printed on the card."
+        },
+        {
+          "letter": "H",
+          "text": "Hearing that extra detail persuaded them to accept my account before I showed them the evidence."
+        }
+      ],
+      "answers": [
+        {
+          "number": 43,
+          "letter": "C",
+          "reason": "The narrator believes a serious appearance will be convincing. C describes practising that appearance while waiting, which explains the stiff face at the first turn."
+        },
+        {
+          "number": 44,
+          "letter": "F",
+          "reason": "Leen recognises that the unusually formal voice is unlike the narrator's normal truthful speech. F explains why concealing nerves made the performance suspicious rather than convincing."
+        },
+        {
+          "number": 45,
+          "letter": "A",
+          "reason": "Leen's unlikely plot is printed on a card. A draws the relevant conclusion: an unusual plot is not necessarily invented by the current speaker."
+        },
+        {
+          "number": 46,
+          "letter": "E",
+          "reason": "The new rule permits a question about the account. E explains how this tests its content rather than the speaker's manner; the next sentence gives inconsistency as useful evidence."
+        },
+        {
+          "number": 47,
+          "letter": "B",
+          "reason": "The narrator answers from the card, yet everyone votes 'invented' because of the laughter. B contrasts accurate content with appearance. G invents a contradiction that never occurred; H wrongly says the others accepted the account before seeing the card."
+        },
+        {
+          "number": 48,
+          "letter": "D",
+          "reason": "The final round shifts attention from facial behaviour to story content. D describes that improved basis for judgement without claiming perfect guesses, leading to the narrator's greater enjoyment."
+        }
+      ]
+    },
+    {
+      "title": "The Film's Invisible Character",
+      "paragraphs": [
+        "Imagine a film called The Last Train Home. Nora waits at a station for her brother. With gentle music, the scene might suggest a happy meeting. With an uneasy rhythm, the same pictures could make us expect trouble. [[49]] Nothing on the platform has to move differently for our expectations to change.",
+        "Early in the film, Nora's family shares a simple tune at home. Later, someone whose face we cannot see whistles it behind her. [[50]] We may suspect who has arrived before Nora turns around. The composer has used a familiar sound to connect two moments in the story.",
+        "But it is a stranger, and her brother remains missing. As Nora searches the crowd, the music stops. The station is still busy, but we suddenly notice the scrape of a suitcase behind her. [[51]] Quiet does not have to mean danger; here, it directs us towards a small detail.",
+        "A cheerful band plays nearby as Nora checks the suitcase's label and sees a different name. Her worried face does not match the lively sound. [[52]] The contrast can make her disappointment stand out against a place where everyone else seems to be enjoying themselves.",
+        "When her brother finally appears, the family tune returns, now played by several instruments rather than whistled by one person. [[53]] Its fuller sound suits their reunion, while the earlier version encouraged a mistaken guess about who was approaching.",
+        "Music can seem like an invisible character, shaping our attention without appearing on screen. However, a quick rhythm or a familiar tune does not always carry one fixed meaning. [[54]] In this imagined film, the effect depends on what Nora knows, what viewers expect and what the pictures reveal."
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "The pause makes an ordinary noise easier to notice without requiring the whole setting to become silent."
+        },
+        {
+          "letter": "B",
+          "text": "The returning notes are recognisable, although their new arrangement supports a different moment in the story."
+        },
+        {
+          "letter": "C",
+          "text": "The audience's memory supplies a possible identity for the unseen person rather than a spoken explanation."
+        },
+        {
+          "letter": "D",
+          "text": "To understand its effect, we need to consider the action and the expectations surrounding it."
+        },
+        {
+          "letter": "E",
+          "text": "The sound is changing how we interpret the wait, rather than changing what the camera shows."
+        },
+        {
+          "letter": "F",
+          "text": "The music reflects the surrounding celebration rather than the emotion of the person we are following."
+        },
+        {
+          "letter": "G",
+          "text": "The change suggests that Nora has moved away from the busy crowd into a quieter part of the station."
+        },
+        {
+          "letter": "H",
+          "text": "Nora has already recognised the whistler by his face, so the tune confirms what viewers know."
+        }
+      ],
+      "answers": [
+        {
+          "number": 49,
+          "letter": "E",
+          "reason": "Two musical treatments create different expectations from identical station pictures. E states that distinction, developed by the following sentence about unchanged movement."
+        },
+        {
+          "number": 50,
+          "letter": "C",
+          "reason": "The audience recognises a tune associated with the family and tentatively identifies the unseen whistler. C explains the inference. H reverses the sequence: Nora has not yet turned around, and the audience cannot see his face."
+        },
+        {
+          "number": 51,
+          "letter": "A",
+          "reason": "The score stops but Nora is still searching the crowd, allowing a small suitcase sound to attract attention. A explains this selective focus. G wrongly interprets the musical change as movement to a quieter location."
+        },
+        {
+          "number": 52,
+          "letter": "F",
+          "reason": "Lively music belongs to the band and surroundings, not Nora's worried mood. F identifies this mismatch, and the next sentence explains its emotional effect."
+        },
+        {
+          "number": 53,
+          "letter": "B",
+          "reason": "The same family tune returns with several instruments at a genuine reunion. B distinguishes recognition from a fixed meaning; the next sentence compares this use with the earlier mistaken expectation."
+        },
+        {
+          "number": 54,
+          "letter": "D",
+          "reason": "The final paragraph rejects universal meanings for rhythms and tunes. D introduces the need to consider context, which the last sentence specifies through knowledge, expectations and visual information."
+        }
+      ]
+    }
+  ]
+}

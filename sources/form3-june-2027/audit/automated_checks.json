@@ -1,0 +1,6766 @@
+{
+  "pdf_sha256": "2604cd35cf5e9d463454f545b62922602b2e31870cefb74522a27beb063cbefd",
+  "pages": 33,
+  "student_pages": 25,
+  "checks": 996,
+  "failures": [],
+  "all_results": [
+    {
+      "pass_": true,
+      "name": "33 total pages",
+      "detail": 33
+    },
+    {
+      "pass_": true,
+      "name": "25 student pages before answer section",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "continuous page index",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "June Unit10 PDF metadata",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "No listening or transcripts",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "No standalone planning lesson",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Reading Part 1 page count",
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Grammar notes page count",
+      "detail": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Grammar practice page count",
+      "detail": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Writing page count",
+      "detail": [
+        22,
+        23
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Writing continuation - Question 2 page count",
+      "detail": [
+        24
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary page count",
+      "detail": [
+        25
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 1",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p1",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p1",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 2",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p2",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p2",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 3",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p3",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p3",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 4",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p4",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p4",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 5",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p5",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p5",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 6",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p6",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p6",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 7",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p7",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p7",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 8",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p8",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p8",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 9",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p9",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p9",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 10",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p10",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p10",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 11",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p11",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p11",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 12",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p12",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p12",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 13",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p13",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p13",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 14",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p14",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p14",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 15",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p15",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p15",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 16",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p16",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p16",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 17",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p17",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p17",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 18",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p18",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p18",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 19",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p19",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p19",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p20",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 21",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p21",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p21",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 22",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p22",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p22",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 23",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p23",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p23",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 24",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p24",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p24",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 25",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p25",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p25",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 26",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p26",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p26",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 27",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p27",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p27",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 28",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p28",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p28",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 29",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p29",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p29",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 30",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p30",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p30",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 31",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p31",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p31",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 32",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p32",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p32",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "A4 page 33",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Embedded text font family p33",
+      "detail": [
+        "AAAAAA+TimesNewRomanPSMT",
+        "AAAAAA+TimesNewRomanPS-BoldMT",
+        "AAAAAA+SimSun-0",
+        "AAAAAA+TimesNewRomanPS-ItalicMT"
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Page number p33",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 numbering",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 balanced answer positions",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 three options 1",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 1",
+      "detail": "1. Which message accurately describes the event?"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 1",
+      "detail": "We can choose an adventure film after we collect our tickets."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 1",
+      "detail": "We know the type of film, but will discover its title on arrival."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 1",
+      "detail": "We must wait until Friday to find out how long the film lasts."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 image asset 1",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Landscape stimulus 1",
+      "detail": [
+        1983,
+        793
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Part1 three options 2",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 2",
+      "detail": "2. What is the position at the end of the conversation?"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 2",
+      "detail": "Amir will bring the hat and scarf, while Lena supplies the jacket."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 2",
+      "detail": "Zara will bring the scarf and jacket, while Amir supplies the hat."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 2",
+      "detail": "The hat and jacket are arranged, but a scarf still needs to be found."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 image asset 2",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Landscape stimulus 2",
+      "detail": [
+        1959,
+        803
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Part1 three options 3",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 3",
+      "detail": "3. What should Ms Tan do if she accepts the change?"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 3",
+      "detail": "Use the new tickets for the performance she originally booked."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 3",
+      "detail": "Choose another performance before requesting replacement tickets."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 3",
+      "detail": "Keep the original tickets and ask to change seats on arrival."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 image asset 3",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Landscape stimulus 3",
+      "detail": [
+        1983,
+        793
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Part1 three options 4",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 4",
+      "detail": "4. Which applicant has understood the notice correctly?"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 4",
+      "detail": "I should receive rehearsal details as soon as I book my audition."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 4",
+      "detail": "I can try for a role as a beginner, but the director may not choose me."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 4",
+      "detail": "As a beginner, I should apply for backstage work rather than an acting role."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 image asset 4",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Landscape stimulus 4",
+      "detail": [
+        1983,
+        793
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Part1 three options 5",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 5",
+      "detail": "5. What is the reviewer's overall opinion?"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 5",
+      "detail": "The film is rewarding despite a slow section in the middle."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 5",
+      "detail": "The film starts promisingly but its conclusion disappoints."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 5",
+      "detail": "The film moves quickly but the friendship feels unconvincing."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 image asset 5",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Landscape stimulus 5",
+      "detail": [
+        1983,
+        793
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Part1 three options 6",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 6",
+      "detail": "6. When will the audience be allowed to take photographs?"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 6",
+      "detail": "During a brightly lit scene, provided their flash is switched off."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 6",
+      "detail": "Between scenes, while the actors are waiting to continue the story."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 6",
+      "detail": "At the announced moment when the actors return to receive applause."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 image asset 6",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Landscape stimulus 6",
+      "detail": [
+        1983,
+        793
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Part1 three options 7",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 7",
+      "detail": "7. What does the advertisement say about preparing for the workshop?"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 7",
+      "detail": "Participants bring a sketch so the illustrator can choose who attends."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 7",
+      "detail": "Participants should send in an idea before they reserve a place."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 7",
+      "detail": "Participants can develop existing work or arrive ready to start from scratch."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 image asset 7",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Landscape stimulus 7",
+      "detail": [
+        1983,
+        793
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Part1 three options 8",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 8",
+      "detail": "8. Rina has bought admission and wants to join the workshop. What should she do?"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 8",
+      "detail": "Buy another admission ticket to add the workshop to her visit."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 8",
+      "detail": "Reserve a workshop place separately without paying another fee."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 8",
+      "detail": "Wait for her admission booking to produce a workshop confirmation."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 image asset 8",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Landscape stimulus 8",
+      "detail": [
+        1983,
+        793
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Part1 three options 9",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 9",
+      "detail": "9. Why does the programme list three actors as Asha?"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 9",
+      "detail": "They show one person's experiences at different ages."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 9",
+      "detail": "They show three relatives who enter the same profession."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 9",
+      "detail": "They show one event from three characters' viewpoints."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 image asset 9",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Landscape stimulus 9",
+      "detail": [
+        1983,
+        793
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Part1 three options 10",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 10",
+      "detail": "10. What contrast does Dan describe?"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 10",
+      "detail": "He feels nervous at first but becomes comfortable once either activity begins."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 10",
+      "detail": "He prefers talking about himself to speaking as an invented character."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 10",
+      "detail": "He feels comfortable acting live but uneasy when discussing himself."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 image asset 10",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Landscape stimulus 10",
+      "detail": [
+        1983,
+        793
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Part1 three options 11",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 11",
+      "detail": "11. Which session meets all of Aina's requirements?"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 11",
+      "detail": "Props Lab"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 11",
+      "detail": "Comic Strip"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 11",
+      "detail": "Make-up Magic"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 image asset 11",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Landscape stimulus 11",
+      "detail": [
+        1983,
+        793
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Part1 three options 12",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 12",
+      "detail": "12. Why does Amira explain what happens between the chases?"
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 12",
+      "detail": "To show that Ben's brief preview has given him an incomplete impression."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 12",
+      "detail": "To explain how the trailer's action scenes change the brothers' relationship."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 printed text 12",
+      "detail": "To argue that the full film contains more action than the preview suggests."
+    },
+    {
+      "pass_": true,
+      "name": "Part1 image asset 12",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Landscape stimulus 12",
+      "detail": [
+        1983,
+        793
+      ]
+    },
+    {
+      "pass_": true,
+      "name": "Ten correction markers13-22",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "One-word correction 13",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Correction printed 13",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "One-word correction 14",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Correction printed 14",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "One-word correction 15",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Correction printed 15",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "One-word correction 16",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Correction printed 16",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "One-word correction 17",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Correction printed 17",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "One-word correction 18",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Correction printed 18",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "One-word correction 19",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Correction printed 19",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "One-word correction 20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Correction printed 20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "One-word correction 21",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Correction printed 21",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "One-word correction 22",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Correction printed 22",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "part3 numbering",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "part3 word limit 23",
+      "detail": "second Friday"
+    },
+    {
+      "pass_": true,
+      "name": "part3 verbatim main answer 23",
+      "detail": "second Friday"
+    },
+    {
+      "pass_": true,
+      "name": "part3 key printed 23",
+      "detail": "second Friday"
+    },
+    {
+      "pass_": true,
+      "name": "part3 word limit 24",
+      "detail": "upstairs reading room"
+    },
+    {
+      "pass_": true,
+      "name": "part3 verbatim main answer 24",
+      "detail": "upstairs reading room"
+    },
+    {
+      "pass_": true,
+      "name": "part3 key printed 24",
+      "detail": "upstairs reading room"
+    },
+    {
+      "pass_": true,
+      "name": "part3 word limit 25",
+      "detail": "13–16"
+    },
+    {
+      "pass_": true,
+      "name": "part3 verbatim main answer 25",
+      "detail": "13–16"
+    },
+    {
+      "pass_": true,
+      "name": "part3 key printed 25",
+      "detail": "13–16"
+    },
+    {
+      "pass_": true,
+      "name": "part3 word limit 26",
+      "detail": "twelve"
+    },
+    {
+      "pass_": true,
+      "name": "part3 verbatim main answer 26",
+      "detail": "twelve"
+    },
+    {
+      "pass_": true,
+      "name": "part3 key printed 26",
+      "detail": "twelve"
+    },
+    {
+      "pass_": true,
+      "name": "part3 word limit 27",
+      "detail": "information desk"
+    },
+    {
+      "pass_": true,
+      "name": "part3 verbatim main answer 27",
+      "detail": "information desk"
+    },
+    {
+      "pass_": true,
+      "name": "part3 key printed 27",
+      "detail": "information desk"
+    },
+    {
+      "pass_": true,
+      "name": "part3 word limit 28",
+      "detail": "two"
+    },
+    {
+      "pass_": true,
+      "name": "part3 verbatim main answer 28",
+      "detail": "two"
+    },
+    {
+      "pass_": true,
+      "name": "part3 key printed 28",
+      "detail": "two"
+    },
+    {
+      "pass_": true,
+      "name": "part3 word limit 29",
+      "detail": "three weeks"
+    },
+    {
+      "pass_": true,
+      "name": "part3 verbatim main answer 29",
+      "detail": "three weeks"
+    },
+    {
+      "pass_": true,
+      "name": "part3 key printed 29",
+      "detail": "three weeks"
+    },
+    {
+      "pass_": true,
+      "name": "part3 word limit 30",
+      "detail": "favourite illustrated page"
+    },
+    {
+      "pass_": true,
+      "name": "part3 verbatim main answer 30",
+      "detail": "favourite illustrated page"
+    },
+    {
+      "pass_": true,
+      "name": "part3 key printed 30",
+      "detail": "favourite illustrated page"
+    },
+    {
+      "pass_": true,
+      "name": "part3 word limit 31",
+      "detail": "friendship"
+    },
+    {
+      "pass_": true,
+      "name": "part3 verbatim main answer 31",
+      "detail": "friendship"
+    },
+    {
+      "pass_": true,
+      "name": "part3 key printed 31",
+      "detail": "friendship"
+    },
+    {
+      "pass_": true,
+      "name": "part3 word limit 32",
+      "detail": "illustrator"
+    },
+    {
+      "pass_": true,
+      "name": "part3 verbatim main answer 32",
+      "detail": "illustrator"
+    },
+    {
+      "pass_": true,
+      "name": "part3 key printed 32",
+      "detail": "illustrator"
+    },
+    {
+      "pass_": true,
+      "name": "part4 numbering",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "part4 word limit 33",
+      "detail": "Sunday afternoons"
+    },
+    {
+      "pass_": true,
+      "name": "part4 verbatim main answer 33",
+      "detail": "Sunday afternoons"
+    },
+    {
+      "pass_": true,
+      "name": "part4 key printed 33",
+      "detail": "Sunday afternoons"
+    },
+    {
+      "pass_": true,
+      "name": "part4 word limit 34",
+      "detail": "after everyone had finished"
+    },
+    {
+      "pass_": true,
+      "name": "part4 verbatim main answer 34",
+      "detail": "after everyone had finished"
+    },
+    {
+      "pass_": true,
+      "name": "part4 key printed 34",
+      "detail": "after everyone had finished"
+    },
+    {
+      "pass_": true,
+      "name": "part4 word limit 35",
+      "detail": "a broken heart"
+    },
+    {
+      "pass_": true,
+      "name": "part4 verbatim main answer 35",
+      "detail": "a broken heart"
+    },
+    {
+      "pass_": true,
+      "name": "part4 key printed 35",
+      "detail": "a broken heart"
+    },
+    {
+      "pass_": true,
+      "name": "part4 word limit 36",
+      "detail": "waiting for something terrible"
+    },
+    {
+      "pass_": true,
+      "name": "part4 verbatim main answer 36",
+      "detail": "waiting for something terrible"
+    },
+    {
+      "pass_": true,
+      "name": "part4 key printed 36",
+      "detail": "waiting for something terrible"
+    },
+    {
+      "pass_": true,
+      "name": "part4 word limit 37",
+      "detail": "notice the tiny clues"
+    },
+    {
+      "pass_": true,
+      "name": "part4 verbatim main answer 37",
+      "detail": "notice the tiny clues"
+    },
+    {
+      "pass_": true,
+      "name": "part4 key printed 37",
+      "detail": "notice the tiny clues"
+    },
+    {
+      "pass_": true,
+      "name": "part4 word limit 38",
+      "detail": "reaction symbols"
+    },
+    {
+      "pass_": true,
+      "name": "part4 verbatim main answer 38",
+      "detail": "reaction symbols"
+    },
+    {
+      "pass_": true,
+      "name": "part4 key printed 38",
+      "detail": "reaction symbols"
+    },
+    {
+      "pass_": true,
+      "name": "part4 word limit 39",
+      "detail": "a separate chat"
+    },
+    {
+      "pass_": true,
+      "name": "part4 verbatim main answer 39",
+      "detail": "a separate chat"
+    },
+    {
+      "pass_": true,
+      "name": "part4 key printed 39",
+      "detail": "a separate chat"
+    },
+    {
+      "pass_": true,
+      "name": "part4 word limit 40",
+      "detail": "the same story"
+    },
+    {
+      "pass_": true,
+      "name": "part4 verbatim main answer 40",
+      "detail": "the same story"
+    },
+    {
+      "pass_": true,
+      "name": "part4 key printed 40",
+      "detail": "the same story"
+    },
+    {
+      "pass_": true,
+      "name": "part4 word limit 41",
+      "detail": "irritated"
+    },
+    {
+      "pass_": true,
+      "name": "part4 verbatim main answer 41",
+      "detail": "irritated"
+    },
+    {
+      "pass_": true,
+      "name": "part4 key printed 41",
+      "detail": "irritated"
+    },
+    {
+      "pass_": true,
+      "name": "part4 word limit 42",
+      "detail": "reluctant"
+    },
+    {
+      "pass_": true,
+      "name": "part4 verbatim main answer 42",
+      "detail": "reluctant"
+    },
+    {
+      "pass_": true,
+      "name": "part4 key printed 42",
+      "detail": "reluctant"
+    },
+    {
+      "pass_": true,
+      "name": "Mixed Part4 blank forms",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "No location hint 41",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "No location hint 42",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part5 matching gaps The Truth Nobody Believed",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part5 A-H The Truth Nobody Believed",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part5 six used two extras The Truth Nobody Believed",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "A"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "B"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "C"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "D"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "E"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "F"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "G"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "H"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 matching gaps The Film's Invisible Character",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part5 A-H The Film's Invisible Character",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part5 six used two extras The Film's Invisible Character",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "A"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "B"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "C"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "D"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "E"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "F"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "G"
+    },
+    {
+      "pass_": true,
+      "name": "Part5 option printed",
+      "detail": "H"
+    },
+    {
+      "pass_": true,
+      "name": "24 grammar items",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Three grammar lessons",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 1",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 1",
+      "detail": "told"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 2",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 2",
+      "detail": "was working"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 3",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 3",
+      "detail": "had chosen"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 4",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 4",
+      "detail": "could play"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 5",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 5",
+      "detail": "would return"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 6",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 6",
+      "detail": "had to attend"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 7",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 7",
+      "detail": "her; there"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 8",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 8",
+      "detail": "Sara told Ben that she would lend him her costume the next day."
+    },
+    {
+      "pass_": true,
+      "name": "Two rewrite lines 8",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 9",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 9",
+      "detail": "where the rehearsal was"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 10",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 10",
+      "detail": "if / whether"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 11",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 11",
+      "detail": "were doing"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 12",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 12",
+      "detail": "had left"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 13",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 13",
+      "detail": "admired"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 14",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 14",
+      "detail": "The host asked Dan if he would perform the next day."
+    },
+    {
+      "pass_": true,
+      "name": "Two rewrite lines 14",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 15",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 15",
+      "detail": "I could hear"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 16",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 16",
+      "detail": "Ella asked Sam how he learnt his lines."
+    },
+    {
+      "pass_": true,
+      "name": "Two rewrite lines 16",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 17",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 17",
+      "detail": "to place"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 18",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 18",
+      "detail": "not to photograph"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 19",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 19",
+      "detail": "asked"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 20",
+      "detail": "The usher asked Leo to show her his ticket."
+    },
+    {
+      "pass_": true,
+      "name": "Two rewrite lines 20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 21",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 21",
+      "detail": "not to reveal"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 22",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 22",
+      "detail": "Mia asked her brother to lower the volume."
+    },
+    {
+      "pass_": true,
+      "name": "Two rewrite lines 22",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 23",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 23",
+      "detail": "not to"
+    },
+    {
+      "pass_": true,
+      "name": "Grammar prompt printed 24",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar key printed 24",
+      "detail": "Asha asked Ben not to tell her the ending."
+    },
+    {
+      "pass_": true,
+      "name": "Two rewrite lines 24",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "40 distinct vocabulary items",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Ten words weekly",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed cast",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed cast",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed director",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed director",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed producer",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed producer",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed scene",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed scene",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed plot",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed plot",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed character",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed character",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed dialogue",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed dialogue",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed episode",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed episode",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed documentary",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed documentary",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed soundtrack",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed soundtrack",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed audience",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed audience",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed performer",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed performer",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed performance",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed performance",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed rehearsal",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed rehearsal",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed audition",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed audition",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed stage",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed stage",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed costume",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed costume",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed script",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed script",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed musician",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed musician",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed lyrics",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed lyrics",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed comedy",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed comedy",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed thriller",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed thriller",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed review",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed review",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed admission",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed admission",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed venue",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed venue",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed box office",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed box office",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed act out",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed act out",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed sell out",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed sell out",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed turn away",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed turn away",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed give out",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed give out",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed turn on",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed turn on",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed turn off",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed turn off",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed turn up",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed turn up",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed turn down",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed turn down",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed turn out",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed turn out",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed catch on",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed catch on",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed grow out of",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed grow out of",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed get something down",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed get something down",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed break a leg",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed break a leg",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Vocabulary printed steal the show",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Chinese meaning printed steal the show",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "No PV/ID tags",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "One essay five bubbles",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Bubble printed What kind of performance was it?",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Bubble printed Where and when did it take place?",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Bubble printed Who did you go with?",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Bubble printed What made the performance memorable?",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Bubble printed How did you feel, and why?",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Exact email instruction",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 1,
+        "text": "PART 1"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 1,
+        "text": "Read each text. Choose the best answer A, B o"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 1,
+        "text": "1. Which message accurately describes the eve"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 1,
+        "text": "A  We can choose an adventure film after we c"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 1,
+        "text": "B  We know the type of film, but will discove"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 1,
+        "text": "C  We must wait until Friday to find out how "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 1,
+        "text": "2. What is the position at the end of the con"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 1,
+        "text": "A  Amir will bring the hat and scarf, while L"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 1,
+        "text": "B  Zara will bring the scarf and jacket, whil"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 1,
+        "text": "C  The hat and jacket are arranged, but a sca"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 2,
+        "text": "3. What should Ms Tan do if she accepts the c"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 2,
+        "text": "A  Use the new tickets for the performance sh"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 2,
+        "text": "B  Choose another performance before requesti"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 2,
+        "text": "C  Keep the original tickets and ask to chang"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 2,
+        "text": "4. Which applicant has understood the notice "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 2,
+        "text": "A  I should receive rehearsal details as soon"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 2,
+        "text": "B  I can try for a role as a beginner, but th"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 2,
+        "text": "C  As a beginner, I should apply for backstag"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 3,
+        "text": "5. What is the reviewer's overall opinion?"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 3,
+        "text": "A  The film is rewarding despite a slow secti"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 3,
+        "text": "B  The film starts promisingly but its conclu"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 3,
+        "text": "C  The film moves quickly but the friendship "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 3,
+        "text": "6. When will the audience be allowed to take "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 3,
+        "text": "A  During a brightly lit scene, provided thei"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 3,
+        "text": "B  Between scenes, while the actors are waiti"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 3,
+        "text": "C  At the announced moment when the actors re"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 4,
+        "text": "7. What does the advertisement say about prep"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 4,
+        "text": "A  Participants bring a sketch so the illustr"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 4,
+        "text": "B  Participants should send in an idea before"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 4,
+        "text": "C  Participants can develop existing work or "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 4,
+        "text": "8. Rina has bought admission and wants to joi"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 4,
+        "text": "A  Buy another admission ticket to add the wo"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 4,
+        "text": "B  Reserve a workshop place separately withou"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 4,
+        "text": "C  Wait for her admission booking to produce "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 5,
+        "text": "9. Why does the programme list three actors a"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 5,
+        "text": "A  They show one person's experiences at diff"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 5,
+        "text": "B  They show three relatives who enter the sa"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 5,
+        "text": "C  They show one event from three characters'"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 5,
+        "text": "10. What contrast does Dan describe?"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 5,
+        "text": "A  He feels nervous at first but becomes comf"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 5,
+        "text": "B  He prefers talking about himself to speaki"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 5,
+        "text": "C  He feels comfortable acting live but uneas"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 6,
+        "text": "11. Which session meets all of Aina's require"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 6,
+        "text": "A  Props Lab"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 6,
+        "text": "B  Comic Strip"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 6,
+        "text": "C  Make-up Magic"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 6,
+        "text": "12. Why does Amira explain what happens betwe"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 6,
+        "text": "A  To show that Ben's brief preview has given"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 6,
+        "text": "B  To explain how the trailer's action scenes"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 6,
+        "text": "C  To argue that the full film contains more "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "PART 2"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "Replace each numbered, underlined error with "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "Example 0: She play every day.  Answer: plays"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "Our First Drive-in Film"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "Last Saturday, my family [[13|go]] to a drive"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "Before the story began, we argued cheerfully "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "When the opening music began, we watched [[21"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "On the way home, we discussed our favourite s"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "13"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "14"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "15"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "16"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "17"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "18"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "19"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "20"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "21"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 7,
+        "text": "22"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 8,
+        "text": "PART 3"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 8,
+        "text": "Read the text and complete the fact file."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 8,
+        "text": "Panel by Panel"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 8,
+        "text": "At Riverside Library, a new group is discover"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 8,
+        "text": "The group meets on the second Friday of each "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 8,
+        "text": "At the end of a meeting, each member may take"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 8,
+        "text": "For the next session, each person should brin"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "Complete the fact file. Use no more than thre"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "Panel by Panel"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "Answer"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "Monthly session: which Friday?"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "23."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "Meeting space inside the library"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "24."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "Age range accepted for membership"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "25."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "Maximum number of members"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "26."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "Place to sign up in person"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "27."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "Number of titles one member may borrow after "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "28."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "Length of the loan period"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "29."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "Item each reader should bring to explain next"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "30."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "Relationship theme to be discussed at the nex"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "31."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "Job of the guest demonstrating how faces affe"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 9,
+        "text": "32."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 10,
+        "text": "PART 4"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 10,
+        "text": "Read the article and answer Questions 33-42."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 10,
+        "text": "The Spoiler Pact"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 10,
+        "text": "Maya and her friends Hafiz and Leen loved a m"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 10,
+        "text": "One Saturday, Hafiz posted a broken heart bes"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 10,
+        "text": "Leen was surprised that Maya wanted to know n"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 10,
+        "text": "Their first compromise was to place a warning"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 10,
+        "text": "They finally created a separate chat for peop"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "Complete the sentences or answer the question"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "Use no more than five words and/or a number f"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "33. When did Maya usually make time to catch "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "34. At what point had the friends originally "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "35. Which symbol caused Maya to fear an unhap"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "36. Maya's attention shifted away from the in"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "37. What could Leen do more easily once uncer"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "38. Warnings did not fully protect Maya becau"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "39. What new arrangement allowed viewers who "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "40. Maya came to understand that there was mo"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "Find one word in the article for each meaning"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "Meaning"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "Word"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "41. annoyed or slightly angry"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": ""
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": "42. unwilling or hesitant to do something"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 11,
+        "text": ""
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 12,
+        "text": "PART 5"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 12,
+        "text": "Choose from sentences A-H to fill gaps 43-48."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 12,
+        "text": "The Truth Nobody Believed"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 12,
+        "text": "At Leen's birthday, we played a film game. Ea"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 12,
+        "text": "I invented a superhero who was afraid of heig"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 12,
+        "text": "On her turn, Leen described a musician who co"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 12,
+        "text": "Before the next round, I suggested allowing o"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 12,
+        "text": "For my last turn, I chose a card about statue"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 12,
+        "text": "I had finally told the truth without trying t"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "Sentences A-H"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "A"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "An unlikely idea could belong to the pack jus"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "B"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "They trusted my amused expression more than t"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "C"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "So I practised keeping my voice steady and my"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "D"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "Our guesses were still sometimes wrong, but a"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "E"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "This would give us something to examine beyon"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "F"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "I had hidden my nerves, but I had also hidden"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "G"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "Their question exposed a difference between m"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "H"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 13,
+        "text": "Hearing that extra detail persuaded them to a"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 14,
+        "text": "PART 5"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 14,
+        "text": "Choose from sentences A-H to fill gaps 49-54."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 14,
+        "text": "The Film's Invisible Character"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 14,
+        "text": "Imagine a film called The Last Train Home. No"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 14,
+        "text": "Early in the film, Nora's family shares a sim"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 14,
+        "text": "But it is a stranger, and her brother remains"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 14,
+        "text": "A cheerful band plays nearby as Nora checks t"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 14,
+        "text": "When her brother finally appears, the family "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 14,
+        "text": "Music can seem like an invisible character, s"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "Sentences A-H"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "A"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "The pause makes an ordinary noise easier to n"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "B"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "The returning notes are recognisable, althoug"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "C"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "The audience's memory supplies a possible ide"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "D"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "To understand its effect, we need to consider"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "E"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "The sound is changing how we interpret the wa"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "F"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "The music reflects the surrounding celebratio"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "G"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "The change suggests that Nora has moved away "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "H"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 15,
+        "text": "Nora has already recognised the whistler by h"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 19,
+        "text": "Grammar practice"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 19,
+        "text": "Complete each sentence or follow the instruct"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 19,
+        "text": "1. Choose the correct word: The director (sai"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 19,
+        "text": "2. Last Monday, Hana said, 'I am working on t"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 19,
+        "text": "3. The producer said, 'We have chosen the cas"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 19,
+        "text": "4. 'I can play the drums,' Amir said. Use bac"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 19,
+        "text": "5. Yesterday, the actor said, 'I will return "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 19,
+        "text": "6. Before last month's show, we said, 'We mus"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 19,
+        "text": "7. Mina said in the studio on Tuesday, 'My sc"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 19,
+        "text": "8. On Monday, Sara told Ben, 'I will lend you"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 20,
+        "text": "Grammar practice"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 20,
+        "text": "Complete each sentence or follow the instruct"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 20,
+        "text": "9. Use backshift. Choose the correct report o"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 20,
+        "text": "10. 'Have you seen this series?' Leo asked me"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 20,
+        "text": "11. 'What are the actors doing?' the reporter"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 20,
+        "text": "12. 'Why did you leave early?' Maya asked Tom"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 20,
+        "text": "13. 'Which character do you admire?' I asked "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 20,
+        "text": "14. On Monday, the host asked Dan, 'Will you "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 20,
+        "text": "15. Choose the correct backshifted report of "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 20,
+        "text": "16. At an interview, Ella asked her brother S"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 21,
+        "text": "Grammar practice"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 21,
+        "text": "Complete each sentence or follow the instruct"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 21,
+        "text": "17. 'Place your bags under the seats,' the us"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 21,
+        "text": "18. 'Don't photograph the rehearsal,' the dir"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 21,
+        "text": "19. Nora politely requested help: 'Please car"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 21,
+        "text": "20. 'Please show me your ticket,' the female "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 21,
+        "text": "21. 'Don't reveal our ending,' the actors tol"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 21,
+        "text": "22. 'Could you lower the volume, please?' Mia"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 21,
+        "text": "23. Correct only the reporting phrase: The st"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 21,
+        "text": "24. 'Don't tell me the ending, please,' Asha "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 22,
+        "text": "QUESTION 1 - Email Writing"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 22,
+        "text": "Read the email from your friend, Nisha."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 22,
+        "text": "Hi,"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 22,
+        "text": "I'm choosing between an outdoor movie and a c"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 22,
+        "text": "Nisha"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 22,
+        "text": "In about 80 words, write an email to Nisha."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 23,
+        "text": "QUESTION 2 - Essay Writing"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 23,
+        "text": "Your class is sharing memories of performance"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 23,
+        "text": "What kind of performance was it?"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 23,
+        "text": "Where and when did it take place?"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 23,
+        "text": "Who did you go with?"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 23,
+        "text": "What made the performance memorable?"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 23,
+        "text": "How did you feel, and why?"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 23,
+        "text": "A Performance I Will Always Remember"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 23,
+        "text": "Write your essay in about 120 words."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "Vocabulary and spelling"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "40 words and expressions - 10 each week"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "Week 1"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "No."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "English"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "Meaning"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "1"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "cast"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "全体演员"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "2"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "director"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "导演"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "3"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "producer"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "制片人；制作人"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "4"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "scene"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "场景；一场戏"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "5"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "plot"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "故事情节"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "6"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "character"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "角色；人物"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "7"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "dialogue"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "对白；对话"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "8"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "episode"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "一集"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "9"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "documentary"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "纪录片"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "10"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "soundtrack"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "电影或节目的配乐"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "Week 2"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "No."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "English"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "Meaning"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "11"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "audience"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "观众；听众"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "12"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "performer"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "表演者"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "13"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "performance"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "演出；表演"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "14"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "rehearsal"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "排练"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "15"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "audition"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "试演；试镜"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "16"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "stage"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "舞台"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "17"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "costume"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "戏服；表演服装"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "18"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "script"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "剧本"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "19"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "musician"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "音乐家；乐手"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "20"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "lyrics"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "歌词"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "Week 3"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "No."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "English"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "Meaning"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "21"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "comedy"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "喜剧"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "22"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "thriller"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "惊险片；惊险故事"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "23"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "review"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "评论；影评"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "24"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "admission"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "入场；入场费"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "25"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "venue"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "活动场地"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "26"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "box office"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "售票处"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "27"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "act out"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "表演出来"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "28"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "sell out"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "售罄；卖光"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "29"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "turn away"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "拒绝让某人进入"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "30"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "give out"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "分发"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "Week 4"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "No."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "English"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "Meaning"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "31"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "turn on"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "打开电器"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "32"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "turn off"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "关掉电器"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "33"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "turn up"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "调高音量"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "34"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "turn down"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "调低音量"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "35"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "turn out"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "结果是；原来是"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "36"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "catch on"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "变得流行"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "37"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "grow out of"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "长大后不再喜欢"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "38"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "get something down"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "把某事记下来"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "39"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "break a leg"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "祝演出成功"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "40"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "steal the show"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 25,
+        "text": "抢尽风头；最出彩"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 26,
+        "text": "PART 1 - Answers and explanations"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 26,
+        "text": "1. B  We know the type of film, but will disc"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 26,
+        "text": "Adventure is announced in advance, while the "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 26,
+        "text": "2. C  The hat and jacket are arranged, but a "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 26,
+        "text": "Lena has agreed to bring her jacket and Amir "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 26,
+        "text": "3. A  Use the new tickets for the performance"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 26,
+        "text": "Only the seating area has changed. The Friday"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 26,
+        "text": "4. B  I can try for a role as a beginner, but"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 26,
+        "text": "Beginners are welcome to audition, but the di"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 26,
+        "text": "5. A  The film is rewarding despite a slow se"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 26,
+        "text": "The reviewer praises the acting, finds the mi"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 26,
+        "text": "6. C  At the announced moment when the actors"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 26,
+        "text": "The permission applies to the announced curta"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 27,
+        "text": "PART 1 - Answers and explanations"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 27,
+        "text": "7. C  Participants can develop existing work "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 27,
+        "text": "Existing sketches are welcome, but students m"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 27,
+        "text": "8. B  Reserve a workshop place separately wit"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 27,
+        "text": "The workshop costs nothing extra for admissio"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 27,
+        "text": "9. A  They show one person's experiences at d"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 27,
+        "text": "Asha is one artist shown at school, during he"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 27,
+        "text": "10. C  He feels comfortable acting live but u"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 27,
+        "text": "Dan relaxes while playing a character for a l"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 27,
+        "text": "11. B  Comic Strip"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 27,
+        "text": "Comic Strip starts after Aina can arrive, fin"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 27,
+        "text": "12. A  To show that Ben's brief preview has g"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 27,
+        "text": "Amira has watched the whole film, while Ben h"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "PART 2 - Answers"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "Our First Drive-in Film"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "No."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "Correction"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "Reason"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "13"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "go > went"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "Last Saturday places the completed visit in t"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "14"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "said > told"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "Told takes the person directly: told us where"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "15"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "choose > chosen"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "Had already is followed by the past participl"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "16"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "kept > keep"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "The reported request uses asked us to followe"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "17"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "ours > our"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "The possessive determiner our comes before he"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "18"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "share > sharing"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "Suggested is followed by an -ing form here: s"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "19"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "was > were"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "Parents is plural, so the past-tense verb is "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "20"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "gooder > better"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "Than sitting in front requires the comparativ"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "21"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "quiet > quietly"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "The adverb quietly describes how the family w"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "22"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "at > to"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 28,
+        "text": "The fixed expression is look forward to, foll"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "PART 3 - Answers"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "23. second Friday / the second Friday"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "24. upstairs reading room"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "25. 13–16 / 13 to 16"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "26. twelve / 12"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "27. information desk / the information desk"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "28. two / two books / 2 / 2 books"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "29. three weeks / 3 weeks"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "30. favourite illustrated page / illustrated "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "31. friendship"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "32. illustrator / visiting illustrator"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "PART 4 - Answers"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "33. Sunday afternoons"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "34. after everyone had finished"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "35. a broken heart / broken heart"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "36. waiting for something terrible"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "37. notice the tiny clues / notice tiny clues"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "38. reaction symbols"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "39. a separate chat / separate chat"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "40. the same story"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "41. irritated"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "42. reluctant"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "PART 5 - Answers"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "43. C"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "44. F"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "45. A"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "46. E"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "47. B"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "48. D"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "49. E"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "50. C"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "51. A"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "52. F"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "53. B"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 29,
+        "text": "54. D"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "Grammar practice - Answers"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "1. told"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "The listener, the reporters, follows the repo"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "2. was working"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "Present continuous am working changes to past"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "3. had chosen"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "Present perfect have chosen becomes past perf"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "4. could play"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "Can changes to could. The base verb play rema"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "5. would return"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "Will becomes would in the past report of the "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "6. had to attend"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "Must expresses an obligation during a past re"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "7. her; there"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "My refers to Mina, so it becomes her. The rep"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "8. Sara told Ben that she would lend him her "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 30,
+        "text": "I/my refer to Sara and you refers to Ben. Wil"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "Grammar practice - Answers"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "9. where the rehearsal was"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "A reported question places the subject before"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "10. if / whether"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "This is a yes/no question, so either if or wh"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "11. were doing"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "Are doing changes to were doing. The actors r"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "12. had left"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "The direct question's did leave is past simpl"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "13. admired"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "Remove the question helper do. The present si"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "14. The host asked Dan if he would perform th"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "Use if for the yes/no question and statement "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "15. I could hear"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "Can becomes could, but the reported clause us"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "16. Ella asked Sam how he learnt his lines."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 31,
+        "text": "Remove do; change learn to learnt or learned."
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "Grammar practice - Answers"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "17. to place"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "A reported instruction uses told + listener +"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "18. not to photograph"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "For a negative instruction, put not before to"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "19. asked"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "The sentence reports a polite request, so ask"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "20. The usher asked Leo to show her his ticke"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "Use asked Leo to show. Me refers to the femal"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "21. not to reveal"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "Don't reveal becomes not to reveal. Our refer"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "22. Mia asked her brother to lower the volume"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "The polite question functions as a request fo"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "23. not to"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "The negative infinitive is not to. Don't to i"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "24. Asha asked Ben not to tell her the ending"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 32,
+        "text": "The negative request uses asked Ben not to te"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 33,
+        "text": "Writing models"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 33,
+        "text": "Email 1: Choosing our Saturday activity"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 33,
+        "text": "Hi Nisha,"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 33,
+        "text": "I'd choose the comic workshop because you cou"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 33,
+        "text": "Bring a pencil, an eraser and a notebook for "
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 33,
+        "text": "See you,\nSam"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 33,
+        "text": "(80 words)"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 33,
+        "text": "Essay 2: A Performance I Will Always Remember"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 33,
+        "text": "Last July, I watched a magic show at our scho"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 33,
+        "text": "At first, I expected familiar card tricks. Ho"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 33,
+        "text": "My favourite moment came at the end. The magi"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 33,
+        "text": "(120 words)"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "Text vertical bounds",
+      "detail": {
+        "page": 33,
+        "text": "These are sample responses. Accept relevant i"
+      }
+    },
+    {
+      "pass_": true,
+      "name": "No overlapping logged text boxes",
+      "detail": []
+    },
+    {
+      "pass_": true,
+      "name": "Eight grammar items p19",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p19",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p19",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p19",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p19",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p19",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p19",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p19",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Eight grammar items p20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p20",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Eight grammar items p21",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p21",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p21",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p21",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p21",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p21",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p21",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Grammar inter-item spacing p21",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Continuation contains only rules and page number",
+      "detail": null
+    },
+    {
+      "pass_": true,
+      "name": "Full ruled continuation page",
+      "detail": null
+    }
+  ]
+}

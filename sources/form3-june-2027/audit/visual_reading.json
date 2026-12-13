@@ -1,0 +1,30 @@
+{
+  "scope":"Visual inspection of Poppler-rendered PDF pages 1–15 at render/page-01.png through render/page-15.png. Each page was opened individually at full displayed resolution. A separate 3x PDF detail render confirmed the Q53 blank on page14, which was faint at overview scale.",
+  "status":"pass",
+  "blocking_issues":[],
+  "pages":[
+    {"page":1,"result":"pass","checks":"Two integrated illustrated prompts, Q1–2. Poster and all four costume-chat messages match source wording. Title/Friday/Thursday/running-time distinctions are intact. Questions and A/B/C choices are separate from artwork, with clear spacing and no clipping. Chat tails are connected without a closing seam across the speaking tail."},
+    {"page":2,"result":"pass","checks":"Two integrated prompts, Q3–4. Email contains the unchanged Friday7.30 performance and new seating instructions. Greeting, Kind regards and Booking Team all align left. Audition text is complete; no illustration obscures it. Current Q4 C wording is shown. Questions and choices fit within the page."},
+    {"page":3,"result":"pass","checks":"Q5 review and Q6 photography notice contain all required words inside their illustrations. All three alternatives appear under each question. No border clipping or text collision. Clear division between the two question blocks."},
+    {"page":4,"result":"pass","checks":"Q7 comic-workshop illustration includes all optional-preparation and booking details. The updated Q7 B option is printed. Q8 admission card includes free workshop access and separate reservation conditions. Illustrations remain beside rather than over text."},
+    {"page":5,"result":"pass","checks":"Q9 programme preserves all three life stages and the scarf connection. Q10 interview preserves both speaker labels and the exact first-person explanation. The current updated Q10 A alternative appears. All text is legible at page view; no clipping."},
+    {"page":6,"result":"pass","checks":"Q11 three-column schedule contains every time, activity and introductory attendance constraint. Q12 four-message chat is complete, including the trailer/full-film distinction. No schedule cell overflow, answer-choice clipping or floating stimulus text."},
+    {"page":7,"result":"pass","checks":"Part2 has its instruction and example, boxed passage, ten sequential underlined word errors, and two five-row answer tables. Q20 includes than sitting in front, forcing the comparative. Table rows provide ample room for a one-word correction. Text remains within the passage border and away from the footer."},
+    {"page":8,"result":"pass","checks":"Part3 source passage is boxed and complete. Paragraphs and line spacing remain generous. All membership, borrowing, registration and next-session details fit without clipping. The title is clear and not merged into the instruction."},
+    {"page":9,"result":"pass","checks":"Ten-row, two-column fact file with article title in the header and Q23–32 numbers in answer cells. Updated Q23 asks which Friday. Wrapped labels fit their rows; three-word responses have substantial writing space. No unintended inner boxes or misaligned columns."},
+    {"page":10,"result":"pass","checks":"Part4 boxed article contains all five paragraphs and remains legible with clear paragraph separation. The emotional-reaction and notification events are not truncated. No paragraph hints appear beside the article for vocabulary questions."},
+    {"page":11,"result":"pass","checks":"Mixed short-answer and sentence-completion formats preserved. Q36,38,40 have genuine inline blanks; wrapped blank lines retain usable vertical clearance. Q33–35,37,39 have long answer lines with writing space. Q35/36,37/38 and39/40 are separated. Q41–42 occupy a separate two-row meaning/word table and give no paragraph or line hints."},
+    {"page":12,"result":"pass","checks":"Part5 first passage has six visible numbered blanks Q43–48, spacious reading leading, and complete paragraph flow. Instruction states eight choices with two extras. No text runs into the footer or is shrunk to fit."},
+    {"page":13,"result":"pass","checks":"All eight A–H choices appear in one box on a dedicated page. Each letter aligns with its sentence; two-line choices stay clear of the next item and the border. The large unused lower page area is consistent with the separate mother-format option page, not a missing content block."},
+    {"page":14,"result":"pass","checks":"Part5 second passage contains six numbered blanks Q49–54 and all explanatory paragraphs. Leading remains generous. The Q53 line looked faint at overview scale, so it was inspected in a fresh3x PDF crop: it is a full-width intact blank, not a missing or shortened line. No clipping or overlap was found."},
+    {"page":15,"result":"pass","checks":"All eight second-passage choices are boxed and readable, with the revised H about recognising the whistler by his face. Two-line options fit inside the box without overlap. Clear spacing and mother-format layout preserved."}
+  ],
+  "global_checks":{
+    "part1":"Twelve prompts across six pages, exactly two per page. Stimulus words are integrated in the raster artwork, not disconnected captions. Printed questions/options use the serif mother style.",
+    "page_boundaries":"No visible clipping, content outside borders, footer collisions or accidental blank page among1–15.",
+    "writing_space":"Part2 one-word tables and Part3 factfile have ample space. Part4 uses long full-row answers plus190/150pt inline blanks, rather than small underscores for multiword responses.",
+    "part5":"Both passages retain large line spacing and their own separate A–H option pages. Eight choices and six gaps are visible for each text.",
+    "limits":"This audit does not cover answer pages26 onward or font-resource internals. Parent is separately correcting an unused default font resource without changing visible geometry."
+  },
+  "extra_inspection_artifact":"render/detail-p14-gap53.png"
+}

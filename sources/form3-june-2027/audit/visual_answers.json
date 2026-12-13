@@ -1,0 +1,19 @@
+{
+  "reviewer": "june_long_reading",
+  "scope": "Final rendered answer/model pages 26–33, inspected individually with view_image. Compared against current reading.json and grammar_writing.json.",
+  "independence": "Reviewer authored long reading source but did not author short reading, grammar or writing. This is an independent visual review of the rendered answer pages; content independence applies only to the other author's sections.",
+  "pages": [
+    {"page":26,"status":"pass","checked":"Reading Part 1 Q1–6. Keys B,C,A,B,A,C and printed answer statements agree with source. All explanations fully visible, clear spacing and margins, no clipped text or overlap."},
+    {"page":27,"status":"pass","checked":"Reading Part 1 Q7–12. Keys C,B,A,C,B,A agree with source. Q10 explanation still fits the revised distractor. Every answer/reason visible; no clipping, numbering error or overlap."},
+    {"page":28,"status":"pass","checked":"Reading Part 2 Q13–22 in three-column answer table. All ten corrections present and aligned to correct numbers. Q20 explanation explicitly mentions the added than sitting in front clause and requires better. Table text fits rows without crossing lines."},
+    {"page":29,"status":"pass with cosmetic note","checked":"Parts 3–5 answers. Q23–42 consecutive and agree with source. Added Q37 alternatives study an actor's expression and study a strangely placed object are visible, within five words, and fit the line. Both sets of Part 5 keys agree: 43–48 C,F,A,E,B,D; 49–54 E,C,A,F,B,D. No overflow or overlap."},
+    {"page":30,"status":"pass","checked":"Grammar Q1–8. Correct answers and explanation paragraphs are fully visible. Must as past obligation is explained accurately. Q8 accepts next day, following day and on Tuesday in the explanation."},
+    {"page":31,"status":"pass","checked":"Grammar Q9–16. Question order/backshift keys align with source. Both if/whether printed for Q10. Q16 key he/his is now consistent with revised source prompt identifying Sam as Ella's brother; explanation includes learnt/learned. Last paragraph stays well above footer."},
+    {"page":32,"status":"pass","checked":"Grammar Q17–24. All instructions/requests and negative infinitives agree with source. Pronoun reference in Q20 and Q24 clear. No cropped or cramped text."},
+    {"page":33,"status":"pass","checked":"Email and essay models fully visible, clear paragraphs, correct titles. Email greeting and sign-off left aligned. Printed word counts 80 and 120 independently match whitespace counts of source models. Final teacher note stays above footer with no overlap."}
+  ],
+  "cosmetic_note": "Q25 on page 29 prints 13-16 twice because the en-dash main answer and hyphen alternative normalise to the same display. This is not an answer error; optional display de-duplication would make the answer list cleaner.",
+  "blocking_issues": [],
+  "checks": {"all_eight_pages_visually_inspected":true,"answer_numbering_checked":true,"model_word_counts_recounted":true,"grammar_q16_fix_verified":true,"q37_alternatives_visible":true,"no_visible_overflow_or_overlap":true},
+  "mutations": "Audit file only. No source or PDF edits."
+}

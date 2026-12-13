@@ -1,0 +1,20 @@
+{
+  "pdf_sha256":"2604cd35cf5e9d463454f545b62922602b2e31870cefb74522a27beb063cbefd",
+  "all_pages_visually_inspected":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33],
+  "resolved":[
+    "Part1Q4/Q7/Q10 distractors made more plausible without altering stimulus images.",
+    "Part2Q20 added than sitting in front, so good is no longer another grammatical correction.",
+    "Part3Q23 explicitly requires the Friday's monthly position; Q30 alternative answers included.",
+    "Part4Q37 specific supported examples accepted within5words.",
+    "Part5H rewritten to refer specifically to facial recognition of the whistler; no longer an alternative atQ53. Independent reviewer rechecked all6slots.",
+    "GrammarQ16 identifies Sam as Ella's brother for unambiguous he/his.",
+    "Grammarlesson1 corrected an extra arrow; explicit continuous backshift, may/might and unchanged-form reminders present.",
+    "Page19Q4 andpage21Q24 intentional line breaks remove isolatedword/ellipsis wraps. Latest pages re-rendered and inspected by parent.",
+    "Page29 age range alternative deduplicated and visually rechecked.",
+    "Unused default Helvetica resource removed; English/CN font-resource assertions now pass."
+  ],
+  "blocking_issues_remaining":[],
+  "automated_checks":996,
+  "automated_failures":0,
+  "embedded_images_pixel_verified":15
+}

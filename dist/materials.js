@@ -1,4 +1,5 @@
 export const materials = [
+ {"id":"f3-bi-jun-2027-unit10","level":"Form 3","subject":"BI","month":6,"title":"2027 English · Unit 10 · Complete Practice PDF","file":"f3-bi-unit10-june-2027.pdf","type":"pdf","original":"Form_3_English_June_2027_Unit_10.pdf","detail":"June 2027 · Unit 10 That's Entertainment · 33 pages (25 student pages) · Reading, Grammar, 40 vocabulary items, 1 email, 1 essay and answers · No Listening"},
  {"id":"y6-bi-dec-2026-coconut-island","level":"Year 6","subject":"BI","month":12,"title":"2026 Coconut Island · 椰子岛英文冒险 · 8项任务","file":"coconut-island-2026-12-09.html?v=4","type":"html","original":"Coconut_Island_2026-12-09.html","detail":"90-minute English route · 47 illustrated pages · NEW: 28-minute evidence mystery + five-picture truth challenge · Maths retained as optional · Compressed images with loading/retry"},
  {"id": "y6-bi-dec-2026-chaos-bureau", "level": "Year 6", "subject": "BI", "month": 12, "title": "2026 Chaos Bureau · 疯狂小镇救援局 · 90分钟小组活动", "file": "chaos-bureau-2026-12-09.html", "type": "html", "original": "Chaos_Bureau_90_Minutes_2026-12-09.html", "detail": "9 December 2026 · 90 minutes · Teams of 3–4 · Illustrated observation, detective case, describe-and-draw, rescue plans and invention showcase · English + 中文指示"},
  {"id":"f3-bi-may-2027-unit9","level":"Form 3","subject":"BI","month":5,"title":"2027 English · Unit 9 · Complete Practice PDF","file":"f3-bi-unit9-may-2027-r4.pdf","type":"pdf","original":"Form_3_English_May_2027_Unit_9.pdf","detail":"May 2027 · Unit 9 High-Tech World · 55 pages · Reading, Grammar, 40 vocabulary items, 1 email, 1 essay, Listening questions, answers and scripts"},
@@ -56,6 +57,7 @@ export const materials = [
  {id:'f3-sc-jan-teacher',level:'Form 3',subject:'Science',month:1,title:'2027 Science · Chapter 1 · 教师完整版',file:'f3-science-chapter1-teacher.pdf',type:'pdf',original:'F3 C1 SC_教师完整版.pdf',detail:'Form 3 · Chapter 1 · Teacher’s complete edition'},
  {id:'f1-sc-jan-complete',level:'Form 1',subject:'Science',month:1,title:'2027 Science · Chapter 1 · Illustrated Notes & Exercises',file:'f1-science-chapter1-complete.pdf',type:'pdf',original:'Science F1 2027 — Chapter 1 Illustrated Notes & Exercises (English-BM).pdf',detail:'Form 1 · Illustrated notes & exercises · English–BM'}
 ];
+
 
 
 

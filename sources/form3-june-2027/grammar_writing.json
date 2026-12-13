@@ -1,0 +1,902 @@
+{
+  "grammar_notes": [
+    {
+      "unit": 10,
+      "asset_key": "reported_statements",
+      "title": "Reporting what someone said",
+      "form": "said (that) ... | told someone (that) ...",
+      "sections": [
+        {
+          "heading": "Say or tell?",
+          "rule": "Use told with a listener. Use said without a listener, or said to someone.",
+          "chinese": "told 后要有听话的人；said 后可直接接内容。",
+          "examples": [
+            {
+              "text": "Mia told me that the scene was difficult.",
+              "note": "Mia said that the scene was difficult."
+            }
+          ],
+          "scene": "A teenage reporter listens to an actor."
+        },
+        {
+          "heading": "Looking back",
+          "rule": "When reporting a past situation, usually shift the tense back.",
+          "chinese": "转述过去的情况时，时态通常向过去移一步。",
+          "examples": [
+            {
+              "text": "am/is → was; are → were; present simple → past simple; present continuous → past continuous; present perfect → past perfect; past simple → past perfect",
+              "note": ""
+            },
+            {
+              "text": "Ben: 'I have finished.'",
+              "note": "Ben said that he had finished."
+            }
+          ],
+          "scene": "A simple timeline links an earlier interview with a later report."
+        },
+        {
+          "heading": "Modals",
+          "rule": "will → would; can → could; may → might; must (past obligation) → had to",
+          "chinese": "过去的义务用 had to；不要把所有 must 都照样转换。",
+          "examples": [
+            {
+              "text": "'We must rehearse.'",
+              "note": "They said that they had to rehearse."
+            }
+          ],
+          "scene": "Performers check their rehearsal schedule."
+        },
+        {
+          "heading": "People, time and place",
+          "rule": "Change pronouns to match the speaker. Change time and place words when the viewpoint changes.",
+          "chinese": "按说话人调整代词；时间和地点改变时，也要调整相应词语。",
+          "examples": [
+            {
+              "text": "Mia, on Monday: 'I will sing here tomorrow.'",
+              "note": "Later, elsewhere: Mia said that she would sing there the next day."
+            }
+          ],
+          "scene": "An actor points to a stage on Monday; the reporter writes elsewhere later."
+        }
+      ],
+      "reminder": "Still-true statements may keep their tense. Past perfect, could, would and should usually stay unchanged. Read the context.",
+      "reminder_chinese": "现在仍然成立的事实可保留原时态；先看转述情境。"
+    },
+    {
+      "unit": 10,
+      "asset_key": "reported_questions",
+      "title": "Reporting questions",
+      "form": "asked + question word / if / whether + subject + verb",
+      "sections": [
+        {
+          "heading": "Keep the question word",
+          "rule": "Keep what, where, when, why, who or how. Put the subject before the verb.",
+          "chinese": "保留疑问词，后面用主语在前、动词在后的语序。",
+          "examples": [
+            {
+              "text": "'Where is the stage?'",
+              "note": "She asked where the stage was."
+            }
+          ],
+          "scene": "A visitor asks a reporter for directions to the stage."
+        },
+        {
+          "heading": "Yes or no?",
+          "rule": "Use if or whether when there is no question word. Both are possible here.",
+          "chinese": "一般疑问句用 if 或 whether 引导。",
+          "examples": [
+            {
+              "text": "'Can you sing?'",
+              "note": "He asked me if I could sing."
+            },
+            {
+              "text": "'Have you rehearsed?'",
+              "note": "He asked whether I had rehearsed."
+            }
+          ],
+          "scene": "A director asks an audition candidate two questions."
+        },
+        {
+          "heading": "Remove do, does and did",
+          "rule": "Do not keep these question helpers. Change the main verb as needed.",
+          "chinese": "去掉疑问句中的 do、does、did，并调整主要动词。",
+          "examples": [
+            {
+              "text": "'What do you enjoy?'",
+              "note": "She asked me what I enjoyed."
+            },
+            {
+              "text": "'Why did you leave?'",
+              "note": "She asked me why I had left."
+            }
+          ],
+          "scene": "An interview notebook shows direct questions beside later reports."
+        },
+        {
+          "heading": "Check the whole report",
+          "rule": "Adjust pronouns, tense and time words to the context. End a reported question with a full stop.",
+          "chinese": "配合情境调整代词、时态和时间词；转述句以句号结束。",
+          "examples": [
+            {
+              "text": "'Will you return tomorrow?'",
+              "note": "He asked me if I would return the next day."
+            }
+          ],
+          "scene": "A reporter completes a clear sentence in a notebook."
+        }
+      ],
+      "reminder": "Write where the stage was, not where was the stage. A reported question uses statement word order.",
+      "reminder_chinese": "转述疑问句不再把动词放在主语前面。"
+    },
+    {
+      "unit": 10,
+      "asset_key": "reported_commands_requests",
+      "title": "Reporting instructions and requests",
+      "form": "told / asked + someone + (not) to + base verb",
+      "sections": [
+        {
+          "heading": "An instruction",
+          "rule": "Use told someone to + base verb to report an instruction.",
+          "chinese": "转述指示：told + 某人 + to + 动词原形。",
+          "examples": [
+            {
+              "text": "'Wait beside the stage,' the director told us.",
+              "note": "The director told us to wait beside the stage."
+            }
+          ],
+          "scene": "A director shows performers where to wait."
+        },
+        {
+          "heading": "A negative instruction",
+          "rule": "Put not before to. Do not keep don't in the reported instruction.",
+          "chinese": "否定指示用 not to，不保留 don't。",
+          "examples": [
+            {
+              "text": "'Don't touch the lights,' the guide told me.",
+              "note": "The guide told me not to touch the lights."
+            }
+          ],
+          "scene": "A guide politely keeps a visitor away from stage lighting."
+        },
+        {
+          "heading": "A polite request",
+          "rule": "Use asked someone to + base verb. Please and polite question forms need not remain.",
+          "chinese": "转述请求用 asked + 某人 + to + 动词原形。",
+          "examples": [
+            {
+              "text": "'Could you hold my script, please?' Mia asked Ben.",
+              "note": "Mia asked Ben to hold her script."
+            }
+          ],
+          "scene": "An actor politely asks a friend to hold a script."
+        },
+        {
+          "heading": "Who does what?",
+          "rule": "Include the person receiving the instruction. Change me, us and possessives to keep the meaning.",
+          "chinese": "写明接受指示的人，并按原意调整代词和物主代词。",
+          "examples": [
+            {
+              "text": "'Bring me your ticket,' the usher told Leo.",
+              "note": "The usher told Leo to bring her his ticket."
+            }
+          ],
+          "scene": "A female usher asks a boy named Leo to show his ticket."
+        }
+      ],
+      "reminder": "An order asks someone to act. A reported yes/no question asks whether something is true.",
+      "reminder_chinese": "分清要求别人行动的请求，和询问情况的疑问句。"
+    }
+  ],
+  "grammar_practice": [
+    {
+      "number": 1,
+      "cluster": "reported_statements",
+      "kind": "choice",
+      "prompt": "Choose the correct word: The director (said / told) the reporters that the final scene had taken three days to film.",
+      "answer": "told",
+      "reason": "The listener, the reporters, follows the reporting verb directly. Use told someone that; said would require to before the listener.",
+      "answer_lines": 0
+    },
+    {
+      "number": 2,
+      "cluster": "reported_statements",
+      "kind": "blank",
+      "prompt": "Last Monday, Hana said, 'I am working on the costumes.' Report this completed period of work: Hana said that she ____________________ on the costumes.",
+      "answer": "was working",
+      "reason": "Present continuous am working changes to past continuous was working when reporting Hana's earlier situation.",
+      "answer_lines": 0
+    },
+    {
+      "number": 3,
+      "cluster": "reported_statements",
+      "kind": "blank",
+      "prompt": "The producer said, 'We have chosen the cast.' Use backshift: The producer said that they ____________________ the cast.",
+      "answer": "had chosen",
+      "reason": "Present perfect have chosen becomes past perfect had chosen in this backshift exercise.",
+      "answer_lines": 0
+    },
+    {
+      "number": 4,
+      "cluster": "reported_statements",
+      "kind": "blank",
+      "prompt": "'I can play the drums,' Amir said. Use backshift:\nAmir said that he ____________________ the drums.",
+      "answer": "could play",
+      "reason": "Can changes to could. The base verb play remains unchanged.",
+      "answer_lines": 0
+    },
+    {
+      "number": 5,
+      "cluster": "reported_statements",
+      "kind": "blank",
+      "prompt": "Yesterday, the actor said, 'I will return next week.' Report his promise: The actor said that he ____________________ the following week.",
+      "answer": "would return",
+      "reason": "Will becomes would in the past report of the promise. Next week is reported as the following week.",
+      "answer_lines": 0
+    },
+    {
+      "number": 6,
+      "cluster": "reported_statements",
+      "kind": "blank",
+      "prompt": "Before last month's show, we said, 'We must attend every rehearsal.' Report that past obligation: We said that we ____________________ every rehearsal.",
+      "answer": "had to attend",
+      "reason": "Must expresses an obligation during a past rehearsal period, so use had to attend. This is not must expressing a present deduction or a prohibition.",
+      "answer_lines": 0
+    },
+    {
+      "number": 7,
+      "cluster": "reported_statements",
+      "kind": "blank",
+      "prompt": "Mina said in the studio on Tuesday, 'My script is here.' Use backshift when reporting from home on Wednesday: Mina said that ____________________ script was ____________________.",
+      "answer": "her; there",
+      "reason": "My refers to Mina, so it becomes her. The reporter is now away from the studio, so here becomes there.",
+      "answer_lines": 0
+    },
+    {
+      "number": 8,
+      "cluster": "reported_statements",
+      "kind": "rewrite",
+      "prompt": "On Monday, Sara told Ben, 'I will lend you my costume tomorrow.' Report this on Friday. Begin: Sara told Ben that ...",
+      "answer": "Sara told Ben that she would lend him her costume the next day.",
+      "reason": "I/my refer to Sara and you refers to Ben. Will becomes would, and tomorrow means the day after Monday. Accept the following day or on Tuesday instead of the next day.",
+      "accepted_answers": [
+        "Sara told Ben that she would lend him her costume the following day.",
+        "Sara told Ben that she would lend him her costume on Tuesday."
+      ],
+      "answer_lines": 2
+    },
+    {
+      "number": 9,
+      "cluster": "reported_questions",
+      "kind": "choice",
+      "prompt": "Use backshift. Choose the correct report of 'Where is the rehearsal?': She asked (where was the rehearsal / where the rehearsal was / where the rehearsal is).",
+      "answer": "where the rehearsal was",
+      "reason": "A reported question places the subject before the verb. The exercise requests backshift, so is becomes was; direct-question inversion is not retained.",
+      "answer_lines": 0
+    },
+    {
+      "number": 10,
+      "cluster": "reported_questions",
+      "kind": "blank",
+      "prompt": "'Have you seen this series?' Leo asked me. Complete the backshifted report: Leo asked me ____________________ I had seen that series.",
+      "answer": "if / whether",
+      "reason": "This is a yes/no question, so either if or whether correctly introduces the reported question.",
+      "accepted_answers": [
+        "if",
+        "whether"
+      ],
+      "answer_lines": 0
+    },
+    {
+      "number": 11,
+      "cluster": "reported_questions",
+      "kind": "blank",
+      "prompt": "'What are the actors doing?' the reporter asked. Use backshift: The reporter asked what the actors ____________________.",
+      "answer": "were doing",
+      "reason": "Are doing changes to were doing. The actors remains before the verb in the reported clause.",
+      "answer_lines": 0
+    },
+    {
+      "number": 12,
+      "cluster": "reported_questions",
+      "kind": "blank",
+      "prompt": "'Why did you leave early?' Maya asked Tom. Use backshift: Maya asked Tom why he ____________________ early.",
+      "answer": "had left",
+      "reason": "The direct question's did leave is past simple. Remove did and use past perfect had left for this backshifted report.",
+      "answer_lines": 0
+    },
+    {
+      "number": 13,
+      "cluster": "reported_questions",
+      "kind": "blank",
+      "prompt": "'Which character do you admire?' I asked Lina. Use backshift: I asked Lina which character she ____________________.",
+      "answer": "admired",
+      "reason": "Remove the question helper do. The present simple main verb admire becomes the past simple admired.",
+      "answer_lines": 0
+    },
+    {
+      "number": 14,
+      "cluster": "reported_questions",
+      "kind": "rewrite",
+      "prompt": "On Monday, the host asked Dan, 'Will you perform tomorrow?' Report the question on Friday, using if. Begin: The host asked Dan ...",
+      "answer": "The host asked Dan if he would perform the next day.",
+      "reason": "Use if for the yes/no question and statement word order he would perform. Accept the following day or on Tuesday for tomorrow.",
+      "accepted_answers": [
+        "The host asked Dan if he would perform the following day.",
+        "The host asked Dan if he would perform on Tuesday."
+      ],
+      "answer_lines": 2
+    },
+    {
+      "number": 15,
+      "cluster": "reported_questions",
+      "kind": "choice",
+      "prompt": "Choose the correct backshifted report of 'Can you hear the music?': Jon asked me if (could I hear / I could hear / did I hear) the music.",
+      "answer": "I could hear",
+      "reason": "Can becomes could, but the reported clause uses subject-verb order I could hear. Did I hear changes both the structure and the meaning.",
+      "answer_lines": 0
+    },
+    {
+      "number": 16,
+      "cluster": "reported_questions",
+      "kind": "rewrite",
+      "prompt": "At an interview, Ella asked her brother Sam, 'How do you learn your lines?' Report the question using backshift. Begin: Ella asked Sam ...",
+      "answer": "Ella asked Sam how he learnt his lines.",
+      "reason": "Remove do; change learn to learnt or learned. You and your refer to Sam, so use he and his. A reported question ends with a full stop.",
+      "accepted_answers": [
+        "Ella asked Sam how he learned his lines."
+      ],
+      "answer_lines": 2
+    },
+    {
+      "number": 17,
+      "cluster": "reported_commands_requests",
+      "kind": "blank",
+      "prompt": "'Place your bags under the seats,' the usher told us. Complete: The usher told us ____________________ our bags under the seats.",
+      "answer": "to place",
+      "reason": "A reported instruction uses told + listener + to + base verb. Your becomes our because the usher addressed us.",
+      "answer_lines": 0
+    },
+    {
+      "number": 18,
+      "cluster": "reported_commands_requests",
+      "kind": "blank",
+      "prompt": "'Don't photograph the rehearsal,' the director told the visitors. Complete: The director told the visitors ____________________ the rehearsal.",
+      "answer": "not to photograph",
+      "reason": "For a negative instruction, put not before to and use the base verb photograph. Do not retain don't.",
+      "answer_lines": 0
+    },
+    {
+      "number": 19,
+      "cluster": "reported_commands_requests",
+      "kind": "choice",
+      "prompt": "Nora politely requested help: 'Please carry this box for me, Amir.' Choose the best report: Nora (asked / said) Amir to carry the box for her.",
+      "answer": "asked",
+      "reason": "The sentence reports a polite request, so asked someone to is appropriate. Said someone to is not a valid reporting pattern.",
+      "answer_lines": 0
+    },
+    {
+      "number": 20,
+      "cluster": "reported_commands_requests",
+      "kind": "rewrite",
+      "prompt": "'Please show me your ticket,' the female usher asked Leo. Report her request. Begin: The usher asked Leo ...",
+      "answer": "The usher asked Leo to show her his ticket.",
+      "reason": "Use asked Leo to show. Me refers to the female usher, so use her; your refers to Leo, so use his.",
+      "answer_lines": 2
+    },
+    {
+      "number": 21,
+      "cluster": "reported_commands_requests",
+      "kind": "blank",
+      "prompt": "'Don't reveal our ending,' the actors told the reviewer. Complete: The actors told the reviewer ____________________ their ending.",
+      "answer": "not to reveal",
+      "reason": "Don't reveal becomes not to reveal. Our refers to the actors, so their is used in the report.",
+      "answer_lines": 0
+    },
+    {
+      "number": 22,
+      "cluster": "reported_commands_requests",
+      "kind": "rewrite",
+      "prompt": "'Could you lower the volume, please?' Mia asked her brother. Report this as a request, not a question about ability. Begin: Mia asked her brother ...",
+      "answer": "Mia asked her brother to lower the volume.",
+      "reason": "The polite question functions as a request for action. Report it with asked someone to, not asked if someone could when the task specifically requires a request.",
+      "answer_lines": 2
+    },
+    {
+      "number": 23,
+      "cluster": "reported_commands_requests",
+      "kind": "blank",
+      "prompt": "Correct only the reporting phrase: The stage manager told the dancers don't to run. The stage manager told the dancers ____________________ run.",
+      "answer": "not to",
+      "reason": "The negative infinitive is not to. Don't to is not a grammatical reporting phrase.",
+      "answer_lines": 0
+    },
+    {
+      "number": 24,
+      "cluster": "reported_commands_requests",
+      "kind": "rewrite",
+      "prompt": "'Don't tell me the ending, please,' Asha asked Ben.\nBegin: Asha asked Ben ...",
+      "answer": "Asha asked Ben not to tell her the ending.",
+      "reason": "The negative request uses asked Ben not to tell. Me refers to Asha, so it becomes her; please need not be repeated.",
+      "answer_lines": 2
+    }
+  ],
+  "vocabulary": [
+    {
+      "number": 1,
+      "week": 1,
+      "word": "cast",
+      "meaning": "全体演员",
+      "kind": "word",
+      "example": "The cast thanked the audience after the final scene.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 2,
+      "week": 1,
+      "word": "director",
+      "meaning": "导演",
+      "kind": "word",
+      "example": "The director asked the actors to try the scene again.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 3,
+      "week": 1,
+      "word": "producer",
+      "meaning": "制片人；制作人",
+      "kind": "word",
+      "example": "The producer arranged the budget for the film.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 4,
+      "week": 1,
+      "word": "scene",
+      "meaning": "场景；一场戏",
+      "kind": "word",
+      "example": "The opening scene takes place at a busy station.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 5,
+      "week": 1,
+      "word": "plot",
+      "meaning": "故事情节",
+      "kind": "word",
+      "example": "The plot follows two friends searching for a missing letter.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 6,
+      "week": 1,
+      "word": "character",
+      "meaning": "角色；人物",
+      "kind": "word",
+      "example": "My favourite character changes her mind after hearing the truth.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 7,
+      "week": 1,
+      "word": "dialogue",
+      "meaning": "对白；对话",
+      "kind": "word",
+      "example": "The dialogue sounds like a real conversation between friends.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 8,
+      "week": 1,
+      "word": "episode",
+      "meaning": "一集",
+      "kind": "word",
+      "example": "We watched one episode of the mystery series.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 9,
+      "week": 1,
+      "word": "documentary",
+      "meaning": "纪录片",
+      "kind": "word",
+      "example": "The documentary shows how musicians prepare for a concert.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 10,
+      "week": 1,
+      "word": "soundtrack",
+      "meaning": "电影或节目的配乐",
+      "kind": "word",
+      "example": "The quiet soundtrack made the empty house feel unsettling.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 11,
+      "week": 2,
+      "word": "audience",
+      "meaning": "观众；听众",
+      "kind": "word",
+      "example": "The audience stayed silent until the last note ended.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 12,
+      "week": 2,
+      "word": "performer",
+      "meaning": "表演者",
+      "kind": "word",
+      "example": "Each performer had a different skill to share.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 13,
+      "week": 2,
+      "word": "performance",
+      "meaning": "演出；表演",
+      "kind": "word",
+      "example": "The afternoon performance lasted forty minutes.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 14,
+      "week": 2,
+      "word": "rehearsal",
+      "meaning": "排练",
+      "kind": "word",
+      "example": "We practised the difficult scene during rehearsal.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 15,
+      "week": 2,
+      "word": "audition",
+      "meaning": "试演；试镜",
+      "kind": "word",
+      "example": "Lina prepared a short song for her audition.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 16,
+      "week": 2,
+      "word": "stage",
+      "meaning": "舞台",
+      "kind": "word",
+      "example": "The dancers waited beside the stage.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 17,
+      "week": 2,
+      "word": "costume",
+      "meaning": "戏服；表演服装",
+      "kind": "word",
+      "example": "I borrowed a jacket for my detective costume.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 18,
+      "week": 2,
+      "word": "script",
+      "meaning": "剧本",
+      "kind": "word",
+      "example": "The script tells us what each character says.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 19,
+      "week": 2,
+      "word": "musician",
+      "meaning": "音乐家；乐手",
+      "kind": "word",
+      "example": "A local musician taught us a simple rhythm.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 20,
+      "week": 2,
+      "word": "lyrics",
+      "meaning": "歌词",
+      "kind": "word",
+      "example": "The lyrics describe a journey home.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 21,
+      "week": 3,
+      "word": "comedy",
+      "meaning": "喜剧",
+      "kind": "word",
+      "example": "The comedy made us laugh at the characters' misunderstandings.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 22,
+      "week": 3,
+      "word": "thriller",
+      "meaning": "惊险片；惊险故事",
+      "kind": "word",
+      "example": "The thriller kept the missing character's location secret.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 23,
+      "week": 3,
+      "word": "review",
+      "meaning": "评论；影评",
+      "kind": "word",
+      "example": "Her review praised the acting but criticised the slow opening.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 24,
+      "week": 3,
+      "word": "admission",
+      "meaning": "入场；入场费",
+      "kind": "word",
+      "example": "Admission to the exhibition is included in the ticket.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 25,
+      "week": 3,
+      "word": "venue",
+      "meaning": "活动场地",
+      "kind": "word",
+      "example": "The organisers chose a small hall as the venue.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 26,
+      "week": 3,
+      "word": "box office",
+      "meaning": "售票处",
+      "kind": "phrase",
+      "example": "We collected our theatre tickets from the box office.",
+      "provenance": "Original selected entertainment vocabulary aligned with Unit10"
+    },
+    {
+      "number": 27,
+      "week": 3,
+      "word": "act out",
+      "meaning": "表演出来",
+      "kind": "phrasal verb",
+      "example": "The group will act out a scene from the story.",
+      "provenance": "Unit10 printed p128 phrasal-verb list; original teaching example",
+      "printed_page": 128
+    },
+    {
+      "number": 28,
+      "week": 3,
+      "word": "sell out",
+      "meaning": "售罄；卖光",
+      "kind": "phrasal verb",
+      "example": "Tickets for the evening show may sell out quickly.",
+      "provenance": "Unit10 printed p128 phrasal-verb list; original teaching example",
+      "printed_page": 128
+    },
+    {
+      "number": 29,
+      "week": 3,
+      "word": "turn away",
+      "meaning": "拒绝让某人进入",
+      "kind": "phrasal verb",
+      "example": "The full theatre had to turn away visitors without tickets.",
+      "provenance": "Unit10 printed p128 phrasal-verb list; original teaching example",
+      "printed_page": 128
+    },
+    {
+      "number": 30,
+      "week": 3,
+      "word": "give out",
+      "meaning": "分发",
+      "kind": "phrasal verb",
+      "example": "Volunteers will give out programmes at the door.",
+      "provenance": "Unit10 printed p128 phrasal-verb list; original teaching example",
+      "printed_page": 128
+    },
+    {
+      "number": 31,
+      "week": 4,
+      "word": "turn on",
+      "meaning": "打开电器",
+      "kind": "phrasal verb",
+      "example": "Please turn on the projector before the film begins.",
+      "provenance": "Unit10 printed p128 phrasal-verb list; original teaching example",
+      "printed_page": 128
+    },
+    {
+      "number": 32,
+      "week": 4,
+      "word": "turn off",
+      "meaning": "关掉电器",
+      "kind": "phrasal verb",
+      "example": "We turn off the stage lights after rehearsal.",
+      "provenance": "Unit10 printed p128 phrasal-verb list; original teaching example",
+      "printed_page": 128
+    },
+    {
+      "number": 33,
+      "week": 4,
+      "word": "turn up",
+      "meaning": "调高音量",
+      "kind": "phrasal verb",
+      "example": "Could you turn up the music a little?",
+      "provenance": "Unit10 printed p128 phrasal-verb list; original teaching example",
+      "printed_page": 128
+    },
+    {
+      "number": 34,
+      "week": 4,
+      "word": "turn down",
+      "meaning": "调低音量",
+      "kind": "phrasal verb",
+      "example": "Please turn down the speakers while we discuss the scene.",
+      "provenance": "Unit10 printed p128 phrasal-verb list; original teaching example",
+      "printed_page": 128
+    },
+    {
+      "number": 35,
+      "week": 4,
+      "word": "turn out",
+      "meaning": "结果是；原来是",
+      "kind": "phrasal verb",
+      "example": "The mysterious visitor turned out to be the hero's sister.",
+      "provenance": "Unit10 printed p128 phrasal-verb list; original teaching example",
+      "printed_page": 128
+    },
+    {
+      "number": 36,
+      "week": 4,
+      "word": "catch on",
+      "meaning": "变得流行",
+      "kind": "phrasal verb",
+      "example": "The dance began to catch on after students shared their videos.",
+      "provenance": "Unit10 printed p128 phrasal-verb list; original teaching example",
+      "printed_page": 128
+    },
+    {
+      "number": 37,
+      "week": 4,
+      "word": "grow out of",
+      "meaning": "长大后不再喜欢",
+      "kind": "phrasal verb",
+      "example": "I grew out of that cartoon, but my younger brother still enjoys it.",
+      "provenance": "Unit10 printed p128 phrasal-verb list; original teaching example",
+      "printed_page": 128
+    },
+    {
+      "number": 38,
+      "week": 4,
+      "word": "get something down",
+      "meaning": "把某事记下来",
+      "kind": "phrasal verb",
+      "example": "The reporter tried to get the actor's answer down before she forgot it.",
+      "provenance": "Unit10 printed p128 phrasal-verb list; original teaching example",
+      "printed_page": 128
+    },
+    {
+      "number": 39,
+      "week": 4,
+      "word": "break a leg",
+      "meaning": "祝演出成功",
+      "kind": "idiom",
+      "example": "Before Lina went on stage, we whispered, 'Break a leg!'",
+      "provenance": "taught supplementary idiom; not claimed as a compulsory textbook item"
+    },
+    {
+      "number": 40,
+      "week": 4,
+      "word": "steal the show",
+      "meaning": "抢尽风头；最出彩",
+      "kind": "idiom",
+      "example": "The youngest dancer stole the show with her confident performance.",
+      "provenance": "taught supplementary idiom; not claimed as a compulsory textbook item"
+    }
+  ],
+  "email": {
+    "number": 1,
+    "sender": "Nisha",
+    "title": "Choosing our Saturday activity",
+    "prompt": "I'm choosing between an outdoor movie and a comic workshop this Saturday. I enjoy stories, but I would also like to try something new. Which activity should I choose, and why? What should I bring? I'd love your advice!",
+    "instruction": "In about 80 words, write an email to Nisha.",
+    "incoming_greeting": "Hi,",
+    "incoming_signoff": "Nisha",
+    "model": "Hi Nisha,\n\nI'd choose the comic workshop because you could create a story instead of just watching one. You enjoy drawing, so learning how to arrange pictures and dialogue would help. You might meet other artists too.\n\nBring a pencil, an eraser and a notebook for ideas. Before Saturday, check whether the organisers provide paper and colouring materials. You could take an unfinished drawing to discuss with the instructor. I would love to see your finished comic!\n\nSee you,\nSam",
+    "model_word_count": 80,
+    "teaching_points": [
+      "Either activity is acceptable. Reward a clear choice, a relevant reason and practical advice about what to bring.",
+      "A student may imagine a friend's interests as long as the advice remains sensible and consistent with the incoming email.",
+      "Use a friendly greeting and left-aligned sign-off. This is one possible response, not the only acceptable answer."
+    ],
+    "unit": 10,
+    "genre": "informal email giving advice",
+    "curriculum_adaptation": "Original approximately 80-word email in the user's approved format; linked to Unit10 entertainment choices and giving reasons, rather than a reproduction of the textbook writing task."
+  },
+  "essays": [
+    {
+      "number": 2,
+      "title": "A Performance I Will Always Remember",
+      "prompt": "Your class is sharing memories of performances. Write an essay about a performance you remember. It may be a school show, a music performance or a magic show. You must use the notes below.",
+      "notes": [
+        "What kind of performance was it?",
+        "Where and when did it take place?",
+        "Who did you go with?",
+        "What made the performance memorable?",
+        "How did you feel, and why?"
+      ],
+      "model": "Last July, I watched a magic show at our school hall with my cousin, Aina. A former pupil had returned to perform for our arts evening.\n\nAt first, I expected familiar card tricks. However, the magician invited Aina onto the stage and borrowed her empty pencil case. After she closed it, a long ribbon appeared inside. She looked so surprised that the whole hall laughed with her.\n\nMy favourite moment came at the end. The magician explained how practising movements had helped him become confident. He encouraged us to be patient when learning anything new. I left feeling excited and hopeful because his advice applied to my guitar lessons too. I remembered that message even longer than the ribbon trick.",
+      "model_word_count": 120,
+      "teaching_points": [
+        "Accept any suitable performance and a real or imagined experience. Do not require celebrity knowledge, an expensive venue or an unusual event.",
+        "Develop all five guiding questions, using paragraphs and a clear sequence. Describe what made the experience memorable rather than listing activities alone.",
+        "Past simple is useful for the event. A meaningful reaction and explanation matter more than using reported speech merely to display the month's grammar."
+      ],
+      "checklist": [
+        "I have answered all five guiding questions.",
+        "I have described a memorable detail and explained my feelings.",
+        "I have used clear paragraphs and a sensible sequence.",
+        "I have checked my verb forms, spelling and punctuation."
+      ],
+      "unit": 10,
+      "genre": "guided personal recount",
+      "curriculum_adaptation": "Original approximately 120-word guided essay. It adapts Unit10 entertainment and narrative-sequencing aims to the user's approved bubble-map format."
+    }
+  ],
+  "metadata": {
+    "month": "June",
+    "year": 2027,
+    "units": [
+      10
+    ],
+    "expected_pdf_pages": 33,
+    "grammar_art_keys": [
+      "reported_statements",
+      "reported_questions",
+      "reported_commands_requests"
+    ],
+    "source_notes": "source_notes.json",
+    "provenance": "Original explanations, exercises and writing models aligned with Unit10 That's Entertainment, printed pages121–132, and the textbook reported-speech reference. The month is a custom pacing choice.",
+    "include_writing_planning_page": false,
+    "include_listening": false,
+    "grammar_practice_layout": {
+      "font": "TNR",
+      "font_size": 12.8,
+      "width": 507,
+      "inline_blank_leading": 32,
+      "other_leading": 18,
+      "questions_per_page": 8,
+      "first_baselines": [
+        114.8,
+        114.8,
+        114.8
+      ],
+      "last_content_baseline_limit": 778,
+      "minimum_inter_question_gap": 24,
+      "answer_line_spacing": 31
+    },
+    "builder_changes": [
+      "Use exactly three grammar note assets and three practice pages with eight questions each. Honour answer_lines on every question; do not apply the old May number-based special cases.",
+      "Print vocabulary words and Chinese meanings in four groups of ten. Do not display kind labels or PV/ID abbreviations.",
+      "Print the incoming email greeting and sign-off left-aligned inside its box. Use only the supplied one-sentence email instruction.",
+      "Print one five-question bubble map and a separate full page of ruled writing space. Do not print any standalone writing-planning section.",
+      "Do not load, render, link or create listening, transcripts or audio."
+    ]
+  },
+  "teacher_aid": {
+    "grammar_transformations_acceptance": "Backshift is explicitly requested for controlled items so still-true interpretations do not create competing keys. In open writing, accept grammatically valid non-backshifted reports when the context supports a still-true statement. Accept omission of that in statement rewrites, learnt/learned, and the listed next-day alternatives. Where if is specifically requested in Q14, assess that instruction; Q10 accepts if or whether.",
+    "grammar_coverage": "Statements: say/tell, tense backshift, can/will, past-obligation must, pronouns, time and place. Questions: WH, if/whether, statement order, removal of do/does/did and contextual shifts. Commands/requests: object + (not) to, request meaning, pronoun reference. Three notes introduce every tested construction.",
+    "vocabulary_classification": "The forty entries include twelve phrasal verbs and two taught supplementary idioms. Classification is internal only. Selected meanings match the entertainment context; other dictionary senses are not excluded.",
+    "source_links": [
+      "https://online.anyflip.com/kdisn/llop/files/basic-html/page126.html",
+      "https://online.anyflip.com/kdisn/llop/files/basic-html/page129.html",
+      "https://online.anyflip.com/kdisn/llop/files/basic-html/page130.html",
+      "https://online.anyflip.com/kdisn/llop/files/basic-html/page171.html",
+      "https://online.anyflip.com/kdisn/llop/files/basic-html/page172.html",
+      "https://dictionary.cambridge.org/dictionary/english/break-a-leg",
+      "https://dictionary.cambridge.org/dictionary/english/steal-the-show-scene"
+    ],
+    "word_count_method": "Whitespace-separated words; contractions and hyphenated words count as one. Email count includes greeting and sign-off; essay count excludes the title.",
+    "scope_note": "This is original Form3 practice linked to the textbook unit, not an official UASA paper. Email and essay lengths follow the user's established booklet format. No listening component is included."
+  }
+}
