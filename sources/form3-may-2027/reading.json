@@ -148,7 +148,7 @@
       "options": [
         "The team should repeat its original trial more often before showing the robot.",
         "A successful result should be checked under a wider range of conditions.",
-        "An exhibition floor should be changed to match the surface used for testing."
+        "After fixing a fault, one successful classroom trial should be enough to confirm the repair."
       ],
       "answer": "B",
       "reason": "The robot worked on plain tiles but failed on a patterned floor. Testing more conditions exposed a problem that repeating the same classroom trial could miss."
@@ -224,11 +224,11 @@
       "question": "Why are pupils asked to keep their receipts?",
       "options": [
         "To confirm that the scanner accepted a book when they returned it.",
-        "To check that newly borrowed books have been removed from their accounts.",
-        "To help staff investigate a possible error in a borrowing record."
+        "To request extra borrowing time for a book still listed on their accounts.",
+        "To help resolve a problem when a returned book is still listed as on loan."
       ],
       "answer": "C",
-      "reason": "The receipt helps staff check an item that is still shown on an account after being returned. Returns continue at the desk, and the receipt is not permission to borrow."
+      "reason": "The receipt helps staff investigate a book that is still shown as on loan after it has been returned. Returns are handled at the desk, not by the scanner. The notice concerns checking a completed return, not extending the loan period."
     },
     {
       "number": 11,
@@ -370,7 +370,10 @@
         "number": 26,
         "prompt": "Features indicating which way a person should move",
         "answer": "raised arrows",
-        "reason": "Raised arrows showed travel direction; textures identified entrances and stairways."
+        "reason": "Raised arrows showed travel direction; textures identified entrances and stairways.",
+        "alternatives": [
+          "arrows"
+        ]
       },
       {
         "number": 27,
@@ -438,7 +441,7 @@
       {
         "number": 33,
         "kind": "question",
-        "prompt": "Where could spectators see the teams' changing totals?",
+        "prompt": "Where was the screen showing the changing scores positioned?",
         "answer": "near the entrance",
         "reason": "The large scoreboard screen was near the entrance."
       },
@@ -541,7 +544,7 @@
         },
         {
           "letter": "B",
-          "text": "I chose the version that received the most votes and sent it on without making any changes."
+          "text": "Because they liked the original colours, I concluded that the first cover expressed our topic more clearly."
         },
         {
           "letter": "C",
@@ -565,7 +568,7 @@
         },
         {
           "letter": "H",
-          "text": "Her explanation persuaded me to abandon the topic and start with a completely different subject."
+          "text": "Mei was mainly worried that the pictures would suggest a different topic from the one our magazine covered."
         }
       ],
       "answers": [
@@ -577,12 +580,12 @@
         {
           "number": 44,
           "letter": "A",
-          "reason": "Mei likes the idea but worries about tiny details on a phone. A contrasts viewing conditions with subject choice; the writer then recognises having viewed the image at full size. H wrongly changes the subject."
+          "reason": "Mei likes the idea but worries about tiny details on a phone. A contrasts viewing conditions with subject choice. H wrongly treats her concern as a misleading topic, rather than details being hard to see at a small size."
         },
         {
           "number": 45,
           "letter": "D",
-          "reason": "The classmates are asked what they notice and understand, not which image they prefer. D explains this method. B introduces an unsupported vote and says the chosen version was sent unchanged, contradicting the next paragraph, where the writer combines elements from both designs."
+          "reason": "The classmates are asked what they notice and understand, not which cover they prefer. D explains this aim. B confuses liking the original colours with understanding the topic more clearly; their answers support the simpler design."
         },
         {
           "number": 46,
@@ -642,7 +645,7 @@
         },
         {
           "letter": "H",
-          "text": "The group decided to replace the daily hand count and use the program on all the bottles."
+          "text": "Instead, they treated the tests as a reason to improve the original method rather than look for a different task."
         }
       ],
       "answers": [
@@ -664,12 +667,12 @@
         {
           "number": 52,
           "letter": "B",
-          "reason": "Preparing a clearer photograph takes longer than hand counting. B introduces the need to assess total time, developed in the next two sentences. H claims a decision to replace hand counting that contradicts the final paragraph."
+          "reason": "Preparing a clearer photograph takes longer than hand counting. B introduces the need to assess total time, developed in the next two sentences."
         },
         {
           "number": 53,
           "letter": "D",
-          "reason": "The writer expects outright rejection, but the members propose a smaller, fixed collection instead. D explains that response and links the evidence from failed trials to a better-matched task."
+          "reason": "The writer expects outright rejection, but the members propose a smaller, fixed collection instead. D links the failed trials to a better-matched task. H keeps the original task, whereas the following sentences specify a different use."
         },
         {
           "number": 54,

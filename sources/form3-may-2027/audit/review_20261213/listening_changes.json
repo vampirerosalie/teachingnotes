@@ -1,0 +1,420 @@
+{
+  "status": "content_verified_staged_only",
+  "source": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\may2027\\listening.json",
+  "source_sha256": "188ad00dfead5f184e9d933c06f7ae475eb737509d993eb554d80ee10221a031",
+  "changes": [
+    {
+      "part": 3,
+      "number": 11,
+      "before": {
+        "number": 11,
+        "question": "What first convinced Ben that a handle would be useful?",
+        "options": [
+          "His grandfather wanted a brighter-looking bottle.",
+          "His grandfather had difficulty holding the bottle.",
+          "His grandfather needed a smaller bottle to carry."
+        ],
+        "answer": "B",
+        "reason": "Ben noticed his grandfather wrapping a cloth around the bottle to get a firmer hold. The bottle already held the amount of water he wanted; decoration had been Ben's earlier idea."
+      },
+      "after": {
+        "number": 11,
+        "question": "What did Ben see his grandfather do with the bottle?",
+        "options": [
+          "Support it with both hands while drinking from it.",
+          "Cover part of it to get a more secure grip.",
+          "Put it down before picking up his gardening bag."
+        ],
+        "answer": "B",
+        "reason": "Ben noticed his grandfather wrapping a cloth around the bottle to hold it more securely. The conversation does not describe him supporting it with both hands or putting it down to pick up his bag."
+      },
+      "audio_dialogue_changed": false
+    },
+    {
+      "part": 3,
+      "number": 13,
+      "before": {
+        "number": 13,
+        "question": "What made his grandfather's later feedback more useful?",
+        "options": [
+          "Trying the handle during his usual activities",
+          "Hearing about the work that had gone into the design",
+          "Comparing pictures of the different versions"
+        ],
+        "answer": "A",
+        "reason": "His grandfather first admired the project after seeing pictures of its stages. After using the handle in the garden, he identified a practical problem: it caught on the bag he carried."
+      },
+      "after": {
+        "number": 13,
+        "question": "Why did his grandfather's first comments tell Ben little about the handle's usefulness?",
+        "options": [
+          "He was mainly responding to the effort Ben had put into it.",
+          "He preferred to compare several finished versions before giving an opinion.",
+          "He was waiting for Ben to explain how the handle should be fitted."
+        ],
+        "answer": "A",
+        "reason": "Grandad initially admired the work Ben had shown him in the pictures. His praise concerned the effort involved and did not yet show how the handle performed in use."
+      },
+      "audio_dialogue_changed": false
+    },
+    {
+      "part": 3,
+      "number": 14,
+      "before": {
+        "number": 14,
+        "question": "Why will Ben alter just one feature in the next version?",
+        "options": [
+          "To shorten the wait for another printing session",
+          "To identify the effect of that particular change",
+          "To keep the design looking close to the first model"
+        ],
+        "answer": "B",
+        "reason": "Changing both the width and angle together would make it unclear which change improved comfort. Ben will change the angle alone so he can interpret the result."
+      },
+      "after": {
+        "number": 14,
+        "question": "Which plan does Ben finally choose for the next version?",
+        "options": [
+          "Adjust both its angle and its width.",
+          "Adjust its angle but keep the same width.",
+          "Adjust its width but keep the same angle."
+        ],
+        "answer": "B",
+        "reason": "Ben first wanted to change both features, but he finally decides to keep the width unchanged and alter the angle. A gives his earlier plan, while C reverses his final decision."
+      },
+      "audio_dialogue_changed": false
+    },
+    {
+      "part": 3,
+      "number": 15,
+      "before": {
+        "number": 15,
+        "question": "How does Ben now decide whether a design is successful?",
+        "options": [
+          "By considering how neat the finished object looks",
+          "By checking how quickly the object can be printed",
+          "By observing whether it helps the person using it"
+        ],
+        "answer": "C",
+        "reason": "Ben initially judged the handle by its appearance on screen. He now wants to see whether his grandfather finds it useful in everyday life, rather than judging its finish or printing speed."
+      },
+      "after": {
+        "number": 15,
+        "question": "According to Ben, which sign of success matters most to him now?",
+        "options": [
+          "His grandfather can put the handle on the bottle without help.",
+          "His grandfather can carry the bottle without the handle catching on his bag.",
+          "His grandfather chooses to use the handle during his everyday activities."
+        ],
+        "answer": "C",
+        "reason": "Ben says he is now most interested in whether Grandad reaches for the handle when going outside. This shows that Grandad chooses to use it in everyday life. The other options describe reasonable benefits, but they are not Ben's stated priority."
+      },
+      "audio_dialogue_changed": false
+    },
+    {
+      "part": 5,
+      "number": 25,
+      "before": {
+        "number": 25,
+        "prompt": "First action after noticing an unusual reading",
+        "answer": "check again",
+        "alternatives": [
+          "check them again",
+          "repeat the measurement",
+          "take another reading"
+        ],
+        "reason": "The teacher tells pupils to check again if a number is very different from previous readings. They should not delete it simply because it is unexpected."
+      },
+      "after": {
+        "number": 25,
+        "prompt": "Action after checking the sensor's position",
+        "answer": "take another reading",
+        "alternatives": [
+          "repeat the measurement",
+          "measure again",
+          "remeasure"
+        ],
+        "reason": "After checking that the sensor is correctly positioned, pupils take a fresh measurement."
+      },
+      "audio_dialogue_changed": false
+    },
+    {
+      "part": 1,
+      "number": 3,
+      "path": "part1.items[2].dialogue[1].text",
+      "before": {
+        "speaker": "Aisha",
+        "text": "Sara is building one. I thought of a robot arm, but our group would then have two very similar exhibits."
+      },
+      "after": {
+        "speaker": "Aisha",
+        "text": "Sara is building a bridge. I considered a robot arm, but another member of our group has already chosen that."
+      },
+      "audio_dialogue_changed": true,
+      "answer_unchanged": "C"
+    },
+    {
+      "part": 1,
+      "number": 5,
+      "before": {
+        "number": 5,
+        "question": "What will Aisha do with her photographs first?",
+        "options": [
+          "Make a backup",
+          "Edit the colours",
+          "Print the photographs"
+        ],
+        "answer": "A",
+        "reason": "Aisha wants to adjust the colours before printing, but first agrees to save a second copy of the original photographs on her external drive.",
+        "dialogue": [
+          {
+            "speaker": "Aisha",
+            "text": "I've chosen the photographs for our display. Shall I adjust the colours now?"
+          },
+          {
+            "speaker": "Ben",
+            "text": "Before changing anything, have you saved another copy of the originals?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "They're all in one folder on this computer. I was planning to print the best six once I'd edited them."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Keep that plan, but put a second copy on your external drive first. Then you can go back to the originals if you need to."
+          },
+          {
+            "speaker": "Aisha",
+            "text": "You're right. I'll do that before opening the editing program."
+          }
+        ]
+      },
+      "after": {
+        "number": 5,
+        "question": "What will Aisha do with her photographs next?",
+        "options": [
+          "Make a backup",
+          "Edit the colours",
+          "Print the photographs"
+        ],
+        "answer": "B",
+        "reason": "Aisha has already made a backup. She will next correct the colours in two photographs before printing all six.",
+        "dialogue": [
+          {
+            "speaker": "Aisha",
+            "text": "I've chosen six photographs for the display, and I've saved a second copy of the originals on my external drive."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Good. Are you sending them to the printer now?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "Not yet. In two of them, the grass looks grey instead of green."
+          },
+          {
+            "speaker": "Ben",
+            "text": "You could correct that in the editing program before making the printed copies."
+          },
+          {
+            "speaker": "Aisha",
+            "text": "I'll do that next. Then we can print all six together."
+          }
+        ]
+      },
+      "audio_dialogue_changed": true,
+      "answer_change": "A -> B",
+      "adopted_after_parent_confirmed_no_existing_may_audio": true
+    }
+  ],
+  "exact_changed_json_paths": [
+    ".part1.items[2].dialogue[1].text",
+    ".part1.items[4].question",
+    ".part1.items[4].answer",
+    ".part1.items[4].reason",
+    ".part1.items[4].dialogue[0].text",
+    ".part1.items[4].dialogue[1].text",
+    ".part1.items[4].dialogue[2].text",
+    ".part1.items[4].dialogue[3].text",
+    ".part1.items[4].dialogue[4].text",
+    ".part3.items[0].question",
+    ".part3.items[0].options[0]",
+    ".part3.items[0].options[1]",
+    ".part3.items[0].options[2]",
+    ".part3.items[0].reason",
+    ".part3.items[2].question",
+    ".part3.items[2].options[0]",
+    ".part3.items[2].options[1]",
+    ".part3.items[2].options[2]",
+    ".part3.items[2].reason",
+    ".part3.items[3].question",
+    ".part3.items[3].options[0]",
+    ".part3.items[3].options[1]",
+    ".part3.items[3].options[2]",
+    ".part3.items[3].reason",
+    ".part3.items[4].question",
+    ".part3.items[4].options[0]",
+    ".part3.items[4].options[1]",
+    ".part3.items[4].options[2]",
+    ".part3.items[4].reason",
+    ".part5.items[4].prompt",
+    ".part5.items[4].answer",
+    ".part5.items[4].alternatives[0]",
+    ".part5.items[4].alternatives[1]",
+    ".part5.items[4].alternatives[2]",
+    ".part5.items[4].reason"
+  ],
+  "script_evidence": {
+    "11": "Ben: But after watering the plants, he'd wrap a cloth round it to get a firmer hold.",
+    "13": "Ben: At first he just said it was clever. I'd shown him pictures of all the stages, and he was impressed by the work.",
+    "14": "Ben: So I'll keep the width as it is and alter the angle first.",
+    "15": "Ben: Now I'm more interested in whether Grandad reaches for it when he goes outside.",
+    "25": "Teacher: Make sure the sensor is in the right position and take another reading."
+  },
+  "primary_mcq_answer_letters_unchanged": false,
+  "only_mcq_answer_letter_change": "Part1 Q5: A -> B",
+  "part3_answer_letters": [
+    "B",
+    "C",
+    "A",
+    "B",
+    "C"
+  ],
+  "q12_and_all_other_items_unchanged": true,
+  "q25_all_accepted_answers_within_three_words": true,
+  "current_55_page_mapping": {
+    "part1_q3_q5": 31,
+    "part3_questions": 33,
+    "part5_q25": 35,
+    "part1_answers": 47,
+    "part3_answers": 48,
+    "part5_answers": 49,
+    "part1_q3_q5_script": 51,
+    "part3_script": 53,
+    "part5_script": 55
+  },
+  "part3_layout_measurement": {
+    "font": "Times New Roman",
+    "size": 12.5,
+    "leading": 17,
+    "question_heights": {
+      "11": 81,
+      "12": 81,
+      "13": 81,
+      "14": 81,
+      "15": 81
+    },
+    "start_top": 318,
+    "calculated_inter_question_gap": 15.75,
+    "master_minimum_gap": 12,
+    "fits_existing_master": true
+  },
+  "listening_answer_layout_measurement": [
+    {
+      "question_range": [
+        1,
+        9
+      ],
+      "last_text_box_bottom": 725,
+      "master_limit": 805,
+      "fits": true
+    },
+    {
+      "question_range": [
+        10,
+        18
+      ],
+      "last_text_box_bottom": 742,
+      "master_limit": 805,
+      "fits": true
+    },
+    {
+      "question_range": [
+        19,
+        25
+      ],
+      "last_text_box_bottom": 541,
+      "master_limit": 805,
+      "fits": true
+    }
+  ],
+  "audio_risk": "Primary staged file changes Part1 Q3 Aisha dialogue turn2 and all five Q5 dialogue turns. Part3 and Part5 scripts remain byte-for-byte unchanged. Parent confirmed no May MP3 in the current library or Drive search/folder; no audio generation in this revision.",
+  "optional_q5": {
+    "included_in_primary": true,
+    "variant": "listening_with_optional_q5.json",
+    "before": {
+      "number": 5,
+      "question": "What will Aisha do with her photographs first?",
+      "options": [
+        "Make a backup",
+        "Edit the colours",
+        "Print the photographs"
+      ],
+      "answer": "A",
+      "reason": "Aisha wants to adjust the colours before printing, but first agrees to save a second copy of the original photographs on her external drive.",
+      "dialogue": [
+        {
+          "speaker": "Aisha",
+          "text": "I've chosen the photographs for our display. Shall I adjust the colours now?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "Before changing anything, have you saved another copy of the originals?"
+        },
+        {
+          "speaker": "Aisha",
+          "text": "They're all in one folder on this computer. I was planning to print the best six once I'd edited them."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Keep that plan, but put a second copy on your external drive first. Then you can go back to the originals if you need to."
+        },
+        {
+          "speaker": "Aisha",
+          "text": "You're right. I'll do that before opening the editing program."
+        }
+      ]
+    },
+    "after": {
+      "number": 5,
+      "question": "What will Aisha do with her photographs next?",
+      "options": [
+        "Make a backup",
+        "Edit the colours",
+        "Print the photographs"
+      ],
+      "answer": "B",
+      "reason": "Aisha has already made a backup. She will next correct the colours in two photographs before printing all six.",
+      "dialogue": [
+        {
+          "speaker": "Aisha",
+          "text": "I've chosen six photographs for the display, and I've saved a second copy of the originals on my external drive."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Good. Are you sending them to the printer now?"
+        },
+        {
+          "speaker": "Aisha",
+          "text": "Not yet. In two of them, the grass looks grey instead of green."
+        },
+        {
+          "speaker": "Ben",
+          "text": "You could correct that in the editing program before making the printed copies."
+        },
+        {
+          "speaker": "Aisha",
+          "text": "I'll do that next. Then we can print all six together."
+        }
+      ]
+    },
+    "answer_change": "A -> B",
+    "approved_by_parent_after_audio_check": true,
+    "audio_risk": "Any future May audio must use the revised next-action Q5 script and answer B."
+  },
+  "limitations": [
+    "PDF not built or visually verified in this subtask.",
+    "Audio absence is parent-reported from current connected-source checks.",
+    "Review page numbers describe an older46-page version; question numbers are the matching keys."
+  ]
+}

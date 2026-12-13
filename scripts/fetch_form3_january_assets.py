@@ -14,8 +14,8 @@ import gdown
 ASSETS = (
     (
         "18bILPuX63NGkoKDYrSaCz_cnZ_Sx1Obe",
-        Path("dist/assets/materials/f3-bi-unit9-may-2027-r3.pdf"),
-        34757300,
+        Path("dist/assets/materials/f3-bi-unit9-may-2027-r4.pdf"),
+        37499806,
         b"%PDF-",
     ),
     (
@@ -110,7 +110,7 @@ for drive_id, destination, expected_size, signature in ASSETS:
                 if digest != "d1963935d5c073cb2b635524af8a28d04428c2d211549538361e584f7226b5e9":
                     raise RuntimeError("February PDF does not match the approved revision")
             verified_hashes = {
-                "18bILPuX63NGkoKDYrSaCz_cnZ_Sx1Obe": "5f20e10d50fc4f8a96799cf5d455305e763817f8cf48d9d5c57c85c850d37815",
+                "18bILPuX63NGkoKDYrSaCz_cnZ_Sx1Obe": "5a4a0f08782f68d1a409ba8a39d548a82cebe7d61d94eb8ff7ac4f330240b4df",
                 "12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1": "30d08b02e6c331561934823415c9abd197a278ba50c06305c73ed941a4bad2bf",
                 "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq": "d1363f938018a8e307e30d476ea40c1b691d32fcc5a375cc820c0cc03a4c5b2a",
                 "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt": "d889594c54db5efbbcbbb8286f5ad180171b1a77255840a79ea45ae13f55b3e0",
@@ -128,6 +128,7 @@ for drive_id, destination, expected_size, signature in ASSETS:
             if attempt == 3:
                 raise
             time.sleep(attempt * 2)
+
 
 
 

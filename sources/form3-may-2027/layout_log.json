@@ -237,7 +237,7 @@
     "top": 340.46,
     "w": 496.28,
     "h": 16,
-    "text": "C  An exhibition floor should be changed to match the surface used for testing."
+    "text": "C  After fixing a fault, one successful classroom trial should be enough to confirm the repair."
   },
   {
     "page": 4,
@@ -325,7 +325,7 @@
     "top": 685.46,
     "w": 496.28,
     "h": 16,
-    "text": "B  To check that newly borrowed books have been removed from their accounts."
+    "text": "B  To request extra borrowing time for a book still listed on their accounts."
   },
   {
     "page": 5,
@@ -333,7 +333,7 @@
     "top": 705.46,
     "w": 496.28,
     "h": 16,
-    "text": "C  To help staff investigate a possible error in a borrowing record."
+    "text": "C  To help resolve a problem when a returned book is still listed as on loan."
   },
   {
     "page": 6,
@@ -473,27 +473,11 @@
   },
   {
     "page": 7,
-    "x": 312,
-    "top": 562,
-    "w": 22,
-    "h": 17,
-    "text": "18"
-  },
-  {
-    "page": 7,
     "x": 49,
     "top": 592,
     "w": 22,
     "h": 17,
     "text": "14"
-  },
-  {
-    "page": 7,
-    "x": 312,
-    "top": 592,
-    "w": 22,
-    "h": 17,
-    "text": "19"
   },
   {
     "page": 7,
@@ -505,14 +489,6 @@
   },
   {
     "page": 7,
-    "x": 312,
-    "top": 622,
-    "w": 22,
-    "h": 17,
-    "text": "20"
-  },
-  {
-    "page": 7,
     "x": 49,
     "top": 652,
     "w": 22,
@@ -521,19 +497,43 @@
   },
   {
     "page": 7,
-    "x": 312,
-    "top": 652,
-    "w": 22,
-    "h": 17,
-    "text": "21"
-  },
-  {
-    "page": 7,
     "x": 49,
     "top": 682,
     "w": 22,
     "h": 17,
     "text": "17"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 562,
+    "w": 22,
+    "h": 17,
+    "text": "18"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 592,
+    "w": 22,
+    "h": 17,
+    "text": "19"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 622,
+    "w": 22,
+    "h": 17,
+    "text": "20"
+  },
+  {
+    "page": 7,
+    "x": 312,
+    "top": 652,
+    "w": 22,
+    "h": 17,
+    "text": "21"
   },
   {
     "page": 7,
@@ -877,7 +877,7 @@
     "top": 82,
     "w": 507,
     "h": 18,
-    "text": "33. Where could spectators see the teams' changing totals?"
+    "text": "33. Where was the screen showing the changing scores positioned?"
   },
   {
     "page": 11,
@@ -1101,7 +1101,7 @@
     "top": 124,
     "w": 456,
     "h": 36,
-    "text": "I chose the version that received the most votes and sent it on without making any changes."
+    "text": "Because they liked the original colours, I concluded that the first cover expressed our topic more clearly."
   },
   {
     "page": 13,
@@ -1197,7 +1197,7 @@
     "top": 418,
     "w": 456,
     "h": 36,
-    "text": "Her explanation persuaded me to abandon the topic and start with a completely different subject."
+    "text": "Mei was mainly worried that the pictures would suggest a different topic from the one our magazine covered."
   },
   {
     "page": 14,
@@ -1405,7 +1405,7 @@
     "top": 418,
     "w": 456,
     "h": 36,
-    "text": "The group decided to replace the daily hand count and use the program on all the bottles."
+    "text": "Instead, they treated the tests as a reason to improve the original method rather than look for a different task."
   },
   {
     "page": 22,
@@ -1426,161 +1426,161 @@
   {
     "page": 22,
     "x": 44,
-    "top": 121.04,
+    "top": 121.93,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "1. The library's tablets ____________________ (check) every Friday. Use the present simple passive."
   },
   {
     "page": 22,
     "x": 44,
-    "top": 213.13,
+    "top": 214.01,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "2. The first sample ____________________ (print) yesterday. Use the past simple passive."
   },
   {
     "page": 22,
     "x": 44,
-    "top": 273.22,
+    "top": 274.1,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "3. The new sensors ____________________ (deliver) next Monday. Use will in the passive."
   },
   {
     "page": 22,
     "x": 44,
-    "top": 333.31,
+    "top": 334.19,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "4. The files ____________________ (save) already. Use the present perfect passive."
   },
   {
     "page": 22,
     "x": 44,
-    "top": 393.39,
+    "top": 394.28,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "5. Complete with by or with: The school robot was built ____________________ a team of pupils."
   },
   {
     "page": 22,
     "x": 44,
-    "top": 453.48,
+    "top": 454.37,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "6. Complete with by or with: The dusty keys were cleaned ____________________ a small brush."
   },
   {
     "page": 22,
     "x": 44,
-    "top": 513.57,
+    "top": 514.46,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "7. The alarm sensors ____________________ (test) now. Use the present continuous passive."
   },
   {
     "page": 22,
     "x": 44,
-    "top": 573.66,
+    "top": 574.55,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "8. The app ____________________ (update) before I arrived. Use the past perfect passive."
   },
   {
     "page": 22,
     "x": 44,
-    "top": 633.75,
+    "top": 634.64,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "9. Correct the ONE wrong word: The best design was chose by the pupils."
   },
   {
     "page": 22,
     "x": 44,
-    "top": 720.04,
+    "top": 720.92,
     "w": 507,
-    "h": 30.8,
+    "h": 29.64,
     "text": "10. Correct the ONE wrong word. Use the present continuous passive: The new tablets are been checked now."
   },
   {
     "page": 23,
     "x": 44,
-    "top": 31.04,
+    "top": 31.92,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "11. All visitor photographs ____________________ (delete) after the project ends. Use must in the passive."
   },
   {
     "page": 23,
     "x": 44,
-    "top": 100.42,
+    "top": 101.3,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "12. Visitors should ____________________ (give) clear instructions. Use the passive."
   },
   {
     "page": 23,
     "x": 44,
-    "top": 137.79,
+    "top": 138.68,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "13. The repair is complete, and the printer is ready ____________________ (collect). Use a passive infinitive."
   },
   {
     "page": 23,
     "x": 44,
-    "top": 207.17,
+    "top": 208.06,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "14. Amir hopes ____________________ (select) for the robotics team. Use a passive infinitive."
   },
   {
     "page": 23,
     "x": 44,
-    "top": 244.55,
+    "top": 245.44,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "15. Mina dislikes ____________________ (interrupt) while she tests her program. Use a passive gerund."
   },
   {
     "page": 23,
     "x": 44,
-    "top": 313.93,
+    "top": 314.81,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "16. Lea enjoys ____________________ (ask) to test new apps. Use a passive gerund."
   },
   {
     "page": 23,
     "x": 44,
-    "top": 351.31,
+    "top": 352.19,
     "w": 507,
-    "h": 30.8,
+    "h": 29.64,
     "text": "17. Rewrite in the passive. Begin with The school website. Keep all the information.\nPupils update the school website every Friday."
   },
   {
     "page": 23,
     "x": 44,
-    "top": 463.88,
+    "top": 464.77,
     "w": 507,
-    "h": 30.8,
+    "h": 29.64,
     "text": "18. Rewrite in the passive. Begin with The broken scanner. Keep all the information.\nA technician repaired the broken scanner yesterday."
   },
   {
     "page": 23,
     "x": 44,
-    "top": 576.46,
+    "top": 577.35,
     "w": 507,
-    "h": 30.8,
+    "h": 29.64,
     "text": "19. Rewrite in the passive. Begin with The sensors. Keep all the information.\nThe team will have tested the sensors by Friday."
   },
   {
     "page": 23,
     "x": 44,
-    "top": 689.04,
+    "top": 689.93,
     "w": 507,
-    "h": 30.8,
+    "h": 29.64,
     "text": "20. Rewrite using enjoys being. Keep the meaning.\nSomeone asks Sara for help with computer problems, and she likes this."
   },
   {
@@ -1602,65 +1602,65 @@
   {
     "page": 24,
     "x": 44,
-    "top": 105.04,
+    "top": 105.92,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "21. According to the timetable, the coding workshop ____________________ (begin) at nine tomorrow. Use the present simple."
   },
   {
     "page": 24,
     "x": 44,
-    "top": 197.12,
+    "top": 198.01,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "22. ____________________ the workshop ____________________ (start) at nine tomorrow? Yes, it ____________________. Use the present simple."
   },
   {
     "page": 24,
     "x": 44,
-    "top": 289.21,
+    "top": 290.1,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "23. The technician has changed our appointment. We ____________________ (not / meet) her tomorrow. Use the present continuous for the arrangement."
   },
   {
     "page": 24,
     "x": 44,
-    "top": 381.3,
+    "top": 382.18,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "24. ____________________ you ____________________ (visit) the lab on Friday? Yes, I ____________________. Use the present continuous for the arranged visit."
   },
   {
     "page": 24,
     "x": 44,
-    "top": 473.38,
+    "top": 474.27,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "25. Perhaps the new app will reduce our waiting time. Rewrite using might."
   },
   {
     "page": 24,
     "x": 44,
-    "top": 559.67,
+    "top": 560.55,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "26. It is possible that the price will fall next month. Rewrite using could."
   },
   {
     "page": 24,
     "x": 44,
-    "top": 645.95,
+    "top": 646.84,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "27. Ask your partner to save a copy for you. Begin: Will you ... ? Include please."
   },
   {
     "page": 24,
     "x": 44,
-    "top": 732.24,
+    "top": 733.13,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "28. \"Give my tablet back, or I ____________________ (tell) the teacher!\" Use will. Is this a request for help, a promise to help, or a threatened consequence? ____________________"
   },
   {
@@ -1682,65 +1682,65 @@
   {
     "page": 25,
     "x": 44,
-    "top": 105.04,
+    "top": 105.92,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "29. At ten tomorrow, the technician will be repairing our printer, so we ____________________ (not / use) it then. Use the future continuous."
   },
   {
     "page": 25,
     "x": 44,
-    "top": 187.44,
+    "top": 188.32,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "30. ____________________ your team ____________________ (test) the robot at eleven tomorrow? No, we ____________________. Use the future continuous."
   },
   {
     "page": 25,
     "x": 44,
-    "top": 269.84,
+    "top": 270.73,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "31. By Friday afternoon, the team ____________________ (finish) all three models. Use the future perfect."
   },
   {
     "page": 25,
     "x": 44,
-    "top": 352.24,
+    "top": 353.12,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "32. ____________________ you ____________________ (save) all the files by five? Yes, I ____________________. Use the future perfect."
   },
   {
     "page": 25,
     "x": 44,
-    "top": 434.64,
+    "top": 435.52,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "33. I do not own a 3D printer. If I ____________________ (have) one, I ____________________ (make) a phone stand. Use the second conditional with would."
   },
   {
     "page": 25,
     "x": 44,
-    "top": 517.04,
+    "top": 517.92,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "34. Give advice to a friend: Back up your files before updating the app. Begin: If I were you, ..."
   },
   {
     "page": 25,
     "x": 44,
-    "top": 624.64,
+    "top": 625.52,
     "w": 507,
-    "h": 12.8,
+    "h": 11.64,
     "text": "35. The tablet has no keyboard, so I cannot type quickly. Rewrite using If + past simple and could."
   },
   {
     "page": 25,
     "x": 44,
-    "top": 732.24,
+    "top": 733.12,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "36. The app is expensive. If it ____________________ (be) cheaper, more pupils ____________________ (buy) it, but we cannot be sure. Use were and might."
   },
   {
@@ -1762,65 +1762,65 @@
   {
     "page": 26,
     "x": 44,
-    "top": 105.04,
+    "top": 105.92,
     "w": 507,
-    "h": 30.8,
+    "h": 29.64,
     "text": "37. If you do not charge the tablet, it will not work. Rewrite beginning with Unless. Keep the meaning."
   },
   {
     "page": 26,
     "x": 44,
-    "top": 210.58,
+    "top": 211.47,
     "w": 507,
-    "h": 30.8,
+    "h": 29.64,
     "text": "38. The intended meaning is: If you do not save the file, you will lose your work. Cross out the two extra words below: Unless you do not save the file, you will lose your work."
   },
   {
     "page": 26,
     "x": 44,
-    "top": 258.92,
+    "top": 259.81,
     "w": 507,
-    "h": 30.8,
+    "h": 29.64,
     "text": "39. This is a general rule: You press this key. The screen lights up. Join the sentences with When. Use the zero conditional."
   },
   {
     "page": 26,
     "x": 44,
-    "top": 364.47,
+    "top": 365.35,
     "w": 507,
-    "h": 30.8,
+    "h": 29.64,
     "text": "40. The team may finish early. If that happens, testing the model today is possible. Begin: If the team finishes early, ... Use could."
   },
   {
     "page": 26,
     "x": 44,
-    "top": 470.01,
+    "top": 470.9,
     "w": 507,
-    "h": 76.8,
+    "h": 75.64,
     "text": "41. Choose will or would. (a) Our grant application may succeed. If we get the grant, we ____________________ buy a printer. (b) We have no money for one. If we had enough money, we ____________________ buy a printer."
   },
   {
     "page": 26,
     "x": 44,
-    "top": 564.35,
+    "top": 565.24,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "42. I find the instructions confusing. If they ____________________ (be) clearer, I ____________________ (not / need) help. Use the second conditional with were and would."
   },
   {
     "page": 26,
     "x": 44,
-    "top": 626.7,
+    "top": 627.58,
     "w": 507,
-    "h": 30.8,
+    "h": 29.64,
     "text": "43. Leena will bring her laptop tomorrow. Write (a) a negative sentence using won't and (b) a question beginning with Will."
   },
   {
     "page": 26,
     "x": 44,
-    "top": 732.24,
+    "top": 733.12,
     "w": 507,
-    "h": 44.8,
+    "h": 43.64,
     "text": "44. ____________________ you going to upgrade your tablet this weekend? No, I ____________________. Complete the question and negative short answer."
   },
   {
@@ -1913,11 +1913,11 @@
   },
   {
     "page": 28,
-    "x": 231.5,
-    "top": 253.5,
-    "w": 132,
-    "h": 35.0,
-    "text": "A Useful Invention for Our School"
+    "x": 58.0,
+    "top": 359.25,
+    "w": 142,
+    "h": 17.5,
+    "text": "How would it work?"
   },
   {
     "page": 28,
@@ -1929,11 +1929,11 @@
   },
   {
     "page": 28,
-    "x": 58.0,
-    "top": 359.25,
-    "w": 142,
-    "h": 17.5,
-    "text": "How would it work?"
+    "x": 231.5,
+    "top": 253.5,
+    "w": 132,
+    "h": 35.0,
+    "text": "A Useful Invention for Our School"
   },
   {
     "page": 28,
@@ -1977,22 +1977,6 @@
   },
   {
     "page": 30,
-    "x": 219,
-    "top": 257,
-    "w": 151,
-    "h": 14,
-    "text": "Design a poster"
-  },
-  {
-    "page": 30,
-    "x": 390,
-    "top": 257,
-    "w": 151,
-    "h": 14,
-    "text": "Record a video"
-  },
-  {
-    "page": 30,
     "x": 43,
     "top": 283,
     "w": 161,
@@ -2001,11 +1985,27 @@
   },
   {
     "page": 30,
+    "x": 219,
+    "top": 257,
+    "w": 151,
+    "h": 14,
+    "text": "Design a poster"
+  },
+  {
+    "page": 30,
     "x": 214,
     "top": 283,
     "w": 161,
     "h": 16,
     "text": "B"
+  },
+  {
+    "page": 30,
+    "x": 390,
+    "top": 257,
+    "w": 151,
+    "h": 14,
+    "text": "Record a video"
   },
   {
     "page": 30,
@@ -2033,22 +2033,6 @@
   },
   {
     "page": 30,
-    "x": 219,
-    "top": 471,
-    "w": 151,
-    "h": 14,
-    "text": "A tablet"
-  },
-  {
-    "page": 30,
-    "x": 390,
-    "top": 471,
-    "w": 151,
-    "h": 14,
-    "text": "An e-reader"
-  },
-  {
-    "page": 30,
     "x": 43,
     "top": 497,
     "w": 161,
@@ -2057,11 +2041,27 @@
   },
   {
     "page": 30,
+    "x": 219,
+    "top": 471,
+    "w": 151,
+    "h": 14,
+    "text": "A tablet"
+  },
+  {
+    "page": 30,
     "x": 214,
     "top": 497,
     "w": 161,
     "h": 16,
     "text": "B"
+  },
+  {
+    "page": 30,
+    "x": 390,
+    "top": 471,
+    "w": 151,
+    "h": 14,
+    "text": "An e-reader"
   },
   {
     "page": 30,
@@ -2089,22 +2089,6 @@
   },
   {
     "page": 30,
-    "x": 219,
-    "top": 685,
-    "w": 151,
-    "h": 14,
-    "text": "On his laptop"
-  },
-  {
-    "page": 30,
-    "x": 390,
-    "top": 685,
-    "w": 151,
-    "h": 14,
-    "text": "On his phone"
-  },
-  {
-    "page": 30,
     "x": 43,
     "top": 711,
     "w": 161,
@@ -2113,11 +2097,27 @@
   },
   {
     "page": 30,
+    "x": 219,
+    "top": 685,
+    "w": 151,
+    "h": 14,
+    "text": "On his laptop"
+  },
+  {
+    "page": 30,
     "x": 214,
     "top": 711,
     "w": 161,
     "h": 16,
     "text": "B"
+  },
+  {
+    "page": 30,
+    "x": 390,
+    "top": 685,
+    "w": 151,
+    "h": 14,
+    "text": "On his phone"
   },
   {
     "page": 30,
@@ -2153,22 +2153,6 @@
   },
   {
     "page": 31,
-    "x": 219,
-    "top": 223,
-    "w": 151,
-    "h": 14,
-    "text": "A robot arm"
-  },
-  {
-    "page": 31,
-    "x": 390,
-    "top": 223,
-    "w": 151,
-    "h": 14,
-    "text": "Traffic lights"
-  },
-  {
-    "page": 31,
     "x": 43,
     "top": 249,
     "w": 161,
@@ -2177,11 +2161,27 @@
   },
   {
     "page": 31,
+    "x": 219,
+    "top": 223,
+    "w": 151,
+    "h": 14,
+    "text": "A robot arm"
+  },
+  {
+    "page": 31,
     "x": 214,
     "top": 249,
     "w": 161,
     "h": 16,
     "text": "B"
+  },
+  {
+    "page": 31,
+    "x": 390,
+    "top": 223,
+    "w": 151,
+    "h": 14,
+    "text": "Traffic lights"
   },
   {
     "page": 31,
@@ -2209,22 +2209,6 @@
   },
   {
     "page": 31,
-    "x": 219,
-    "top": 437,
-    "w": 151,
-    "h": 14,
-    "text": "A headset"
-  },
-  {
-    "page": 31,
-    "x": 390,
-    "top": 437,
-    "w": 151,
-    "h": 14,
-    "text": "A speaker"
-  },
-  {
-    "page": 31,
     "x": 43,
     "top": 463,
     "w": 161,
@@ -2233,11 +2217,27 @@
   },
   {
     "page": 31,
+    "x": 219,
+    "top": 437,
+    "w": 151,
+    "h": 14,
+    "text": "A headset"
+  },
+  {
+    "page": 31,
     "x": 214,
     "top": 463,
     "w": 161,
     "h": 16,
     "text": "B"
+  },
+  {
+    "page": 31,
+    "x": 390,
+    "top": 437,
+    "w": 151,
+    "h": 14,
+    "text": "A speaker"
   },
   {
     "page": 31,
@@ -2253,7 +2253,7 @@
     "top": 500,
     "w": 503,
     "h": 17,
-    "text": "5. What will Aisha do with her photographs first?"
+    "text": "5. What will Aisha do with her photographs next?"
   },
   {
     "page": 31,
@@ -2265,22 +2265,6 @@
   },
   {
     "page": 31,
-    "x": 219,
-    "top": 651,
-    "w": 151,
-    "h": 14,
-    "text": "Edit the colours"
-  },
-  {
-    "page": 31,
-    "x": 390,
-    "top": 651,
-    "w": 151,
-    "h": 14,
-    "text": "Print the photographs"
-  },
-  {
-    "page": 31,
     "x": 43,
     "top": 677,
     "w": 161,
@@ -2289,11 +2273,27 @@
   },
   {
     "page": 31,
+    "x": 219,
+    "top": 651,
+    "w": 151,
+    "h": 14,
+    "text": "Edit the colours"
+  },
+  {
+    "page": 31,
     "x": 214,
     "top": 677,
     "w": 161,
     "h": 16,
     "text": "B"
+  },
+  {
+    "page": 31,
+    "x": 390,
+    "top": 651,
+    "w": 151,
+    "h": 14,
+    "text": "Print the photographs"
   },
   {
     "page": 31,
@@ -2377,6 +2377,38 @@
   },
   {
     "page": 32,
+    "x": 44,
+    "top": 408,
+    "w": 115,
+    "h": 17,
+    "text": "7. Wednesday"
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 473,
+    "w": 115,
+    "h": 17,
+    "text": "8. Thursday"
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 538,
+    "w": 115,
+    "h": 17,
+    "text": "9. Friday"
+  },
+  {
+    "page": 32,
+    "x": 44,
+    "top": 603,
+    "w": 115,
+    "h": 17,
+    "text": "10. Saturday"
+  },
+  {
+    "page": 32,
     "x": 319,
     "top": 343,
     "w": 20,
@@ -2409,14 +2441,6 @@
   },
   {
     "page": 32,
-    "x": 44,
-    "top": 408,
-    "w": 115,
-    "h": 17,
-    "text": "7. Wednesday"
-  },
-  {
-    "page": 32,
     "x": 319,
     "top": 439,
     "w": 20,
@@ -2430,14 +2454,6 @@
     "w": 207,
     "h": 34,
     "text": "There was not enough equipment to share."
-  },
-  {
-    "page": 32,
-    "x": 44,
-    "top": 473,
-    "w": 115,
-    "h": 17,
-    "text": "8. Thursday"
   },
   {
     "page": 32,
@@ -2473,14 +2489,6 @@
   },
   {
     "page": 32,
-    "x": 44,
-    "top": 538,
-    "w": 115,
-    "h": 17,
-    "text": "9. Friday"
-  },
-  {
-    "page": 32,
     "x": 319,
     "top": 583,
     "w": 20,
@@ -2494,14 +2502,6 @@
     "w": 207,
     "h": 17,
     "text": "The text was difficult to read."
-  },
-  {
-    "page": 32,
-    "x": 44,
-    "top": 603,
-    "w": 115,
-    "h": 17,
-    "text": "10. Saturday"
   },
   {
     "page": 32,
@@ -2629,7 +2629,7 @@
     "top": 318,
     "w": 507,
     "h": 17,
-    "text": "11. What first convinced Ben that a handle would be useful?"
+    "text": "11. What did Ben see his grandfather do with the bottle?"
   },
   {
     "page": 33,
@@ -2645,7 +2645,7 @@
     "top": 342,
     "w": 468,
     "h": 17,
-    "text": "His grandfather wanted a brighter-looking bottle."
+    "text": "Support it with both hands while drinking from it."
   },
   {
     "page": 33,
@@ -2661,7 +2661,7 @@
     "top": 361,
     "w": 468,
     "h": 17,
-    "text": "His grandfather had difficulty holding the bottle."
+    "text": "Cover part of it to get a more secure grip."
   },
   {
     "page": 33,
@@ -2677,7 +2677,7 @@
     "top": 380,
     "w": 468,
     "h": 17,
-    "text": "His grandfather needed a smaller bottle to carry."
+    "text": "Put it down before picking up his gardening bag."
   },
   {
     "page": 33,
@@ -2741,7 +2741,7 @@
     "top": 511.5,
     "w": 507,
     "h": 17,
-    "text": "13. What made his grandfather's later feedback more useful?"
+    "text": "13. Why did his grandfather's first comments tell Ben little about the handle's usefulness?"
   },
   {
     "page": 33,
@@ -2757,7 +2757,7 @@
     "top": 535.5,
     "w": 468,
     "h": 17,
-    "text": "Trying the handle during his usual activities"
+    "text": "He was mainly responding to the effort Ben had put into it."
   },
   {
     "page": 33,
@@ -2773,7 +2773,7 @@
     "top": 554.5,
     "w": 468,
     "h": 17,
-    "text": "Hearing about the work that had gone into the design"
+    "text": "He preferred to compare several finished versions before giving an opinion."
   },
   {
     "page": 33,
@@ -2789,7 +2789,7 @@
     "top": 573.5,
     "w": 468,
     "h": 17,
-    "text": "Comparing pictures of the different versions"
+    "text": "He was waiting for Ben to explain how the handle should be fitted."
   },
   {
     "page": 33,
@@ -2797,7 +2797,7 @@
     "top": 608.25,
     "w": 507,
     "h": 17,
-    "text": "14. Why will Ben alter just one feature in the next version?"
+    "text": "14. Which plan does Ben finally choose for the next version?"
   },
   {
     "page": 33,
@@ -2813,7 +2813,7 @@
     "top": 632.25,
     "w": 468,
     "h": 17,
-    "text": "To shorten the wait for another printing session"
+    "text": "Adjust both its angle and its width."
   },
   {
     "page": 33,
@@ -2829,7 +2829,7 @@
     "top": 651.25,
     "w": 468,
     "h": 17,
-    "text": "To identify the effect of that particular change"
+    "text": "Adjust its angle but keep the same width."
   },
   {
     "page": 33,
@@ -2845,7 +2845,7 @@
     "top": 670.25,
     "w": 468,
     "h": 17,
-    "text": "To keep the design looking close to the first model"
+    "text": "Adjust its width but keep the same angle."
   },
   {
     "page": 33,
@@ -2853,7 +2853,7 @@
     "top": 705.0,
     "w": 507,
     "h": 17,
-    "text": "15. How does Ben now decide whether a design is successful?"
+    "text": "15. According to Ben, which sign of success matters most to him now?"
   },
   {
     "page": 33,
@@ -2869,7 +2869,7 @@
     "top": 729.0,
     "w": 468,
     "h": 17,
-    "text": "By considering how neat the finished object looks"
+    "text": "His grandfather can put the handle on the bottle without help."
   },
   {
     "page": 33,
@@ -2885,7 +2885,7 @@
     "top": 748.0,
     "w": 468,
     "h": 17,
-    "text": "By checking how quickly the object can be printed"
+    "text": "His grandfather can carry the bottle without the handle catching on his bag."
   },
   {
     "page": 33,
@@ -2901,7 +2901,7 @@
     "top": 767.0,
     "w": 468,
     "h": 17,
-    "text": "By observing whether it helps the person using it"
+    "text": "His grandfather chooses to use the handle during his everyday activities."
   },
   {
     "page": 34,
@@ -3149,7 +3149,7 @@
     "top": 556,
     "w": 194,
     "h": 36,
-    "text": "First action after noticing an unusual reading"
+    "text": "Action after checking the sensor's position"
   },
   {
     "page": 35,
@@ -3185,14 +3185,6 @@
   },
   {
     "page": 36,
-    "x": 303.64,
-    "top": 115,
-    "w": 248.64,
-    "h": 17,
-    "text": "Week 2"
-  },
-  {
-    "page": 36,
     "x": 49.0,
     "top": 146,
     "w": 17,
@@ -3210,30 +3202,6 @@
   {
     "page": 36,
     "x": 199.0,
-    "top": 146,
-    "w": 86.64,
-    "h": 11,
-    "text": "Meaning"
-  },
-  {
-    "page": 36,
-    "x": 309.64,
-    "top": 146,
-    "w": 17,
-    "h": 11,
-    "text": "No."
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 146,
-    "w": 109,
-    "h": 11,
-    "text": "English"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
     "top": 146,
     "w": 86.64,
     "h": 11,
@@ -3265,30 +3233,6 @@
   },
   {
     "page": 36,
-    "x": 309.64,
-    "top": 172.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "11"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 172.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "crash"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 172.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "（电脑或程序）崩溃"
-  },
-  {
-    "page": 36,
     "x": 49.0,
     "top": 199.15,
     "w": 17,
@@ -3310,30 +3254,6 @@
     "w": 86.64,
     "h": 10.7,
     "text": "小巧实用的装置"
-  },
-  {
-    "page": 36,
-    "x": 309.64,
-    "top": 199.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "12"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 199.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "develop"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 199.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "开发；研制"
   },
   {
     "page": 36,
@@ -3361,30 +3281,6 @@
   },
   {
     "page": 36,
-    "x": 309.64,
-    "top": 226.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "13"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 226.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "engineer"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 226.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "工程师"
-  },
-  {
-    "page": 36,
     "x": 49.0,
     "top": 253.15,
     "w": 17,
@@ -3406,30 +3302,6 @@
     "w": 86.64,
     "h": 10.7,
     "text": "平板电脑"
-  },
-  {
-    "page": 36,
-    "x": 309.64,
-    "top": 253.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "14"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 253.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "research"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 253.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "研究"
   },
   {
     "page": 36,
@@ -3457,30 +3329,6 @@
   },
   {
     "page": 36,
-    "x": 309.64,
-    "top": 280.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "15"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 280.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "experiment"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 280.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "做实验；试验"
-  },
-  {
-    "page": 36,
     "x": 49.0,
     "top": 307.15,
     "w": 17,
@@ -3502,30 +3350,6 @@
     "w": 86.64,
     "h": 10.7,
     "text": "微芯片"
-  },
-  {
-    "page": 36,
-    "x": 309.64,
-    "top": 307.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "16"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 307.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "progress"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 307.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "进展；进步"
   },
   {
     "page": 36,
@@ -3553,30 +3377,6 @@
   },
   {
     "page": 36,
-    "x": 309.64,
-    "top": 334.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "17"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 334.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "laboratory"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 334.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "实验室"
-  },
-  {
-    "page": 36,
     "x": 49.0,
     "top": 361.15,
     "w": 17,
@@ -3598,30 +3398,6 @@
     "w": 86.64,
     "h": 10.7,
     "text": "U盘"
-  },
-  {
-    "page": 36,
-    "x": 309.64,
-    "top": 361.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "18"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 361.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "surveillance"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 361.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "监视；监控"
   },
   {
     "page": 36,
@@ -3649,30 +3425,6 @@
   },
   {
     "page": 36,
-    "x": 309.64,
-    "top": 388.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "19"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 388.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "evidence"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 388.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "证据"
-  },
-  {
-    "page": 36,
     "x": 49.0,
     "top": 415.15,
     "w": 17,
@@ -3694,6 +3446,254 @@
     "w": 86.64,
     "h": 10.7,
     "text": "安装"
+  },
+  {
+    "page": 36,
+    "x": 303.64,
+    "top": 115,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 2"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 146,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 146,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 146,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 172.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "11"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 172.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "crash"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 172.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "（电脑或程序）崩溃"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 199.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "12"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 199.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "develop"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 199.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "开发；研制"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 226.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "13"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 226.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "engineer"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 226.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "工程师"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 253.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "14"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 253.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "research"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 253.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "研究"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 280.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "15"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 280.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "experiment"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 280.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "做实验；试验"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 307.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "16"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 307.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "progress"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 307.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "进展；进步"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 334.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "17"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 334.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "laboratory"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 334.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "实验室"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 361.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "18"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 361.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "surveillance"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 361.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "监视；监控"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 388.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "19"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 388.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "evidence"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 388.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "证据"
   },
   {
     "page": 36,
@@ -3729,14 +3729,6 @@
   },
   {
     "page": 36,
-    "x": 303.64,
-    "top": 448,
-    "w": 248.64,
-    "h": 17,
-    "text": "Week 4"
-  },
-  {
-    "page": 36,
     "x": 49.0,
     "top": 479,
     "w": 17,
@@ -3754,30 +3746,6 @@
   {
     "page": 36,
     "x": 199.0,
-    "top": 479,
-    "w": 86.64,
-    "h": 11,
-    "text": "Meaning"
-  },
-  {
-    "page": 36,
-    "x": 309.64,
-    "top": 479,
-    "w": 17,
-    "h": 11,
-    "text": "No."
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 479,
-    "w": 109,
-    "h": 11,
-    "text": "English"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
     "top": 479,
     "w": 86.64,
     "h": 11,
@@ -3809,30 +3777,6 @@
   },
   {
     "page": 36,
-    "x": 309.64,
-    "top": 505.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "31"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 505.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "log in"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 505.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "登录"
-  },
-  {
-    "page": 36,
     "x": 49.0,
     "top": 532.15,
     "w": 17,
@@ -3854,30 +3798,6 @@
     "w": 86.64,
     "h": 10.7,
     "text": "数据；资料"
-  },
-  {
-    "page": 36,
-    "x": 309.64,
-    "top": 532.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "32"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 532.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "set off"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 532.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "触发（警报）"
   },
   {
     "page": 36,
@@ -3905,30 +3825,6 @@
   },
   {
     "page": 36,
-    "x": 309.64,
-    "top": 559.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "33"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 559.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "put in"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 559.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "安装（设备）"
-  },
-  {
-    "page": 36,
     "x": 49.0,
     "top": 586.15,
     "w": 17,
@@ -3950,30 +3846,6 @@
     "w": 86.64,
     "h": 10.7,
     "text": "太阳能驱动的"
-  },
-  {
-    "page": 36,
-    "x": 309.64,
-    "top": 586.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "34"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 586.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "try out"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 586.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "试用；测试"
   },
   {
     "page": 36,
@@ -4001,38 +3873,6 @@
   },
   {
     "page": 36,
-    "x": 309.64,
-    "top": 613.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "35"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 613.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "back up"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 613.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "备份"
-  },
-  {
-    "page": 36,
-    "x": 199.0,
-    "top": 634.8,
-    "w": 86.64,
-    "h": 21.4,
-    "text": "耳麦；\n带麦克风的耳机"
-  },
-  {
-    "page": 36,
     "x": 49.0,
     "top": 640.15,
     "w": 17,
@@ -4049,27 +3889,11 @@
   },
   {
     "page": 36,
-    "x": 309.64,
-    "top": 640.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "36"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 640.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "plug in"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 640.15,
+    "x": 199.0,
+    "top": 634.8,
     "w": 86.64,
-    "h": 10.7,
-    "text": "接通电源；插上插头"
+    "h": 21.4,
+    "text": "耳麦；\n带麦克风的耳机"
   },
   {
     "page": 36,
@@ -4097,30 +3921,6 @@
   },
   {
     "page": 36,
-    "x": 309.64,
-    "top": 667.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "37"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 667.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "switch on"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 667.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "打开（电器）"
-  },
-  {
-    "page": 36,
     "x": 49.0,
     "top": 694.15,
     "w": 17,
@@ -4142,30 +3942,6 @@
     "w": 86.64,
     "h": 10.7,
     "text": "依靠；依赖"
-  },
-  {
-    "page": 36,
-    "x": 309.64,
-    "top": 694.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "38"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 694.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "shut down"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 694.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "关闭（电脑或系统）"
   },
   {
     "page": 36,
@@ -4193,38 +3969,6 @@
   },
   {
     "page": 36,
-    "x": 309.64,
-    "top": 721.15,
-    "w": 17,
-    "h": 10.7,
-    "text": "39"
-  },
-  {
-    "page": 36,
-    "x": 338.64,
-    "top": 721.15,
-    "w": 109,
-    "h": 10.7,
-    "text": "on the same wavelength"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 721.15,
-    "w": 86.64,
-    "h": 10.7,
-    "text": "想法一致；有共识"
-  },
-  {
-    "page": 36,
-    "x": 459.64,
-    "top": 742.8,
-    "w": 86.64,
-    "h": 21.4,
-    "text": "发生误会；\n理解有偏差"
-  },
-  {
-    "page": 36,
     "x": 49.0,
     "top": 748.15,
     "w": 17,
@@ -4249,6 +3993,254 @@
   },
   {
     "page": 36,
+    "x": 303.64,
+    "top": 448,
+    "w": 248.64,
+    "h": 17,
+    "text": "Week 4"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 479,
+    "w": 17,
+    "h": 11,
+    "text": "No."
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 479,
+    "w": 109,
+    "h": 11,
+    "text": "English"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 479,
+    "w": 86.64,
+    "h": 11,
+    "text": "Meaning"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 505.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "31"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 505.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "log in"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 505.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "登录"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 532.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "32"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 532.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "set off"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 532.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "触发（警报）"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 559.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "33"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 559.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "put in"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 559.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "安装（设备）"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 586.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "34"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 586.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "try out"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 586.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "试用；测试"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 613.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "35"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 613.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "back up"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 613.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "备份"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 640.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "36"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 640.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "plug in"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 640.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "接通电源；插上插头"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 667.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "37"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 667.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "switch on"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 667.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "打开（电器）"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 694.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "38"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 694.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "shut down"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 694.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "关闭（电脑或系统）"
+  },
+  {
+    "page": 36,
+    "x": 309.64,
+    "top": 721.15,
+    "w": 17,
+    "h": 10.7,
+    "text": "39"
+  },
+  {
+    "page": 36,
+    "x": 338.64,
+    "top": 721.15,
+    "w": 109,
+    "h": 10.7,
+    "text": "on the same wavelength"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 721.15,
+    "w": 86.64,
+    "h": 10.7,
+    "text": "想法一致；有共识"
+  },
+  {
+    "page": 36,
     "x": 309.64,
     "top": 748.15,
     "w": 17,
@@ -4262,6 +4254,14 @@
     "w": 109,
     "h": 10.7,
     "text": "get one's wires crossed"
+  },
+  {
+    "page": 36,
+    "x": 459.64,
+    "top": 742.8,
+    "w": 86.64,
+    "h": 21.4,
+    "text": "发生误会；\n理解有偏差"
   },
   {
     "page": 37,
@@ -4429,20 +4429,20 @@
     "top": 305,
     "w": 507,
     "h": 18,
-    "text": "10. C  To help staff investigate a possible error in a borrowing record."
+    "text": "10. C  To help resolve a problem when a returned book is still listed as on loan."
   },
   {
     "page": 38,
     "x": 56,
     "top": 329,
     "w": 495,
-    "h": 34,
-    "text": "The receipt helps staff check an item that is still shown on an account after being returned. Returns continue at the desk, and the receipt is not permission to borrow."
+    "h": 51,
+    "text": "The receipt helps staff investigate a book that is still shown as on loan after it has been returned. Returns are handled at the desk, not by the scanner. The notice concerns checking a completed return, not extending the loan period."
   },
   {
     "page": 38,
     "x": 44,
-    "top": 380,
+    "top": 397,
     "w": 507,
     "h": 36,
     "text": "11. A  One preserves the ability to make changes; the other supplies the printer with the finished layout."
@@ -4450,7 +4450,7 @@
   {
     "page": 38,
     "x": 56,
-    "top": 422,
+    "top": 439,
     "w": 495,
     "h": 34,
     "text": "The editable project is retained for future changes, while the PDF is supplied for printing. The project must remain available, and later changes are made there before a new PDF is exported."
@@ -4458,7 +4458,7 @@
   {
     "page": 38,
     "x": 44,
-    "top": 473,
+    "top": 490,
     "w": 507,
     "h": 18,
     "text": "12. B  A team with its own useful model, an identified weakness and a plan to investigate it."
@@ -4466,7 +4466,7 @@
   {
     "page": 38,
     "x": 56,
-    "top": 497,
+    "top": 514,
     "w": 495,
     "h": 34,
     "text": "The showcase accepts imperfect student-made models if teams explain a limitation and a future test. Bought models are excluded, and a high number of features does not replace that explanation."
@@ -4789,7 +4789,7 @@
     "top": 130,
     "w": 507,
     "h": 18,
-    "text": "26. raised arrows"
+    "text": "26. raised arrows / arrows"
   },
   {
     "page": 40,
@@ -4945,27 +4945,11 @@
   },
   {
     "page": 40,
-    "x": 298,
-    "top": 559,
-    "w": 240,
-    "h": 18,
-    "text": "49. C"
-  },
-  {
-    "page": 40,
     "x": 44,
     "top": 579,
     "w": 240,
     "h": 18,
     "text": "44. A"
-  },
-  {
-    "page": 40,
-    "x": 298,
-    "top": 579,
-    "w": 240,
-    "h": 18,
-    "text": "50. E"
   },
   {
     "page": 40,
@@ -4977,27 +4961,11 @@
   },
   {
     "page": 40,
-    "x": 298,
-    "top": 599,
-    "w": 240,
-    "h": 18,
-    "text": "51. A"
-  },
-  {
-    "page": 40,
     "x": 44,
     "top": 619,
     "w": 240,
     "h": 18,
     "text": "46. E"
-  },
-  {
-    "page": 40,
-    "x": 298,
-    "top": 619,
-    "w": 240,
-    "h": 18,
-    "text": "52. B"
   },
   {
     "page": 40,
@@ -5009,19 +4977,51 @@
   },
   {
     "page": 40,
-    "x": 298,
-    "top": 639,
-    "w": 240,
-    "h": 18,
-    "text": "53. D"
-  },
-  {
-    "page": 40,
     "x": 44,
     "top": 659,
     "w": 240,
     "h": 18,
     "text": "48. G"
+  },
+  {
+    "page": 40,
+    "x": 298,
+    "top": 559,
+    "w": 240,
+    "h": 18,
+    "text": "49. C"
+  },
+  {
+    "page": 40,
+    "x": 298,
+    "top": 579,
+    "w": 240,
+    "h": 18,
+    "text": "50. E"
+  },
+  {
+    "page": 40,
+    "x": 298,
+    "top": 599,
+    "w": 240,
+    "h": 18,
+    "text": "51. A"
+  },
+  {
+    "page": 40,
+    "x": 298,
+    "top": 619,
+    "w": 240,
+    "h": 18,
+    "text": "52. B"
+  },
+  {
+    "page": 40,
+    "x": 298,
+    "top": 639,
+    "w": 240,
+    "h": 18,
+    "text": "53. D"
   },
   {
     "page": 40,
@@ -5965,7 +5965,7 @@
     "top": 401,
     "w": 507,
     "h": 18,
-    "text": "5. A"
+    "text": "5. B"
   },
   {
     "page": 47,
@@ -5973,7 +5973,7 @@
     "top": 425,
     "w": 495,
     "h": 34,
-    "text": "Aisha wants to adjust the colours before printing, but first agrees to save a second copy of the original photographs on her external drive."
+    "text": "Aisha has already made a backup. She will next correct the colours in two photographs before printing all six."
   },
   {
     "page": 47,
@@ -6077,7 +6077,7 @@
     "top": 183,
     "w": 495,
     "h": 34,
-    "text": "Ben noticed his grandfather wrapping a cloth around the bottle to get a firmer hold. The bottle already held the amount of water he wanted; decoration had been Ben's earlier idea."
+    "text": "Ben noticed his grandfather wrapping a cloth around the bottle to hold it more securely. The conversation does not describe him supporting it with both hands or putting it down to pick up his bag."
   },
   {
     "page": 48,
@@ -6109,7 +6109,7 @@
     "top": 333,
     "w": 495,
     "h": 34,
-    "text": "His grandfather first admired the project after seeing pictures of its stages. After using the handle in the garden, he identified a practical problem: it caught on the bag he carried."
+    "text": "Grandad initially admired the work Ben had shown him in the pictures. His praise concerned the effort involved and did not yet show how the handle performed in use."
   },
   {
     "page": 48,
@@ -6125,7 +6125,7 @@
     "top": 408,
     "w": 495,
     "h": 34,
-    "text": "Changing both the width and angle together would make it unclear which change improved comfort. Ben will change the angle alone so he can interpret the result."
+    "text": "Ben first wanted to change both features, but he finally decides to keep the width unchanged and alter the angle. A gives his earlier plan, while C reverses his final decision."
   },
   {
     "page": 48,
@@ -6140,13 +6140,13 @@
     "x": 56,
     "top": 483,
     "w": 495,
-    "h": 34,
-    "text": "Ben initially judged the handle by its appearance on screen. He now wants to see whether his grandfather finds it useful in everyday life, rather than judging its finish or printing speed."
+    "h": 51,
+    "text": "Ben says he is now most interested in whether Grandad reaches for the handle when going outside. This shows that Grandad chooses to use it in everyday life. The other options describe reasonable benefits, but they are not Ben's stated priority."
   },
   {
     "page": 48,
     "x": 44,
-    "top": 534,
+    "top": 551,
     "w": 507,
     "h": 18,
     "text": "16. delivery / delivery robot"
@@ -6154,7 +6154,7 @@
   {
     "page": 48,
     "x": 56,
-    "top": 558,
+    "top": 575,
     "w": 495,
     "h": 34,
     "text": "Ben chooses the delivery category, in which a robot carries an object. The racing category is mentioned as another choice."
@@ -6162,7 +6162,7 @@
   {
     "page": 48,
     "x": 44,
-    "top": 609,
+    "top": 626,
     "w": 507,
     "h": 18,
     "text": "17. 3 / three"
@@ -6170,7 +6170,7 @@
   {
     "page": 48,
     "x": 56,
-    "top": 633,
+    "top": 650,
     "w": 495,
     "h": 17,
     "text": "Ben has a team of three. A fourth pupil is allowed by the rules, but his team does not need one."
@@ -6178,7 +6178,7 @@
   {
     "page": 48,
     "x": 44,
-    "top": 667,
+    "top": 684,
     "w": 507,
     "h": 18,
     "text": "18. tennis ball / a tennis ball"
@@ -6186,7 +6186,7 @@
   {
     "page": 48,
     "x": 56,
-    "top": 691,
+    "top": 708,
     "w": 495,
     "h": 34,
     "text": "The teacher specifies a tennis ball. A small box was used in a previous challenge and is no longer the required object."
@@ -6301,15 +6301,15 @@
     "top": 500,
     "w": 507,
     "h": 18,
-    "text": "25. check again / check them again / repeat the measurement / take another reading"
+    "text": "25. take another reading / repeat the measurement / measure again / remeasure"
   },
   {
     "page": 49,
     "x": 56,
     "top": 524,
     "w": 495,
-    "h": 34,
-    "text": "The teacher tells pupils to check again if a number is very different from previous readings. They should not delete it simply because it is unexpected."
+    "h": 17,
+    "text": "After checking that the sensor is correctly positioned, pupils take a fresh measurement."
   },
   {
     "page": 50,
@@ -6493,7 +6493,7 @@
     "top": 129,
     "w": 507,
     "h": 36,
-    "text": "Aisha: Sara is building one. I thought of a robot arm, but our group would then have two very similar exhibits."
+    "text": "Aisha: Sara is building a bridge. I considered a robot arm, but another member of our group has already chosen that."
   },
   {
     "page": 51,
@@ -6596,40 +6596,40 @@
     "x": 44,
     "top": 558,
     "w": 507,
-    "h": 18,
-    "text": "Aisha: I've chosen the photographs for our display. Shall I adjust the colours now?"
-  },
-  {
-    "page": 51,
-    "x": 44,
-    "top": 583,
-    "w": 507,
-    "h": 18,
-    "text": "Ben: Before changing anything, have you saved another copy of the originals?"
-  },
-  {
-    "page": 51,
-    "x": 44,
-    "top": 608,
-    "w": 507,
     "h": 36,
-    "text": "Aisha: They're all in one folder on this computer. I was planning to print the best six once I'd edited them."
+    "text": "Aisha: I've chosen six photographs for the display, and I've saved a second copy of the originals on my external drive."
+  },
+  {
+    "page": 51,
+    "x": 44,
+    "top": 601,
+    "w": 507,
+    "h": 18,
+    "text": "Ben: Good. Are you sending them to the printer now?"
+  },
+  {
+    "page": 51,
+    "x": 44,
+    "top": 626,
+    "w": 507,
+    "h": 18,
+    "text": "Aisha: Not yet. In two of them, the grass looks grey instead of green."
   },
   {
     "page": 51,
     "x": 44,
     "top": 651,
     "w": 507,
-    "h": 36,
-    "text": "Ben: Keep that plan, but put a second copy on your external drive first. Then you can go back to the originals if you need to."
+    "h": 18,
+    "text": "Ben: You could correct that in the editing program before making the printed copies."
   },
   {
     "page": 51,
     "x": 44,
-    "top": 694,
+    "top": 676,
     "w": 507,
     "h": 18,
-    "text": "Aisha: You're right. I'll do that before opening the editing program."
+    "text": "Aisha: I'll do that next. Then we can print all six together."
   },
   {
     "page": 52,

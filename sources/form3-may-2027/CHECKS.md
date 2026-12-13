@@ -1,15 +1,18 @@
-# May grammar revision review
+# May review revision — 2026-12-13
 
-The current PDF has **56 pages**, six illustrated grammar lessons and **44 grammar questions**. The user requested that missing March grammar be integrated into May, without original unit/month labels on learner pages. Four lessons, 24 practice items and their keys were added. The main May topic remains Unit 9.
+The current PDF has 55 pages. The review was written against an earlier 46-page version; changes were mapped by question number to the latest approved PDF.
 
-`ten_checks.json` records ten distinct review areas against the current PDF SHA-256. These are source, grammar and layout checks, not ten repetitions of a command. Cloud delivery is recorded separately by Drive readback and `public_verification.json` after publication.
+- Reading Q7 and Q10 distractors strengthened; Q10 explanation corrected.
+- Reading Q26 accepts `arrows`; Q33 explicitly asks the screen location.
+- Reading Part 5: first passage B/H and second passage H replaced; correct keys unchanged.
+- Listening Q11/13/14/15 strengthened with script-based alternatives; Q12 unchanged.
+- Listening Q25 asks the action after checking the sensor position; accepted answers synchronized.
+- Listening Q3 script clarified. Optional Q5 upgrade adopted: backup already done, edit next, answer B.
 
-The original 46 page bodies are preserved exactly: `audit/revision_preservation_checks.json` compares pixel hashes at 90 dpi, ignoring only page-number footers, plus original source objects and printed text. The original reading, passive lessons, first 20 grammar questions, writing, vocabulary, listening questions and scripts are unchanged.
+All 14 changed pages were rendered with Poppler and visually read. The other 41 pages are pixel-identical to the approved baseline, including all grammar writing spaces, email, essay bubble map and ruled continuation page. Font sizes remain unchanged.
 
-All 56 pages were rendered with Poppler. All ten new pages were read at full-page scale; the 46 retained pages were reviewed in contact sheets with full-page checks of key layouts. The final reminder enlargement changes only pages 18 and 19; `audit/grammar_revision_render_delta.json` proves the other 54 page bodies match the reviewed predecessor. The two edited pages were rerendered and reread. Chinese vocabulary was also inspected with PyMuPDF.
+`master_checks.json` passes 1,540 content/font/image/geometry checks; `format_checks.json` passes 733 structure/spacing checks. Independent review passes 40 checks and verifies semantic correspondence with the scripts. These checks are complementary; they are not claims of ten independent reviews or an audio review.
 
-`audit/independent_grammar_revision.json` records the independent review of 24 new questions, keys, variants and the 14-row coverage map. `audit/grammar_revision_art_review.json` binds bilingual image proofreading to exact final asset hashes. An extra hand was corrected and small reminder text was enlarged before final delivery.
+The booklet retains 54 reading questions, 44 grammar questions, 40 vocabulary items (8 phrasal verbs and 2 idioms), one email, one essay, and 25 listening questions. No MP3 is created or modified in this revision.
 
-`master_checks.json` and `format_checks.json` verify numbering, printed answers, fonts, layouts and image recovery. They do not independently establish semantic accuracy or raster text correctness. Earlier audit reports retain their earlier artifact hashes and are not relabelled as fresh reviews.
-
-The packet still has 40 vocabulary entries (8 phrasal verbs, 2 idioms), one 80-word email, one 120-word essay, 25 listening questions and complete scripts. No May MP3 is produced or verified by this revision.
+Current evidence is in `audit/review_20261213/`. Earlier audit reports retain their original hashes and page counts as historical records. Cloud publication is verified separately after deployment.

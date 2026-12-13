@@ -1,12 +1,12 @@
 # Form 3 English - May 2027
 
-Current revision: **55 pages**, dated 2026-12-09. The standalone `Writing - Planning your answer` / `Essay Writing - Planning your answer` page was removed at the user's request. Actual writing questions, their five-WH bubble maps, and ruled continuation pages remain. Later printed page numbers are consecutive.
+Current revision: **55 pages**, dated 2026-12-13. The user-provided review has been applied to the current booklet. Only pages 4, 5, 11, 13, 15, 31, 33, 35, 38, 40, 47, 48, 49 and 51 changed. All other 41 pages are pixel-identical to the approved previous PDF. Listening Q5 changes from A to B; its script and explanation are synchronized. The standalone writing-planning lesson remains removed.
 
 May retains all six grammar lessons and 44 grammar questions; its five practice pages keep the same 10/10/8/8/8 question groups, 12.8 pt Times New Roman, 32 pt leading within blank-containing prompts, and 31 pt spacing between full-sentence answer rules.
 
 ## Current sources and verification
 
-`grammar_writing.json` sets `metadata.include_writing_planning_page` to false; `format_tail.py` omits the standalone page and rejects re-enabling it. Task-level `planning` fields remain editorial task guidance, not a printed standalone lesson. `page_index.json`, `format_page_groups.json`, `layout_log.json`, and `asset_manifest.json` describe this current revision. `planning_removal_revision.json` records its hash and the old-to-new page mapping.
+`grammar_writing.json` sets `metadata.include_writing_planning_page` to false; `format_tail.py` omits the standalone page and rejects re-enabling it. Task-level `planning` fields remain editorial task guidance, not a printed standalone lesson. `page_index.json`, `format_page_groups.json`, `layout_log.json`, and `asset_manifest.json` describe this current revision. `audit/review_20261213/final_revision_audit.json` records the current hash and page-preservation check. `planning_removal_revision.json` remains historical.
 
 Earlier `audit/`, `ten_checks.json`, and other pre-removal reports keep their original hashes. They are historical evidence only. Do not use an old page count or a previous hash as proof of this revision. The current verifiers are `verify_master.py` and `verify_format.py`; they no longer require a planning page. Rendering and readable-scale inspection remain necessary after a rebuild.
 
@@ -20,7 +20,7 @@ Use Python with `reportlab`, `pymupdf`, and `pillow`, and the licensed Times New
 4. Preserve the canonical PDF if needed, then run `python -X utf8 build_pdf.py`. The builder overwrites its output and regenerates `page_index.json` and `layout_log.json`.
 5. Run `python -X utf8 verify_master.py` and `python -X utf8 verify_format.py`. A rebuild has its own metadata/hash; the master check refreshes its image manifest after successful source and content checks. Render the rebuilt PDF with Poppler and inspect all pages before publication.
 
-No audio is changed by this revision. Refer to the library's existing audio entry; old source audio-status text does not describe the current publication. Cloud copies are canonical; large local PDFs and renders can be cleared after cloud verification.
+No May audio entry was found in the current library or the PDF's parent folder. This revision updates the PDF scripts for Listening Q3 and Q5; it does not generate or change any MP3. Any future recording must use the current scripts. Cloud copies are canonical; large local PDFs and renders can be cleared after cloud verification.
 
 ## Current page index
 
@@ -81,3 +81,4 @@ No audio is changed by this revision. Refer to the library's existing audio entr
 | 53 | Listening - PART 3 transcript |
 | 54 | Listening - PART 4 transcript |
 | 55 | Listening - PART 5 transcript |
+

@@ -1,0 +1,596 @@
+{
+  "pdf": "Form_3_English_May_2027_Unit_9.pdf",
+  "checks": [
+    {
+      "check": "55 pages preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Only authorized pages changed in text",
+      "passed": true,
+      "detail": [
+        4,
+        5,
+        11,
+        13,
+        15,
+        31,
+        33,
+        35,
+        38,
+        40,
+        47,
+        48,
+        49,
+        51
+      ]
+    },
+    {
+      "check": "All unaffected pages pixel-identical",
+      "passed": true,
+      "detail": [
+        4,
+        5,
+        11,
+        13,
+        15,
+        31,
+        33,
+        35,
+        38,
+        40,
+        47,
+        48,
+        49,
+        51
+      ]
+    },
+    {
+      "check": "Same fonts and sizes on all pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All grammar notes/practice/answers unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Email/essay/bubble map/writing lines/model answers unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Part3 and Part5 listening scripts unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 4: After fixing a fault, one successful classroom trial should be enough to confirm the repair.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 5: To request extra borrowing time for a book still listed on their accounts.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 5: To help resolve a problem when a returned book is still listed as on loan.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 11: Where was the screen showing the changing scores positioned?",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 13: Because they liked the original colours, I concluded that the first cover expressed our topic more clearly.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 13: Mei was mainly worried that the pictures would suggest a different topic from the one our magazine covered.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 15: Instead, they treated the tests as a reason to improve the original method rather than look for a different task.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 31: What will Aisha do with her photographs next?",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 33: What did Ben see his grandfather do with the bottle?",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 33: Why did his grandfather's first comments tell Ben little about the handle's usefulness?",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 33: Which plan does Ben finally choose for the next version?",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 33: According to Ben, which sign of success matters most to him now?",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 35: Action after checking the sensor's position",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 38: The notice concerns checking a completed return, not extending the loan period.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 40: raised arrows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 40: arrows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 40: near the entrance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 47: Aisha has already made a backup. She will next correct the colours in two photographs before printing all six.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 48: Grandad initially admired the work Ben had shown him in the pictures.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 48: A gives his earlier plan, while C reverses his final decision.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 48: The other options describe reasonable benefits, but they are not Ben's stated priority.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 49: take another reading",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 49: repeat the measurement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 49: measure again",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 49: remeasure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 49: After checking that the sensor is correctly positioned, pupils take a fresh measurement.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 51: Sara is building a bridge. I considered a robot arm, but another member of our group has already chosen that.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 51: I've chosen six photographs for the display, and I've saved a second copy of the originals on my external drive.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Page 51: I'll do that next. Then we can print all six together.",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Obsolete receipt remark removed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "44 grammar questions preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "40 vocabulary items preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No standalone planning page",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 2,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 3,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 4,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 5,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 6,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 7,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 8,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 9,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 10,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 11,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 12,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 13,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 14,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 15,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 16,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 17,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 18,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 19,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 20,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 21,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 22,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 23,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 24,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 25,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 26,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 27,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 28,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 29,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 30,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 31,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 32,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 33,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 34,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 35,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 36,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 37,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 38,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 39,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 40,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 41,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 42,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 43,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 44,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 45,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 46,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 47,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 48,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 49,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 50,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 51,
+      "same_text": false,
+      "same_pixels": false,
+      "same_font_sizes": true
+    },
+    {
+      "page": 52,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 53,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 54,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    },
+    {
+      "page": 55,
+      "same_text": true,
+      "same_pixels": true,
+      "same_font_sizes": true
+    }
+  ],
+  "passed": true,
+  "pdf_sha256": "5a4a0f08782f68d1a409ba8a39d548a82cebe7d61d94eb8ff7ac4f330240b4df",
+  "visual_review": {
+    "renderer": "Poppler pdftoppm 110dpi",
+    "pages": [
+      4,
+      5,
+      11,
+      13,
+      15,
+      31,
+      33,
+      35,
+      38,
+      40,
+      47,
+      48,
+      49,
+      51
+    ],
+    "passed": true,
+    "findings": "No clipping, overlap, broken tables, illegible text, font shrinkage or displaced numbering on changed pages."
+  },
+  "answer_synchronization": {
+    "listening_q5": "B confirmed in final answer page47, next-action question31 and revised script51",
+    "reading_q26": "raised arrows / arrows confirmed on page40",
+    "listening_part3": "B,C,A,B,C confirmed against unchanged script",
+    "listening_q25": "All four accepted forms fit three-word limit"
+  }
+}

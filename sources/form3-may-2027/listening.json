@@ -116,7 +116,7 @@
           },
           {
             "speaker": "Aisha",
-            "text": "Sara is building one. I thought of a robot arm, but our group would then have two very similar exhibits."
+            "text": "Sara is building a bridge. I considered a robot arm, but another member of our group has already chosen that."
           },
           {
             "speaker": "Ben",
@@ -175,34 +175,34 @@
       },
       {
         "number": 5,
-        "question": "What will Aisha do with her photographs first?",
+        "question": "What will Aisha do with her photographs next?",
         "options": [
           "Make a backup",
           "Edit the colours",
           "Print the photographs"
         ],
-        "answer": "A",
-        "reason": "Aisha wants to adjust the colours before printing, but first agrees to save a second copy of the original photographs on her external drive.",
+        "answer": "B",
+        "reason": "Aisha has already made a backup. She will next correct the colours in two photographs before printing all six.",
         "dialogue": [
           {
             "speaker": "Aisha",
-            "text": "I've chosen the photographs for our display. Shall I adjust the colours now?"
+            "text": "I've chosen six photographs for the display, and I've saved a second copy of the originals on my external drive."
           },
           {
             "speaker": "Ben",
-            "text": "Before changing anything, have you saved another copy of the originals?"
+            "text": "Good. Are you sending them to the printer now?"
           },
           {
             "speaker": "Aisha",
-            "text": "They're all in one folder on this computer. I was planning to print the best six once I'd edited them."
+            "text": "Not yet. In two of them, the grass looks grey instead of green."
           },
           {
             "speaker": "Ben",
-            "text": "Keep that plan, but put a second copy on your external drive first. Then you can go back to the originals if you need to."
+            "text": "You could correct that in the editing program before making the printed copies."
           },
           {
             "speaker": "Aisha",
-            "text": "You're right. I'll do that before opening the editing program."
+            "text": "I'll do that next. Then we can print all six together."
           }
         ]
       }
@@ -372,14 +372,14 @@
     "items": [
       {
         "number": 11,
-        "question": "What first convinced Ben that a handle would be useful?",
+        "question": "What did Ben see his grandfather do with the bottle?",
         "options": [
-          "His grandfather wanted a brighter-looking bottle.",
-          "His grandfather had difficulty holding the bottle.",
-          "His grandfather needed a smaller bottle to carry."
+          "Support it with both hands while drinking from it.",
+          "Cover part of it to get a more secure grip.",
+          "Put it down before picking up his gardening bag."
         ],
         "answer": "B",
-        "reason": "Ben noticed his grandfather wrapping a cloth around the bottle to get a firmer hold. The bottle already held the amount of water he wanted; decoration had been Ben's earlier idea."
+        "reason": "Ben noticed his grandfather wrapping a cloth around the bottle to hold it more securely. The conversation does not describe him supporting it with both hands or putting it down to pick up his bag."
       },
       {
         "number": 12,
@@ -394,36 +394,36 @@
       },
       {
         "number": 13,
-        "question": "What made his grandfather's later feedback more useful?",
+        "question": "Why did his grandfather's first comments tell Ben little about the handle's usefulness?",
         "options": [
-          "Trying the handle during his usual activities",
-          "Hearing about the work that had gone into the design",
-          "Comparing pictures of the different versions"
+          "He was mainly responding to the effort Ben had put into it.",
+          "He preferred to compare several finished versions before giving an opinion.",
+          "He was waiting for Ben to explain how the handle should be fitted."
         ],
         "answer": "A",
-        "reason": "His grandfather first admired the project after seeing pictures of its stages. After using the handle in the garden, he identified a practical problem: it caught on the bag he carried."
+        "reason": "Grandad initially admired the work Ben had shown him in the pictures. His praise concerned the effort involved and did not yet show how the handle performed in use."
       },
       {
         "number": 14,
-        "question": "Why will Ben alter just one feature in the next version?",
+        "question": "Which plan does Ben finally choose for the next version?",
         "options": [
-          "To shorten the wait for another printing session",
-          "To identify the effect of that particular change",
-          "To keep the design looking close to the first model"
+          "Adjust both its angle and its width.",
+          "Adjust its angle but keep the same width.",
+          "Adjust its width but keep the same angle."
         ],
         "answer": "B",
-        "reason": "Changing both the width and angle together would make it unclear which change improved comfort. Ben will change the angle alone so he can interpret the result."
+        "reason": "Ben first wanted to change both features, but he finally decides to keep the width unchanged and alter the angle. A gives his earlier plan, while C reverses his final decision."
       },
       {
         "number": 15,
-        "question": "How does Ben now decide whether a design is successful?",
+        "question": "According to Ben, which sign of success matters most to him now?",
         "options": [
-          "By considering how neat the finished object looks",
-          "By checking how quickly the object can be printed",
-          "By observing whether it helps the person using it"
+          "His grandfather can put the handle on the bottle without help.",
+          "His grandfather can carry the bottle without the handle catching on his bag.",
+          "His grandfather chooses to use the handle during his everyday activities."
         ],
         "answer": "C",
-        "reason": "Ben initially judged the handle by its appearance on screen. He now wants to see whether his grandfather finds it useful in everyday life, rather than judging its finish or printing speed."
+        "reason": "Ben says he is now most interested in whether Grandad reaches for the handle when going outside. This shows that Grandad chooses to use it in everyday life. The other options describe reasonable benefits, but they are not Ben's stated priority."
       }
     ],
     "dialogue": [
@@ -622,14 +622,14 @@
       },
       {
         "number": 25,
-        "prompt": "First action after noticing an unusual reading",
-        "answer": "check again",
+        "prompt": "Action after checking the sensor's position",
+        "answer": "take another reading",
         "alternatives": [
-          "check them again",
           "repeat the measurement",
-          "take another reading"
+          "measure again",
+          "remeasure"
         ],
-        "reason": "The teacher tells pupils to check again if a number is very different from previous readings. They should not delete it simply because it is unexpected."
+        "reason": "After checking that the sensor is correctly positioned, pupils take a fresh measurement."
       }
     ],
     "dialogue": [

@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "scope": "User-provided May 2027 reading review; staged copy only, no canonical or cloud edits",
+  "source": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\may2027\\reading.json",
+  "source_sha256": "b1f5c2931fe1a25467af7fb8c4b06276c4d080b1bb56d88523b9c844252738c1",
+  "output": "C:\\Users\\HUAWEI\\Documents\\Codex\\2026-11-03\\files-mentioned-by-the-user-pdf\\tmp\\may_review_20261213\\reading_revision\\reading.json",
+  "output_sha256": "d60a8522fba6061536cd29c7f73dfad0b81dcae42bb72445e4f4389933247cda",
+  "changed_fields_count": 13,
+  "changes": [
+    {
+      "path": "/part1/6/options/2",
+      "before": "An exhibition floor should be changed to match the surface used for testing.",
+      "after": "After fixing a fault, one successful classroom trial should be enough to confirm the repair."
+    },
+    {
+      "path": "/part1/9/options/1",
+      "before": "To check that newly borrowed books have been removed from their accounts.",
+      "after": "To request extra borrowing time for a book still listed on their accounts."
+    },
+    {
+      "path": "/part1/9/options/2",
+      "before": "To help staff investigate a possible error in a borrowing record.",
+      "after": "To help resolve a problem when a returned book is still listed as on loan."
+    },
+    {
+      "path": "/part1/9/reason",
+      "before": "The receipt helps staff check an item that is still shown on an account after being returned. Returns continue at the desk, and the receipt is not permission to borrow.",
+      "after": "The receipt helps staff investigate a book that is still shown as on loan after it has been returned. Returns are handled at the desk, not by the scanner. The notice concerns checking a completed return, not extending the loan period."
+    },
+    {
+      "path": "/part3/questions/3/alternatives",
+      "before": null,
+      "after": [
+        "arrows"
+      ]
+    },
+    {
+      "path": "/part4/questions/0/prompt",
+      "before": "Where could spectators see the teams' changing totals?",
+      "after": "Where was the screen showing the changing scores positioned?"
+    },
+    {
+      "path": "/part5/0/answers/1/reason",
+      "before": "Mei likes the idea but worries about tiny details on a phone. A contrasts viewing conditions with subject choice; the writer then recognises having viewed the image at full size. H wrongly changes the subject.",
+      "after": "Mei likes the idea but worries about tiny details on a phone. A contrasts viewing conditions with subject choice. H wrongly treats her concern as a misleading topic, rather than details being hard to see at a small size."
+    },
+    {
+      "path": "/part5/0/answers/2/reason",
+      "before": "The classmates are asked what they notice and understand, not which image they prefer. D explains this method. B introduces an unsupported vote and says the chosen version was sent unchanged, contradicting the next paragraph, where the writer combines elements from both designs.",
+      "after": "The classmates are asked what they notice and understand, not which cover they prefer. D explains this aim. B confuses liking the original colours with understanding the topic more clearly; their answers support the simpler design."
+    },
+    {
+      "path": "/part5/0/options/1/text",
+      "before": "I chose the version that received the most votes and sent it on without making any changes.",
+      "after": "Because they liked the original colours, I concluded that the first cover expressed our topic more clearly."
+    },
+    {
+      "path": "/part5/0/options/7/text",
+      "before": "Her explanation persuaded me to abandon the topic and start with a completely different subject.",
+      "after": "Mei was mainly worried that the pictures would suggest a different topic from the one our magazine covered."
+    },
+    {
+      "path": "/part5/1/answers/3/reason",
+      "before": "Preparing a clearer photograph takes longer than hand counting. B introduces the need to assess total time, developed in the next two sentences. H claims a decision to replace hand counting that contradicts the final paragraph.",
+      "after": "Preparing a clearer photograph takes longer than hand counting. B introduces the need to assess total time, developed in the next two sentences."
+    },
+    {
+      "path": "/part5/1/answers/4/reason",
+      "before": "The writer expects outright rejection, but the members propose a smaller, fixed collection instead. D explains that response and links the evidence from failed trials to a better-matched task.",
+      "after": "The writer expects outright rejection, but the members propose a smaller, fixed collection instead. D links the failed trials to a better-matched task. H keeps the original task, whereas the following sentences specify a different use."
+    },
+    {
+      "path": "/part5/1/options/7/text",
+      "before": "The group decided to replace the daily hand count and use the program on all the bottles.",
+      "after": "Instead, they treated the tests as a reason to improve the original method rather than look for a different task."
+    }
+  ],
+  "unchanged": [
+    "All passage text and Part 1 image stimulus text",
+    "All correct answer letters and main short answers",
+    "All Reading Part 2 content",
+    "All other questions, options and explanations",
+    "Q36/Q38/Q40 fill-in structure and Q41/Q42 without paragraph hints"
+  ],
+  "reasoning_checks": [
+    "Q7 C sounds plausible but directly contradicts successful trial as start, not end, of testing.",
+    "Q10 A wrongly assigns returns to scanner; B is renewal rather than completed-return checking; C matches notice.",
+    "Q26 arrows remains an accepted <=3-word answer, main answer raised arrows unchanged.",
+    "Q33 explicitly asks screen position, supported unambiguously by near the entrance.",
+    "Cover B confuses liking colours with clear topic communication; H misdiagnoses small-image visibility as wrong subject.",
+    "Software H preserves the original task; D alone matches the subsequent different use. Both start Instead.",
+    "Q44/45/52/53 explanations synchronized so no stale descriptions of old extra sentences remain."
+  ],
+  "review_page_note": "Review describes older 46-page version. Questions unchanged in current 55-page baseline; map by question number.",
+  "new_passages_added": false
+}
