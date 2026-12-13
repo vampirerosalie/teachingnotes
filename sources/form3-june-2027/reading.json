@@ -55,11 +55,11 @@
       "question": "What should Ms Tan do if she accepts the change?",
       "options": [
         "Use the new tickets for the performance she originally booked.",
-        "Choose another performance before requesting replacement tickets.",
-        "Keep the original tickets and ask to change seats on arrival."
+        "Reply by Thursday so that the theatre can send her the replacement tickets.",
+        "Use the original tickets, which now cover the new seating area."
       ],
       "answer": "A",
-      "reason": "Only the seating area has changed. The Friday performance and its starting time are unchanged, and the attached tickets explicitly replace the earlier tickets."
+      "reason": "The booking is for the same performance, but the attached tickets replace the original ones. Ms Tan only needs to contact the theatre if the new seating is unsuitable. The replacement tickets have already been supplied, so she does not need to request them."
     },
     {
       "number": 4,
@@ -71,14 +71,14 @@
           "The director will choose the cast after seeing everyone. Rehearsal details will then be sent to those offered roles. Other applicants may still join the backstage team; taking part in the audition does not reserve a role."
         ]
       },
-      "question": "Which applicant has understood the notice correctly?",
+      "question": "Which statement about taking part matches the notice?",
       "options": [
-        "I should receive rehearsal details as soon as I book my audition.",
-        "I can try for a role as a beginner, but the director may not choose me.",
-        "As a beginner, I should apply for backstage work rather than an acting role."
+        "Everyone who auditions will receive the rehearsal schedule afterwards.",
+        "Applicants who are not selected to act may still help behind the scenes.",
+        "Applicants must choose acting or backstage work before booking an audition."
       ],
       "answer": "B",
-      "reason": "Beginners are welcome to audition, but the director selects the cast afterwards. Booking a slot does not earn a role or a rehearsal invitation, and backstage participation is an alternative rather than a route to a guaranteed role."
+      "reason": "Applicants who are not offered acting roles may still join the backstage team. Rehearsal details are sent to those offered roles, and the notice does not require applicants to choose between acting and backstage work before auditioning."
     },
     {
       "number": 5,
@@ -148,12 +148,12 @@
       },
       "question": "Rina has bought admission and wants to join the workshop. What should she do?",
       "options": [
-        "Buy another admission ticket to add the workshop to her visit.",
+        "Reserve a workshop place and pay a separate activity fee.",
         "Reserve a workshop place separately without paying another fee.",
         "Wait for her admission booking to produce a workshop confirmation."
       ],
       "answer": "B",
-      "reason": "The workshop costs nothing extra for admission-ticket holders, but its limited places require a separate reservation. General admission neither purchases nor automatically reserves a workshop place."
+      "reason": "Ticket holders pay no extra fee for the workshop, but they must make a separate reservation. Admission alone does not reserve a workshop place or generate its confirmation."
     },
     {
       "number": 9,
@@ -168,11 +168,11 @@
       "question": "Why does the programme list three actors as Asha?",
       "options": [
         "They show one person's experiences at different ages.",
-        "They show three relatives who enter the same profession.",
-        "They show one event from three characters' viewpoints."
+        "They share the role, each appearing at a different performance.",
+        "They present different possible lives for the same person."
       ],
       "answer": "A",
-      "reason": "Asha is one artist shown at school, during her career and in retirement. The scarf links the same character across the different periods; the performers are not playing relatives or separate observers of one event."
+      "reason": "The programme follows Asha from a school production through her career to retirement. The actors portray successive periods in one life, rather than taking turns at different performances or showing alternative versions of that life."
     },
     {
       "number": 10,
@@ -503,11 +503,14 @@
       },
       {
         "number": 40,
-        "kind": "blank",
-        "prompt": "Maya came to understand that there was more than one way to enjoy _____.",
-        "answer": "the same story",
-        "reason": "Her final understanding was that people could enjoy the same story in different ways.",
-        "evidence": "people could enjoy the same story in different ways"
+        "kind": "question",
+        "prompt": "Which habit could Leen keep under their final agreement?",
+        "answer": "reading endings",
+        "reason": "The separate chat protected Maya without requiring Leen to stop reading endings before watching.",
+        "evidence": "nobody asked her to stop reading endings",
+        "alternatives": [
+          "read the ending online"
+        ]
       },
       {
         "number": 41,
@@ -569,7 +572,7 @@
         },
         {
           "letter": "H",
-          "text": "Hearing that extra detail persuaded them to accept my account before I showed them the evidence."
+          "text": "We would judge how confidently each answer was given, rather than whether it fitted the rest of the story."
         }
       ],
       "answers": [
@@ -591,12 +594,12 @@
         {
           "number": 46,
           "letter": "E",
-          "reason": "The new rule permits a question about the account. E explains how this tests its content rather than the speaker's manner; the next sentence gives inconsistency as useful evidence."
+          "reason": "The new rule permits a question about the account. E explains how this tests its content rather than the speaker's manner; the next sentence gives inconsistency as useful evidence. H wrongly makes confidence more important than whether the answer fits the story."
         },
         {
           "number": 47,
           "letter": "B",
-          "reason": "The narrator answers from the card, yet everyone votes 'invented' because of the laughter. B contrasts accurate content with appearance. G invents a contradiction that never occurred; H wrongly says the others accepted the account before seeing the card."
+          "reason": "The narrator answers from the card, yet everyone votes 'invented' because of the laughter. B contrasts accurate content with appearance. G invents a contradiction that never occurred."
         },
         {
           "number": 48,
@@ -646,7 +649,7 @@
         },
         {
           "letter": "H",
-          "text": "Nora has already recognised the whistler by his face, so the tune confirms what viewers know."
+          "text": "The familiar whistling draws our attention to Nora's memories of home rather than to the identity of the person behind her."
         }
       ],
       "answers": [
@@ -658,7 +661,7 @@
         {
           "number": 50,
           "letter": "C",
-          "reason": "The audience recognises a tune associated with the family and tentatively identifies the unseen whistler. C explains the inference. H reverses the sequence: Nora has not yet turned around, and the audience cannot see his face."
+          "reason": "The audience recognises a tune associated with the family and tentatively identifies the unseen whistler. C explains this inference. H wrongly shifts the focus to Nora's home memories and denies the tune's role as a clue to the person's identity."
         },
         {
           "number": 51,

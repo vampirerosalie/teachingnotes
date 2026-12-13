@@ -1,0 +1,96 @@
+{
+  "review_scope": "Independent read-only review of proposed reading refinements against canonical reading.json; no canonical content changed by this reviewer.",
+  "decision": "Approve all seven proposed reading changes, including optional Q4 and Q40 improvements.",
+  "part1": [
+    {
+      "number": 3,
+      "question": "What should Ms Tan do if she accepts the change?",
+      "options": [
+        "Use the new tickets for the performance she originally booked.",
+        "Reply by Thursday so that the theatre can send her the replacement tickets.",
+        "Use the original tickets, which now cover the new seating area."
+      ],
+      "answer": "A",
+      "review": "All options now describe plausible ticket procedures. Only A respects the attached replacement tickets and unchanged performance. B invents a required reply despite contact being conditional on unsuitable seats; C contradicts replacement."
+    },
+    {
+      "number": 4,
+      "question": "Which statement about taking part matches the notice?",
+      "options": [
+        "Everyone who auditions will receive the rehearsal schedule afterwards.",
+        "Applicants who are not selected to act may still help behind the scenes.",
+        "Applicants must choose acting or backstage work before booking an audition."
+      ],
+      "answer": "B",
+      "review": "B paraphrases the alternative backstage route. A overgeneralises the recipients of rehearsal details; C invents advance role-track selection."
+    },
+    {
+      "number": 8,
+      "question": "Rina has bought admission and wants to join the workshop. What should she do?",
+      "options": [
+        "Reserve a workshop place and pay a separate activity fee.",
+        "Reserve a workshop place separately without paying another fee.",
+        "Wait for her admission booking to produce a workshop confirmation."
+      ],
+      "answer": "B",
+      "review": "A confuses separate reservation with separate payment; C confuses admission with automatic reservation. B alone integrates both free-for-holders and separate-booking conditions."
+    },
+    {
+      "number": 9,
+      "question": "Why does the programme list three actors as Asha?",
+      "options": [
+        "They show one person's experiences at different ages.",
+        "They share the role, each appearing at a different performance.",
+        "They present different possible lives for the same person."
+      ],
+      "answer": "A",
+      "review": "All three options explain multiple actors portraying one person. The school, career and retirement sequence uniquely supports A; B is cast rotation, and C is alternative lives."
+    }
+  ],
+  "part4_q40": {
+    "kind": "question",
+    "prompt": "Which habit could Leen keep under their final agreement?",
+    "answer": "reading endings",
+    "alternatives": ["read the ending online"],
+    "reason": "The separate chat protected Maya without requiring Leen to stop reading endings before watching.",
+    "evidence": "nobody asked her to stop reading endings",
+    "review": "Tests the accommodation of different preferences. Both accepted forms are verbatim passage phrases and at most five words. Q36 and Q38 remain sentence completions, so Part 4 still has mixed question formats."
+  },
+  "part5": [
+    {
+      "title": "The Truth Nobody Believed",
+      "replacement_H": "We would judge how confidently each answer was given, rather than whether it fitted the rest of the story.",
+      "key": ["C", "F", "A", "E", "B", "D"],
+      "cross_gap_review": {
+        "43": "Questions and answers have not yet been introduced; H does not explain the narrator practising physical control or the stiff face.",
+        "44": "The paragraph explains how unnatural formality made a specific delivery suspicious, not a proposed method of examining answers. F supplies that causal connection.",
+        "45": "The card proves that an improbable plot can be real within the game. H does not explain that discovery or the subsequent concern about story content.",
+        "46": "H competes plausibly with E as an account of the new question rule, but its priority of confidence over consistency conflicts with the following sentence about details that do not fit being more useful than a nervous smile.",
+        "47": "The specific contrast is between the correct printed answer and the narrator's amused expression; B supplies it. H's proposed general method does not account for the stated evidence and immediate card reveal.",
+        "48": "H reverses the explicit final shift towards what characters did rather than how the speaker looked. D describes the changed basis of judgement."
+      },
+      "answer_explanation_updates": {
+        "46": "The new rule permits a question about the account. E explains how this tests its content rather than the speaker's manner; the next sentence gives inconsistency as useful evidence. H wrongly makes confident delivery more important than whether the answer fits the story.",
+        "47": "The narrator answers from the card, yet everyone votes 'invented' because of the laughter. B contrasts accurate content with appearance. G invents a contradiction that never occurred."
+      }
+    },
+    {
+      "title": "The Film's Invisible Character",
+      "replacement_H": "The familiar whistling draws our attention to Nora's memories of home rather than to the identity of the person behind her.",
+      "key": ["E", "C", "A", "F", "B", "D"],
+      "cross_gap_review": {
+        "49": "No familiar tune, whistling or person behind Nora has been introduced. The paragraph compares two scores over identical pictures.",
+        "50": "H uses the real family-tune association, but wrongly excludes identity inference. The next sentence explicitly says viewers may suspect who has arrived, supporting C instead.",
+        "51": "The music has stopped, the whistler is already known to be a stranger, and attention shifts to a suitcase noise. H supplies neither this sound distinction nor the following small-detail focus.",
+        "52": "A live cheerful band contrasts with Nora's worry; there is no whistling or focus on memories here.",
+        "53": "The tune is now instrumental rather than whistled, and the brother has appeared. H's unseen-person and whistling situation belongs to the earlier sequence; B handles the changed arrangement and genuine reunion.",
+        "54": "The conclusion requires a general statement about contextual interpretation. H reintroduces a specific whistling interpretation that the preceding narrative has already contradicted."
+      },
+      "answer_explanation_updates": {
+        "50": "The audience recognises a tune associated with the family and tentatively identifies the unseen whistler. C explains that inference. H wrongly makes Nora's memories of home the focus and excludes the identity clue that the next sentence develops."
+      }
+    }
+  ],
+  "unchanged": "Source stimuli, full reading passages, all other reading questions and all other answer letters should remain unchanged.",
+  "layout_watch": "Q3 option B and Q4's new stem/options may wrap more than their predecessors; maintain original font size and spacing rather than shrink. Both new H sentences are longer, so visually inspect pp.13 and 15 plus answer pages."
+}

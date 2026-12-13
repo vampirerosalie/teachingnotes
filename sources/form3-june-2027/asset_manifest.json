@@ -1,5 +1,5 @@
 {
-  "pdf_sha256": "2604cd35cf5e9d463454f545b62922602b2e31870cefb74522a27beb063cbefd",
+  "pdf_sha256": "ec8d1d59042f3992563f1175f66099612cfa7927275f85ccb1f47c323b12362d",
   "assets": [
     {
       "file": "prompt_01.png",
@@ -10,7 +10,7 @@
         793
       ],
       "pixel_sha256": "5900c9a5497276c29e389fbbb542429109a1d6a720910caa6ab642238bac3755",
-      "original_file_sha256": "e0a35f74e0a399b282351047ba0152f80574f3ce7e59d00970b251b8a8f6f114"
+      "original_file_sha256": "465a6a10cb1bd66091d5ea2b2c98719b14cd8429e60a1b45eb08ba070ffa4e4a"
     },
     {
       "file": "prompt_02.png",
@@ -21,7 +21,7 @@
         803
       ],
       "pixel_sha256": "56d11610d95ee44011f1b5cba2735a495139155b6c8d8f203862b24dc921d887",
-      "original_file_sha256": "18126636a00ff76ca90f9d3450ee16e916930f8c217e5c54ed1ed7acec8c131f"
+      "original_file_sha256": "c9b00b9d84adea1cab42e60f0758ecea8c8fb79134510ad8c07c74ce85b6b65a"
     },
     {
       "file": "prompt_03.png",
@@ -32,7 +32,7 @@
         793
       ],
       "pixel_sha256": "cd2456438af3be21cdc2754d51226be8ca1ce19cd19cb20b28cab0cee879a09f",
-      "original_file_sha256": "9e8d6a1a032a9a810961901adbc9584cd7aade020e1e6f687d52809244508f51"
+      "original_file_sha256": "75c92b53a580e4de2124398d0fa081e557a3ec0caecbe69b1e8676bb51571f94"
     },
     {
       "file": "prompt_04.png",
@@ -43,7 +43,7 @@
         793
       ],
       "pixel_sha256": "a907a7bb3e88e4792eeeba80b89d0248ab9e9cb9c8e86d566e84d816ae26f6b0",
-      "original_file_sha256": "553bb51aab9400903fa32f384c402fd6165ea589c21cdafaf015448aa526c8c3"
+      "original_file_sha256": "ffebe96b4e1924a3a288229f60ee27caa37c2a806f166458c3bf956429a4aadc"
     },
     {
       "file": "prompt_05.png",
@@ -54,7 +54,7 @@
         793
       ],
       "pixel_sha256": "462a7bcef90849e544add2857b1143e8ac568134df0dd6ac52a8a4b0670728f3",
-      "original_file_sha256": "aab7d5419b33debf2e929830b685fe6d29ab72d5171fa573606755fc93e96546"
+      "original_file_sha256": "83195c391eb0c4518db8c287795701e942d9d6d2de6c86df7a4d712fc0dc978e"
     },
     {
       "file": "prompt_06.png",
@@ -65,7 +65,7 @@
         793
       ],
       "pixel_sha256": "15e767bbbcd88a93a963bb2391fd7c0e173582cc5848b27b6a9ccb5cdf7a2fc9",
-      "original_file_sha256": "e1c0212be1268bf4c36d8d889f491acf7793e5a5e871082574413fe926cf8f16"
+      "original_file_sha256": "ef240107f54fed48340c05ea51420a65e609038dd12f6615cdf35896fd2b093a"
     },
     {
       "file": "prompt_07.png",
@@ -76,7 +76,7 @@
         793
       ],
       "pixel_sha256": "3de4a97f1200692db4f8028ea01503b4f16d8ed2e1c3de1a1c2fdd634a1fcd47",
-      "original_file_sha256": "f7f80f0773c0cb436f31010c8b3e24f92093447c2e04b119f9c1060f45843994"
+      "original_file_sha256": "14e0f99074733f99d37f6e49fdf1262c0821e70e4f0ebe352ad64b447137e122"
     },
     {
       "file": "prompt_08.png",
@@ -87,7 +87,7 @@
         793
       ],
       "pixel_sha256": "4a420b0cc0712d9647ceb8e325241ef4df113e96764bbe6ae1edf4501c54b545",
-      "original_file_sha256": "7a9e4329bd2f6d6dce90a6946d27b48a355be7ead7b2724793ef76a56082cf52"
+      "original_file_sha256": "868272b1f8fca81b8b4d57841d789c068a5edf022bbed488f35c49cf56d2dada"
     },
     {
       "file": "prompt_09.png",
@@ -98,7 +98,7 @@
         793
       ],
       "pixel_sha256": "1a241d369a2a1c36605cab333250dd0932e7519ed70da24825ed839569ac5a38",
-      "original_file_sha256": "8cd66024f1ac312eb9092a4ad6449bda62438712188ae6ce40c1de5058f6c0cd"
+      "original_file_sha256": "f8a7d9a8b1e1e012636f7a825afab8c03d813b53255b614dc50a80f7997e3790"
     },
     {
       "file": "prompt_10.png",
@@ -109,7 +109,7 @@
         793
       ],
       "pixel_sha256": "987573dedbf785aa5c9346dbab29c6f6691361a4b74f854863f060b32b205de5",
-      "original_file_sha256": "7c2024ef76db45bcc54875528612bb377545ae9bc245dcab2fa99625d418e073"
+      "original_file_sha256": "b3a5351ed14a6c80199e924428a9fade0c7d40af4edcc7c09a31f14fb8fb02f8"
     },
     {
       "file": "prompt_11.png",
@@ -120,7 +120,7 @@
         793
       ],
       "pixel_sha256": "f292cc6dd1f7fcd2815db9635ab8f26270d58ba0be19788fa28812e4173fab68",
-      "original_file_sha256": "ad075d7ae5aad3f19e422ec9dfdf10ae924463c81daff1d0b151289357be499a"
+      "original_file_sha256": "7fb3d3aca3206a545760041b01d569acbb24347ed62286a7adea88d3b3f527ba"
     },
     {
       "file": "prompt_12.png",
@@ -131,7 +131,7 @@
         793
       ],
       "pixel_sha256": "ba3024fb970eb6212856f188fe2e87ce59745d55b59a1c3c3c974d7784b7b193",
-      "original_file_sha256": "69358ed8702612fad51d43b5060e326251edc34deebcf460a843e68aae205112"
+      "original_file_sha256": "af40f1ec592f166be593b5e962293bcc7634a9dcc5effec79c259ee5cb7bf5bb"
     },
     {
       "file": "grammar_reported_statements.png",
@@ -142,7 +142,7 @@
         1536
       ],
       "pixel_sha256": "47f3ca40fd93d7715b2949627d8259dfa70dd7c20ed052a256567143a2788d9f",
-      "original_file_sha256": "636986e191ccd1ce7bf72305f282e3e6e8e9fde9f02dfd8b5a14289779c7a27e"
+      "original_file_sha256": "53313169a5f2d3a5c77c5ec963c86f0215714d6fe888cf9909eb6ffe381bbfbb"
     },
     {
       "file": "grammar_reported_questions.png",
@@ -153,7 +153,7 @@
         1536
       ],
       "pixel_sha256": "55cee4422c7a6ba539f34fc65a1047e54ac1418893cd58101f89328fa683aaa4",
-      "original_file_sha256": "0be9cadf011bb46c8e9a18f26a31b57e41a32f6dc3e1d6706bc322436e57ee4a"
+      "original_file_sha256": "ae746be464a2d6c8c59521593e5a9840e323b769156b256a7abe9465a3741455"
     },
     {
       "file": "grammar_reported_commands_requests.png",
@@ -163,8 +163,8 @@
         1024,
         1536
       ],
-      "pixel_sha256": "6b337f126cf6bf4030e1c9c2de4431032bac65602b8b1c5edaeca97dab5971d2",
-      "original_file_sha256": "b199642910a56923cdef33e1503901e3cfe20b18f46e5be63e376d699ff1fdeb"
+      "pixel_sha256": "d92306b0d92bea9ba9b94688354bd43f11632798a561d00431796616751d41b7",
+      "original_file_sha256": "faeee0a6a7a80187a17e830cf7e14d566c3d946d96dd7de577764365a30e03ba"
     }
   ],
   "recovery": "Use extract_assets.py with the verified delivered PDF. All15embeddedimagepixelarraysverifiedagainsttheirsourcePNGs."

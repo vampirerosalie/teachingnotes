@@ -15,4 +15,10 @@ Ten focused review areas were completed, with independent content solving/review
 
 The automated verifier records996checks, including numbering, printed prompts and keys, word limits, font resources, image counts, A4pages, page bounds, text overlap and answer-space checks. It does not replace visual or pedagogical review.
 
-Final PDF SHA256: `2604cd35cf5e9d463454f545b62922602b2e31870cefb74522a27beb063cbefd`
+Final PDF SHA256: `ec8d1d59042f3992563f1175f66099612cfa7927275f85ccb1f47c323b12362d`
+
+## User-review refinement
+
+Applied all eight review items, including optional Q4 and Q40 improvements. New Part 5 H options were checked against every gap; all reading MCQ and gapped-text keys are unchanged. Q40 now tests the retained habit. Grammar Q22 accepts infinitive and if/whether ... could requests; the illustrated p.18 reminder and marking explanation were corrected together.
+
+All 12 affected pages were visually inspected. The other 21 pages are pixel-identical to the previous release. The original 996 checks and 94 refinement/regression checks pass. See audit/refine_changes.json, refine_regression.json and independent content/visual reviews. These are focused checks, not ten separate reviewers.

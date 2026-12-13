@@ -1,0 +1,69 @@
+{
+  "scope": "User-supplied June review, including both optional improvements",
+  "changes": [
+    {
+      "pages": [
+        2,
+        26
+      ],
+      "items": [
+        "Reading Q3",
+        "Reading Q4"
+      ],
+      "change": "Plausible procedure and participation distractors; matching explanations"
+    },
+    {
+      "pages": [
+        4,
+        5,
+        27
+      ],
+      "items": [
+        "Reading Q8",
+        "Reading Q9"
+      ],
+      "change": "Competing booking-fee and casting interpretations; matching explanations"
+    },
+    {
+      "pages": [
+        11,
+        29
+      ],
+      "items": [
+        "Reading Q40"
+      ],
+      "change": "Ask which habit Leen could keep; accept reading endings / read the ending online"
+    },
+    {
+      "pages": [
+        13,
+        15
+      ],
+      "items": [
+        "Part5 H in each text"
+      ],
+      "change": "Replace surface-contradiction distractors with contextual misinterpretations; preserve all answer letters"
+    },
+    {
+      "pages": [
+        18,
+        21,
+        32
+      ],
+      "items": [
+        "Requests note",
+        "Grammar Q22"
+      ],
+      "change": "Accept both infinitive and if/whether ... could request reports; correct teaching and marking guidance"
+    }
+  ],
+  "unchanged": [
+    "33 pages, 25 student + 8 answers",
+    "Part1 stimulus illustrations",
+    "Other reading passages/items",
+    "Vocabulary",
+    "Writing tasks/models",
+    "Mother font sizes and writing spacing",
+    "No Listening"
+  ]
+}

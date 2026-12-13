@@ -183,8 +183,8 @@
           "scene": "A female usher asks a boy named Leo to show his ticket."
         }
       ],
-      "reminder": "An order asks someone to act. A reported yes/no question asks whether something is true.",
-      "reminder_chinese": "分清要求别人行动的请求，和询问情况的疑问句。"
+      "reminder": "Requests often use asked + person + to. Some polite requests can also be reported with if/whether ... could.",
+      "reminder_chinese": "请求常用 asked + 人 + to；某些礼貌请求也可用 if/whether ... could 转述。"
     }
   ],
   "grammar_practice": [
@@ -396,10 +396,14 @@
       "number": 22,
       "cluster": "reported_commands_requests",
       "kind": "rewrite",
-      "prompt": "'Could you lower the volume, please?' Mia asked her brother. Report this as a request, not a question about ability. Begin: Mia asked her brother ...",
+      "prompt": "'Could you lower the volume, please?' Mia asked her brother. Report Mia's polite request. Begin: Mia asked her brother ...",
       "answer": "Mia asked her brother to lower the volume.",
-      "reason": "The polite question functions as a request for action. Report it with asked someone to, not asked if someone could when the task specifically requires a request.",
-      "answer_lines": 2
+      "reason": "A polite request can use asked + person + to + base verb, or an if/whether-clause with could. The latter can report a request, not just a question about ability.",
+      "answer_lines": 2,
+      "alternatives": [
+        "Mia asked her brother if he could lower the volume.",
+        "Mia asked her brother whether he could lower the volume."
+      ]
     },
     {
       "number": 23,
@@ -884,7 +888,7 @@
     ]
   },
   "teacher_aid": {
-    "grammar_transformations_acceptance": "Backshift is explicitly requested for controlled items so still-true interpretations do not create competing keys. In open writing, accept grammatically valid non-backshifted reports when the context supports a still-true statement. Accept omission of that in statement rewrites, learnt/learned, and the listed next-day alternatives. Where if is specifically requested in Q14, assess that instruction; Q10 accepts if or whether.",
+    "grammar_transformations_acceptance": "Backshift is explicitly requested for controlled items so still-true interpretations do not create competing keys. In open writing, accept grammatically valid non-backshifted reports when the context supports a still-true statement. Accept omission of that in statement rewrites, learnt/learned, and the listed next-day alternatives. Where if is specifically requested in Q14, assess that instruction; Q10 accepts if or whether. Q22 accepts asked her brother to lower, asked her brother if he could lower, and asked her brother whether he could lower: all three can report the polite request.",
     "grammar_coverage": "Statements: say/tell, tense backshift, can/will, past-obligation must, pronouns, time and place. Questions: WH, if/whether, statement order, removal of do/does/did and contextual shifts. Commands/requests: object + (not) to, request meaning, pronoun reference. Three notes introduce every tested construction.",
     "vocabulary_classification": "The forty entries include twelve phrasal verbs and two taught supplementary idioms. Classification is internal only. Selected meanings match the entertainment context; other dictionary senses are not excluded.",
     "source_links": [

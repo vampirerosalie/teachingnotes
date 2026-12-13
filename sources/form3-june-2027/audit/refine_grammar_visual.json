@@ -1,0 +1,15 @@
+{
+  "pdf_sha256": "ec8d1d59042f3992563f1175f66099612cfa7927275f85ccb1f47c323b12362d",
+  "pages": [
+    18,
+    21,
+    32
+  ],
+  "reviewer": "root",
+  "result": "pass",
+  "observations": [
+    "Corrected bilingual requests reminder visible in PDF image on p.18; other rule panels reread",
+    "Q22 wording corrected and two spacious writing lines preserved on p.21",
+    "All three Q22 answer forms and corrected explanation fit on p.32 without smaller type"
+  ]
+}

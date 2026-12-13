@@ -53,7 +53,7 @@ for part,start,limit in [('part3',23,3),('part4',33,5)]:
         check(len(q['answer'].split())<=wl,part+' word limit '+str(n),q['answer'])
         check(norm(q['answer']) in source,part+' verbatim main answer '+str(n),q['answer'])
         check(printed(q['answer'],pages('Answers')),part+' key printed '+str(n),q['answer'])
-check([q['number'] for q in R['part4']['questions'] if q.get('kind')=='blank']==[36,38,40],'Mixed Part4 blank forms')
+check([q['number'] for q in R['part4']['questions'] if q.get('kind')=='blank']==[36,38],'Mixed Part4 blank forms retained after Q40 refinement')
 for q in R['part4']['questions'][8:]:check(not re.search(r'paragraph|line \d',q['prompt'],re.I),'No location hint '+str(q['number']))
 for part in R['part5']:
     ns=[a['number'] for a in part['answers']]

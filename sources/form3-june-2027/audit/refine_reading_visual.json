@@ -1,0 +1,19 @@
+{
+  "method": "All nine specified rendered PNGs opened and visually inspected at full-page resolution using view_image.",
+  "render_directory": "tmp/june2027/refine_render",
+  "pages_reviewed": [2, 4, 5, 11, 13, 15, 26, 27, 29],
+  "status": "pass",
+  "issues": [],
+  "page_results": [
+    {"page": 2, "result": "Revised Q3 alternatives and Q4 stem/options appear exactly as approved. All options fit on single lines. Original two-stimulus layout, readable font size and vertical separation are preserved; no clipping or overlap."},
+    {"page": 4, "result": "Revised Q8 A correctly reads Reserve a workshop place and pay a separate activity fee. B and C remain correct approved alternatives. Text is readable and fits within margins; image stimulus and question blocks do not overlap."},
+    {"page": 5, "result": "Q9 B uses different performances and C uses different possible lives for the same person. All three options fit cleanly, retaining A as the text-supported answer. Q10 block remains intact."},
+    {"page": 11, "result": "Q40 is the approved habit question, with a full-width response line and generous separation. Q36 and Q38 remain sentence completions. Questions 41 and 42 retain their table without paragraph hints. No cramped wrapping or table damage."},
+    {"page": 13, "result": "New H appears exactly as approved across two well-spaced lines. All A-H labels align. Box boundary contains all text with clear padding and no overlap."},
+    {"page": 15, "result": "New H contrasts Nora's memories of home with the person's identity, exactly as approved. Its two-line wrap fits the unchanged A-H box. Other options and spacing remain clear."},
+    {"page": 26, "result": "Answers 3 A and 4 B match revised questions. Replacement explanations cover already-supplied tickets, conditional contact and backstage participation. Paragraphs wrap cleanly with consistent spacing."},
+    {"page": 27, "result": "Answers 8 B and 9 A match revised options. Explanations explicitly address no additional workshop fee, separate reservation and successive periods in one life. No wrapping or overlap defects."},
+    {"page": 29, "result": "Q40 now lists reading endings / read the ending online. Part 5 keys remain C F A E B D and E C A F B D. Existing Q37 alternatives remain visible within page margins. Sections and page number are clear."}
+  ],
+  "note": "These checks apply to the displayed reading page renders. The parent is separately replacing the grammar image on p.18; these reviewed reading pages are intended to remain identical in the final rebuild."
+}

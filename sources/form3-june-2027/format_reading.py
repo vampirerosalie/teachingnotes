@@ -89,8 +89,8 @@ reading_page(None, 'Reading Part 4 - Questions')
 paragraph('Complete the sentences or answer the questions.', 44, 29, 507, 12, 17, 'TNR-B')
 paragraph('Use no more than five words and/or a number from the text.', 44, 46, 507, 12, 17, 'TNR-B')
 question_tops = {33:82, 34:147, 35:212, 36:295, 37:342, 38:425, 39:472, 40:555}
-answer_lines = {33:130, 34:195, 35:260, 37:390, 39:520}
-blank_widths = {36:190, 38:150, 40:150}
+answer_lines = {33:130, 34:195, 35:260, 37:390, 39:520, 40:603}
+blank_widths = {36:190, 38:150}
 for q in R['part4']['questions'][:8]:
     n = q['number']
     if q['kind'] == 'blank':

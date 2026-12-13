@@ -1,0 +1,54 @@
+{
+  "review_type": "Independent read-only content and source-field review",
+  "verdict": "Approve the requested correction; the existing Q22 target answer is valid but its exclusion of if/whether ... could is incorrect.",
+  "sources": [
+    {
+      "title": "Close-Up B1, printed p.171 / PDF p.172, 10.6 Reported Speech: Requests",
+      "url": "https://online.anyflip.com/kdisn/llop/files/basic-html/page172.html",
+      "verified_excerpt": "Also: She asked if I could lend her my headphones.",
+      "retrieval": "Search-index text corroborated by another complete textbook mirror; direct open was unavailable."
+    },
+    {
+      "title": "Close-Up B1, p.172 mirror",
+      "url": "https://fliphtml5.com/tvyqv/zmca/Close-Up_B1_Students_Book/172/",
+      "finding": "Section 10.6 gives both the infinitive and if ... could request reports."
+    },
+    {
+      "title": "British Council LearnEnglish, Reported speech: questions",
+      "url": "https://learnenglish.britishcouncil.org/comment/212616",
+      "finding": "LearnEnglish Team response dated 18 March 2026 explicitly accepts ask if someone could do something as a report of a request."
+    }
+  ],
+  "q22": {
+    "prompt": "'Could you lower the volume, please?' Mia asked her brother. Report Mia's polite request. Begin: Mia asked her brother ...",
+    "answer": "Mia asked her brother to lower the volume.",
+    "alternatives": [
+      "Mia asked her brother if he could lower the volume.",
+      "Mia asked her brother whether he could lower the volume."
+    ],
+    "reason": "A polite request can use asked + person + to + base verb. An if/whether-clause with could can also report the request; it does not necessarily ask only about ability.",
+    "source_fields": [
+      "grammar_writing.json: grammar_practice[number=22].prompt",
+      "grammar_writing.json: grammar_practice[number=22].answer",
+      "grammar_writing.json: grammar_practice[number=22].alternatives",
+      "grammar_writing.json: grammar_practice[number=22].reason"
+    ]
+  },
+  "p18": {
+    "reminder": "Requests often use asked + person + to. Some polite requests can also be reported with if/whether ... could.",
+    "reminder_chinese": "请求常用 asked + 人 + to；某些礼貌请求也可用 if/whether ... could 转述。",
+    "source_fields": [
+      "grammar_writing.json: grammar_notes[asset_key=reported_commands_requests].reminder",
+      "grammar_writing.json: grammar_notes[asset_key=reported_commands_requests].reminder_chinese",
+      "grammar_image_briefs.json: item[asset_key=reported_commands_requests].prompt"
+    ],
+    "rendering": "The entire p.18 lesson, including the reminder, is a raster image embedded by format_tail.py. JSON-only edits will not alter p.18. The image assets/grammar_reported_commands_requests.png must be corrected and visually proofread."
+  },
+  "consistency": [
+    "Update teacher_aid.grammar_transformations_acceptance to include Q22 alternatives; it currently omits this point.",
+    "The existing p.18 polite-request panel is not false: need not remain is permissive, not prohibitive. The new bottom reminder makes the alternative clear.",
+    "Retain statement word order in if/whether clauses: if he could, not if could he.",
+    "Do not reduce answer-page text size to accommodate the expanded Q22 key; render and inspect p.32 after update."
+  ],
+  "canonical_files_edited": false
+}

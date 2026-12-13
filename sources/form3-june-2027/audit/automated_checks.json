@@ -1,5 +1,5 @@
 {
-  "pdf_sha256": "2604cd35cf5e9d463454f545b62922602b2e31870cefb74522a27beb063cbefd",
+  "pdf_sha256": "ec8d1d59042f3992563f1175f66099612cfa7927275f85ccb1f47c323b12362d",
   "pages": 33,
   "student_pages": 25,
   "checks": 996,
@@ -851,12 +851,12 @@
     {
       "pass_": true,
       "name": "Part1 printed text 3",
-      "detail": "Choose another performance before requesting replacement tickets."
+      "detail": "Reply by Thursday so that the theatre can send her the replacement tickets."
     },
     {
       "pass_": true,
       "name": "Part1 printed text 3",
-      "detail": "Keep the original tickets and ask to change seats on arrival."
+      "detail": "Use the original tickets, which now cover the new seating area."
     },
     {
       "pass_": true,
@@ -879,22 +879,22 @@
     {
       "pass_": true,
       "name": "Part1 printed text 4",
-      "detail": "4. Which applicant has understood the notice correctly?"
+      "detail": "4. Which statement about taking part matches the notice?"
     },
     {
       "pass_": true,
       "name": "Part1 printed text 4",
-      "detail": "I should receive rehearsal details as soon as I book my audition."
+      "detail": "Everyone who auditions will receive the rehearsal schedule afterwards."
     },
     {
       "pass_": true,
       "name": "Part1 printed text 4",
-      "detail": "I can try for a role as a beginner, but the director may not choose me."
+      "detail": "Applicants who are not selected to act may still help behind the scenes."
     },
     {
       "pass_": true,
       "name": "Part1 printed text 4",
-      "detail": "As a beginner, I should apply for backstage work rather than an acting role."
+      "detail": "Applicants must choose acting or backstage work before booking an audition."
     },
     {
       "pass_": true,
@@ -1036,7 +1036,7 @@
     {
       "pass_": true,
       "name": "Part1 printed text 8",
-      "detail": "Buy another admission ticket to add the workshop to her visit."
+      "detail": "Reserve a workshop place and pay a separate activity fee."
     },
     {
       "pass_": true,
@@ -1079,12 +1079,12 @@
     {
       "pass_": true,
       "name": "Part1 printed text 9",
-      "detail": "They show three relatives who enter the same profession."
+      "detail": "They share the role, each appearing at a different performance."
     },
     {
       "pass_": true,
       "name": "Part1 printed text 9",
-      "detail": "They show one event from three characters' viewpoints."
+      "detail": "They present different possible lives for the same person."
     },
     {
       "pass_": true,
@@ -1586,17 +1586,17 @@
     {
       "pass_": true,
       "name": "part4 word limit 40",
-      "detail": "the same story"
+      "detail": "reading endings"
     },
     {
       "pass_": true,
       "name": "part4 verbatim main answer 40",
-      "detail": "the same story"
+      "detail": "reading endings"
     },
     {
       "pass_": true,
       "name": "part4 key printed 40",
-      "detail": "the same story"
+      "detail": "reading endings"
     },
     {
       "pass_": true,
@@ -1630,7 +1630,7 @@
     },
     {
       "pass_": true,
-      "name": "Mixed Part4 blank forms",
+      "name": "Mixed Part4 blank forms retained after Q40 refinement",
       "detail": null
     },
     {
@@ -2584,7 +2584,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 2,
-        "text": "B  Choose another performance before requesti"
+        "text": "B  Reply by Thursday so that the theatre can "
       }
     },
     {
@@ -2592,7 +2592,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 2,
-        "text": "C  Keep the original tickets and ask to chang"
+        "text": "C  Use the original tickets, which now cover "
       }
     },
     {
@@ -2600,7 +2600,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 2,
-        "text": "4. Which applicant has understood the notice "
+        "text": "4. Which statement about taking part matches "
       }
     },
     {
@@ -2608,7 +2608,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 2,
-        "text": "A  I should receive rehearsal details as soon"
+        "text": "A  Everyone who auditions will receive the re"
       }
     },
     {
@@ -2616,7 +2616,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 2,
-        "text": "B  I can try for a role as a beginner, but th"
+        "text": "B  Applicants who are not selected to act may"
       }
     },
     {
@@ -2624,7 +2624,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 2,
-        "text": "C  As a beginner, I should apply for backstag"
+        "text": "C  Applicants must choose acting or backstage"
       }
     },
     {
@@ -2736,7 +2736,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 4,
-        "text": "A  Buy another admission ticket to add the wo"
+        "text": "A  Reserve a workshop place and pay a separat"
       }
     },
     {
@@ -2776,7 +2776,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 5,
-        "text": "B  They show three relatives who enter the sa"
+        "text": "B  They share the role, each appearing at a d"
       }
     },
     {
@@ -2784,7 +2784,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 5,
-        "text": "C  They show one event from three characters'"
+        "text": "C  They present different possible lives for "
       }
     },
     {
@@ -3408,7 +3408,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 11,
-        "text": "40. Maya came to understand that there was mo"
+        "text": "40. Which habit could Leen keep under their f"
       }
     },
     {
@@ -3672,7 +3672,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 13,
-        "text": "Hearing that extra detail persuaded them to a"
+        "text": "We would judge how confidently each answer wa"
       }
     },
     {
@@ -3880,7 +3880,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 15,
-        "text": "Nora has already recognised the whistler by h"
+        "text": "The familiar whistling draws our attention to"
       }
     },
     {
@@ -5400,7 +5400,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 26,
-        "text": "Only the seating area has changed. The Friday"
+        "text": "The booking is for the same performance, but "
       }
     },
     {
@@ -5408,7 +5408,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 26,
-        "text": "4. B  I can try for a role as a beginner, but"
+        "text": "4. B  Applicants who are not selected to act "
       }
     },
     {
@@ -5416,7 +5416,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 26,
-        "text": "Beginners are welcome to audition, but the di"
+        "text": "Applicants who are not offered acting roles m"
       }
     },
     {
@@ -5488,7 +5488,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 27,
-        "text": "The workshop costs nothing extra for admissio"
+        "text": "Ticket holders pay no extra fee for the works"
       }
     },
     {
@@ -5504,7 +5504,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 27,
-        "text": "Asha is one artist shown at school, during he"
+        "text": "The programme follows Asha from a school prod"
       }
     },
     {
@@ -5992,7 +5992,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 29,
-        "text": "40. the same story"
+        "text": "40. reading endings / read the ending online"
       }
     },
     {
@@ -6488,7 +6488,7 @@
       "name": "Text vertical bounds",
       "detail": {
         "page": 32,
-        "text": "The polite question functions as a request fo"
+        "text": "A polite request can use asked + person + to "
       }
     },
     {
