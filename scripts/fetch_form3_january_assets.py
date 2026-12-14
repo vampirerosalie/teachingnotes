@@ -13,6 +13,12 @@ import gdown
 
 ASSETS = (
     (
+        "1RicsROLp2bhcFnb8Ym1V8Eidff2kxDOO",
+        Path("dist/assets/materials/f2-bm-komsas-december-2026.pdf"),
+        23_617_439,
+        b"%PDF-",
+    ),
+    (
         "1woo7QNJru9Kl5iZHerKIa2DtFuU8dD6W",
         Path("dist/assets/materials/f3-bi-unit10-june-2027-r2.pdf"),
         26527867,
@@ -116,6 +122,7 @@ for drive_id, destination, expected_size, signature in ASSETS:
                 if digest != "d1963935d5c073cb2b635524af8a28d04428c2d211549538361e584f7226b5e9":
                     raise RuntimeError("February PDF does not match the approved revision")
             verified_hashes = {
+                "1RicsROLp2bhcFnb8Ym1V8Eidff2kxDOO": "39e09fa80939ce52fc0945322e41ba2b7bfd1bc372bf0ed1286967d3f00fea9c",
                 "1woo7QNJru9Kl5iZHerKIa2DtFuU8dD6W": "ec8d1d59042f3992563f1175f66099612cfa7927275f85ccb1f47c323b12362d",
                 "18bILPuX63NGkoKDYrSaCz_cnZ_Sx1Obe": "5a4a0f08782f68d1a409ba8a39d548a82cebe7d61d94eb8ff7ac4f330240b4df",
                 "12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1": "30d08b02e6c331561934823415c9abd197a278ba50c06305c73ed941a4bad2bf",
