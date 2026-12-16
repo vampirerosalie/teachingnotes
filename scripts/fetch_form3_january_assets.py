@@ -21,7 +21,7 @@ ASSETS = (
     (
         "1RicsROLp2bhcFnb8Ym1V8Eidff2kxDOO",
         Path("dist/assets/materials/f2-bm-komsas-december-2026.pdf"),
-        23_617_439,
+        23_746_414,
         b"%PDF-",
     ),
     (
@@ -129,7 +129,7 @@ for drive_id, destination, expected_size, signature in ASSETS:
                     raise RuntimeError("February PDF does not match the approved revision")
             verified_hashes = {
                 "1PH3GgrWBPmrBhzKtYQWhUSOAX3Ayp3Ki": "728e5a594282b8c0a9fb009314d21b7c8f494a7e791a7c0befb5c64b41c40d54",
-                "1RicsROLp2bhcFnb8Ym1V8Eidff2kxDOO": "39e09fa80939ce52fc0945322e41ba2b7bfd1bc372bf0ed1286967d3f00fea9c",
+                "1RicsROLp2bhcFnb8Ym1V8Eidff2kxDOO": "65183447934c12b70e9f328544d12e6f42329c048bd39f139f23512cab810c5c",
                 "1woo7QNJru9Kl5iZHerKIa2DtFuU8dD6W": "ec8d1d59042f3992563f1175f66099612cfa7927275f85ccb1f47c323b12362d",
                 "18bILPuX63NGkoKDYrSaCz_cnZ_Sx1Obe": "5a4a0f08782f68d1a409ba8a39d548a82cebe7d61d94eb8ff7ac4f330240b4df",
                 "12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1": "30d08b02e6c331561934823415c9abd197a278ba50c06305c73ed941a4bad2bf",
