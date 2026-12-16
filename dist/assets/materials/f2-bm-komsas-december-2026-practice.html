@@ -54,7 +54,7 @@ dialog{color:var(--ink);border:0;padding:0;border-radius:18px;max-width:min(860p
 <button id="index" class="index" aria-label="Senarai soalan"><svg aria-hidden="true"><use href="#gridIcon"/></svg><span class="long">Soalan</span><span id="position" aria-live="polite">1 / 97</span></button>
 <div class="meter"><span id="count"></span><div class="rail"><i id="fill"></i></div></div>
 <button class="nav" id="prev" aria-label="Soalan sebelumnya"><svg aria-hidden="true"><use href="#back"/></svg><span>Prev</span></button>
-<button id="review" aria-expanded="false" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9 9.4 9.4 0 0 1 4 .9M8 11l4 4L22 5"/></svg><span>Review Answer</span></button>
+<button id="review" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9 9.4 9.4 0 0 1 4 .9M8 11l4 4L22 5"/></svg><span>Review Answer</span></button>
 <button class="nav" id="next" aria-label="Soalan seterusnya"><span>Next</span><svg aria-hidden="true"><use href="#forth"/></svg></button>
 </footer>
 </div>
@@ -134,7 +134,6 @@ function updateBar(){
   const qty=answers.filter(a=>a.pick).length, state=answers[current];
   $('count').textContent=qty+' / '+total+' dijawab';
   $('fill').style.width=(100*qty/total)+'%';
-  $('review').disabled=!state.pick;
   $('review').setAttribute('aria-expanded',String(state.opened));
   $('review').setAttribute('aria-controls','why'+(current+1));
   $('review').querySelector('span').textContent=state.opened?'Hide Answer':'Review Answer';
@@ -152,10 +151,11 @@ function displayAnswer(){
     btn.querySelector('.symbol').textContent=right?'✓':wrong?'✕':'';
   }
   box.hidden=!state.opened;
-  box.classList.toggle('miss',!ok);
+  box.classList.toggle('miss',Boolean(state.pick)&&!ok);
   if(state.opened){
-    const result=ok?'Betul!':'Pilihan anda '+state.pick+' · Jawapan yang betul '+q.answer;
-    box.innerHTML='<h2>'+result+'</h2><p class="choice">'+q.answer+'. '+esc(q.options[letters.indexOf(q.answer)])+'</p><p>'+esc(q.ms)+'</p><p class="cn" lang="zh-Hans">'+esc(q.zh)+'</p><button class="clear">Cuba lagi</button>';
+    const result=!state.pick?'Jawapan yang betul':ok?'Betul!':'Pilihan anda '+state.pick+' · Jawapan yang betul '+q.answer;
+    const retry=state.pick?'Cuba lagi':'Cuba jawab';
+    box.innerHTML='<h2>'+result+'</h2><p class="choice">'+q.answer+'. '+esc(q.options[letters.indexOf(q.answer)])+'</p><p>'+esc(q.ms)+'</p><p class="cn" lang="zh-Hans">'+esc(q.zh)+'</p><button class="clear">'+retry+'</button>';
     box.querySelector('.clear').onclick=()=>{Object.assign(state,{pick:null,seen:false,opened:false});displayAnswer();active.work.scrollTop=0};
   }else box.replaceChildren();
   updateBar();
@@ -167,10 +167,10 @@ function pick(letter){
   displayAnswer();
 }
 function review(){
-  const state=answers[current];if(!state.pick)return;
+  const state=answers[current];
   if(narrow.matches)tab(false);
   state.opened=!state.opened;
-  state.seen=true;
+  state.seen=Boolean(state.pick);
   displayAnswer();
   if(!state.opened){active.work.scrollTop=0;return}
   const area=active.work,b=active.reason;
