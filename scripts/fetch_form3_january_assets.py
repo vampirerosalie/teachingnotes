@@ -27,7 +27,7 @@ ASSETS = (
     (
         "1TaCtaeeqLpYa4lNUgEhzxU1VIM_NCnAk",
         Path("dist/assets/materials/f2-bm-komsas-set2-december-2026.pdf"),
-        18_051_458,
+        17_761_389,
         b"%PDF-",
     ),
     (
@@ -136,7 +136,7 @@ for drive_id, destination, expected_size, signature in ASSETS:
             verified_hashes = {
                 "1PH3GgrWBPmrBhzKtYQWhUSOAX3Ayp3Ki": "728e5a594282b8c0a9fb009314d21b7c8f494a7e791a7c0befb5c64b41c40d54",
                 "1RicsROLp2bhcFnb8Ym1V8Eidff2kxDOO": "a7ec17f490e8157f3fb31787e04a567412b921b47ac7e5edbef6983cfebd6dd1",
-                "1TaCtaeeqLpYa4lNUgEhzxU1VIM_NCnAk": "40d2f8a3e3fffd168f79a2f201eabcd17540b3c644db5a66fb11b3bd27e0ed9e",
+                "1TaCtaeeqLpYa4lNUgEhzxU1VIM_NCnAk": "a1f730b42b17442e54c667ab48a4bb8179c9df522bf0a6aa7ef9945e047027b9",
                 "1woo7QNJru9Kl5iZHerKIa2DtFuU8dD6W": "ec8d1d59042f3992563f1175f66099612cfa7927275f85ccb1f47c323b12362d",
                 "18bILPuX63NGkoKDYrSaCz_cnZ_Sx1Obe": "5a4a0f08782f68d1a409ba8a39d548a82cebe7d61d94eb8ff7ac4f330240b4df",
                 "12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1": "30d08b02e6c331561934823415c9abd197a278ba50c06305c73ed941a4bad2bf",
