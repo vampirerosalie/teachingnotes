@@ -16,13 +16,13 @@ ASSETS = (
     (
         "1PXxyDeX8vCgusPEDh1nXvESQ65l4wn8-",
         Path("dist/assets/materials/f3-bi-units1-12-september-2027.pdf"),
-        15_206_018,
+        18_860_010,
         b"%PDF-",
     ),
     (
         "1PH3GgrWBPmrBhzKtYQWhUSOAX3Ayp3Ki",
         Path("dist/assets/materials/f3-bi-unit11-july-2027.pdf"),
-        20435818,
+        23_807_561,
         b"%PDF-",
     ),
     (
@@ -52,7 +52,7 @@ ASSETS = (
     (
         "12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1",
         Path("dist/assets/materials/f3-bi-units7-8-april-2027-r4.pdf"),
-        50315194,
+        46_832_986,
         b"%PDF-",
     ),
     (
@@ -76,7 +76,7 @@ ASSETS = (
     (
         "1gq6eoYIDuKM3QpnUxm2bCageRGdLpNls",
         Path("dist/assets/materials/f3-bi-units3-4-february-2027-tnr.pdf"),
-        20832567,
+        18_066_377,
         b"%PDF-",
     ),
     (
@@ -148,16 +148,16 @@ for drive_id, destination, expected_size, signature in ASSETS:
                 raise RuntimeError("PDF ending marker not found")
             if drive_id == "1gq6eoYIDuKM3QpnUxm2bCageRGdLpNls":
                 digest = hashlib.sha256(destination.read_bytes()).hexdigest()
-                if digest != "d1963935d5c073cb2b635524af8a28d04428c2d211549538361e584f7226b5e9":
+                if digest != "6914c00e842a4faee55f799b235efde630841353168bd874b8da344d10f8c255":
                     raise RuntimeError("February PDF does not match the approved revision")
             verified_hashes = {
-                "1PXxyDeX8vCgusPEDh1nXvESQ65l4wn8-": "57a95487ecf43939e8b2118cf036b8322b7c35e60a68cfd8389ad8506632b912",
-                "1PH3GgrWBPmrBhzKtYQWhUSOAX3Ayp3Ki": "728e5a594282b8c0a9fb009314d21b7c8f494a7e791a7c0befb5c64b41c40d54",
+                "1PXxyDeX8vCgusPEDh1nXvESQ65l4wn8-": "5f03c48d0ef08c3de1105902f79cf9be55342d7105ad9512f61ed9b5bab1b8b9",
+                "1PH3GgrWBPmrBhzKtYQWhUSOAX3Ayp3Ki": "aeef9e582a5f56da07bf396089a41624628d5dd77056b3e92b915e8d48365db6",
                 "1RicsROLp2bhcFnb8Ym1V8Eidff2kxDOO": "a7ec17f490e8157f3fb31787e04a567412b921b47ac7e5edbef6983cfebd6dd1",
                 "1TaCtaeeqLpYa4lNUgEhzxU1VIM_NCnAk": "a1f730b42b17442e54c667ab48a4bb8179c9df522bf0a6aa7ef9945e047027b9",
                 "1woo7QNJru9Kl5iZHerKIa2DtFuU8dD6W": "ec8d1d59042f3992563f1175f66099612cfa7927275f85ccb1f47c323b12362d",
                 "18bILPuX63NGkoKDYrSaCz_cnZ_Sx1Obe": "5a4a0f08782f68d1a409ba8a39d548a82cebe7d61d94eb8ff7ac4f330240b4df",
-                "12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1": "30d08b02e6c331561934823415c9abd197a278ba50c06305c73ed941a4bad2bf",
+                "12fosUg-ro7HXhqdtkMW00u0SjxBKdKH1": "7ffc345565f4622c79db6f52d8c3bd3b9c4c89ca80d46f6465e72974678cbbb8",
                 "1rZEVlDRvq8nedmK8F-9K1n89VmOFHOxq": "d1363f938018a8e307e30d476ea40c1b691d32fcc5a375cc820c0cc03a4c5b2a",
                 "10CdPrDy9g7K1hPLixZkAkps2j9rW4RZt": "d889594c54db5efbbcbbb8286f5ad180171b1a77255840a79ea45ae13f55b3e0",
                 "1ZeB3c6Nmb_lGjPr3N5yjY1xfOFB-TshU": "e074d8f01af9f59e043063a955f8b4e337e96d59926b60e162304eb7ee092e90",
