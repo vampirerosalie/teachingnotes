@@ -8,6 +8,7 @@ from pathlib import Path
 import os
 import hashlib
 import time
+import urllib.request
 
 import gdown
 
@@ -115,7 +116,17 @@ for drive_id, destination, expected_size, signature in ASSETS:
     for attempt in range(1, 4):
         try:
             print(f"Downloading {destination.name} (attempt {attempt})", flush=True)
-            downloaded = gdown.download(id=drive_id, output=str(destination), quiet=True)
+            if drive_id == "1RicsROLp2bhcFnb8Ym1V8Eidff2kxDOO" and attempt == 2:
+                # The Drive file can change ahead of a catalogue update. Reuse
+                # the published copy only if it passes the same checks below.
+                public_url = (
+                    "https://vampirerosalie.github.io/teachingnotes/assets/materials/"
+                    + destination.name
+                )
+                urllib.request.urlretrieve(public_url, destination)
+                downloaded = str(destination)
+            else:
+                downloaded = gdown.download(id=drive_id, output=str(destination), quiet=True)
             if not downloaded or not destination.is_file():
                 raise RuntimeError("The Drive download returned no file")
             actual = destination.stat().st_size
