@@ -176,6 +176,8 @@ for drive_id, destination, expected_size, signature in ASSETS:
             time.sleep(attempt * 2)
 
 
+# Generate only the five revised English Email 1 sections for the Library.
+if __name__ == "__main__":
+    from form3_emails import revise
 
-
-
+    revise(Path("dist/assets/materials"))
