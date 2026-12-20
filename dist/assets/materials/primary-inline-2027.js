@@ -18,7 +18,7 @@ let grade=book.grades[0],mode='notes',font=21,words=true,wide=false,active=[],cu
 const memo={},mobile=matchMedia('(max-width:735px)');
 header.innerHTML='<div class="bar"><div class="row"><div class="brand"><div class="logo">'+icon('book')+'</div><div><div class="eyebrow">'+esc(book.month)+' 2027</div><h1>Year '+book.grades.join(' + ')+' English</h1></div></div>'+
  (book.grades.length>1?'<div class="levels" role="group" aria-label="Year group">'+book.grades.map(g=>btn('grade','Year '+g,'','data-grade="'+g+'"')).join('')+'</div>':'')+
- '<div class="tools">'+btn('words','中文','wordToggle',pressed(words)+' title="Word meanings in explanations · 显示词义"')+
+ '<div class="tools">'+btn('words','中文','wordToggle',pressed(words)+' title="Word meanings · 题目和解析中的中文词义"')+
  '<div class="fit">'+btn('minus','A−','','aria-label="Smaller activity text"')+btn('size','21px','size','title="Reset text size"')+btn('plus','A+','','aria-label="Larger activity text"')+'</div>'+
  btn('wide',icon('wide')+'<span class="wideText">Wide</span>','wide',pressed(false)+' title="Expand the page"')+'</div></div></div>'+
  '<div class="nav"><div class="row"><nav class="modes" aria-label="Sections">'+Object.keys(modes).map((m,i)=>btn('mode',icon(tabs[i])+modes[m],'','data-mode="'+m+'"')).join('')+'</nav>'+
@@ -147,13 +147,33 @@ function lines(q,i,r){
  }).join('')+'</div>':'';
  return intro(q,r)+'<article class="item" data-index="'+i+'"><div class="page question">'+ask+(q.extra?'<div class="source-note">'+esc(q.extra)+'</div>':'')+(multi?'<span class="select-some">Choose '+q.key.length+' answers</span>':'')+choices+'</div><div class="reveal-line">'+review+'</div><div class="feedback" aria-live="polite" id="response-'+r.id+'-'+i+'" hidden></div></article>'
 }
+function addCues(r){
+ for(const [i,b,en,zh] of r.cues||[]){
+  const item=r.items[i];
+  const target=b<0?$('.askbody',item):item.previousElementSibling.children[b];
+  const walker=document.createTreeWalker(target,NodeFilter.SHOW_TEXT);
+  const re=new RegExp('(^|[^a-zA-Z])('+en+')(?![a-zA-Z])','i');
+  let node;
+  while((node=walker.nextNode())){
+   if(node.parentElement.closest('.lexeme,.bankline,table,u'))continue;
+   const m=re.exec(node.data);if(!m)continue;
+   const start=m.index+m[1].length;
+   node.splitText(start+m[2].length);
+   const word=node.splitText(start);
+   const group=document.createElement('span'),gloss=document.createElement('span');
+   group.className='lexeme';gloss.className='cue-zh';gloss.lang='zh-Hans';
+   gloss.textContent='（'+zh+'）';
+   word.replaceWith(group);group.append(word,gloss);break
+  }
+ }
+}
 function build(o,m){
  const r={...o,mode:m,id:m+o.p,results:{},partial:{},week:0,hide:'cn',flips:new Set(),surfaces:[]};
  byId.set(r.id,r);r.jump=(o.tag?o.tag+' · ':'')+r.title;
  const el=document.createElement('section');r.el=el;el.hidden=true;el.className='lesson '+m;el.dataset.id=r.id;
  if(r.questions){
  el.innerHTML='<div class="frame lessonBody">'+titleInfo(r)+'<div class="exercise">'+r.questions.map((q,i)=>lines(q,i,r)).join('')+'</div></div>';
- r.items=$$('.item',el)
+ r.items=$$('.item',el);addCues(r)
  }else{
  el.innerHTML='<div class="'+(m==='notes'?'':'spread')+'"><div class="frame">'+titleInfo(r)+'<div class="page">'+cropHtml([0,0,595.28,841.89],r.p)+'</div></div>'+(m==='notes'?'':'<aside class="panel" aria-label="Spelling activity"></aside>')+'</div>';
  r.panel=$('.panel',el)
@@ -165,10 +185,11 @@ function build(o,m){
  main.appendChild(el)
 }
 function hints(t){
+ if(/[\u3400-\u9fff]/.test(t))return words?esc(t).replace(/ *([\u3400-\u9fff]+)/g,'<span class="word" lang="zh-Hans">（$1）</span>'):esc(t.replace(/ *[\u3400-\u9fff]+/g,''));
  if(!words)return esc(t);
  const used=new Set();
  return esc(t).replace(/[a-zA-Z]+(?:[-'][a-zA-Z]+)*/g,s=>{
- const k=s.toLowerCase(),v=book.gloss[k];if(!v||used.has(k)||used.size>=6)return s;
+ const k=s.toLowerCase(),v=book.gloss[k];if(!v||used.has(k)||used.size>=3)return s;
  used.add(k);return s+'<span class="word" lang="zh-Hans">（'+esc(v)+'）</span>'
  })
 }
@@ -303,7 +324,7 @@ document.addEventListener('click',e=>{
  if(a==='mode')return openMode(b.dataset.mode);
  if(a==='prev'||a==='next')return go(active[active.indexOf(current)+(a==='next'?1:-1)]);
  if(a==='wide'){wide=!wide;b.setAttribute('aria-pressed',wide);withPlace(()=>document.body.classList.toggle('is-wide',wide));if(!current?.questions)go(current);schedule();return}
- if(a==='words'){words=!words;b.setAttribute('aria-pressed',words);withPlace(()=>{for(const r of byId.values())if(r.questions)for(const i of Object.keys(r.results))redraw(r,+i)});return}
+ if(a==='words'){words=!words;b.setAttribute('aria-pressed',words);withPlace(()=>{root.classList.toggle('gloss-off',!words);for(const r of byId.values())if(r.questions)for(const i of Object.keys(r.results))redraw(r,+i)});return}
  if(['minus','plus','size'].includes(a)){
  font=a==='size'?21:Math.max(15,Math.min(35,font+(a==='plus'?2:-2)));withPlace(()=>root.style.setProperty('--font',font+'px'));
  $('[data-act=size]').textContent=font+'px';$('[data-act=plus]').disabled=font>=35;$('[data-act=minus]').disabled=font<=15;return
