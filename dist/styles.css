@@ -75,3 +75,6 @@ body.reading-open{overflow:hidden;overscroll-behavior:none}
   font:700 12px/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 .draw-mode-badge[hidden]{display:none!important}
 @media(max-width:680px){.draw-mode-badge{top:6px;right:7px;font-size:11px;padding:6px 8px}}
+
+/* Let the native scroller handle the fling while two fingers zoom the PDF. */
+#pdfScroll[data-native-pan]{touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;scroll-behavior:auto;overscroll-behavior:contain}

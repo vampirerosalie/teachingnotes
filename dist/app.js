@@ -1,7 +1,7 @@
-import {materials} from './materials.js?v=3.74';
+import {materials} from './materials.js?v=3.75';
 import {InkLayer} from './ink.js?v=3.4';
 import {annotationTargets, nearestVisibleTarget} from './deck-annotations.js?v=1.0';
-import {PDFReader} from './pdf-reader.js?v=3.2';
+import {PDFReader} from './pdf-reader.js?v=3.3';
 import {readingMode} from './reading-mode.js?v=3.1';
 import {maskPassword} from './password.js?v=3.1';
 import {selectionGuard} from './selection-guard.js?v=3.1';
@@ -30,6 +30,7 @@ $('#lock').onclick=()=>{$('#library').hidden=true;$('#login').hidden=false;$('#p
 $('#home').onclick=e=>{e.preventDefault();selection={level:null,subject:null,month:null};renderLibrary()};
 function setTool(tool){
  settings.tool=tool;
+ reader?.setReading(tool==='interact');
  // Attach immediately: a newly selected HTML deck might not have had its
  // first delayed background sync yet.
  if(current?.type==='html')syncDeck();
@@ -79,7 +80,7 @@ function attach(target,key){
 }
 function status(message){$('#loadStatus').textContent=message;$('#loadStatus').hidden=!message}
 async function openMaterial(m){closeMaterial(false);current=m;const token=++epoch;$('#viewer').hidden=false;$('#library').hidden=true;document.body.classList.add('reading-open');$('#materialTitle').textContent=m.title;$('#materialMeta').textContent=`${m.level} / ${m.subject} / ${months[m.month-1]} · ${m.type.toUpperCase()}`;status('Opening your lesson…');setTool('interact');$('#closeViewer').focus();
- if(m.type==='html'){$('#deck').hidden=false;$('#deck').onload=()=>{if(token!==epoch)return;const frame=$('#deck');try{const d=frame.contentDocument;if(!d?.querySelector('script'))throw Error('Lesson missing');fullMode.connectDeck(d);deckSelection=selectionGuard(d.body);deckSelection.set(settings.tool!=='interact');status('');syncDeck();deckTimer=setInterval(syncDeck,120)}catch{status('This lesson could not open. Close it and try again.')}};$('#deck').src='assets/materials/'+m.file;}
+ if(m.type==='html'){$('#deck').hidden=false;$('#deck').onload=()=>{if(token!==epoch)return;const frame=$('#deck');try{const d=frame.contentDocument;if(!d?.querySelector('script'))throw Error('Lesson missing');fullMode.connectDeck(d);deckSelection=selectionGuard(d.body);deckSelection.set(settings.tool!=='interact');status('');syncDeck();deckTimer=setInterval(syncDeck,120)}catch{status('This lesson could not open. Close it and try again.')}};$('#deck').src='assets/materials/'+m.file+(m.htmlRevision?'?v='+encodeURIComponent(m.htmlRevision):'');}
  else{$('#pdfBadge').hidden=false;$('#pdfBadge').textContent='…';$('#pdfControls').hidden=false;$('#pdfScroll').hidden=false;try{const pdfjs=await import('./assets/vendor/pdf.mjs');if(token!==epoch)return;pdfjs.GlobalWorkerOptions.workerSrc=new URL('./assets/vendor/pdf.worker.mjs',import.meta.url).href;loadingTask=pdfjs.getDocument({url:'assets/materials/'+m.file+(m.pdfRevision?'?v='+encodeURIComponent(m.pdfRevision):''),cMapUrl:'assets/vendor/cmaps/',cMapPacked:true,standardFontDataUrl:'assets/vendor/standard_fonts/'});const loaded=await loadingTask.promise;if(token!==epoch){await loaded.destroy();return}doc=loaded;$('#pageTotal').textContent=`of ${doc.numPages}`;$('#pageNumber').max=doc.numPages;reader=new PDFReader($('#pdfScroll'),doc,{layerFor:(target,n)=>attach(target,'pdf-'+n),settings:()=>settings,onPage:(n,layer)=>{$('#pdfBadge').textContent=`${n} / ${doc.numPages}`;if(document.activeElement!==$('#pageNumber'))$('#pageNumber').value=n;active=layer;updateUndo()},onZoom:z=>{$('#zoomLabel').textContent=Math.round(z*100)+'%'}});await reader.init();if(token===epoch)status('')}catch(e){if(token===epoch){status('Unable to open this PDF. Please close it and try again.');console.error(e)}}}}
 function syncDeck(){
  if(current?.type!=='html')return;

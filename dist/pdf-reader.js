@@ -1,4 +1,4 @@
-import {TouchNavigator} from './gestures.js?v=3.2';
+import {TouchNavigator} from './gestures.js?v=3.3';
 const GUTTER = 16, GAP = 20, MAX_CANVASES = 5;
 export const limitZoom = z => Math.max(.5, Math.min(4, z));
 
@@ -20,6 +20,7 @@ export class PDFReader {
       isPenActive: () => this.pages.some(p => p.layer?.pointerType === 'pen' && p.layer.pointer !== null),
       settled: () => this.schedule(),
     });
+    this.gestures.setReading(settings().tool === 'interact');
     this.scrollHandler = () => this.schedule();
     surface.addEventListener('scroll', this.scrollHandler, {passive: true});
     this.wheelHandler = e => {
@@ -32,6 +33,7 @@ export class PDFReader {
     this.resizeObserver = new ResizeObserver(() => this.resize());
     this.resizeObserver.observe(surface);
   }
+  setReading(enabled) { this.gestures.setReading(enabled); }
   async init() {
     // Get page dimensions without rasterizing the document or allocating large canvases.
     for (let number = 1; number <= this.doc.numPages; number++) {

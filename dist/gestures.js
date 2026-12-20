@@ -8,12 +8,69 @@ export class TouchNavigator {
     this.mode = null;
     this.velocity = [0, 0];
     this.frame = 0;
+    this.readStart = e => this.beginReadingPinch(e);
+    this.readMove = this.readEnd = e => this.trackReadingPinch(e);
     this.handlers = {
       pointerdown: e => this.down(e), pointermove: e => this.move(e),
       pointerup: e => this.end(e), pointercancel: e => this.end(e),
       lostpointercapture: e => this.end(e),
     };
     for (const [name, handler] of Object.entries(this.handlers)) surface.addEventListener(name, handler, {capture: true, passive: false});
+  }
+  // In Move mode the browser owns one-finger scrolling, including the fling.
+  // Only a second contact starts a custom PDF pinch. No blocking touchmove
+  // listener is present during an ordinary scroll.
+  setReading(enabled) {
+    if (enabled === this.reading) return;
+    this.endReadingPinch();
+    cancelAnimationFrame(this.frame); this.frame = 0;
+    this.points.clear(); this.ignoredTouches.clear();
+    this.mode = null; this.velocity = [0, 0];
+    this.reading = enabled;
+    this.surface.toggleAttribute('data-native-pan', enabled);
+    if (enabled) {
+      this.surface.addEventListener('touchstart', this.readStart, {capture:true, passive:false});
+    } else {
+      this.surface.removeEventListener('touchstart', this.readStart, true);
+    }
+  }
+  beginReadingPinch(e) {
+    if (!this.reading || this.readPair || e.touches.length !== 2 ||
+        e.target?.closest?.('button,input,select,a,textarea,[contenteditable],.typing-note')) return;
+    const [a,b] = e.touches;
+    if (!this.surface.contains(a.target) || !this.surface.contains(b.target) ||
+        a.touchType === 'stylus' || b.touchType === 'stylus') return;
+    if (e.cancelable) e.preventDefault();
+    this.readPair = [a.identifier,b.identifier];
+    this.mode = 'pinch';
+    this.pinch = this.touchPair(a,b);
+    this.surface.addEventListener('touchmove', this.readMove, {capture:true, passive:false});
+    this.surface.addEventListener('touchend', this.readEnd, true);
+    this.surface.addEventListener('touchcancel', this.readEnd, true);
+  }
+  touchPair(a,b) {
+    const r=this.surface.getBoundingClientRect();
+    return {x:(a.clientX+b.clientX)/2-r.left, y:(a.clientY+b.clientY)/2-r.top,
+      distance:Math.max(1,Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY))};
+  }
+  trackReadingPinch(e) {
+    if (!this.readPair) return;
+    const touches=Array.from(e.touches);
+    const [a,b]=this.readPair.map(id=>touches.find(t=>t.identifier===id));
+    if (!a || !b || e.type==='touchcancel') { this.endReadingPinch(); return; }
+    if (e.type!=='touchmove') return;
+    if (e.cancelable) e.preventDefault();
+    const next=this.touchPair(a,b);
+    this.options.zoomAt(this.options.getZoom()*next.distance/this.pinch.distance,this.pinch,next);
+    this.pinch=next;
+  }
+  endReadingPinch() {
+    if (!this.readPair) return;
+    this.surface.removeEventListener('touchmove', this.readMove, true);
+    this.surface.removeEventListener('touchend', this.readEnd, true);
+    this.surface.removeEventListener('touchcancel', this.readEnd, true);
+    this.readPair=null; this.mode=null;
+    this.options.settled();
   }
   local(e) { const r = this.surface.getBoundingClientRect(); return {x: e.clientX - r.left, y: e.clientY - r.top}; }
   pair() {
@@ -22,6 +79,7 @@ export class TouchNavigator {
   }
   capture(id) { try { this.surface.setPointerCapture(id); } catch {} }
   down(e) {
+    if (this.reading) return;
     if (e.pointerType === 'pen') {
       // Stop momentum and quarantine a resting hand before the ink layer starts its stroke.
       cancelAnimationFrame(this.frame); this.frame=0;
@@ -98,6 +156,7 @@ export class TouchNavigator {
     this.frame = requestAnimationFrame(step);
   }
   destroy() {
+    this.setReading(false);
     cancelAnimationFrame(this.frame);
     for (const [name, handler] of Object.entries(this.handlers)) this.surface.removeEventListener(name, handler, true);
     this.points.clear(); this.ignoredTouches.clear();
