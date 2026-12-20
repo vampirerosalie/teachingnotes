@@ -279,6 +279,19 @@ reader.addEventListener('close',()=>{
  trigger?.focus({preventScroll:true});window.scrollTo({top:savedTop,behavior:'instant'})
 });
 reader.addEventListener('click',e=>{if(e.target===reader)reader.close()});
+function withPlace(edit){
+ if(!current?.questions){edit();return}
+ const y=navHeight()+Math.min(72,window.innerHeight*.1);
+ const sheet=active.find(r=>r.el.getBoundingClientRect().bottom>y)||current;
+ const focus=$$('.sheetbar, .context, .item',sheet.el).find(el=>el.getBoundingClientRect().bottom>y)||sheet.el;
+ const before=focus.getBoundingClientRect();
+ const depth=Math.max(0,Math.min(1,(y-before.top)/Math.max(1,before.height)));
+ edit();
+ const after=focus.getBoundingClientRect();
+ const shift=after.top-before.top+(after.height-before.height)*depth;
+ if(Math.abs(shift)>.5)window.scrollBy({top:shift,behavior:'instant'});
+ updatePos(sheet)
+}
 document.addEventListener('click',e=>{
  const b=e.target.closest('button[data-act]');if(!b)return;
  const a=b.dataset.act,i=Number(b.dataset.i);
@@ -289,10 +302,10 @@ document.addEventListener('click',e=>{
  if(a==='grade')return openMode(mode==='uasa'?'notes':mode,Number(b.dataset.grade));
  if(a==='mode')return openMode(b.dataset.mode);
  if(a==='prev'||a==='next')return go(active[active.indexOf(current)+(a==='next'?1:-1)]);
- if(a==='wide'){wide=!wide;b.setAttribute('aria-pressed',wide);document.body.classList.toggle('is-wide',wide);go(current);schedule();return}
- if(a==='words'){words=!words;b.setAttribute('aria-pressed',words);for(const r of byId.values())if(r.questions)for(const i of Object.keys(r.results))redraw(r,+i);return}
+ if(a==='wide'){wide=!wide;b.setAttribute('aria-pressed',wide);withPlace(()=>document.body.classList.toggle('is-wide',wide));if(!current?.questions)go(current);schedule();return}
+ if(a==='words'){words=!words;b.setAttribute('aria-pressed',words);withPlace(()=>{for(const r of byId.values())if(r.questions)for(const i of Object.keys(r.results))redraw(r,+i)});return}
  if(['minus','plus','size'].includes(a)){
- font=a==='size'?21:Math.max(15,Math.min(35,font+(a==='plus'?2:-2)));root.style.setProperty('--font',font+'px');
+ font=a==='size'?21:Math.max(15,Math.min(35,font+(a==='plus'?2:-2)));withPlace(()=>root.style.setProperty('--font',font+'px'));
  $('[data-act=size]').textContent=font+'px';$('[data-act=plus]').disabled=font>=35;$('[data-act=minus]').disabled=font<=15;return
  }
  const r=byId.get(b.closest('.lesson')?.dataset.id);if(!r)return;
