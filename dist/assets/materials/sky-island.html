@@ -34,7 +34,7 @@ dialog.comicZoom .comicPanel img{position:absolute;width:300%;height:200%;max-wi
 <footer><nav><button onclick="go(i-1)">←</button><span id=count></span><button onclick="go(i+1)">→</button></nav><nav><span id=clock></span><button id=play onclick="toggle()">开始</button><button onclick="reset()">重置</button><button onclick="addMinute()">+1分</button></nav><nav><button id=hide onclick="mask()">藏图</button><button id=ans onclick="answer()">看答案</button><button class=gold id=next onclick="go(i+1)">下一页 →</button></nav><button hidden id=restore onclick="document.querySelector('header').style.display='flex';this.hidden=true">退出</button></footer>
 <dialog id=box></dialog>
 <audio id="skyMusic" src="sky-audio/carefree.mp3" loop preload="none" playsinline></audio>
-<dialog id="musicDialog" aria-labelledby="musicTitle"><button onclick="document.getElementById('musicDialog').close()">关闭 ×</button><h2 id="musicTitle">空岛音乐 · Carefree</h2><label for="musicVolume">音量 <output id="musicLevel" for="musicVolume">25%</output></label><input id="musicVolume" type="range" min="0" max="100" step="5" value="25"><p id="musicStatus" role="status">点「♪ 音乐」播放，再点暂停。</p><p class="credit">Carefree — Kevin MacLeod (incompetech.com)<br>CC BY 4.0 · 已压缩音频，曲目完整。<br><a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037" target="_blank" rel="noopener">音乐来源</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">授权说明</a></p></dialog>
+<dialog id="musicDialog" aria-labelledby="musicTitle"><button onclick="document.getElementById('musicDialog').close()">关闭 ×</button><h2 id="musicTitle">空岛音乐 · Carefree</h2><label for="musicVolume">音量 <output id="musicLevel" for="musicVolume">25%</output></label><input id="musicVolume" type="range" min="0" max="100" step="5" value="25"><p id="musicStatus" role="status">点「♪ 音乐」播放；切换标签页或 App 不会主动暂停。关闭网页会停止音乐。</p><p class="credit">Carefree — Kevin MacLeod (incompetech.com)<br>CC BY 4.0 · 已压缩音频，曲目完整。<br><a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037" target="_blank" rel="noopener">音乐来源</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">授权说明</a></p></dialog>
 <script>
 const $=s=>document.querySelector(s),stages=['Boarding','Describe & Guess','Silly Captions','Listen & Draw','Funny Voices','Cloud Market','Pass the Story'],mins=[5,15,12,18,15,15,10],pages=[],starts=[];
 function p(c,a,t,q='',doit='',cn='',ans='',tip=''){if(starts[c]==null)starts[c]=pages.length;pages.push({c,a,t,q,doit,cn,ans,tip})}
@@ -138,6 +138,7 @@ document.addEventListener('keydown',e=>{if(!box.open&&!$('#musicDialog').open&&!
 try{let saved=JSON.parse(localStorage.getItem(KEY));if(!saved){saved=JSON.parse(localStorage.getItem('skyFestival01'));if(saved&&saved[0]>=28)saved[0]+=4}if(saved){const [n,...d]=saved;if(Number.isInteger(n)&&pages[n])i=n;d.filter(n=>n>=1&&n<=6).forEach(v=>done.add(v))}}catch{}
 go(i);const artNeeded=[...new Set([pages[i].a,0,...pages.map(x=>x.a),8])];let cache=[];async function preload(j){if(j>=artNeeded.length)return;const index=artNeeded[j];let im=cache[index]=new Image();im.src=art[index];try{await im.decode();loaded.add(index)}catch{}$('#ready').textContent='插画 '+loaded.size+'/'+artNeeded.length;preload(j+2)}preload(0);preload(1);
 
-</script><script src="sky-audio/music.js?v=1"></script></html>
+</script><script src="sky-audio/music.js?v=2"></script></html>
+
 
 
